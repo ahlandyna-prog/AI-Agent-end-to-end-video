@@ -10,7 +10,9 @@ Seluruh isi paket ini murni berisi **spesifikasi orkestrasi, standar kualitas no
 
 ```text
 SOGTM_Developer_Handover_Pack/
-├── README.md            # Dokumen orientasi utama & quick-start tim programmer
+├── README.md                               # Dokumen orientasi utama & quick-start tim programmer
+├── INSTALL_AND_SETUP_GUIDE.md              # ★ PANDUAN INSTALASI LENGKAP (macOS, Linux, Windows, MCP, & Uji Pertama)
+├── setup_sogtm_dev.mjs                     # ★ INSTALLER OTOMATIS 1-PERINTAH (`node setup_sogtm_dev.mjs` — Cross-Platform)
 ├── ARCHITECTURE_END_TO_END_SPEC.md         # Spesifikasi teknis arsitektur pipeline End-to-End, skema JSON, & DSP/Visual Gates
 ├── MANIFEST_INVENTORY.json                 # Inventaris otomatis seluruh modul, jumlah file, & audit kebersihan (0% history / 0% hasil video)
 │
@@ -110,7 +112,17 @@ Prasyarat sistem:
 - **FFmpeg & FFprobe** `>= 6.0` (dengan filter `ebur128`, `loudnorm`, `sidechaincompress`, `equalizer`)
 - **Google Chrome / Chromium** (untuk *headless WebCodecs GPU / deterministic frame rendering*)
 
-Langkah menjalankan aplikasi studio lokal:
+Langkah instalasi otomatis **1-perintah** (macOS, Linux, & Windows — panduan lengkap tersedia di **[`INSTALL_AND_SETUP_GUIDE.md`](./INSTALL_AND_SETUP_GUIDE.md)**):
+
+```bash
+# 1. Jalankan installer otomatis (audit prasyarat, npm install, link 158 skills, & generate mcp_config)
+node setup_sogtm_dev.mjs
+
+# 2. Atau langsung instal + nyalakan server Studio L&D di http://127.0.0.1:4173
+node setup_sogtm_dev.mjs --start
+```
+
+Instalasi manual aplikasi Studio saja (tanpa workspace generator):
 
 ```bash
 cd 03_Studio_Platform_And_Engines/SOGTM_Studio_Development
@@ -120,7 +132,7 @@ npm install
 node bin/sogtm-studio.js doctor
 
 # Jalankan server Studio L&D di http://127.0.0.1:4173
-node src/server.js
+node bin/sogtm-studio.js start
 ```
 
 Konfigurasi API Key opsional (tidak disertakan di dalam paket demi keamanan kredensial):

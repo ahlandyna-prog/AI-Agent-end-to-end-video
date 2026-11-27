@@ -25,7 +25,9 @@ office_memories*
 learning_log.jsonl
 USER_PROFILE.md
 
-# Rendered Project Video Outputs & Frame Caches
+# Rendered Project Video Outputs, Local Active Workspace & Frame Caches
+SOGTM_Active_Workspace/
+mcp_config.generated.json
 Video_Final_*.mp4
 _frames*/
 frames_*/
