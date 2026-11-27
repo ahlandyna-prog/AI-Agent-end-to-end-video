@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>MVE Pin04 — Minimalist Swiss Cream Bézier & Pitch-Black Crimson Invert (60fps Cinema Engine)</title>
+<style>
+  @font-face { font-family: 'MontserratEB'; src: url('fonts/Montserrat-ExtraBold.ttf') format('truetype'); font-weight: 800; }
+  @font-face { font-family: 'MontserratB'; src: url('fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; }
+  @font-face { font-family: 'MontserratM'; src: url('fonts/Montserrat-Medium.ttf') format('truetype'); font-weight: 500; }
+  @font-face { font-family: 'Satisfy'; src: url('fonts/Satisfy-Regular.ttf') format('truetype'); font-weight: 400; }
+  @font-face { font-family: 'SyneMono'; src: url('fonts/SyneMono-Regular.ttf') format('truetype'); font-weight: 400; }
+  html, body { margin: 0; padding: 0; width: 1920px; height: 1080px; overflow: hidden; background: #F5F3EE; }
+  canvas { display: block; width: 1920px; height: 1080px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d', { alpha: false });
+const W = 1920, H = 1080;
+
+const CREAM = '#F5F3EE';
+const BLACK = '#050507';
+const INK   = '#18181B';
+const RED   = '#EF233C';
+const MUTED = '#8E939E';
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const clamp01 = v => v < 0 ? 0 : (v > 1 ? 1 : v);
+const lerp = (a, b, u) => a + (b - a) * u;
+const expoOut = u => { const x = clamp01(u); return x >= 1 ? 1 : 1 - Math.pow(2, -10 * x); };
+const accelIn = u => { const x = clamp01(u); return x * x * x; };
+const smooth = u => { const x = clamp01(u); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+
+function envSnap(t, tIn, tOut, dIn = 0.34, dOut = 0.24) {
+  if (t < tIn || t > tOut) return { op: 0, yOff: 32, blur: 10 };
+  if (t < tIn + dIn) {
+    const u = expoOut((t - tIn) / dIn);
+    return { op: u, yOff: (1 - u) * 34, blur: (1 - u) * 9 };
+  }
+  if (t > tOut - dOut) {
+    const u = accelIn((t - (tOut - dOut)) / dOut);
+    return { op: 1 - u, yOff: -u * 26, blur: u * 8 };
+  }
+  return { op: 1, yOff: 0, blur: 0 };
+}
+
+const imgCache = new Map();
+async function loadClipFrame(clipKey, frameIdx, maxFrames) {
+  const idx = clamp(Math.floor(frameIdx), 1, maxFrames);
+  const pad = String(idx).padStart(4, '0');
+  const key = `${clipKey}/${pad}`;
+  if (imgCache.has(key)) return imgCache.get(key);
+  if (imgCache.size > 24) {
+    imgCache.delete(imgCache.keys().next().value);
+  }
+  const img = new Image();
+  img.src = `clips60/${clipKey}/f_${pad}.jpg`;
+  await img.decode();
+  imgCache.set(key, img);
+  return img;
+}
+
+function speedRampedIndex(localSec, slowCenterSec, maxFrames) {
+  const dt = 1 / 60;
+  let acc = 0;
+  const steps = Math.max(0, Math.round(localSec * 60));
+  for (let i = 0; i < steps; i++) {
+    const ts = i * dt;
+    const dist = Math.abs(ts - slowCenterSec);
+    const rate = dist < 0.85 ? lerp(0.34, 1.25, smooth(dist / 0.85)) : 1.25;
+    acc += rate;
+  }
+  return (acc % Math.max(1, maxFrames - 2)) + 1;
+}
+
+function cubicBezierPt(p0, p1, p2, p3, u) {
+  const m = 1 - u;
+  return {
+    x: m*m*m*p0.x + 3*m*m*u*p1.x + 3*m*u*u*p2.x + u*u*u*p3.x,
+    y: m*m*m*p0.y + 3*m*m*u*p1.y + 3*m*u*u*p2.y + u*u*u*p3.y
+  };
+}
+
+function drawSwissGrid(t, darkTheme = false) {
+  ctx.save();
+  ctx.fillStyle = darkTheme ? BLACK : CREAM;
+  ctx.fillRect(0, 0, W, H);
+
+  // Continuous 2.0px/frame horizontal Swiss coordinate grid drift (ZERO static frames!)
+  const shiftX = (t * 120) % 160;
+  ctx.strokeStyle = darkTheme ? 'rgba(245, 243, 238, 0.065)' : 'rgba(24, 24, 27, 0.065)';
+  ctx.lineWidth = 1;
+  for (let x = -160 + shiftX; x < W + 160; x += 160) {
+    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+  }
+  for (let y = 120; y < H; y += 160) {
+    ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+  }
+
+  // Swiss precision + crosshairs at intersections
+  ctx.strokeStyle = darkTheme ? 'rgba(239, 35, 60, 0.36)' : 'rgba(24, 24, 27, 0.22)';
+  ctx.lineWidth = 1.4;
+  for (let x = -160 + shiftX; x < W + 160; x += 320) {
+    for (let y = 120; y < H; y += 320) {
+      ctx.beginPath();
+      ctx.moveTo(x - 6, y); ctx.lineTo(x + 6, y);
+      ctx.moveTo(x, y - 6); ctx.lineTo(x, y + 6);
+      ctx.stroke();
+    }
+  }
+
+  // Editorial Swiss top header & live scanning barcode
+  ctx.fillStyle = darkTheme ? 'rgba(245, 243, 238, 0.65)' : 'rgba(24, 24, 27, 0.62)';
+  ctx.font = '14px SyneMono';
+  ctx.fillText('SWISS // ANALYTICAL-EDITION 04', 88, 66);
+  ctx.fillText(`TC-${(t * 60).toFixed(0).padStart(4, '0')} // 60FPS`, W - 260, 66);
+
+  // Scanning barcode bottom-right
+  const bx = W - 236, by = H - 72;
+  const weights = [3,1,2,4,1,2,1,3,2,1,4,2,1,2,3,1,2];
+  let cx = bx;
+  weights.forEach((w, idx) => {
+    const scanGlow = Math.abs(((t * 14) % weights.length) - idx) < 1.3;
+    ctx.fillStyle = scanGlow ? RED : (darkTheme ? 'rgba(245,243,238,0.48)' : 'rgba(24,24,27,0.55)');
+    ctx.fillRect(cx, by, w * 2.2, 26);
+    cx += (w + 1.6) * 2.2;
+  });
+  ctx.restore();
+}
+
+function drawProgressiveBezierWithTracer(p0, p1, p2, p3, uEnd, strokeCol, width = 5) {
+  const steps = 90;
+  const maxStep = Math.max(1, Math.floor(steps * clamp01(uEnd)));
+  ctx.save();
+  ctx.strokeStyle = strokeCol;
+  ctx.lineWidth = width;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  for (let i = 0; i <= maxStep; i++) {
+    const pt = cubicBezierPt(p0, p1, p2, p3, i / steps);
+    if (i === 0) ctx.moveTo(pt.x, pt.y);
+    else ctx.lineTo(pt.x, pt.y);
+  }
+  ctx.stroke();
+
+  const tip = cubicBezierPt(p0, p1, p2, p3, clamp01(uEnd));
+  // Concentric crimson glow around tracer node
+  const rg = ctx.createRadialGradient(tip.x, tip.y, 0, tip.x, tip.y, 38);
+  rg.addColorStop(0, 'rgba(239, 35, 60, 0.45)');
+  rg.addColorStop(1, 'rgba(239, 35, 60, 0)');
+  ctx.fillStyle = rg;
+  ctx.beginPath(); ctx.arc(tip.x, tip.y, 38, 0, Math.PI * 2); ctx.fill();
+
+  ctx.fillStyle = RED;
+  ctx.beginPath(); ctx.arc(tip.x, tip.y, 13, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#FFFFFF';
+  ctx.beginPath(); ctx.arc(tip.x - 3, tip.y - 3, 3.5, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+  return tip;
+}
+
+function drawPaperToothGrain(frameIdx, darkTheme) {
+  ctx.save();
+  ctx.globalAlpha *= darkTheme ? 0.032 : 0.025;
+  const seed = (frameIdx * 7919 + 12347) % 199999;
+  ctx.fillStyle = darkTheme ? CREAM : INK;
+  for (let i = 0; i < 160; i++) {
+    const gx = ((seed + i * 5179) * 29) % W;
+    const gy = ((seed + i * 4339) * 19) % H;
+    ctx.fillRect(gx, gy, 2, 2);
+  }
+  ctx.restore();
+}
+
+window.renderFrame = async function(frameIdx, totalFrames, manifest) {
+  await document.fonts.ready;
+  const t = frameIdx / 60.0;
+
+  // Word-level locked Beat Architecture (Gemini Leda VO, 22.75s = 1365 frames @ 60fps):
+  // Beat 1: 0.00 - 5.66s ("Saat grafik kinerja tiba-tiba turun, jangan terburu-buru mengambil kesimpulan.") -> Cream #F5F3EE
+  // Beat 2: 5.66 - 10.32s ("Angka di permukaan hanyalah gejala awal, bukan akar masalah sebenarnya.") -> Hard-Cut Luminance Match Invert #050507!
+  // Beat 3: 10.32 - 16.92s ("Bandingkan tiga sisi secara disiplin: tren waktu, keluhan lapangan, dan bukti proses.") -> Cream #F5F3EE + Swinging Red-Pin Live Video Card!
+  // Beat 4: 16.92 - 22.75s ("Saring gejalanya dengan bukti, agar keputusanmu tepat menyentuh akar masalah.") -> Dynamic Split Invert -> Crimson Swiss Resolution!
+
+  // Shared match-cut anchor coordinate between Beat 1 end & Beat 2 start: (540, 540)!
+  const ANCHOR = { x: 540, y: 540 };
+
+  if (t < 5.66) {
+    drawSwissGrid(t, false);
+
+    // Progressive Bézier performance curve that drops sharply on "tiba-tiba turun" (1.43s - 2.17s) and lands exactly on ANCHOR (540, 540) at 5.66s!
+    const uCurve = smooth(clamp01(t / 2.65));
+    const p0 = { x: 120, y: 250 };
+    const p1 = { x: 560, y: 210 };
+    const p2 = { x: 420, y: 690 };
+    const p3 = t < 4.9 ? { x: 820, y: 670 } : {
+      x: lerp(820, ANCHOR.x, smooth((t - 4.9) / 0.72)),
+      y: lerp(670, ANCHOR.y, smooth((t - 4.9) / 0.72))
+    };
+    drawProgressiveBezierWithTracer(p0, p1, p2, p3, uCurve, 'rgba(24, 24, 27, 0.24)', 6);
+
+    // Metric drop tag on curve
+    const dropTag = envSnap(t, 1.42, 5.42, 0.32, 0.22);
+    if (dropTag.op > 0.01) {
+      ctx.save();
+      ctx.globalAlpha *= dropTag.op;
+      ctx.fillStyle = INK;
+      ctx.beginPath(); ctx.roundRect(450, 392 + dropTag.yOff * 0.5, 210, 52, 10); ctx.fill();
+      ctx.fillStyle = CREAM;
+      ctx.font = '16px SyneMono';
+      ctx.fillText('KPI DROP -28.4%', 474, 424 + dropTag.yOff * 0.5);
+      ctx.restore();
+    }
+
+    // Swiss Typography on Right Half
+    const e1 = envSnap(t, 0.18, 5.44, 0.34, 0.22);
+    if (e1.op > 0.01) {
+      ctx.save();
+      ctx.globalAlpha *= e1.op;
+      if (e1.blur > 0.4) ctx.filter = `blur(${e1.blur.toFixed(1)}px)`;
+      ctx.fillStyle = INK;
+      ctx.font = '700 38px MontserratB';
+      ctx.fillText('Saat grafik kinerja', 910, 360 + e1.yOff);
+      ctx.fillText('tiba-tiba turun,', 910, 412 + e1.yOff);
+      ctx.restore();
+    }
+
+    // Bold Crimson Keyword @ 3.08s ("jangan terburu-buru mengambil kesimpulan")
+    const e2 = envSnap(t, 3.02, 5.46, 0.34, 0.22);
+    if (e2.op > 0.01) {
+      ctx.save();
+      ctx.globalAlpha *= e2.op;
+      if (e2.blur > 0.4) ctx.filter = `blur(${e2.blur.toFixed(1)}px)`;
+      ctx.fillStyle = RED;
+      ctx.font = '800 78px MontserratEB';
+      ctx.fillText('JANGAN', 906, 530 + e2.yOff);
+      ctx.fillText('TERBURU-BURU', 906, 614 + e2.yOff);
+
+      ctx.fillStyle = INK;
+      ctx.font = '56px Satisfy';
+      ctx.fillText('mengambil kesimpulan.', 912, 696 + e2.yOff);
+      ctx.restore();
+    }
+
+    drawPaperToothGrain(frameIdx, false);
+  } else if (t < 10.32) {
+    // BEAT 2: HARD-CUT LUMINANCE MATCH-CUT INVERT TO PITCH BLACK #050507 + CRIMSON HALATION!
+    const lt = t - 5.66;
+    drawSwissGrid(t, true);
+
+    // Carried circle expands from exact ANCHOR (540, 540) into glowing Crimson-Framed Live Footage Window!
+    const uOpen = expoOut(clamp01(lt / 0.48));
+    const exitB2 = t > 10.02 ? (1 - accelIn((t - 10.02) / 0.28)) : 1;
+
+    // Crimson ambient halation at ANCHOR
+    const halo = ctx.createRadialGradient(ANCHOR.x, ANCHOR.y, 0, ANCHOR.x, ANCHOR.y, 440);
+    halo.addColorStop(0, `rgba(239, 35, 60, ${(0.28 * exitB2).toFixed(3)})`);
+    halo.addColorStop(1, 'rgba(239, 35, 60, 0)');
+    ctx.fillStyle = halo;
+    ctx.fillRect(ANCHOR.x - 450, ANCHOR.y - 450, 900, 900);
+
+    const fIdx2 = speedRampedIndex(lt, 8.19 - 5.66, manifest.p04_b2);
+    const img2 = await loadClipFrame('p04_b2', fIdx2, manifest.p04_b2);
+
+    ctx.save();
+    ctx.globalAlpha *= exitB2;
+    const ww = lerp(36, 720, uOpen), wh = lerp(36, 480, uOpen);
+    const wx = ANCHOR.x - ww * 0.5, wy = ANCHOR.y - wh * 0.5;
+    ctx.save();
+    ctx.beginPath();
+    ctx.roundRect(wx, wy, ww, wh, lerp(18, 20, uOpen));
+    ctx.clip();
+    ctx.filter = 'contrast(1.22) saturate(0.82) brightness(0.88)';
+    ctx.drawImage(img2, wx - 30, wy - 20, ww + 60, wh + 40);
+    ctx.filter = 'none';
+    ctx.fillStyle = 'rgba(239, 35, 60, 0.14)';
+    ctx.fillRect(wx, wy, ww, wh);
+    ctx.restore();
+
+    ctx.strokeStyle = RED;
+    ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.roundRect(wx, wy, ww, wh, 20); ctx.stroke();
+    ctx.restore();
+
+    // Right side Pitch-Black Invert Typography: "GEJALA AWAL" (6.79s) -> "BUKAN AKAR MASALAH" (7.91s)
+    const eGejala = envSnap(t, 5.82, 10.04, 0.34, 0.24);
+    if (eGejala.op > 0.01) {
+      ctx.save();
+      ctx.globalAlpha *= eGejala.op;
+      ctx.fillStyle = 'rgba(245, 243, 238, 0.76)';
+      ctx.font = '500 28px MontserratM';
+      ctx.fillText('Angka di permukaan hanyalah', 960, 352 + eGejala.yOff);
+
+      const uG = expoOut(clamp01((t - 6.72) / 0.34));
+      ctx.globalAlpha = eGejala.op * (0.25 + 0.75 * uG);
+      ctx.fillStyle = CREAM;
+      ctx.font = '800 64px MontserratEB';
+      ctx.fillText('GEJALA AWAL', 956, 434 + eGejala.yOff);
+
+      // Animated crimson strikethrough across "GEJALA AWAL" when "bukan" arrives at 7.56s!
+      if (t >= 7.52) {
+        const uStrike = expoOut(clamp01((t - 7.52) / 0.30));
+        ctx.fillStyle = RED;
+        ctx.fillRect(956, 412 + eGejala.yOff, 495 * uStrike, 7);
+      }
+      ctx.restore();
+    }
+
+    const eAkar = envSnap(t, 7.82, 10.06, 0.34, 0.24);
+    if (eAkar.op > 0.01) {
+      ctx.save();
+      ctx.globalAlpha *= eAkar.op;
+      if (eAkar.blur > 0.4) ctx.filter = `blur(${eAkar.blur.toFixed(1)}px)`;
+      // Crimson bloom halo behind keyword
+      const cg = ctx.createRadialGradient(1260, 585, 0, 1260, 585, 320);
+      cg.addColorStop(0, 'rgba(239, 35, 60, 0.26)');
+      cg.addColorStop(1, 'rgba(239, 35, 60, 0)');
+      ctx.fillStyle = cg;
+      ctx.fillRect(920, 460, 720, 280);
+
+      ctx.fillStyle = RED;
+      ctx.font = '800 72px MontserratEB';
+      ctx.fillText('BUKAN AKAR', 956, 566 + eAkar.yOff);
+      ctx.fillText('MASALAHNYA.', 956, 646 + eAkar.yOff);
+
+      ctx.fillStyle = CREAM;
+      ctx.font = '50px Satisfy';
+      ctx.fillText('lihat lebih dalam ke balik angka', 962, 720 + eAkar.yOff);
+      ctx.restore();
+    }
+
+    // Circular Cream Invert Carry back to Beat 3 over last 0.26s (10.06 -> 10.32s)
+    if (t > 10.06) {
+      const uc = smooth((t - 10.06) / 0.26);
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(470, 260, lerp(16, 2200, uc), 0, Math.PI * 2);
+      ctx.fillStyle = CREAM;
+      ctx.fill();
+      ctx.restore();
+    }
+    drawPaperToothGrain(frameIdx, true);
+  } else if (t < 16.92) {
+    // BEAT 3: SWISS CREAM #F5F3EE + SWINGING RED-THUMBTACK NOTE CARD + LIVE VIDEO + 3 EVIDENCE PILLARS!
+    const lt = t - 10.32;
+    drawSwissGrid(t, false);
+
+    // Progressive Bézier ribbon linking red thumbtack (470, 230) to the 3 Swiss cards on the right
+    const uBez3 = smooth(clamp01(lt / 2.2));
+    drawProgressiveBezierWithTracer(
+      { x: 470, y: 230 },
+      { x: 790, y: 180 },
+      { x: 820, y: 780 },
+      { x: 1020, y: 740 },
+      uBez3,
+      'rgba(24, 24, 27, 0.18)',
+      4.5
+    );
+
+    // Swinging Red-Pin Note Card with Live Data Footage on Left (Damped Pendulum 60fps!)
+    const cardEnv = envSnap(t, 10.36, 16.68, 0.38, 0.24);
+    if (cardEnv.op > 0.01) {
+      const fIdx3 = speedRampedIndex(lt, 13.62 - 10.32, manifest.p04_b3);
+      const img3 = await loadClipFrame('p04_b3', fIdx3, manifest.p04_b3);
+      const swingRad = Math.sin(lt * 3.1) * Math.exp(-lt * 0.22) * 0.055 + Math.sin(t * 1.6) * 0.012;
+
+      ctx.save();
+      ctx.globalAlpha *= cardEnv.op;
+      ctx.translate(470, 230);
+      ctx.rotate(swingRad);
+
+      // Soft paper shadow
+      ctx.fillStyle = 'rgba(24, 24, 27, 0.13)';
+      ctx.beginPath(); ctx.roundRect(-306, 8, 628, 548, 16); ctx.fill();
+
+      // Polaroid/Swiss note card body
+      ctx.fillStyle = '#FFFFFF';
+      ctx.strokeStyle = 'rgba(24, 24, 27, 0.16)';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath(); ctx.roundRect(-314, 0, 628, 548, 16); ctx.fill(); ctx.stroke();
+
+      // Live video inside swinging card
+      ctx.save();
+      ctx.beginPath(); ctx.roundRect(-286, 44, 572, 376, 10); ctx.clip();
+      ctx.filter = 'contrast(1.10) saturate(0.95)';
+      ctx.drawImage(img3, -300, 36, 600, 396);
+      ctx.filter = 'none';
+      ctx.restore();
+
+      ctx.fillStyle = INK;
+      ctx.font = '800 26px MontserratEB';
+      ctx.fillText('VALIDASI TIGA SISI', -282, 470);
+      ctx.fillStyle = MUTED;
+      ctx.font = '15px SyneMono';
+      ctx.fillText('DISIPLIN ANALISIS // BUKTI LAPANGAN', -282, 506);
+
+      // Red Thumbtack Pin at pivot (0, 0)
+      ctx.fillStyle = 'rgba(239, 35, 60, 0.28)';
+      ctx.beginPath(); ctx.arc(0, 6, 24, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = RED;
+      ctx.beginPath(); ctx.arc(0, 0, 16, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath(); ctx.arc(-4, -4, 4.5, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    }
+
+    // Right side Headline + 3 Word-Locked Swiss Cards:
+    // 1) "tren waktu" @ 12.48s
+    // 2) "keluhan lapangan" @ 13.62s
+    // 3) "bukti proses" @ 15.05s
+    const hEnv = envSnap(t, 10.50, 16.68, 0.34, 0.24);
+    if (hEnv.op > 0.01) {
+      ctx.save();
+      ctx.globalAlpha *= hEnv.op;
+      ctx.fillStyle = INK;
+      ctx.font = '800 44px MontserratEB';
+      ctx.fillText('BANDINGKAN TIGA SISI:', 930, 214 + hEnv.yOff * 0.5);
+      ctx.restore();
+    }
+
+    const items = [
+      { t0: 12.42, num: '01', title: 'TREN WAKTU',       desc: 'Pola historis lintas periode', y: 274 },
+      { t0: 13.56, num: '02', title: 'KELUHAN LAPANGAN', desc: 'Suara nyata pengguna & tim',   y: 468 },
+      { t0: 14.98, num: '03', title: 'BUKTI PROSES',     desc: 'Jejak alur kerja operasional', y: 662 },
+    ];
+    items.forEach((it) => {
+      const ie = envSnap(t, it.t0, 16.70, 0.34, 0.22);
+      if (ie.op <= 0.01) return;
+      ctx.save();
+      ctx.globalAlpha *= ie.op;
+      if (ie.blur > 0.4) ctx.filter = `blur(${ie.blur.toFixed(1)}px)`;
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.strokeStyle = INK;
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.roundRect(930, it.y + ie.yOff, 850, 156, 16); ctx.fill(); ctx.stroke();
+
+      // Crimson number badge
+      ctx.fillStyle = RED;
+      ctx.beginPath(); ctx.roundRect(958, it.y + 30 + ie.yOff, 92, 96, 12); ctx.fill();
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = '800 34px MontserratEB';
+      ctx.fillText(it.num, 981, it.y + 90 + ie.yOff);
+
+      ctx.fillStyle = INK;
+      ctx.font = '800 38px MontserratEB';
+      ctx.fillText(it.title, 1082, it.y + 78 + ie.yOff);
+      ctx.fillStyle = '#52525B';
+      ctx.font = '500 22px MontserratM';
+      ctx.fillText(it.desc, 1082, it.y + 118 + ie.yOff);
+      ctx.restore();
+    });
+
+    drawPaperToothGrain(frameIdx, false);
+  } else {
+    // BEAT 4: DYNAMIC DUAL-WORLD SPLIT INVERT -> SWISS RESOLUTION LOCKUP (16.92 -> 22.75s)
+    const lt = t - 16.92;
+    // Phase A (16.92 -> 19.58s): Left Pitch-Black #050507 with Live Footage | Right Swiss Cream #F5F3EE ("SARING GEJALANYA DENGAN BUKTI")
+    // Phase B (19.58s "menyentuh akar masalah"): Smooth Invert Wipe -> Full Pitch-Black & Crimson Climax Lockup -> Clean Fade!
+    const uClimax = t >= 19.52 ? expoOut(clamp01((t - 19.52) / 0.52)) : 0;
+    const splitX = lerp(880, W, uClimax);
+
+    // Right Cream side (visible before full climax wipe completes)
+    if (splitX < W - 2) {
+      drawSwissGrid(t, false);
+      const eR = envSnap(t, 17.06, 19.70, 0.34, 0.22);
+      if (eR.op > 0.01) {
+        ctx.save();
+        ctx.globalAlpha *= eR.op;
+        ctx.fillStyle = INK;
+        ctx.font = '700 34px MontserratB';
+        ctx.fillText('Saring gejalanya', 956, 430 + eR.yOff);
+        ctx.fillStyle = RED;
+        ctx.font = '800 76px MontserratEB';
+        ctx.fillText('DENGAN', 952, 526 + eR.yOff);
+        ctx.fillText('BUKTI,', 952, 612 + eR.yOff);
+        ctx.restore();
+      }
+    }
+
+    // Left / Expanding Pitch-Black Invert World
+    ctx.save();
+    ctx.beginPath(); ctx.rect(0, 0, splitX, H); ctx.clip();
+    drawSwissGrid(t, true);
+
+    const fIdx4 = speedRampedIndex(lt, 20.27 - 16.92, manifest.p04_b4);
+    const img4 = await loadClipFrame('p04_b4', fIdx4, manifest.p04_b4);
+
+    const cardX = lerp(96, 120, uClimax);
+    const cardW = lerp(688, 740, uClimax);
+    const cardY = 230, cardH = 600;
+    ctx.save();
+    ctx.beginPath(); ctx.roundRect(cardX, cardY, cardW, cardH, 20); ctx.clip();
+    ctx.filter = 'contrast(1.16) saturate(0.88) brightness(0.90)';
+    ctx.drawImage(img4, cardX - 60, cardY, cardW + 140, cardH);
+    ctx.filter = 'none';
+    ctx.fillStyle = 'rgba(5, 5, 7, 0.22)';
+    ctx.fillRect(cardX, cardY, cardW, cardH);
+    ctx.restore();
+
+    ctx.strokeStyle = RED;
+    ctx.lineWidth = 2.6;
+    ctx.beginPath(); ctx.roundRect(cardX, cardY, cardW, cardH, 20); ctx.stroke();
+
+    // Climax Swiss Resolution Typography on Pitch-Black Right Half once wipe expands!
+    if (t >= 19.45) {
+      const eEnd = envSnap(t, 19.48, 22.45, 0.36, 0.32);
+      if (eEnd.op > 0.01) {
+        ctx.save();
+        ctx.globalAlpha *= eEnd.op;
+        if (eEnd.blur > 0.4) ctx.filter = `blur(${eEnd.blur.toFixed(1)}px)`;
+
+        ctx.fillStyle = CREAM;
+        ctx.font = '500 32px MontserratM';
+        ctx.fillText('agar keputusanmu tepat', 944, 412 + eEnd.yOff);
+
+        ctx.fillStyle = RED;
+        ctx.font = '800 80px MontserratEB';
+        ctx.fillText('MENYENTUH', 940, 514 + eEnd.yOff);
+        ctx.fillText('AKAR MASALAH.', 940, 604 + eEnd.yOff);
+
+        ctx.fillStyle = CREAM;
+        ctx.font = '56px Satisfy';
+        ctx.fillText('keputusan tajam berbasis bukti.', 948, 694 + eEnd.yOff);
+        ctx.restore();
+      }
+    }
+    ctx.restore();
+
+    // Crisp crimson vertical split bar during dual-world transition
+    if (splitX < W - 4) {
+      ctx.fillStyle = RED;
+      ctx.fillRect(splitX - 2, 0, 4, H);
+    }
+
+    if (t > 22.30) {
+      ctx.fillStyle = `rgba(5, 5, 7, ${clamp01((t - 22.30) / 0.45).toFixed(3)})`;
+      ctx.fillRect(0, 0, W, H);
+    }
+    drawPaperToothGrain(frameIdx, true);
+  }
+};
+</script>
+</body>
+</html>

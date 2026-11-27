@@ -62,14 +62,26 @@ SOGTM_Developer_Handover_Pack/
 │   ├── plugins_and_mcp_servers/            # MCP Produksi Non-Blender (flow-mcp, woven-sfx-mcp, illustrator-mcp, chrome-devtools-plugin + mcp_tool_schemas + mcp.config.example.json) & Plugins (sogtm-agent-office, route-llm, lumenstick)
 │   └── companion_toolkits/                 # growkaz-stickman-studio, MotionClone (DNA kamera referensi), claude-code-video-toolkit, SkillSpector
 │
-└── 04_EndToEnd_Reference_Blueprints/       # Implementasi Kode Nyata End-to-End (Tanpa File Video/Audio Output)
-    ├── 01_Format_2S_SOGTM_2D_Style_Golden_LU2/        # Arsitektur Emas "2D Animation SOGTM Style" (TC002_L3_KB1_LU2)
-    ├── 02_Format_2A_Flat2D_And_Keynote_LU3/           # Flat 2D Multi-Act + Apple Keynote Selective Kinetic Text (TC002_L3_KB3_LU3)
-    ├── 03A_Format_2_Dirkom_L2_Guided_Execution_KB1_LU1/ # Pipeline Dirkom Level 2 Terbaru (TC002_L2/KB1_LU1)
-    ├── 03B_Format_2_Narrative_Puppet_World_TC032_KB1_LU1/ # 3-Pin Curved Puppet Walk & 2.5D Facial Parallax (TC032_L3/KB1_LU1)
-    ├── 04_Format_1_TalkingHead_CleanTH_Plus_BRoll/    # Hybrid Presenter CleanTH 1.000x + 2.5D Metaphor B-Roll (TC271_L3_KB1_LU1)
-    └── 05_Format_2_25D_Workspace_Storytelling/        # Full 2.5D Interactive Workspace Storytelling (TC271_L3_KB3_LU3)
+├── 04_EndToEnd_Reference_Blueprints/       # Implementasi Kode Nyata End-to-End (Tanpa File Video/Audio Output Proyek)
+│   ├── 01_Format_2S_SOGTM_2D_Style_Golden_LU2/        # Arsitektur Emas "2D Animation SOGTM Style" (TC002_L3_KB1_LU2)
+│   ├── 02_Format_2A_Flat2D_And_Keynote_LU3/           # Flat 2D Multi-Act + Apple Keynote Selective Kinetic Text (TC002_L3_KB3_LU3)
+│   ├── 03A_Format_2_Dirkom_L2_Guided_Execution_KB1_LU1/ # Pipeline Dirkom Level 2 Terbaru (TC002_L2/KB1_LU1)
+│   ├── 03B_Format_2_Narrative_Puppet_World_TC032_KB1_LU1/ # 3-Pin Curved Puppet Walk & 2.5D Facial Parallax (TC032_L3/KB1_LU1)
+│   ├── 04_Format_1_TalkingHead_CleanTH_Plus_BRoll/    # Hybrid Presenter CleanTH 1.000x + 2.5D Metaphor B-Roll (TC271_L3_KB1_LU1)
+│   ├── 05_Format_2_25D_Workspace_Storytelling/        # Full 2.5D Interactive Workspace Storytelling (TC271_L3_KB3_LU3)
+│   └── 06_Format_Editorial_MVE_60fps_Cinema_Engines/  # Standalone 60fps Cinema Engines (pin01 Architectural Blueprint & pin04 Swiss Kinetic Invert)
+│
+└── 05_Showcase_Snapshots_And_Style_Samples/# ★ VISUAL SHOWCASE FITUR & 9 SAMPLE VIDEO MULTI-STYLE (1080p, -14.0 LUFS)
+    ├── README.md                           # Galeri lengkap 13 fitur utama & tabel 9 sample video lintas gaya
+    ├── 01_Feature_Snapshots/               # 13 screenshot 1080p fitur utama (Selection Box, Send to Agent, Self-Edit, 3D Office, Rig 60fps, dll.)
+    └── 02_Video_Style_Samples_MP4/         # 9 klip contoh hasil video berbagai style (2D Narrative, LU2, LU3, Hybrid TH, Kinetic, 3D Flow, Pin01 & Pin04 60fps)
 ```
+
+### Sorotan Visual Fitur Unggulan (`05_Showcase_Snapshots_And_Style_Samples/`)
+> Lihat galeri lengkap 13 tangkapan layar fitur & 9 video multi-style di **[`05_Showcase_Snapshots_And_Style_Samples/README.md`](./05_Showcase_Snapshots_And_Style_Samples/README.md)**.
+
+![Fitur Unggulan SOGTM Studio (:4173) — Visual Canvas Selection Box & 1-Click Send to Agent](./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_02_SOGTM_Live_Editor_4173_Timeline_CC_Revisi.jpg)
+![Fitur Unggulan SOGTM Studio (:4173) — Edit Video Mandiri Tanpa Koding & Backsound Auto-dB](./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_02C_SOGTM_Live_Editor_Easy_Self_Edit_BGM_CC_Export.jpg)
 
 ---
 
