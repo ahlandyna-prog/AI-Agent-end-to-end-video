@@ -1,0 +1,30 @@
+{
+  "style_id": "openmontage_doc",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "voice_name": "Agus (ElevenLabs ID Story)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Observasi Lapangan NusaNet: Bukti Nyata Aktivasi 6 Hari",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/openmontage_doc.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Cek Bukti Lapangan",
+      "tts": "Sebelum merespons klaim dua puluh empat jam pesaing, periksa bukti kredibel dan data fungsi sendiri di lapangan.",
+      "sub": "periksa bukti kredibel dan data fungsi sendiri",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.613,
+      "raw_eleven_dur": 4.83
+    },
+    {
+      "babak": 2,
+      "label": "Kaitkan Ukuran Kinerja",
+      "tts": "Saat atasan bertanya dampaknya, kaitkan temuan lapangan langsung dengan ukuran kinerja fungsi.",
+      "sub": "kaitkan temuan langsung dengan ukuran kinerja",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.126,
+      "raw_eleven_dur": 4.365
+    }
+  ]
+}

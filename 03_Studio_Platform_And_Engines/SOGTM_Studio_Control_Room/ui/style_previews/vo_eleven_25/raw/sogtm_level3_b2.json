@@ -1,0 +1,37 @@
+{
+  "text": "Pimpinan fungsi Aktivasi dan Onboarding bertanya, perlukah kita langsung mengikutinya?",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.69,
+  "char_count": 86,
+  "starts": [
+    0.0,
+    0.093,
+    0.163,
+    0.197,
+    0.244,
+    0.302,
+    0.348,
+    0.406,
+    0.43,
+    0.476,
+    0.522,
+    0.592,
+    0.627,
+    0.673,
+    0.743,
+    0.801,
+    0.871,
+    0.917,
+    0.964,
+    1.01
+  ],
+  "ends": [
+    4.156,
+    4.214,
+    4.261,
+    4.4,
+    4.69
+  ]
+}

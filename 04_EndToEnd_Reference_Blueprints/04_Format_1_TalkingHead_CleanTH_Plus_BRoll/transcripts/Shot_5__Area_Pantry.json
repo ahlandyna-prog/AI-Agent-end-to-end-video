@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/macbookpro/.nurropro/cache/whisper/ggml-large-v3-turbo.bin",
+		"language": "id",
+		"translate": false
+	},
+	"result": {
+		"language": "id"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 20
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,020",
+				"to": "00:00:00,370"
+			},
+			"offsets": {
+				"from": 20,
+				"to": 370
+			},
+			"text": " bukan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,370",
+				"to": "00:00:00,700"
+			},
+			"offsets": {
+				"from": 370,
+				"to": 700
+			},
+			"text": " dari"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,700",
+				"to": "00:00:01,110"
+			},
+			"offsets": {
+				"from": 700,
+				"to": 1110
+			},
+			"text": " asumsi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,110",
+				"to": "00:00:01,300"
+			},
+			"offsets": {
+				"from": 1110,
+				"to": 1300
+			},
+			"text": " tim"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,300",
+				"to": "00:00:02,000"
+			},
+			"offsets": {
+				"from": 1300,
+				"to": 2000
+			},
+			"text": " perancang."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,000",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 2000,
+				"to": 2700
+			},
+			"text": " Hasil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,700",
+				"to": "00:00:04,000"
+			},
+			"offsets": {
+				"from": 2700,
+				"to": 4000
+			},
+			"text": " segmentasi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,000",
+				"to": "00:00:04,150"
+			},
+			"offsets": {
+				"from": 4000,
+				"to": 4150
+			},
+			"text": " dan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,150",
+				"to": "00:00:04,660"
+			},
+			"offsets": {
+				"from": 4150,
+				"to": 4660
+			},
+			"text": " persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,660",
+				"to": "00:00:05,000"
+			},
+			"offsets": {
+				"from": 4660,
+				"to": 5000
+			},
+			"text": " pelanggan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,000",
+				"to": "00:00:05,730"
+			},
+			"offsets": {
+				"from": 5000,
+				"to": 5730
+			},
+			"text": " menjadi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,730",
+				"to": "00:00:06,250"
+			},
+			"offsets": {
+				"from": 5730,
+				"to": 6250
+			},
+			"text": " bukti"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,250",
+				"to": "00:00:07,000"
+			},
+			"offsets": {
+				"from": 6250,
+				"to": 7000
+			},
+			"text": " empiris"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,000",
+				"to": "00:00:07,430"
+			},
+			"offsets": {
+				"from": 7000,
+				"to": 7430
+			},
+			"text": " tentang"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,430",
+				"to": "00:00:07,730"
+			},
+			"offsets": {
+				"from": 7430,
+				"to": 7730
+			},
+			"text": " siapa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,730",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 7730,
+				"to": 8000
+			},
+			"text": " yang"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:08,320"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 8320
+			},
+			"text": " akan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,320",
+				"to": "00:00:08,940"
+			},
+			"offsets": {
+				"from": 8320,
+				"to": 8940
+			},
+			"text": " dilayani"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,940",
+				"to": "00:00:09,260"
+			},
+			"offsets": {
+				"from": 8940,
+				"to": 9260
+			},
+			"text": " oleh"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,260",
+				"to": "00:00:09,730"
+			},
+			"offsets": {
+				"from": 9260,
+				"to": 9730
+			},
+			"text": " solusi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,730",
+				"to": "00:00:10,000"
+			},
+			"offsets": {
+				"from": 9730,
+				"to": 10000
+			},
+			"text": " ini"
+		}
+	]
+}

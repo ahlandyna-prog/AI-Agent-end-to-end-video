@@ -1,0 +1,389 @@
+{
+ "meta": {
+  "title": "Instructional Design (ADDIE) — TC-113 Data Analytics, Level 1 Fundamental",
+  "competency_code": "TC-113",
+  "competency_name": "Data Analytics",
+  "competency_type": "Technical/Functional",
+  "source": "Playbook Direktori Kompetensi Edisi 11 (2024)",
+  "page": 240,
+  "definition": "Kemampuan untuk menciptakan wawasan dan fasih dalam ilmu data, menentukan persyaratan data yang dibutuhkan, dan menganalisis data dari rekayasa data untuk mengidentifikasi masalah/peluang bisnis tertentu seperti efisiensi internal, peningkatan pendapatan, profitabilitas dan kepuasan pelanggan.",
+  "target_audience": "Karyawan non-spesialis data yang perlu memahami dasar analisis data (asumsi — konfirmasi ke requester)",
+  "delivery_context": "Program HPL, self-paced digital",
+  "prepared_by": "AI draft (skill instructional-design-addie)",
+  "date": "2026-09-28",
+  "status": "DRAFT — perlu validasi SME",
+  "assumptions": [
+   "Peserta belum memiliki kompetensi Data Analytics level 1.",
+   "Tidak ada analisis gap individual; desain berbasis key behaviour direktori.",
+   "Durasi & kriteria lulus adalah usulan, bukan standar resmi."
+  ]
+ },
+ "levels": [
+  {
+   "level": 1,
+   "entry_assumption": "Belum memiliki pemahaman konsep dasar analisis data; tidak diwajibkan bisa coding.",
+   "exit_profile": "Mampu menjelaskan konsep, tools, proses, dan terminologi dasar data analytics.",
+   "courses": [
+    {
+     "course_code": "TC113-L1-C01",
+     "key_behaviour": "Mampu menjelaskan konsep teknik dan bahasa pemrograman atau platform termasuk libraries untuk analisis data (contoh: Matematika Statistik, Teori Probabilitas, SQL, Python, R, PIG/HIVE, Spreadsheet, NumPy, Pandas).",
+     "course_title": "Mengenal Fondasi & Tools Analisis Data",
+     "elo": "Setelah mengikuti course ini, peserta mampu menjelaskan peran statistik & probabilitas serta fungsi utama bahasa/platform analisis data (SQL, Python, R, spreadsheet, Hive/Pig) beserta library umumnya (NumPy, Pandas) untuk kebutuhan analisis data sederhana.",
+     "bloom": "Understand",
+     "method": "Self-paced: video explainer + artikel + infografis perbandingan tools + kuis",
+     "prerequisite": "Tidak ada",
+     "duration_minutes": 40,
+     "performance_context": "Saat berdiskusi dengan tim data atau memilih tools yang tepat untuk permintaan analisis sederhana di unit kerja.",
+     "topics": [
+      {
+       "topic_no": 1,
+       "title": "Statistik & Probabilitas sebagai Fondasi Analisis",
+       "tlo": "Peserta mampu menjelaskan mengapa statistik dan probabilitas dibutuhkan dalam analisis data.",
+       "core_information": "Analisis data pada dasarnya adalah upaya menarik kesimpulan dari data yang tidak pernah sempurna. Statistik deskriptif membantu meringkas data, misalnya rata-rata, nilai tengah, dan sebaran, sehingga kita bisa melihat gambaran umum tanpa membaca ribuan baris. Statistik inferensial membantu menarik kesimpulan tentang populasi dari sampel, misalnya memperkirakan kepuasan seluruh pelanggan dari hasil survei sebagian pelanggan. Probabilitas adalah bahasa untuk ketidakpastian: ia menjelaskan seberapa mungkin suatu kejadian terjadi, dan menjadi dasar dari prediksi serta model. Di level fundamental, peserta tidak perlu menghitung rumus rumit; yang penting mereka paham bahwa angka ringkasan bisa menyesatkan bila sebaran data diabaikan, bahwa korelasi tidak sama dengan sebab-akibat, dan bahwa setiap prediksi selalu memiliki tingkat ketidakpastian. Pemahaman ini membuat peserta lebih kritis saat membaca laporan atau dashboard.",
+       "key_points": [
+        "Statistik deskriptif vs inferensial",
+        "Probabilitas sebagai ukuran ketidakpastian",
+        "Korelasi ≠ kausalitas",
+        "Angka ringkasan perlu dibaca bersama sebaran data"
+       ],
+       "key_terms": [
+        "Mean",
+        "Median",
+        "Sebaran/variasi",
+        "Sampel & populasi",
+        "Probabilitas"
+       ],
+       "example_context": "Membaca laporan rata-rata durasi gangguan layanan per wilayah dan menyadari satu kejadian ekstrem bisa menaikkan rata-rata (data ilustratif).",
+       "reference_suggestion": "Buku teks statistik dasar/pengantar statistika bisnis — perlu dipilih & diverifikasi SME",
+       "formats": [
+        "Video explainer 5–7 mnt",
+        "Infografis ringkas"
+       ],
+       "duration_minutes": 12,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "Pastikan contoh tidak memakai data internal nyata tanpa izin."
+      },
+      {
+       "topic_no": 2,
+       "title": "Bahasa & Platform Analisis Data: SQL, Python, R, Spreadsheet, Hive/Pig",
+       "tlo": "Peserta mampu membedakan fungsi utama tiap bahasa/platform analisis data dan kapan umumnya dipakai.",
+       "core_information": "Setiap tools analisis data punya fungsi yang berbeda. Spreadsheet seperti Excel atau Google Sheets cocok untuk data kecil hingga menengah dan analisis cepat. SQL adalah bahasa standar untuk mengambil, menyaring, dan menggabungkan data dari database relasional. Python dan R adalah bahasa pemrograman yang dipakai untuk analisis lebih lanjut, otomasi, statistik, dan visualisasi; Python lebih umum dipakai lintas kebutuhan termasuk machine learning, sedangkan R kuat untuk analisis statistik. Hive dan Pig berasal dari ekosistem Hadoop dan dipakai untuk memproses data berukuran sangat besar yang tersimpan terdistribusi; Hive memakai sintaks mirip SQL, Pig memakai bahasa skrip sendiri. Di level fundamental, peserta perlu memahami peta tools ini dan logika pemilihannya berdasarkan ukuran data, lokasi data, dan jenis analisis, bukan menulis kode.",
+       "key_points": [
+        "Spreadsheet untuk data kecil & analisis cepat",
+        "SQL untuk mengambil data dari database relasional",
+        "Python/R untuk analisis lanjutan & otomasi",
+        "Hive/Pig untuk data besar di ekosistem Hadoop",
+        "Pemilihan tools berdasarkan ukuran data & kebutuhan"
+       ],
+       "key_terms": [
+        "Database relasional",
+        "Query",
+        "Big data",
+        "Hadoop",
+        "Script"
+       ],
+       "example_context": "Permintaan laporan jumlah pelanggan aktif per bulan: kapan cukup dengan spreadsheet, kapan perlu query SQL ke database (data ilustratif).",
+       "reference_suggestion": "Dokumentasi resmi masing-masing tools (Python, R, Apache Hive, Apache Pig) — perlu dicek versinya",
+       "formats": [
+        "Artikel 800–1000 kata",
+        "Tabel perbandingan tools"
+       ],
+       "duration_minutes": 15,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "Cek relevansi Pig/Hive di lingkungan Telkom saat ini; direktori menyebutnya, tetapi pemakaiannya di industri mungkin sudah menurun."
+      },
+      {
+       "topic_no": 3,
+       "title": "Library Analisis Data: NumPy & Pandas",
+       "tlo": "Peserta mampu menjelaskan fungsi library NumPy dan Pandas dalam alur analisis data dengan Python.",
+       "core_information": "Library adalah kumpulan fungsi siap pakai yang mempercepat pekerjaan analisis. Di Python, NumPy menyediakan struktur array dan operasi numerik yang efisien, sehingga perhitungan pada data berjumlah besar menjadi cepat. Pandas dibangun di atas NumPy dan menyediakan struktur tabel bernama DataFrame, yang memudahkan membaca data dari file CSV atau Excel, menyaring baris, mengelompokkan data, dan menghitung ringkasan. Bagi pemula, Pandas dapat dianggap sebagai 'spreadsheet yang bisa diprogram': tugas yang sama bisa diulang secara otomatis dan konsisten. Di level fundamental, peserta cukup memahami apa fungsi kedua library ini, kapan dipakai, dan bagaimana posisinya dalam alur kerja analisis data; praktik penggunaannya dibahas di level Developing.",
+       "key_points": [
+        "Library = fungsi siap pakai",
+        "NumPy untuk komputasi numerik/array",
+        "Pandas untuk data tabular (DataFrame)",
+        "Pandas sebagai 'spreadsheet yang bisa diprogram'"
+       ],
+       "key_terms": [
+        "Library",
+        "Array",
+        "DataFrame",
+        "CSV"
+       ],
+       "example_context": "Menggabungkan beberapa file rekap penjualan bulanan menjadi satu tabel secara otomatis (data ilustratif).",
+       "reference_suggestion": "Dokumentasi resmi NumPy dan pandas — perlu dicek versinya",
+       "formats": [
+        "Video demo singkat 5 mnt (tanpa menuntut peserta coding)",
+        "Kuis 3 butir"
+       ],
+       "duration_minutes": 13,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "-"
+      }
+     ],
+     "assessment": {
+      "type": "Pilihan ganda",
+      "item_count": 5,
+      "cognitive_level": "Pemahaman konsep",
+      "sample_item": "Tim Anda perlu mengambil data transaksi pelanggan yang tersimpan di database relasional. Tools yang paling tepat untuk langkah ini adalah… (a) SQL (b) Pig (c) NumPy (d) Infografis",
+      "passing_criteria": "≥ 70% (usulan)",
+      "on_the_job_indicator": "Peserta dapat menjelaskan kepada rekan tools mana yang sesuai untuk suatu kebutuhan analisis sederhana."
+     }
+    },
+    {
+     "course_code": "TC113-L1-C02",
+     "key_behaviour": "Mampu menjelaskan proses pada data analytics mulai dari pengumpulan data, pembersihan data, persiapan data, analisis data, visualisasi data, hingga interpretasi hasil data.",
+     "course_title": "Alur Kerja Data Analytics dari Hulu ke Hilir",
+     "elo": "Setelah mengikuti course ini, peserta mampu menjelaskan setiap tahap proses data analytics — pengumpulan, pembersihan, persiapan, analisis, visualisasi, dan interpretasi — beserta tujuan dan keterkaitan antar-tahap.",
+     "bloom": "Understand",
+     "method": "Self-paced: video alur proses + artikel + kuis",
+     "prerequisite": "TC113-L1-C01 (disarankan)",
+     "duration_minutes": 40,
+     "performance_context": "Saat mengajukan atau menerima permintaan analisis data dan perlu memahami tahapan pengerjaannya.",
+     "topics": [
+      {
+       "topic_no": 1,
+       "title": "Pengumpulan Data",
+       "tlo": "Peserta mampu menjelaskan sumber dan cara pengumpulan data serta pentingnya kejelasan pertanyaan bisnis.",
+       "core_information": "Proses data analytics dimulai dari pertanyaan bisnis yang jelas, lalu pengumpulan data yang relevan untuk menjawabnya. Data dapat berasal dari sistem internal (misalnya sistem billing, CRM, log jaringan), survei, atau sumber eksternal seperti data publik. Data juga dibedakan menjadi data terstruktur (tabel), semi-terstruktur (JSON, log), dan tidak terstruktur (teks, gambar). Pada tahap ini, analis perlu memastikan data yang dikumpulkan sesuai kebutuhan, legal untuk dipakai, dan memadai jumlahnya. Aturan perlindungan data pribadi harus diperhatikan sejak awal. Kesalahan paling umum adalah mengumpulkan data sebanyak-banyaknya tanpa pertanyaan yang jelas, sehingga analisis tidak fokus dan boros waktu.",
+       "key_points": [
+        "Mulai dari pertanyaan bisnis",
+        "Jenis sumber data internal & eksternal",
+        "Data terstruktur, semi-terstruktur, tidak terstruktur",
+        "Aspek legal & perlindungan data pribadi"
+       ],
+       "key_terms": [
+        "Sumber data",
+        "Data terstruktur",
+        "Data tidak terstruktur",
+        "Perlindungan data pribadi"
+       ],
+       "example_context": "Pertanyaan 'mengapa churn pelanggan naik di wilayah X?' menentukan data apa yang perlu dikumpulkan (data ilustratif).",
+       "reference_suggestion": "Regulasi perlindungan data pribadi yang berlaku (UU PDP) dan kebijakan data internal perusahaan — perlu dicek",
+       "formats": [
+        "Video explainer 5 mnt"
+       ],
+       "duration_minutes": 12,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "Pastikan penyebutan regulasi akurat dan terbaru."
+      },
+      {
+       "topic_no": 2,
+       "title": "Pembersihan & Persiapan Data",
+       "tlo": "Peserta mampu menjelaskan tujuan pembersihan dan persiapan data serta masalah data yang umum ditemui.",
+       "core_information": "Data mentah hampir selalu bermasalah: ada nilai kosong, duplikasi, format tidak seragam, salah ketik, atau nilai yang tidak masuk akal. Pembersihan data (data cleaning) bertujuan memperbaiki atau menyingkirkan masalah tersebut agar hasil analisis tidak menyesatkan. Persiapan data (data preparation) melanjutkan proses dengan membentuk data sesuai kebutuhan analisis, misalnya menggabungkan beberapa tabel, membuat kolom baru, mengubah format tanggal, atau mengelompokkan data. Dalam banyak proyek, tahap ini memakan porsi waktu yang besar dibanding tahap analisis itu sendiri. Prinsip yang perlu dipahami di level fundamental adalah 'garbage in, garbage out': kualitas kesimpulan tidak akan lebih baik daripada kualitas data yang dipakai.",
+       "key_points": [
+        "Masalah data umum: kosong, duplikat, format tidak seragam, outlier",
+        "Cleaning vs preparation",
+        "Garbage in, garbage out",
+        "Tahap ini sering paling memakan waktu"
+       ],
+       "key_terms": [
+        "Data cleaning",
+        "Missing value",
+        "Duplikasi",
+        "Outlier",
+        "Transformasi data"
+       ],
+       "example_context": "Data pelanggan dengan format nomor telepon berbeda-beda dan alamat ganda (data ilustratif).",
+       "reference_suggestion": "Referensi pengantar data preparation/data quality — perlu dipilih & diverifikasi SME",
+       "formats": [
+        "Artikel 800 kata",
+        "Infografis contoh data 'kotor' vs 'bersih'"
+       ],
+       "duration_minutes": 13,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "Hindari klaim persentase waktu tertentu kecuali ada sumber yang terverifikasi."
+      },
+      {
+       "topic_no": 3,
+       "title": "Analisis, Visualisasi, dan Interpretasi Hasil",
+       "tlo": "Peserta mampu menjelaskan peran analisis, visualisasi, dan interpretasi dalam menghasilkan insight bisnis.",
+       "core_information": "Setelah data siap, tahap analisis mencari pola, perbandingan, atau hubungan yang menjawab pertanyaan bisnis. Analisis dapat bersifat deskriptif (apa yang terjadi), diagnostik (mengapa terjadi), prediktif (apa yang mungkin terjadi), dan preskriptif (apa yang sebaiknya dilakukan). Visualisasi seperti grafik batang, garis, atau dashboard membantu menyampaikan temuan dengan cepat, asalkan jenis grafiknya tepat dan tidak menyesatkan. Interpretasi adalah tahap menerjemahkan hasil menjadi insight dan rekomendasi yang bisa ditindaklanjuti, termasuk menyampaikan keterbatasan data. Tanpa interpretasi yang baik, analisis yang benar pun bisa tidak berdampak pada keputusan.",
+       "key_points": [
+        "Empat jenis analisis: deskriptif, diagnostik, prediktif, preskriptif",
+        "Visualisasi harus tepat & tidak menyesatkan",
+        "Interpretasi = insight + keterbatasan",
+        "Hasil harus bisa ditindaklanjuti"
+       ],
+       "key_terms": [
+        "Analisis deskriptif",
+        "Analisis prediktif",
+        "Dashboard",
+        "Insight"
+       ],
+       "example_context": "Dashboard tren gangguan layanan per bulan dan cara membacanya untuk menentukan prioritas perbaikan (data ilustratif).",
+       "reference_suggestion": "Referensi pengantar visualisasi data dan analytics maturity — perlu dipilih & diverifikasi SME",
+       "formats": [
+        "Video explainer 6 mnt",
+        "Kuis 3 butir"
+       ],
+       "duration_minutes": 15,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "-"
+      }
+     ],
+     "assessment": {
+      "type": "Pilihan ganda",
+      "item_count": 5,
+      "cognitive_level": "Pemahaman konsep",
+      "sample_item": "Data penjualan memiliki banyak baris ganda dan nilai kosong. Tahap proses data analytics yang menangani masalah ini adalah… (a) Visualisasi (b) Pembersihan data (c) Interpretasi (d) Pengumpulan",
+      "passing_criteria": "≥ 70% (usulan)",
+      "on_the_job_indicator": "Peserta dapat menjelaskan tahapan pengerjaan analisis saat menyusun atau menerima permintaan analisis data."
+     }
+    },
+    {
+     "course_code": "TC113-L1-C03",
+     "key_behaviour": "Mampu menjelaskan terminologi umum terkait analisis data seperti namun tidak terbatas pada tabel, model, dan prediksi.",
+     "course_title": "Terminologi Kunci dalam Analisis Data",
+     "elo": "Setelah mengikuti course ini, peserta mampu menjelaskan terminologi umum analisis data — antara lain tabel, model, dan prediksi — serta menggunakannya dengan tepat dalam percakapan kerja.",
+     "bloom": "Understand",
+     "method": "Self-paced: glosarium interaktif + artikel + kuis",
+     "prerequisite": "TC113-L1-C02 (disarankan)",
+     "duration_minutes": 35,
+     "performance_context": "Saat membaca laporan analitik atau berkomunikasi dengan tim data.",
+     "topics": [
+      {
+       "topic_no": 1,
+       "title": "Struktur Data: Tabel, Baris, Kolom, dan Tipe Data",
+       "tlo": "Peserta mampu menjelaskan struktur tabel dan tipe data dasar.",
+       "core_information": "Sebagian besar data bisnis disimpan dalam bentuk tabel. Setiap baris (record) mewakili satu entitas atau kejadian, misalnya satu pelanggan atau satu transaksi, sedangkan setiap kolom (field/variabel) mewakili satu atribut, misalnya tanggal atau nominal. Tipe data menentukan operasi yang bisa dilakukan: numerik bisa dijumlahkan, kategorikal bisa dikelompokkan, tanggal bisa diurutkan dan dihitung selisihnya, dan teks perlu pengolahan khusus. Tabel juga dapat dihubungkan melalui kunci (key), misalnya ID pelanggan yang muncul di tabel pelanggan dan tabel transaksi. Memahami struktur ini membantu peserta membaca data dengan benar dan berkomunikasi lebih jelas dengan tim data.",
+       "key_points": [
+        "Baris = record, kolom = atribut/variabel",
+        "Tipe data: numerik, kategorikal, tanggal, teks",
+        "Tabel terhubung melalui key",
+        "Tipe data menentukan operasi yang valid"
+       ],
+       "key_terms": [
+        "Record",
+        "Field",
+        "Variabel",
+        "Primary key",
+        "Tipe data"
+       ],
+       "example_context": "Tabel pelanggan dan tabel tagihan yang dihubungkan dengan ID pelanggan (data ilustratif).",
+       "reference_suggestion": "Referensi pengantar basis data relasional — perlu dipilih & diverifikasi",
+       "formats": [
+        "Infografis",
+        "Artikel 600 kata"
+       ],
+       "duration_minutes": 10,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "-"
+      },
+      {
+       "topic_no": 2,
+       "title": "Model dalam Analisis Data",
+       "tlo": "Peserta mampu menjelaskan pengertian model dan contoh penggunaannya.",
+       "core_information": "Dalam analisis data, model adalah penyederhanaan dari kenyataan yang dinyatakan dalam bentuk aturan, rumus, atau algoritma untuk menggambarkan hubungan antar-variabel. Model dibangun dari data historis (proses pelatihan atau fitting), lalu dipakai untuk memahami pola atau memperkirakan nilai baru. Contoh sederhana adalah garis tren yang menggambarkan hubungan antara biaya promosi dan penjualan. Istilah lain yang perlu dikenal adalah variabel input (fitur) dan variabel target, data latih dan data uji, serta akurasi. Prinsip penting: semua model menyederhanakan kenyataan, sehingga model perlu diuji dan dipantau, bukan dipercaya begitu saja.",
+       "key_points": [
+        "Model = penyederhanaan hubungan antar-variabel",
+        "Model dibangun dari data historis",
+        "Fitur vs target",
+        "Data latih vs data uji",
+        "Model perlu diuji & dipantau"
+       ],
+       "key_terms": [
+        "Model",
+        "Fitur",
+        "Target",
+        "Data latih",
+        "Data uji",
+        "Akurasi"
+       ],
+       "example_context": "Model sederhana yang menghubungkan lama berlangganan dengan kemungkinan pelanggan berhenti (data ilustratif).",
+       "reference_suggestion": "Referensi pengantar data science/machine learning — perlu dipilih & diverifikasi SME",
+       "formats": [
+        "Video explainer 5 mnt"
+       ],
+       "duration_minutes": 12,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "Jaga agar tetap konseptual; detail teknis machine learning ada di level 4."
+      },
+      {
+       "topic_no": 3,
+       "title": "Prediksi, Estimasi, dan Ketidakpastian",
+       "tlo": "Peserta mampu menjelaskan arti prediksi dan cara membaca hasil prediksi secara kritis.",
+       "core_information": "Prediksi adalah perkiraan nilai atau kejadian yang belum diketahui berdasarkan pola dari data yang ada, misalnya perkiraan jumlah pelanggan bulan depan atau kemungkinan seorang pelanggan berhenti berlangganan. Hasil prediksi dapat berbentuk angka (regresi) atau kategori (klasifikasi), dan biasanya disertai tingkat keyakinan atau rentang kesalahan. Prediksi bukan kepastian: kualitasnya bergantung pada kualitas data, kesesuaian model, dan apakah kondisi masa depan masih mirip dengan masa lalu. Pengguna hasil prediksi perlu bertanya: data apa yang dipakai, seberapa akurat model pada data uji, dan apa yang terjadi jika prediksi keliru.",
+       "key_points": [
+        "Prediksi = perkiraan berbasis pola data",
+        "Regresi (angka) vs klasifikasi (kategori)",
+        "Selalu ada ketidakpastian",
+        "Tiga pertanyaan kritis saat membaca prediksi"
+       ],
+       "key_terms": [
+        "Prediksi",
+        "Regresi",
+        "Klasifikasi",
+        "Tingkat keyakinan",
+        "Error"
+       ],
+       "example_context": "Prediksi kebutuhan kapasitas jaringan menjelang hari raya dan risiko jika prediksi meleset (data ilustratif).",
+       "reference_suggestion": "Referensi pengantar forecasting/predictive analytics — perlu dipilih & diverifikasi SME",
+       "formats": [
+        "Artikel 700 kata",
+        "Kuis 3 butir"
+       ],
+       "duration_minutes": 13,
+       "development_notes": "Bahasa sederhana, tanpa kode panjang; fokus konsep (L1).",
+       "developer": "Internal / Vendor (tentukan)",
+       "sme_notes": "-"
+      }
+     ],
+     "assessment": {
+      "type": "Pilihan ganda",
+      "item_count": 5,
+      "cognitive_level": "Pemahaman konsep",
+      "sample_item": "Dalam sebuah tabel transaksi, satu baris umumnya mewakili… (a) satu atribut (b) satu transaksi (c) satu model (d) satu prediksi",
+      "passing_criteria": "≥ 70% (usulan)",
+      "on_the_job_indicator": "Peserta menggunakan istilah tabel, model, dan prediksi dengan tepat saat membaca laporan atau berdiskusi dengan tim data."
+     }
+    }
+   ]
+  }
+ ],
+ "implementation": {
+  "delivery_mode": "Self-paced digital di platform HPL",
+  "sequence_note": "C01 → C02 → C03 (konsep & tools → proses → terminologi).",
+  "gating": "Lulus kuis tiap course (usulan ≥70%) sebelum lanjut ke Level 2.",
+  "platform": "Platform HPL (konfirmasi)",
+  "facilitation": "Tidak wajib; forum tanya-jawab opsional."
+ },
+ "evaluation": {
+  "kirkpatrick": {
+   "L1": "Survei kepuasan & relevansi di akhir tiap course.",
+   "L2": "Kuis pilihan ganda per course (5 butir, pemahaman konsep).",
+   "L3": "Survei atasan 1–3 bulan setelahnya: apakah peserta mampu menjelaskan proses & istilah analisis data dalam pekerjaan.",
+   "L4": "Opsional untuk level 1; biasanya tidak diukur langsung."
+  }
+ },
+ "verification": [
+  {
+   "item": "Relevansi Pig/Hive di lingkungan kerja saat ini",
+   "reason": "Disebut direktori, tetapi pemakaiannya mungkin sudah berkurang",
+   "owner": "SME"
+  },
+  {
+   "item": "Seluruh ringkasan core information",
+   "reason": "Ditulis AI dari pengetahuan umum, belum dicek ahli",
+   "owner": "SME"
+  },
+  {
+   "item": "Referensi setiap topik",
+   "reason": "Baru berupa arah referensi; judul spesifik perlu dicari & diverifikasi",
+   "owner": "Learning Developer"
+  },
+  {
+   "item": "Target peserta & durasi",
+   "reason": "Asumsi, belum dikonfirmasi requester",
+   "owner": "Requester"
+  }
+ ]
+}

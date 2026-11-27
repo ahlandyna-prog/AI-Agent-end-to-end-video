@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>SOGTM Modern Kinetic Text Showcase v2.0 (MotionClone 60fps Silk)</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" />
+</head>
+<body style="margin:0;overflow:hidden;background:#081126;">
+  <canvas id="c"></canvas>
+  <script src="sogtm_kinetic_text.js"></script>
+  <script>
+    const q = new URLSearchParams(location.search);
+    const S = parseFloat(q.get("scale") || "1");
+    const W = 1920, H = 1080;
+    const cv = document.getElementById("c");
+    cv.width = W * S;
+    cv.height = H * S;
+    const ctx = cv.getContext("2d");
+
+    const SLOT_DUR = 2.8;
+    const PRESETS = [
+      { id: "KT01", badge: "KT01 • OPENING HOOK & LEARNING OBJECTIVE", ref: "MotionClone 60fps • 11971627 & 63163854 (Per-Char Optical Focus)", theme: "dark" },
+      { id: "KT02", badge: "KT02 • ALUR TAHAPAN SOP (1–2–3)", ref: "MotionClone 60fps • 65207560 #02 (22.4x Decel Stepped Rail)", theme: "dark" },
+      { id: "KT03", badge: "KT03 • RANTAI SEBAB-AKIBAT SYNC VO", ref: "MotionClone 60fps • 62999763 (C2 Quintic Spotlight Push)", theme: "dark" },
+      { id: "KT04", badge: "KT04 • KONTRAS MINDSET & KEY TAKEAWAY", ref: "MotionClone 60fps • 65165559 (Dual-Layer Optical Serif Morph)", theme: "light" },
+      { id: "KT05", badge: "KT05 • METRIK KPI, SLA & DAMPAK DATA", ref: "MotionClone 60fps • 65576445 (Rolling Drum Odometer)", theme: "dark" },
+      { id: "KT06", badge: "KT06 • CHAPTER DIVIDER & TRANSFORMASI", ref: "MotionClone 60fps • 65165559 (Feathered Volumetric Light-Slash)", theme: "dark" },
+      { id: "KT07", badge: "KT07 • SINGLE-WORD CONCEPT ANCHOR", ref: "MotionClone 60fps • 65576445 (1706->786px Silk Tracking)", theme: "light" },
+      { id: "KT08", badge: "KT08 • TUTORIAL UI, PROMPT AI & KUTIPAN VoC", ref: "MotionClone 60fps • 65207560 #03 (Sub-Pixel Gliding IDE Caret)", theme: "light" },
+      { id: "KT09", badge: "KT09 • DEKODE SINGKATAN & AKRONIM TEKNIS", ref: "MotionClone 60fps • 62999763 (19.9x Decel Elevator Ribbon)", theme: "dark" },
+      { id: "KT10", badge: "KT10 • KOLABORASI LINTAS TIM & STAKEHOLDER", ref: "MotionClone 60fps • 65207560 #05 (Curved Bezier Team Cursors)", theme: "dark" },
+      { id: "KT11", badge: "KT11 • METAFORA FISIKA SATU KATA", ref: "MotionClone 60fps • 65576445 (Analytical Spring Squash/Stretch)", theme: "light" },
+      { id: "KT12", badge: "KT12 • CLEAN HUD OVERLAY & STATUS SISTEM", ref: "MotionClone 60fps • 65207560 #06 & 63163854 (Soft Baseline Mask)", theme: "light" }
+    ];
+
+    const T_OFFSET = parseFloat(q.get("offset") || "0");
+    const FULL_DUR = PRESETS.length * SLOT_DUR;
+    window.TOTAL = parseFloat(q.get("dur") || String(FULL_DUR));
+    window.EVENTS = PRESETS.map((p, idx) => ({ name: p.id, t: +(idx * SLOT_DUR).toFixed(2) }));
+
+    function drawHeaderHUD(item, idx, localT) {
+      const isLight = item.theme === "light";
+      const inP = SOGTMKineticText.easeSilk(Math.min(1, localT / 0.48));
+      const outP = localT > SLOT_DUR - 0.30 ? Math.max(0, (SLOT_DUR - localT) / 0.30) : 1;
+      const alpha = inP * outP;
+      if (alpha <= 0.005) return;
+
+      ctx.save();
+      ctx.globalAlpha = alpha;
+
+      // Top-left context pill inside 10% safe area (x=192, y=108)
+      ctx.font = "600 15.5px 'Poppins', sans-serif";
+      const bw = ctx.measureText(item.badge).width + 36;
+      ctx.fillStyle = isLight ? "#15254E" : "rgba(92, 225, 230, 0.13)";
+      ctx.beginPath();
+      ctx.roundRect(192, 108 + (1 - inP) * 6, bw, 36, 18);
+      ctx.fill();
+
+      ctx.fillStyle = isLight ? "#FFFFFF" : "#5CE1E6";
+      ctx.textBaseline = "middle";
+      ctx.fillText(item.badge, 210, 126.5 + (1 - inP) * 6);
+
+      // Top-right MotionClone calibration badge inside 10% safe area (right=1728)
+      ctx.font = "500 14.5px 'Poppins', sans-serif";
+      ctx.textAlign = "right";
+      ctx.fillStyle = isLight ? "rgba(21, 37, 78, 0.56)" : "rgba(220, 230, 242, 0.56)";
+      ctx.fillText(item.ref, 1728, 126.5 + (1 - inP) * 6);
+
+      // Bottom progress pills (1..12) at y=956 inside safe zone
+      const dotGap = 24;
+      const startDotX = W / 2 - ((PRESETS.length - 1) * dotGap) / 2;
+      for (let i = 0; i < PRESETS.length; i++) {
+        const dx = startDotX + i * dotGap;
+        ctx.beginPath();
+        if (i === idx) {
+          ctx.fillStyle = isLight ? "#057A7C" : "#5CE1E6";
+          ctx.roundRect(dx - 9, 952, 18, 7, 3.5);
+        } else {
+          ctx.fillStyle = isLight ? "rgba(21,37,78,0.18)" : "rgba(255,255,255,0.18)";
+          ctx.arc(dx, 955.5, 3.5, 0, Math.PI * 2);
+        }
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    window.renderAt = function (t) {
+      const clampedT = Math.max(0, Math.min(FULL_DUR - 0.001, t + T_OFFSET));
+      const idx = Math.min(PRESETS.length - 1, Math.floor(clampedT / SLOT_DUR));
+      const localT = clampedT - idx * SLOT_DUR;
+      const item = PRESETS[idx];
+
+      ctx.setTransform(S, 0, 0, S, 0, 0);
+      ctx.globalAlpha = 1;
+      ctx.filter = "none";
+
+      SOGTMKineticText.draw(ctx, item.id, localT, {
+        width: W,
+        height: H,
+        theme: item.theme,
+        slotDuration: SLOT_DUR,
+        enableExit: true
+      });
+      drawHeaderHUD(item, idx, localT);
+
+      // Smooth polarity transition veil into next preset's atmosphere (only when theme flips dark<->light)
+      const nextItem = PRESETS[Math.min(PRESETS.length - 1, idx + 1)];
+      if (idx < PRESETS.length - 1 && nextItem.theme !== item.theme && localT > SLOT_DUR - 0.28) {
+        const u = SOGTMKineticText.easeQuintInOut((localT - (SLOT_DUR - 0.28)) / 0.28);
+        ctx.save();
+        ctx.globalAlpha = u;
+        ctx.fillStyle = nextItem.theme === "light" ? "#F5FAFB" : "#081126";
+        ctx.fillRect(0, 0, W, H);
+        ctx.restore();
+      }
+    };
+
+    const fontWait = Promise.race([
+      document.fonts.ready.then(() => Promise.all([
+        document.fonts.load("700 84px 'Poppins'"),
+        document.fonts.load("italic 600 80px 'Georgia'")
+      ]).catch(() => {})),
+      new Promise((r) => setTimeout(r, 1200)),
+    ]);
+    window.ready = fontWait.then(() => window.renderAt(parseFloat(q.get("t") || "0")));
+  </script>
+</body>
+</html>

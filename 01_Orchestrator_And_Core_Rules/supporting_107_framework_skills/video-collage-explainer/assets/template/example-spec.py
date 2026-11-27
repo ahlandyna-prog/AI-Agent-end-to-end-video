@@ -1,0 +1,11 @@
+DUR_VO=264.8
+SCENES=[
+ {"t":(0,13.7),"title":"Aset turunan","cut":("dony_faceless.png",1420,200,860,2,1.0),"notes":[(0.3,"TC-292 · Level 1","dark"),(5.7,"Modul sudah diperiksa","sage"),(8.8,"Turunkan jadi 4 aset + review")]},
+ {"t":(13.7,73.7),"kicker":"1 · SCRIPT VIDEO","title":"Script<br>video","media":[("r401.mp4",14.2,35),("r402.mp4",49.5,19)],"notes":[(16.7,"\"buatkan script video dari modul ini\"","grey"),(23.5,"gaya: explanatory / storytelling"),(38.4,"alur disetujui dulu","berry"),(55.6,"tabel per scene"),(64.1,"naskah TTS, kata tidak berubah","sage")]},
+ {"t":(73.7,112.4),"kicker":"2 · VIDEO","title":"Video","media":[("R4-02a_storyboard.jpg",74.2,20),("R4-02b1_preview-motion-graphic.jpg",94.2,5),("r402b.mp4",99.2,13)],"notes":[(76.5,"berjalan di laptop"),(81.6,"API key pribadi, bukan di chat","berry"),(93.3,"storyboard ✓","sage"),(99.4,"preview ✓","sage"),(104.7,"gambar cocok dengan kalimat","grey")]},
+ {"t":(112.4,137.5),"kicker":"3 · ARTIKEL","title":"Artikel","media":[("r403.mp4",112.9,12),("r403b.mp4",125,12)],"notes":[(116.2,"\"buatkan artikel level 1 untuk topik 3\"","grey"),(120.5,"pelengkap video","sage"),(124.8,"L1: 600-900 kata"),(131.4,"materi tipis? agent memberi tahu","berry")]},
+ {"t":(137.5,170.4),"kicker":"4 · QUIZ","title":"Quiz","media":[("r404.mp4",138,12),("r404b.mp4",150.5,19)],"notes":[(140.3,"10 soal ID + EN"),(145.1,"pola 4-3-3"),(150.0,"penjelasan per opsi","sage"),(156.4,"skrip pemeriksa"),(166.6,"terjemahan EN dicek manusia","berry")]},
+ {"t":(170.4,211.8),"kicker":"5 · REVIEW","title":"Review","media":[("r405.mp4",171,40)],"notes":[(174.1,"\"review artikel dan quiz ini...\"","grey"),(181.1,"format + kebenaran isi"),(185.7,"wajib vs saran","berry"),(190.7,"perlu konfirmasi SME","sage"),(196.8,"sebut penerima: vendor / tim / manager")]},
+ {"t":(211.8,248.2),"kicker":"6 · FK / JK","title":"FK / JK","media":[("r406.mp4",212.5,35)],"notes":[(219.6,"\"pengajuan konsumsi bangmat...\"","grey"),(224.1,"≤ Rp100 jt: FK · di atas: JK","dark"),(230.3,"band + lokasi → norma biaya"),(239.2,"\"mohon dilengkapi\"","sage"),(244.9,"periksa semua angka","berry")]},
+ {"t":(248.2,266.2),"title":"Script → video → artikel → quiz → review","notes":[(254.6,"semua tetap draf","berry"),(256.7,"sampai reviewer & SME setuju","sage"),(259.5,"Series 5: bangun agent sendiri")]},
+]

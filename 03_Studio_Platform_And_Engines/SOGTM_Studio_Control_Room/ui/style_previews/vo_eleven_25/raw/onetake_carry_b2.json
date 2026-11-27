@@ -1,0 +1,37 @@
+{
+  "text": "Jika garis dasar berbeda antarsumber, sepakati satu definisi dan sumber data tunggal.",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.551,
+  "char_count": 85,
+  "starts": [
+    0.0,
+    0.093,
+    0.197,
+    0.255,
+    0.313,
+    0.372,
+    0.418,
+    0.476,
+    0.522,
+    0.569,
+    0.592,
+    0.639,
+    0.673,
+    0.731,
+    0.778,
+    0.848,
+    0.882,
+    0.929,
+    0.952,
+    0.998
+  ],
+  "ends": [
+    4.203,
+    4.238,
+    4.342,
+    4.447,
+    4.551
+  ]
+}

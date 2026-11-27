@@ -1,0 +1,12 @@
+{
+  "route-llm-preinvocation": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/classify_route.py",
+        "timeout": 4
+      }
+    ]
+  }
+}

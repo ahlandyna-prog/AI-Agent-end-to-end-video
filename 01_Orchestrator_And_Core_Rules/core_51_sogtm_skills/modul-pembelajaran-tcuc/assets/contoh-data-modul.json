@@ -1,0 +1,255 @@
+{
+  "judul_modul": "NetDevOps: Evolusi Peran Network Engineer",
+  "last_update": "2 September 2026",
+  "level": "Fundamental",
+  "detail_modul": {
+    "pathway": "[Pathway - mohon dilengkapi]",
+    "sub_pathway": "[Sub Pathway - mohon dilengkapi]",
+    "competency": "[Competency - mohon dilengkapi]",
+    "developer": ["[Nama Developer - mohon dilengkapi]"],
+    "version": "1.1.1",
+    "approval": ["[Approval 1 - mohon dilengkapi]", "[Approval 2 - mohon dilengkapi]"]
+  },
+  "lesson": {
+    "deskripsi_modul": "Pergeseran peran Network Engineer dari operasi manual menuju otomatisasi, mencakup tantangan operasi jaringan tradisional, arsitektur SDN dan NFV, serta penerapan prinsip DevOps pada jaringan sebagai NetDevOps dan NetSecOps.",
+    "elo": "Mampu menjelaskan konsep NetDevOps dan pergeseran peran Network Engineer dari operasi manual menuju otomatisasi jaringan.",
+    "keywords": ["NetDevOps", "SDN", "NFV", "NetOps", "NetSecOps", "Otomatisasi Jaringan"],
+    "durasi_menit": 90
+  },
+  "topik": [
+    {
+      "judul": "Peran dan Tantangan Network Engineer",
+      "ringkasan": "Tugas inti, kegiatan operasional harian, dan tantangan yang mendorong lahirnya otomatisasi jaringan",
+      "durasi_menit": 25,
+      "slides": [
+        {
+          "judul_slide": "Tugas Inti *Network Engineer*",
+          "verbatim": "Sebelum membahas pergeseran perannya, penting memahami apa yang sehari-hari dikerjakan seorang Network Engineer. **Lima tugas inti** berikut berulang di hampir semua organisasi penyedia layanan jaringan, mulai dari merancang topologi sampai mencatat setiap perubahan konfigurasi. Justru dari tugas-tugas inilah **beban kerja manual** yang kemudian mendorong lahirnya otomatisasi berasal.",
+          "layout": "proses",
+          "item": [
+            {"judul": "Desain Jaringan", "ikon": "sinyal-jaringan"},
+            {"judul": "Instalasi & Konfigurasi", "ikon": "monitor-roda-gigi"},
+            {"judul": "Monitoring", "ikon": "grafik-batang"},
+            {"judul": "Troubleshooting", "ikon": "kunci-pencarian"},
+            {"judul": "Dokumentasi", "ikon": "dokumen-centang"}
+          ],
+          "sumber": "Kerta 2022",
+          "catatan": "Tekankan bahwa kelima tugas ini berulang setiap hari, dan pengulangan itulah yang menjadi kandidat otomatisasi."
+        },
+        {
+          "judul_slide": "Kegiatan *Network Operations Engineer*",
+          "verbatim": "Kelima tugas inti itu sehari-hari terwujud dalam kegiatan operasional yang lebih rinci. Seorang **Network Operations Engineer** menjalankan perubahan konfigurasi melalui proses kontrol perubahan, memelihara alat pemantauan, memasang perangkat keras dan lunak jaringan, serta menangani eskalasi gangguan. Semua kegiatan ini bermuara pada satu tujuan: **memastikan layanan jaringan tetap stabil dan andal**.",
+          "layout": "daftar-badge",
+          "item": [
+            {"judul": "Perubahan Konfigurasi", "teks": "Dijalankan melalui sistem dan proses kontrol perubahan agar setiap perubahan tercatat dan dapat ditelusuri.", "ikon": "monitor-roda-gigi"},
+            {"judul": "Pemantauan dan Pelaporan", "teks": "Penerapan serta pemeliharaan alat pemantauan, analisis kinerja, dan pelaporan kondisi jaringan.", "ikon": "grafik-batang"},
+            {"judul": "Instalasi Perangkat", "teks": "Pemasangan perangkat keras dan perangkat lunak jaringan beserta pengujian awalnya.", "ikon": "monitor-dokumen"},
+            {"judul": "Pemecahan Masalah", "teks": "Analisis kesalahan, perbaikan perangkat keras, dan penanganan masalah yang tereskalasi ke tingkat lanjutan.", "ikon": "kunci-pencarian"}
+          ],
+          "sumber": "Kerta 2022"
+        },
+        {
+          "judul_slide": "Tantangan yang Dihadapi",
+          "verbatim": "Kegiatan operasional itu dijalankan dalam kondisi yang jauh dari ideal. **Enam tantangan** berikut adalah alasan paling sering disebut mengapa operasi jaringan tradisional sulit diskalakan seiring pertumbuhan bisnis, mulai dari sifat pekerjaan yang menyerupai **pemadam kebakaran** sampai perangkat dari banyak vendor yang masing-masing punya cara konfigurasi sendiri.",
+          "layout": "panel-daftar",
+          "item": [
+            {"judul": "Masalah Mendesak", "teks": "Pekerjaan bersifat *firefighting* - gangguan harus diselesaikan saat itu juga."},
+            {"judul": "Peralatan Heterogen", "teks": "Perangkat berasal dari banyak vendor dengan antarmuka dan perintah berbeda."},
+            {"judul": "Masalah Berulang", "teks": "Gangguan yang sama muncul kembali karena penanganannya tidak terdokumentasi."},
+            {"judul": "Perintah CLI Manual", "teks": "Konfigurasi dijalankan satu per satu lewat baris perintah di tiap perangkat."},
+            {"judul": "Tugas Manual", "teks": "Pekerjaan berulang dikerjakan tangan, memakan waktu dan rawan salah ketik."},
+            {"judul": "Jaringan Makin Kompleks", "teks": "Jumlah perangkat dan keterkaitannya tumbuh lebih cepat daripada jumlah teknisinya."}
+          ],
+          "sumber": "Kerta 2022"
+        },
+        {
+          "judul_slide": "Prospek Profesi ke Depan",
+          "verbatim": "Tantangan tersebut tidak membuat profesi ini menyusut - justru sebaliknya. Permintaan terhadap Network Engineer tetap tinggi, tetapi **kualifikasi yang diminta bergeser**. Selain pengalaman perangkat jaringan dan sertifikasi vendor, kemampuan **pemrograman dan otomatisasi** kini muncul hampir di setiap lowongan, karena satu teknisi diharapkan mengelola jauh lebih banyak perangkat daripada sebelumnya.",
+          "layout": "sorotan",
+          "item": [
+            {"judul": "Keterampilan Jaringan", "teks": "Pemahaman protokol, topologi, dan perangkat tetap menjadi fondasi yang tidak tergantikan.", "ikon": "sinyal-jaringan"},
+            {"judul": "Keterampilan Pemrograman", "teks": "Kemampuan menulis skrip dan mengelola konfigurasi sebagai kode menjadi pembeda utama.", "ikon": "monitor-roda-gigi"}
+          ],
+          "sumber": "Kerta 2022",
+          "perlu_dilengkapi": "Materi sumber memuat tangkapan layar iklan lowongan pihak ketiga. Gambar itu tidak disalin; kalau data pasar tenaga kerja ingin ditampilkan, perlu sumber yang bisa dikutip."
+        }
+      ],
+      "exercise": {
+        "situasi": "Tim Anda mengelola 240 perangkat jaringan dari tiga vendor berbeda. Setiap perubahan konfigurasi dikerjakan manual melalui CLI dan memakan waktu rata-rata dua jam per perangkat, sementara permintaan perubahan datang hampir setiap hari.",
+        "ekspektasi": "Peserta mampu menyebutkan minimal tiga tugas rutin Network Engineer dan menghubungkannya dengan satu tantangan operasional yang benar-benar dialami timnya.",
+        "panduan": [
+          "Mulai dari tugas yang paling sering diulang dalam sebulan terakhir.",
+          "Perkirakan berapa jam kerja yang habis untuk tugas tersebut.",
+          "Tentukan tantangan mana yang paling menghambat: peralatan heterogen, tugas manual, atau masalah berulang?"
+        ]
+      }
+    },
+    {
+      "judul": "Evolusi Arsitektur Jaringan: SDN dan NFV",
+      "ringkasan": "Pergeseran dari konfigurasi manual per perangkat menuju kontrol terpusat yang dapat diprogram",
+      "durasi_menit": 30,
+      "slides": [
+        {
+          "judul_slide": "Evolusi Konfigurasi dan Kontrol Jaringan",
+          "verbatim": "Tantangan operasional pada topik sebelumnya mendorong jaringan berevolusi. Pergeserannya tidak terjadi sekaligus, melainkan **bertahap**: dari konfigurasi manual di tiap perangkat, ke skrip yang membungkus perintah berulang, lalu ke **kontrol terpusat berbasis perangkat lunak**, dan akhirnya ke orkestrasi yang mengelola jaringan sebagai satu kesatuan.",
+          "layout": "timeline",
+          "item": [
+            {"judul": "CLI Manual", "teks": "Konfigurasi dikerjakan perangkat demi perangkat melalui baris perintah.", "ikon": "monitor-roda-gigi"},
+            {"judul": "Skrip Otomasi", "teks": "Perintah yang berulang dibungkus skrip sederhana untuk menghemat waktu.", "ikon": "folder-tambah"},
+            {"judul": "SDN Controller", "teks": "*Control plane* dipisahkan dari perangkat dan dipusatkan agar dapat diprogram.", "ikon": "sinyal-jaringan"},
+            {"judul": "Orkestrasi", "teks": "SDN dan NFV digabung sehingga layanan jaringan dapat digelar otomatis.", "ikon": "awan"}
+          ],
+          "sumber": "Kerta 2022"
+        },
+        {
+          "judul_slide": "Apa Itu *Software Defined Network*",
+          "verbatim": "Titik balik terpenting dalam evolusi itu adalah **SDN**. Software Defined Network didefinisikan sebagai *kerangka kerja yang fleksibel dan terprogram untuk mengoptimalkan pengiriman dan pengelolaan layanan jaringan*. Inti gagasannya sederhana: **memisahkan control plane dari data plane**, sehingga keputusan pengaturan lalu lintas tidak lagi tertanam di tiap perangkat, melainkan dikendalikan terpusat lewat perangkat lunak.",
+          "layout": "banding",
+          "item": [
+            {"judul": "Jaringan Tradisional", "baris": ["Control plane menyatu di tiap perangkat", "Konfigurasi per perangkat lewat CLI", "Perubahan lambat dan rawan salah", "Sulit diskalakan saat perangkat bertambah"]},
+            {"judul": "Software Defined Network", "baris": ["Control plane dipisah dan dipusatkan", "Konfigurasi lewat controller yang dapat diprogram", "Perubahan cepat dan konsisten", "Skala mengikuti kemampuan controller"]}
+          ],
+          "sumber": "Kerta 2022"
+        },
+        {
+          "judul_slide": "*Network Function Virtualization* (NFV)",
+          "verbatim": "Kalau SDN menjawab soal **siapa yang mengendalikan** jaringan, NFV menjawab soal **di mana fungsi jaringan dijalankan**. Network Function Virtualization memindahkan fungsi seperti *firewall*, *load balancer*, dan *router* dari perangkat keras khusus ke perangkat lunak yang berjalan di server umum, sehingga penambahan layanan tidak lagi berarti pembelian perangkat baru.",
+          "layout": "ikon-kartu",
+          "item": [
+            {"judul": "Virtualisasi Fungsi", "teks": "Fungsi jaringan berjalan sebagai perangkat lunak, bukan kotak perangkat keras khusus.", "ikon": "awan"},
+            {"judul": "Efisiensi Perangkat", "teks": "Satu server umum dapat menjalankan beberapa fungsi jaringan sekaligus.", "ikon": "roda-gigi"},
+            {"judul": "Kelincahan Layanan", "teks": "Layanan baru digelar dengan konfigurasi, bukan dengan pengadaan perangkat.", "ikon": "grafik-fluktuasi"}
+          ],
+          "sumber": "Kerta 2022"
+        },
+        {
+          "judul_slide": "Kombinasi SDN dan NFV",
+          "verbatim": "SDN dan NFV baru memberi manfaat penuh ketika **digabungkan**. Kombinasi keduanya membuka jalan menuju otomatisasi dan orkestrasi jaringan, tetapi otomatisasi penuh masih menuntut **dua komponen tambahan**: kecerdasan buatan beserta algoritma pembelajaran mesin, dan sensor serta kontrol aliran data di semua lapisan model OSI termasuk lapisan fisik.",
+          "layout": "nomor-chip",
+          "item": [
+            {"judul": "SDN", "teks": "Memisahkan dan memusatkan kendali jaringan agar dapat diprogram.", "ikon": "sinyal-jaringan"},
+            {"judul": "NFV", "teks": "Memvirtualisasi fungsi jaringan ke perangkat lunak pada server umum.", "ikon": "awan"},
+            {"judul": "AI dan *Machine Learning*", "teks": "Mengambil keputusan otomatis berdasarkan pola lalu lintas jaringan.", "ikon": "analisis-data"},
+            {"judul": "Sensor Semua Lapisan", "teks": "Kontrol aliran data di seluruh lapisan OSI, termasuk lapisan fisik.", "ikon": "grafik-batang"}
+          ],
+          "sumber": "Kerta 2022"
+        }
+      ],
+      "exercise": {
+        "situasi": "Manajemen meminta Anda menjelaskan kepada tim non-teknis mengapa perusahaan perlu berinvestasi pada SDN, padahal jaringan yang ada saat ini masih berjalan dan belum pernah mengalami gangguan besar.",
+        "ekspektasi": "Peserta mampu menjelaskan perbedaan utama jaringan tradisional dan SDN, serta menyebutkan minimal dua manfaat pemisahan control plane dari data plane dengan bahasa yang dapat dipahami pihak non-teknis.",
+        "panduan": [
+          "Mulai dari masalah yang dirasakan bisnis, bukan dari istilah teknisnya.",
+          "Gunakan analogi kendali terpusat versus kendali tersebar.",
+          "Sebutkan apa yang berubah dalam waktu penanganan permintaan perubahan."
+        ]
+      }
+    },
+    {
+      "judul": "DevOps hingga NetDevOps dan NetSecOps",
+      "ringkasan": "Penerapan prinsip DevOps pada operasi jaringan beserta turunannya di ranah keamanan",
+      "durasi_menit": 35,
+      "slides": [
+        {
+          "judul_slide": "Prinsip *DevOps*",
+          "verbatim": "Transformasi arsitektur jaringan berjalan seiring pergeseran cara kerja tim TI. **DevOps** adalah praktik rekayasa yang menyatukan pengembangan dan operasi dalam seluruh siklus hidup layanan, mulai dari desain, proses pengembangan, hingga dukungan produksi. Yang dijembatani bukan hanya perkakas, melainkan **ketegangan lama** antara tim yang ingin cepat berubah dan tim yang ingin sistem tetap stabil.",
+          "layout": "sorotan",
+          "item": [
+            {"judul": "Development", "teks": "Berorientasi pada perubahan cepat: fitur baru, rilis sering, iterasi pendek.", "ikon": "roda-gigi"},
+            {"judul": "Operations", "teks": "Berorientasi pada kestabilan: layanan andal, perubahan terkendali, risiko minimal.", "ikon": "perisai-centang"},
+            {"judul": "DevOps", "teks": "Menyatukan keduanya lewat kolaborasi, otomatisasi, dan tanggung jawab bersama sepanjang siklus hidup layanan.", "ikon": "jabat-tangan"}
+          ],
+          "sumber": "Mueller 2010"
+        },
+        {
+          "judul_slide": "*Infrastructure as Code* (IaC)",
+          "verbatim": "Praktik DevOps yang paling konkret di ranah jaringan adalah **Infrastructure as Code**. IaC adalah pengelolaan dan penyediaan infrastruktur melalui kode, bukan melalui proses manual. Konfigurasi, skrip, templat, dan profil **diperlakukan sebagai kode**: ditinjau, diatur versinya, dan disediakan dari repositori terpusat, bukan dikelola satu per satu sebagai elemen jaringan yang terpisah.",
+          "layout": "blok",
+          "item": [
+            {"judul": "Ditinjau", "teks": "Setiap perubahan konfigurasi melewati proses tinjauan seperti perubahan kode.", "ikon": "dokumen-pencarian"},
+            {"judul": "Diatur Versinya", "teks": "Riwayat perubahan tersimpan sehingga kondisi sebelumnya dapat dipulihkan.", "ikon": "siklus-folder"},
+            {"judul": "Terpusat", "teks": "Konfigurasi disediakan dari satu repositori, bukan tersebar di tiap perangkat.", "ikon": "folder-tambah"}
+          ],
+          "sumber": "Kerta 2022"
+        },
+        {
+          "judul_slide": "*NetOps* dan Alasan Kemunculannya",
+          "verbatim": "Ketika prinsip DevOps diterapkan khusus pada operasi jaringan, lahirlah **NetOps** - disebut juga NetOps 2.0 atau NetDevOps. Pendekatan ini memakai alat dan teknik DevOps agar perubahan jaringan lebih efisien dan efektif. Pendorongnya nyata: perusahaan digital menuntut jaringan **memberikan aplikasi dan layanan lebih cepat**, sementara jaringan lama terlalu kaku untuk mengikutinya.",
+          "layout": "daftar-badge",
+          "item": [
+            {"judul": "Perangkat per Teknisi Meningkat", "teks": "Jumlah perangkat yang ditangani satu teknisi terus bertambah tanpa tambahan orang.", "ikon": "sinyal-jaringan"},
+            {"judul": "Perangkat Makin Dapat Diprogram", "teks": "Fitur programabilitas pada perangkat membuka peluang otomatisasi yang dulu tidak ada.", "ikon": "monitor-roda-gigi"},
+            {"judul": "Konfigurasi sebagai Alur Kerja", "teks": "Konfigurasi jaringan menjadi bagian dari alur pengaktifan aplikasi, bukan pekerjaan terpisah.", "ikon": "daftar-centang"},
+            {"judul": "Butuh Kontrol Versi", "teks": "Kesalahan konfigurasi harus dapat dikendalikan dan dikembalikan ke kondisi sebelumnya.", "ikon": "siklus-folder"}
+          ],
+          "sumber": "Kerta 2022"
+        },
+        {
+          "judul_slide": "Perbandingan *NetOps* dan *DevOps*",
+          "verbatim": "Kedua istilah ini kerap tertukar karena sama-sama menekankan otomatisasi. Perbedaannya terletak pada **fokus, cakupan, dan perkakasnya**: NetOps berfokus pada otomatisasi layanan dan proses jaringan, sedangkan DevOps berfokus pada pengiriman aplikasi. DevOps memandang operasi TI secara lebih luas, sementara NetOps menunjuk operasi jaringan sehari-hari secara spesifik.",
+          "layout": "banding",
+          "item": [
+            {"judul": "NetOps", "baris": ["Fokus otomatisasi layanan dan proses jaringan", "Menunjuk operasi jaringan sehari-hari", "Umumnya memakai Ansible atau Python", "Pemangku kepentingan: tim jaringan"]},
+            {"judul": "DevOps", "baris": ["Fokus pengiriman aplikasi secara otomatis", "Memandang operasi TI secara lebih luas", "Cenderung memakai Chef atau Puppet", "Pemangku kepentingan: tim Dev dan Ops"]}
+          ],
+          "sumber": "Kerta 2022"
+        },
+        {
+          "judul_slide": "*NetDevOps* dan *NetSecOps*",
+          "verbatim": "Gabungan seluruh prinsip di atas melahirkan dua istilah turunan. **NetDevOps** menyatukan otomatisasi jaringan, orkestrasi, dan virtualisasi untuk memperlakukan infrastruktur sebagai kode, menghasilkan jaringan yang lebih fleksibel dan dapat diskalakan. **NetSecOps** adalah subset NetDevOps yang berorientasi keamanan: pengujian keamanan jaringan otomatis disematkan di sepanjang *pipeline* CI/CD.",
+          "layout": "ikon-kartu",
+          "item": [
+            {"judul": "NetDevOps", "teks": "Otomatisasi, orkestrasi, dan virtualisasi jaringan diperlakukan sebagai kode sehingga infrastruktur lebih fleksibel dan dapat diskalakan.", "ikon": "monitor-roda-gigi"},
+            {"judul": "NetSecOps", "teks": "Pengujian keamanan jaringan otomatis disematkan lebih awal di sepanjang pipeline CI/CD.", "ikon": "perisai-gembok"},
+            {"judul": "Prasyarat Kolaborasi", "teks": "Menuntut kerja sama erat antara tim pengembangan aplikasi, keamanan jaringan, dan operasi TI.", "ikon": "jabat-tangan"}
+          ],
+          "sumber": "Kerta 2022"
+        }
+      ],
+      "exercise": {
+        "situasi": "Unit Anda akan memulai penerapan NetDevOps tahun depan, tetapi anggaran hanya cukup untuk mengotomatisasi satu proses lebih dulu. Anda diminta mengusulkan proses mana yang paling layak dan menjelaskan alasannya.",
+        "ekspektasi": "Peserta mampu menjelaskan bagaimana prinsip DevOps diterapkan pada satu proses operasi jaringan di unitnya, termasuk perkakas yang mungkin dipakai dan cara mengukur keberhasilannya.",
+        "panduan": [
+          "Pilih proses yang paling sering diulang dan paling rawan salah ketik.",
+          "Sebutkan bagaimana Infrastructure as Code berlaku pada proses itu.",
+          "Tentukan satu ukuran keberhasilan yang dapat dipantau, misalnya waktu penanganan permintaan perubahan."
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Network Engineer menjalankan lima tugas inti - desain, instalasi dan konfigurasi, monitoring, troubleshooting, serta dokumentasi - yang berulang setiap hari.",
+    "Beban kerja manual, peralatan heterogen, dan jaringan yang makin kompleks adalah pendorong utama kebutuhan otomatisasi.",
+    "SDN memisahkan control plane dari data plane sehingga jaringan dapat dikendalikan terpusat dan diprogram.",
+    "NFV memindahkan fungsi jaringan dari perangkat keras khusus ke perangkat lunak, dan bersama SDN membuka jalan menuju orkestrasi.",
+    "DevOps menyatukan pengembangan dan operasi, dengan Infrastructure as Code sebagai praktik paling konkretnya di ranah jaringan.",
+    "NetDevOps menerapkan prinsip itu pada operasi jaringan, sementara NetSecOps menambahkan dimensi keamanan di sepanjang pipeline CI/CD."
+  ],
+  "quiz": {
+    "pg": [
+      {"soal": "Berikut termasuk tugas inti Network Engineer, kecuali?", "opsi": ["Membuat desain jaringan", "Instalasi dan konfigurasi", "Monitoring jaringan", "Mengelola gaji karyawan"], "kunci": 3},
+      {"soal": "Kegiatan Network Operations Engineer yang secara khusus bertujuan menjaga layanan jaringan tetap stabil dan andal adalah?", "opsi": ["Instalasi perangkat keras", "Memastikan layanan jaringan ISP stabil dan andal", "Dokumentasi konfigurasi", "Pengujian keamanan"], "kunci": 1},
+      {"soal": "Istilah pemadam kebakaran atau firefighting pada tantangan Network Engineer merujuk pada?", "opsi": ["Menyelesaikan masalah mendesak saat itu juga", "Memadamkan kebakaran di ruang server", "Menyusun anggaran tahunan", "Merancang topologi cadangan"], "kunci": 0},
+      {"soal": "Tantangan peralatan yang heterogen berarti?", "opsi": ["Perangkat berasal dari banyak vendor dengan cara konfigurasi berbeda", "Perangkat berumur lebih dari lima tahun", "Perangkat ditempatkan di banyak lokasi", "Perangkat memiliki kapasitas berbeda"], "kunci": 0},
+      {"soal": "Dokumentasi dalam pekerjaan Network Engineer berfungsi untuk?", "opsi": ["Menelusuri konfigurasi dan perubahan jaringan", "Menambah beban administratif tim", "Menggantikan proses monitoring", "Mengurangi jumlah perangkat"], "kunci": 0},
+      {"soal": "Tahap pertama dalam evolusi konfigurasi dan kontrol jaringan adalah?", "opsi": ["CLI manual", "SDN controller", "Orkestrasi", "Skrip otomasi"], "kunci": 0},
+      {"soal": "Pada arsitektur jaringan tradisional, control plane dan data plane berada dalam kondisi?", "opsi": ["Menyatu di dalam tiap perangkat", "Terpisah dan dipusatkan", "Dikelola penyedia layanan awan", "Dijalankan sebagai perangkat lunak"], "kunci": 0},
+      {"soal": "Software Defined Network didefinisikan sebagai?", "opsi": ["Kerangka kerja fleksibel dan terprogram untuk mengoptimalkan pengiriman dan pengelolaan layanan jaringan", "Perangkat keras khusus untuk mempercepat lalu lintas", "Protokol pengganti TCP/IP", "Standar pengkabelan pusat data"], "kunci": 0},
+      {"soal": "Network Function Virtualization memungkinkan fungsi jaringan dijalankan sebagai?", "opsi": ["Perangkat lunak pada server umum", "Perangkat keras khusus per fungsi", "Layanan pihak ketiga berbayar", "Skrip pada perangkat CLI"], "kunci": 0},
+      {"soal": "Untuk mencapai otomatisasi jaringan penuh, kombinasi SDN dan NFV masih memerlukan dua komponen tambahan, yaitu?", "opsi": ["Kecerdasan buatan dan sensor di semua lapisan OSI", "Perangkat keras baru dan lisensi tambahan", "Tim khusus dan anggaran besar", "Protokol routing baru dan pengkabelan ulang"], "kunci": 0},
+      {"soal": "DevOps didefinisikan sebagai praktik rekayasa yang menggabungkan?", "opsi": ["Operasi dan pengembangan di seluruh siklus hidup layanan", "Keamanan dan kepatuhan di tahap akhir", "Perencanaan dan pengadaan perangkat", "Pengujian dan pelatihan pengguna"], "kunci": 0},
+      {"soal": "Infrastructure as Code adalah?", "opsi": ["Pengelolaan dan penyediaan infrastruktur melalui kode, bukan proses manual", "Penulisan ulang firmware perangkat jaringan", "Penyalinan konfigurasi antar perangkat secara manual", "Penggantian perangkat keras dengan perangkat lunak"], "kunci": 0},
+      {"soal": "NetOps juga dikenal dengan istilah?", "opsi": ["NetOps 2.0 atau NetDevOps", "NetOps 1.0", "NetCore", "NetBase"], "kunci": 0},
+      {"soal": "Perkakas yang umum dipakai NetOps untuk otomatisasi jaringan adalah?", "opsi": ["Ansible atau Python", "Chef atau Puppet", "Photoshop atau Figma", "Excel atau Word"], "kunci": 0},
+      {"soal": "NetSecOps pada dasarnya merupakan?", "opsi": ["Subset NetDevOps yang berorientasi keamanan", "Pengganti NetDevOps", "Bagian dari manajemen aset", "Standar pengkabelan jaringan"], "kunci": 0}
+    ],
+    "esai": [
+      {"soal": "Jelaskan hubungan antara SDN, NFV, dan DevOps dalam membentuk NetDevOps.", "jawaban": "SDN memisahkan kendali jaringan dari perangkat sehingga dapat diprogram terpusat, NFV memvirtualisasi fungsi jaringan ke perangkat lunak, dan prinsip DevOps menambahkan otomatisasi, kontrol versi, serta kolaborasi berkelanjutan. Gabungan ketiganya memperlakukan infrastruktur jaringan sebagai kode, yang itulah NetDevOps."},
+      {"soal": "Sebutkan tiga tantangan operasi jaringan tradisional dan jelaskan bagaimana otomatisasi menjawabnya.", "jawaban": "Tugas manual berulang dijawab dengan skrip dan Infrastructure as Code; peralatan heterogen dijawab dengan abstraksi lewat controller dan perkakas otomatisasi lintas vendor; masalah berulang dijawab dengan konfigurasi berversi yang terdokumentasi dan dapat dipulihkan."}
+    ]
+  },
+  "references": [
+    "Kerta, JM 2022, NetDevOps – The Next Level of Network Engineer, BINUS Bandung, Bandung.",
+    "The Agile Admin n.d., What is DevOps?, The Agile Admin, viewed 2 September 2026, <https://theagileadmin.com/what-is-devops/>."
+  ]
+}

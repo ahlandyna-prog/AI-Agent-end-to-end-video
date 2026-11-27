@@ -1,0 +1,142 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/macbookpro/.nurropro/cache/whisper/ggml-large-v3-turbo.bin",
+		"language": "id",
+		"translate": false
+	},
+	"result": {
+		"language": "id"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,340"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5340
+			},
+			"text": " Setiap opsi yang sudah disusun, perlu dinilai kelayakannya sebelum diajukan sebagai rekomendasi akhir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,820",
+				"to": "00:00:09,220"
+			},
+			"offsets": {
+				"from": 5820,
+				"to": 9220
+			},
+			"text": " Penilaian ini mencakup estimasi biaya dan waktu implementasi,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,640",
+				"to": "00:00:12,080"
+			},
+			"offsets": {
+				"from": 9640,
+				"to": 12080
+			},
+			"text": " kesiapan sumber daya manusia yang akan menjalankannya,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,080",
+				"to": "00:00:17,500"
+			},
+			"offsets": {
+				"from": 12080,
+				"to": 17500
+			},
+			"text": " serta keselarasan opsi tersebut dengan rancangan solusi CRM yang sudah ditetapkan sebelumnya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,020",
+				"to": "00:00:21,880"
+			},
+			"offsets": {
+				"from": 18020,
+				"to": 21880
+			},
+			"text": " Namun, rekomendasi yang baik tidak berhenti pada aspek teknologi semata."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,440",
+				"to": "00:00:25,840"
+			},
+			"offsets": {
+				"from": 22440,
+				"to": 25840
+			},
+			"text": " Penilaian dampak juga perlu dilakukan dari sudut pandang pelanggan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,220",
+				"to": "00:00:28,960"
+			},
+			"offsets": {
+				"from": 26220,
+				"to": 28960
+			},
+			"text": " bukan hanya dari sudut pandang kemudahan teknis penerapannya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,660",
+				"to": "00:00:31,800"
+			},
+			"offsets": {
+				"from": 29660,
+				"to": 31800
+			},
+			"text": " Sebuah opsi yang murah dan cepat diterapkan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,100",
+				"to": "00:00:36,900"
+			},
+			"offsets": {
+				"from": 32100,
+				"to": 36900
+			},
+			"text": " tetap perlu dinilai dulu bagaimana pengaruhnya terhadap pengalaman pelanggan setelah diterapkan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,220",
+				"to": "00:00:38,580"
+			},
+			"offsets": {
+				"from": 37220,
+				"to": 38580
+			},
+			"text": " sebelum benar-benar diajukan."
+		}
+	]
+}

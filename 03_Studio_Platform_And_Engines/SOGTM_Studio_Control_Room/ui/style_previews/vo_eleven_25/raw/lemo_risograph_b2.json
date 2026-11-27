@@ -1,0 +1,37 @@
+{
+  "text": "Hindari menilai dari satu angka saja, atau mengikuti tren hanya karena pesaing memakainya.",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 5.201,
+  "char_count": 90,
+  "starts": [
+    0.0,
+    0.081,
+    0.151,
+    0.197,
+    0.244,
+    0.313,
+    0.36,
+    0.406,
+    0.453,
+    0.488,
+    0.522,
+    0.569,
+    0.639,
+    0.685,
+    0.731,
+    0.755,
+    0.801,
+    0.824,
+    0.882,
+    0.929
+  ],
+  "ends": [
+    4.679,
+    4.737,
+    4.783,
+    4.923,
+    5.201
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"sfx_pull","description":"Download a sound by id to the project library (WOVEN_SFX_LIBRARY, project.md sfx-library, or ./sounds/sfx/)","parameters":{"$schema":"https://json-schema.org/draft/2020-12/schema","properties":{"id":{"type":"string"}},"required":["id"],"type":"object"}}

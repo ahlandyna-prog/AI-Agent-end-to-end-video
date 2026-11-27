@@ -1,0 +1,37 @@
+{
+  "text": "Perluasan akses digital mencapai enam puluh persen dan mendorong lonjakan permintaan aktivasi baru.",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.412,
+  "char_count": 99,
+  "starts": [
+    0.0,
+    0.104,
+    0.151,
+    0.174,
+    0.221,
+    0.267,
+    0.313,
+    0.36,
+    0.418,
+    0.441,
+    0.488,
+    0.534,
+    0.58,
+    0.627,
+    0.685,
+    0.72,
+    0.755,
+    0.778,
+    0.824,
+    0.871
+  ],
+  "ends": [
+    3.878,
+    3.947,
+    3.994,
+    4.098,
+    4.412
+  ]
+}

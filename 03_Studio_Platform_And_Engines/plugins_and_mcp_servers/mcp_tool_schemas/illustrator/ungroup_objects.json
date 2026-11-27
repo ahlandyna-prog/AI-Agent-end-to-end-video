@@ -1,0 +1,1 @@
+{"name":"ungroup_objects","description":"Ungroup a group, releasing its children to the parent layer.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"uuid":{"description":"UUID of the group to ungroup","type":"string"}},"required":["uuid"],"type":"object"}}

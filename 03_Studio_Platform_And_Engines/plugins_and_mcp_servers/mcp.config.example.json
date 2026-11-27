@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "flow": {
+      "command": "node",
+      "args": [
+        "<PROJECT_ROOT>/03_Studio_Platform_And_Engines/plugins_and_mcp_servers/flow-mcp/dist/index.js"
+      ]
+    },
+    "woven-sfx": {
+      "command": "node",
+      "args": [
+        "<PROJECT_ROOT>/03_Studio_Platform_And_Engines/plugins_and_mcp_servers/woven-sfx-mcp/bundled_server/dist/bundle.js"
+      ],
+      "env": {
+        "WOVEN_SFX_LIBRARY": "<PROJECT_ROOT>/02_Brand_Kits_Characters_And_SFX/sfx_library/Woven_SFX"
+      }
+    },
+    "illustrator": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "illustrator-mcp-server@latest"
+      ]
+    }
+  }
+}

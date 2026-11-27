@@ -1,0 +1,2546 @@
+[
+  {
+    "word": "Kesenjangan",
+    "part": "VO_1",
+    "local_start": 0.03,
+    "local_end": 0.55,
+    "start": 2.03,
+    "end": 2.55
+  },
+  {
+    "word": "sudah",
+    "part": "VO_1",
+    "local_start": 0.55,
+    "local_end": 0.8,
+    "start": 2.55,
+    "end": 2.8
+  },
+  {
+    "word": "ditemukan,",
+    "part": "VO_1",
+    "local_start": 0.8,
+    "local_end": 1.36,
+    "start": 2.8,
+    "end": 3.36
+  },
+  {
+    "word": "prioritasnya",
+    "part": "VO_1",
+    "local_start": 1.36,
+    "local_end": 2.2,
+    "start": 3.36,
+    "end": 4.2
+  },
+  {
+    "word": "sudah",
+    "part": "VO_1",
+    "local_start": 2.2,
+    "local_end": 2.55,
+    "start": 4.2,
+    "end": 4.55
+  },
+  {
+    "word": "ditentukan,",
+    "part": "VO_1",
+    "local_start": 2.55,
+    "local_end": 3.42,
+    "start": 4.55,
+    "end": 5.42
+  },
+  {
+    "word": "tapi",
+    "part": "VO_1",
+    "local_start": 3.42,
+    "local_end": 3.74,
+    "start": 5.42,
+    "end": 5.74
+  },
+  {
+    "word": "analisis",
+    "part": "VO_1",
+    "local_start": 3.74,
+    "local_end": 4.32,
+    "start": 5.74,
+    "end": 6.32
+  },
+  {
+    "word": "saja",
+    "part": "VO_1",
+    "local_start": 4.32,
+    "local_end": 4.62,
+    "start": 6.32,
+    "end": 6.62
+  },
+  {
+    "word": "tidak",
+    "part": "VO_1",
+    "local_start": 4.62,
+    "local_end": 5.0,
+    "start": 6.62,
+    "end": 7.0
+  },
+  {
+    "word": "cukup.",
+    "part": "VO_1",
+    "local_start": 5.0,
+    "local_end": 5.64,
+    "start": 7.0,
+    "end": 7.64
+  },
+  {
+    "word": "Tanpa",
+    "part": "VO_1",
+    "local_start": 6.0,
+    "local_end": 6.03,
+    "start": 8.0,
+    "end": 8.03
+  },
+  {
+    "word": "opsi",
+    "part": "VO_1",
+    "local_start": 6.03,
+    "local_end": 6.18,
+    "start": 8.03,
+    "end": 8.18
+  },
+  {
+    "word": "tindak",
+    "part": "VO_1",
+    "local_start": 6.18,
+    "local_end": 6.54,
+    "start": 8.18,
+    "end": 8.54
+  },
+  {
+    "word": "lanjut",
+    "part": "VO_1",
+    "local_start": 6.54,
+    "local_end": 6.9,
+    "start": 8.54,
+    "end": 8.9
+  },
+  {
+    "word": "yang",
+    "part": "VO_1",
+    "local_start": 6.9,
+    "local_end": 7.14,
+    "start": 8.9,
+    "end": 9.14
+  },
+  {
+    "word": "konkret,",
+    "part": "VO_1",
+    "local_start": 7.14,
+    "local_end": 7.72,
+    "start": 9.14,
+    "end": 9.72
+  },
+  {
+    "word": "semua",
+    "part": "VO_1",
+    "local_start": 7.72,
+    "local_end": 7.99,
+    "start": 9.72,
+    "end": 9.99
+  },
+  {
+    "word": "temuan",
+    "part": "VO_1",
+    "local_start": 7.99,
+    "local_end": 8.35,
+    "start": 9.99,
+    "end": 10.35
+  },
+  {
+    "word": "itu",
+    "part": "VO_1",
+    "local_start": 8.35,
+    "local_end": 8.53,
+    "start": 10.35,
+    "end": 10.53
+  },
+  {
+    "word": "tidak",
+    "part": "VO_1",
+    "local_start": 8.53,
+    "local_end": 8.83,
+    "start": 10.53,
+    "end": 10.83
+  },
+  {
+    "word": "memberikan",
+    "part": "VO_1",
+    "local_start": 8.83,
+    "local_end": 9.43,
+    "start": 10.83,
+    "end": 11.43
+  },
+  {
+    "word": "nilai",
+    "part": "VO_1",
+    "local_start": 9.43,
+    "local_end": 9.74,
+    "start": 11.43,
+    "end": 11.74
+  },
+  {
+    "word": "apapun",
+    "part": "VO_1",
+    "local_start": 9.74,
+    "local_end": 10.1,
+    "start": 11.74,
+    "end": 12.1
+  },
+  {
+    "word": "bagi",
+    "part": "VO_1",
+    "local_start": 10.1,
+    "local_end": 10.34,
+    "start": 12.1,
+    "end": 12.34
+  },
+  {
+    "word": "organisasi.",
+    "part": "VO_1",
+    "local_start": 10.34,
+    "local_end": 11.26,
+    "start": 12.34,
+    "end": 13.26
+  },
+  {
+    "word": "Bagaimana",
+    "part": "VO_1",
+    "local_start": 11.78,
+    "local_end": 11.82,
+    "start": 13.78,
+    "end": 13.82
+  },
+  {
+    "word": "merumuskan",
+    "part": "VO_1",
+    "local_start": 11.82,
+    "local_end": 12.32,
+    "start": 13.82,
+    "end": 14.32
+  },
+  {
+    "word": "rekomendasi",
+    "part": "VO_1",
+    "local_start": 12.32,
+    "local_end": 12.93,
+    "start": 14.32,
+    "end": 14.93
+  },
+  {
+    "word": "yang",
+    "part": "VO_1",
+    "local_start": 12.93,
+    "local_end": 13.15,
+    "start": 14.93,
+    "end": 15.15
+  },
+  {
+    "word": "benar-benar",
+    "part": "VO_1",
+    "local_start": 13.15,
+    "local_end": 13.77,
+    "start": 15.15,
+    "end": 15.77
+  },
+  {
+    "word": "bisa",
+    "part": "VO_1",
+    "local_start": 13.77,
+    "local_end": 13.99,
+    "start": 15.77,
+    "end": 15.99
+  },
+  {
+    "word": "dijalankan?",
+    "part": "VO_1",
+    "local_start": 13.99,
+    "local_end": 14.82,
+    "start": 15.99,
+    "end": 16.82
+  },
+  {
+    "word": "Itu",
+    "part": "VO_1",
+    "local_start": 15.12,
+    "local_end": 15.16,
+    "start": 17.12,
+    "end": 17.16
+  },
+  {
+    "word": "yang",
+    "part": "VO_1",
+    "local_start": 15.16,
+    "local_end": 15.24,
+    "start": 17.16,
+    "end": 17.24
+  },
+  {
+    "word": "akan",
+    "part": "VO_1",
+    "local_start": 15.24,
+    "local_end": 15.48,
+    "start": 17.24,
+    "end": 17.48
+  },
+  {
+    "word": "kita",
+    "part": "VO_1",
+    "local_start": 15.48,
+    "local_end": 15.72,
+    "start": 17.48,
+    "end": 17.72
+  },
+  {
+    "word": "bahas",
+    "part": "VO_1",
+    "local_start": 15.72,
+    "local_end": 16.02,
+    "start": 17.72,
+    "end": 18.02
+  },
+  {
+    "word": "di",
+    "part": "VO_1",
+    "local_start": 16.02,
+    "local_end": 16.14,
+    "start": 18.02,
+    "end": 18.14
+  },
+  {
+    "word": "video",
+    "part": "VO_1",
+    "local_start": 16.14,
+    "local_end": 16.44,
+    "start": 18.14,
+    "end": 18.44
+  },
+  {
+    "word": "ini.",
+    "part": "VO_1",
+    "local_start": 16.44,
+    "local_end": 16.82,
+    "start": 18.44,
+    "end": 18.82
+  },
+  {
+    "word": "Kesenjangan",
+    "part": "VO_1",
+    "local_start": 17.188,
+    "local_end": 17.758,
+    "start": 19.188,
+    "end": 19.758
+  },
+  {
+    "word": "yang",
+    "part": "VO_1",
+    "local_start": 17.758,
+    "local_end": 17.988,
+    "start": 19.758,
+    "end": 19.988
+  },
+  {
+    "word": "sudah",
+    "part": "VO_1",
+    "local_start": 17.988,
+    "local_end": 18.278,
+    "start": 19.988,
+    "end": 20.278
+  },
+  {
+    "word": "diprioritaskan",
+    "part": "VO_1",
+    "local_start": 18.278,
+    "local_end": 19.138,
+    "start": 20.278,
+    "end": 21.138
+  },
+  {
+    "word": "perlu",
+    "part": "VO_1",
+    "local_start": 19.138,
+    "local_end": 19.438,
+    "start": 21.138,
+    "end": 21.438
+  },
+  {
+    "word": "diterjemahkan",
+    "part": "VO_1",
+    "local_start": 19.438,
+    "local_end": 20.218,
+    "start": 21.438,
+    "end": 22.218
+  },
+  {
+    "word": "menjadi",
+    "part": "VO_1",
+    "local_start": 20.218,
+    "local_end": 20.738,
+    "start": 22.218,
+    "end": 22.738
+  },
+  {
+    "word": "opsi-opsi",
+    "part": "VO_1",
+    "local_start": 20.738,
+    "local_end": 21.188,
+    "start": 22.738,
+    "end": 23.188
+  },
+  {
+    "word": "konkret",
+    "part": "VO_1",
+    "local_start": 21.188,
+    "local_end": 21.618,
+    "start": 23.188,
+    "end": 23.618
+  },
+  {
+    "word": "untuk",
+    "part": "VO_1",
+    "local_start": 21.618,
+    "local_end": 21.918,
+    "start": 23.618,
+    "end": 23.918
+  },
+  {
+    "word": "menutupnya.",
+    "part": "VO_1",
+    "local_start": 21.918,
+    "local_end": 22.598,
+    "start": 23.918,
+    "end": 24.598
+  },
+  {
+    "word": "Opsi",
+    "part": "VO_1",
+    "local_start": 23.098,
+    "local_end": 23.098,
+    "start": 25.098,
+    "end": 25.098
+  },
+  {
+    "word": "ini",
+    "part": "VO_1",
+    "local_start": 23.098,
+    "local_end": 23.298,
+    "start": 25.098,
+    "end": 25.298
+  },
+  {
+    "word": "bisa",
+    "part": "VO_1",
+    "local_start": 23.298,
+    "local_end": 23.348,
+    "start": 25.298,
+    "end": 25.348
+  },
+  {
+    "word": "berupa",
+    "part": "VO_1",
+    "local_start": 23.348,
+    "local_end": 23.678,
+    "start": 25.348,
+    "end": 25.678
+  },
+  {
+    "word": "penambahan",
+    "part": "VO_1",
+    "local_start": 23.678,
+    "local_end": 24.318,
+    "start": 25.678,
+    "end": 26.318
+  },
+  {
+    "word": "atau",
+    "part": "VO_1",
+    "local_start": 24.318,
+    "local_end": 24.588,
+    "start": 26.318,
+    "end": 26.588
+  },
+  {
+    "word": "peningkatan",
+    "part": "VO_1",
+    "local_start": 24.588,
+    "local_end": 25.298,
+    "start": 26.588,
+    "end": 27.298
+  },
+  {
+    "word": "fitur",
+    "part": "VO_1",
+    "local_start": 25.298,
+    "local_end": 25.598,
+    "start": 27.298,
+    "end": 27.598
+  },
+  {
+    "word": "pada",
+    "part": "VO_1",
+    "local_start": 25.598,
+    "local_end": 25.858,
+    "start": 27.598,
+    "end": 27.858
+  },
+  {
+    "word": "solusi",
+    "part": "VO_1",
+    "local_start": 25.858,
+    "local_end": 26.238,
+    "start": 27.858,
+    "end": 28.238
+  },
+  {
+    "word": "CRM",
+    "part": "VO_1",
+    "local_start": 26.238,
+    "local_end": 26.428,
+    "start": 28.238,
+    "end": 28.428
+  },
+  {
+    "word": "yang",
+    "part": "VO_1",
+    "local_start": 26.428,
+    "local_end": 26.698,
+    "start": 28.428,
+    "end": 28.698
+  },
+  {
+    "word": "sudah",
+    "part": "VO_1",
+    "local_start": 26.698,
+    "local_end": 27.008,
+    "start": 28.698,
+    "end": 29.008
+  },
+  {
+    "word": "ada,",
+    "part": "VO_1",
+    "local_start": 27.008,
+    "local_end": 27.478,
+    "start": 29.008,
+    "end": 29.478
+  },
+  {
+    "word": "integrasi",
+    "part": "VO_1",
+    "local_start": 27.858,
+    "local_end": 28.108,
+    "start": 29.858,
+    "end": 30.108
+  },
+  {
+    "word": "antar",
+    "part": "VO_1",
+    "local_start": 28.108,
+    "local_end": 28.378,
+    "start": 30.108,
+    "end": 30.378
+  },
+  {
+    "word": "sistem",
+    "part": "VO_1",
+    "local_start": 28.378,
+    "local_end": 28.768,
+    "start": 30.378,
+    "end": 30.768
+  },
+  {
+    "word": "agar",
+    "part": "VO_1",
+    "local_start": 28.768,
+    "local_end": 29.028,
+    "start": 30.768,
+    "end": 31.028
+  },
+  {
+    "word": "data",
+    "part": "VO_1",
+    "local_start": 29.028,
+    "local_end": 29.288,
+    "start": 31.028,
+    "end": 31.288
+  },
+  {
+    "word": "bisa",
+    "part": "VO_1",
+    "local_start": 29.288,
+    "local_end": 29.548,
+    "start": 31.288,
+    "end": 31.548
+  },
+  {
+    "word": "mengalir",
+    "part": "VO_1",
+    "local_start": 29.548,
+    "local_end": 30.068,
+    "start": 31.548,
+    "end": 32.068
+  },
+  {
+    "word": "lintas",
+    "part": "VO_1",
+    "local_start": 30.068,
+    "local_end": 30.478,
+    "start": 32.068,
+    "end": 32.478
+  },
+  {
+    "word": "instrumen",
+    "part": "VO_1",
+    "local_start": 30.478,
+    "local_end": 31.038,
+    "start": 32.478,
+    "end": 33.038
+  },
+  {
+    "word": "komunikasi,",
+    "part": "VO_1",
+    "local_start": 31.038,
+    "local_end": 31.778,
+    "start": 33.038,
+    "end": 33.778
+  },
+  {
+    "word": "atau",
+    "part": "VO_1",
+    "local_start": 32.218,
+    "local_end": 32.218,
+    "start": 34.218,
+    "end": 34.218
+  },
+  {
+    "word": "penyesuaian",
+    "part": "VO_1",
+    "local_start": 32.218,
+    "local_end": 32.628,
+    "start": 34.218,
+    "end": 34.628
+  },
+  {
+    "word": "proses",
+    "part": "VO_1",
+    "local_start": 32.628,
+    "local_end": 32.968,
+    "start": 34.628,
+    "end": 34.968
+  },
+  {
+    "word": "kerja",
+    "part": "VO_1",
+    "local_start": 32.968,
+    "local_end": 33.248,
+    "start": 34.968,
+    "end": 35.248
+  },
+  {
+    "word": "dan",
+    "part": "VO_1",
+    "local_start": 33.248,
+    "local_end": 33.418,
+    "start": 35.248,
+    "end": 35.418
+  },
+  {
+    "word": "pelatihan",
+    "part": "VO_1",
+    "local_start": 33.418,
+    "local_end": 33.928,
+    "start": 35.418,
+    "end": 35.928
+  },
+  {
+    "word": "pengguna",
+    "part": "VO_1",
+    "local_start": 33.928,
+    "local_end": 34.418,
+    "start": 35.928,
+    "end": 36.418
+  },
+  {
+    "word": "tanpa",
+    "part": "VO_1",
+    "local_start": 34.418,
+    "local_end": 34.658,
+    "start": 36.418,
+    "end": 36.658
+  },
+  {
+    "word": "harus",
+    "part": "VO_1",
+    "local_start": 34.658,
+    "local_end": 34.948,
+    "start": 36.658,
+    "end": 36.948
+  },
+  {
+    "word": "mengubah",
+    "part": "VO_1",
+    "local_start": 34.948,
+    "local_end": 35.398,
+    "start": 36.948,
+    "end": 37.398
+  },
+  {
+    "word": "sistem",
+    "part": "VO_1",
+    "local_start": 35.398,
+    "local_end": 35.818,
+    "start": 37.398,
+    "end": 37.818
+  },
+  {
+    "word": "itu",
+    "part": "VO_1",
+    "local_start": 35.818,
+    "local_end": 35.948,
+    "start": 37.818,
+    "end": 37.948
+  },
+  {
+    "word": "sendiri.",
+    "part": "VO_1",
+    "local_start": 35.948,
+    "local_end": 36.738,
+    "start": 37.948,
+    "end": 38.738
+  },
+  {
+    "word": "Menutup",
+    "part": "VO_1",
+    "local_start": 37.115,
+    "local_end": 37.335,
+    "start": 39.115,
+    "end": 39.335
+  },
+  {
+    "word": "kesenjangan",
+    "part": "VO_1",
+    "local_start": 37.335,
+    "local_end": 37.945,
+    "start": 39.335,
+    "end": 39.945
+  },
+  {
+    "word": "lewat",
+    "part": "VO_1",
+    "local_start": 37.945,
+    "local_end": 38.225,
+    "start": 39.945,
+    "end": 40.225
+  },
+  {
+    "word": "kustomisasi",
+    "part": "VO_1",
+    "local_start": 38.225,
+    "local_end": 38.835,
+    "start": 40.225,
+    "end": 40.835
+  },
+  {
+    "word": "sistem",
+    "part": "VO_1",
+    "local_start": 38.835,
+    "local_end": 39.265,
+    "start": 40.835,
+    "end": 41.265
+  },
+  {
+    "word": "perlu",
+    "part": "VO_1",
+    "local_start": 39.265,
+    "local_end": 39.535,
+    "start": 41.265,
+    "end": 41.535
+  },
+  {
+    "word": "mempertimbangkan",
+    "part": "VO_1",
+    "local_start": 39.535,
+    "local_end": 40.425,
+    "start": 41.535,
+    "end": 42.425
+  },
+  {
+    "word": "risiko",
+    "part": "VO_1",
+    "local_start": 40.425,
+    "local_end": 40.785,
+    "start": 42.425,
+    "end": 42.785
+  },
+  {
+    "word": "kompleksitas",
+    "part": "VO_1",
+    "local_start": 40.785,
+    "local_end": 41.405,
+    "start": 42.785,
+    "end": 43.405
+  },
+  {
+    "word": "pemeliharaan",
+    "part": "VO_1",
+    "local_start": 41.405,
+    "local_end": 42.045,
+    "start": 43.405,
+    "end": 44.045
+  },
+  {
+    "word": "di",
+    "part": "VO_1",
+    "local_start": 42.045,
+    "local_end": 42.155,
+    "start": 44.045,
+    "end": 44.155
+  },
+  {
+    "word": "masa",
+    "part": "VO_1",
+    "local_start": 42.155,
+    "local_end": 42.375,
+    "start": 44.155,
+    "end": 44.375
+  },
+  {
+    "word": "depan.",
+    "part": "VO_1",
+    "local_start": 42.375,
+    "local_end": 42.925,
+    "start": 44.375,
+    "end": 44.925
+  },
+  {
+    "word": "Pada",
+    "part": "VO_1",
+    "local_start": 43.405,
+    "local_end": 43.535,
+    "start": 45.405,
+    "end": 45.535
+  },
+  {
+    "word": "banyak",
+    "part": "VO_1",
+    "local_start": 43.535,
+    "local_end": 43.685,
+    "start": 45.535,
+    "end": 45.685
+  },
+  {
+    "word": "kasus,",
+    "part": "VO_1",
+    "local_start": 43.685,
+    "local_end": 43.955,
+    "start": 45.685,
+    "end": 45.955
+  },
+  {
+    "word": "penyesuaian",
+    "part": "VO_1",
+    "local_start": 43.955,
+    "local_end": 44.615,
+    "start": 45.955,
+    "end": 46.615
+  },
+  {
+    "word": "proses",
+    "part": "VO_1",
+    "local_start": 44.615,
+    "local_end": 44.975,
+    "start": 46.615,
+    "end": 46.975
+  },
+  {
+    "word": "kerja",
+    "part": "VO_1",
+    "local_start": 44.975,
+    "local_end": 45.275,
+    "start": 46.975,
+    "end": 47.275
+  },
+  {
+    "word": "atau",
+    "part": "VO_1",
+    "local_start": 45.275,
+    "local_end": 45.515,
+    "start": 47.275,
+    "end": 47.515
+  },
+  {
+    "word": "pelatihan",
+    "part": "VO_1",
+    "local_start": 45.515,
+    "local_end": 46.055,
+    "start": 47.515,
+    "end": 48.055
+  },
+  {
+    "word": "justru",
+    "part": "VO_1",
+    "local_start": 46.055,
+    "local_end": 46.455,
+    "start": 48.055,
+    "end": 48.455
+  },
+  {
+    "word": "menjadi",
+    "part": "VO_1",
+    "local_start": 46.455,
+    "local_end": 46.845,
+    "start": 48.455,
+    "end": 48.845
+  },
+  {
+    "word": "opsi",
+    "part": "VO_1",
+    "local_start": 46.845,
+    "local_end": 47.085,
+    "start": 48.845,
+    "end": 49.085
+  },
+  {
+    "word": "yang",
+    "part": "VO_1",
+    "local_start": 47.085,
+    "local_end": 47.375,
+    "start": 49.085,
+    "end": 49.375
+  },
+  {
+    "word": "lebih",
+    "part": "VO_1",
+    "local_start": 47.375,
+    "local_end": 47.635,
+    "start": 49.375,
+    "end": 49.635
+  },
+  {
+    "word": "proporsional",
+    "part": "VO_1",
+    "local_start": 47.635,
+    "local_end": 48.505,
+    "start": 49.635,
+    "end": 50.505
+  },
+  {
+    "word": "dibandingkan",
+    "part": "VO_1",
+    "local_start": 48.505,
+    "local_end": 49.255,
+    "start": 50.505,
+    "end": 51.255
+  },
+  {
+    "word": "menambah",
+    "part": "VO_1",
+    "local_start": 49.255,
+    "local_end": 49.505,
+    "start": 51.255,
+    "end": 51.505
+  },
+  {
+    "word": "kustomisasi",
+    "part": "VO_1",
+    "local_start": 49.505,
+    "local_end": 50.055,
+    "start": 51.505,
+    "end": 52.055
+  },
+  {
+    "word": "pada",
+    "part": "VO_1",
+    "local_start": 50.055,
+    "local_end": 50.275,
+    "start": 52.055,
+    "end": 52.275
+  },
+  {
+    "word": "sistem,",
+    "part": "VO_1",
+    "local_start": 50.275,
+    "local_end": 50.705,
+    "start": 52.275,
+    "end": 52.705
+  },
+  {
+    "word": "terutama",
+    "part": "VO_1",
+    "local_start": 51.165,
+    "local_end": 51.385,
+    "start": 53.165,
+    "end": 53.385
+  },
+  {
+    "word": "untuk",
+    "part": "VO_1",
+    "local_start": 51.385,
+    "local_end": 51.445,
+    "start": 53.385,
+    "end": 53.445
+  },
+  {
+    "word": "kesenjangan",
+    "part": "VO_1",
+    "local_start": 51.445,
+    "local_end": 51.955,
+    "start": 53.445,
+    "end": 53.955
+  },
+  {
+    "word": "yang",
+    "part": "VO_1",
+    "local_start": 51.955,
+    "local_end": 52.165,
+    "start": 53.955,
+    "end": 54.165
+  },
+  {
+    "word": "sifatnya",
+    "part": "VO_1",
+    "local_start": 52.165,
+    "local_end": 52.635,
+    "start": 54.165,
+    "end": 54.635
+  },
+  {
+    "word": "bukan",
+    "part": "VO_1",
+    "local_start": 52.635,
+    "local_end": 52.835,
+    "start": 54.635,
+    "end": 54.835
+  },
+  {
+    "word": "kesenjangan",
+    "part": "VO_1",
+    "local_start": 52.835,
+    "local_end": 53.405,
+    "start": 54.835,
+    "end": 55.405
+  },
+  {
+    "word": "fungsional",
+    "part": "VO_1",
+    "local_start": 53.405,
+    "local_end": 53.925,
+    "start": 55.405,
+    "end": 55.925
+  },
+  {
+    "word": "murni.",
+    "part": "VO_1",
+    "local_start": 53.925,
+    "local_end": 54.465,
+    "start": 55.925,
+    "end": 56.465
+  },
+  {
+    "word": "Setiap",
+    "part": "VO_2",
+    "local_start": 0.07,
+    "local_end": 0.34,
+    "start": 57.205,
+    "end": 57.475
+  },
+  {
+    "word": "opsi",
+    "part": "VO_2",
+    "local_start": 0.34,
+    "local_end": 0.61,
+    "start": 57.475,
+    "end": 57.745
+  },
+  {
+    "word": "yang",
+    "part": "VO_2",
+    "local_start": 0.61,
+    "local_end": 0.81,
+    "start": 57.745,
+    "end": 57.945
+  },
+  {
+    "word": "sudah",
+    "part": "VO_2",
+    "local_start": 0.81,
+    "local_end": 1.11,
+    "start": 57.945,
+    "end": 58.245
+  },
+  {
+    "word": "disusun",
+    "part": "VO_2",
+    "local_start": 1.11,
+    "local_end": 1.56,
+    "start": 58.245,
+    "end": 58.695
+  },
+  {
+    "word": "perlu",
+    "part": "VO_2",
+    "local_start": 1.56,
+    "local_end": 1.88,
+    "start": 58.695,
+    "end": 59.015
+  },
+  {
+    "word": "dinilai",
+    "part": "VO_2",
+    "local_start": 1.88,
+    "local_end": 2.31,
+    "start": 59.015,
+    "end": 59.445
+  },
+  {
+    "word": "kelayakannya",
+    "part": "VO_2",
+    "local_start": 2.31,
+    "local_end": 3.12,
+    "start": 59.445,
+    "end": 60.255
+  },
+  {
+    "word": "sebelum",
+    "part": "VO_2",
+    "local_start": 3.12,
+    "local_end": 3.49,
+    "start": 60.255,
+    "end": 60.625
+  },
+  {
+    "word": "diajukan",
+    "part": "VO_2",
+    "local_start": 3.49,
+    "local_end": 3.91,
+    "start": 60.625,
+    "end": 61.045
+  },
+  {
+    "word": "sebagai",
+    "part": "VO_2",
+    "local_start": 3.91,
+    "local_end": 4.28,
+    "start": 61.045,
+    "end": 61.415
+  },
+  {
+    "word": "rekomendasi",
+    "part": "VO_2",
+    "local_start": 4.28,
+    "local_end": 4.87,
+    "start": 61.415,
+    "end": 62.005
+  },
+  {
+    "word": "akhir.",
+    "part": "VO_2",
+    "local_start": 4.87,
+    "local_end": 5.34,
+    "start": 62.005,
+    "end": 62.475
+  },
+  {
+    "word": "Penilaian",
+    "part": "VO_2",
+    "local_start": 6.2,
+    "local_end": 6.26,
+    "start": 63.335,
+    "end": 63.395
+  },
+  {
+    "word": "ini",
+    "part": "VO_2",
+    "local_start": 6.26,
+    "local_end": 6.27,
+    "start": 63.395,
+    "end": 63.405
+  },
+  {
+    "word": "mencakup",
+    "part": "VO_2",
+    "local_start": 6.27,
+    "local_end": 6.87,
+    "start": 63.405,
+    "end": 64.005
+  },
+  {
+    "word": "estimasi",
+    "part": "VO_2",
+    "local_start": 6.87,
+    "local_end": 7.48,
+    "start": 64.005,
+    "end": 64.615
+  },
+  {
+    "word": "biaya",
+    "part": "VO_2",
+    "local_start": 7.48,
+    "local_end": 7.97,
+    "start": 64.615,
+    "end": 65.105
+  },
+  {
+    "word": "dan",
+    "part": "VO_2",
+    "local_start": 7.97,
+    "local_end": 8.09,
+    "start": 65.105,
+    "end": 65.225
+  },
+  {
+    "word": "waktu",
+    "part": "VO_2",
+    "local_start": 8.09,
+    "local_end": 8.47,
+    "start": 65.225,
+    "end": 65.605
+  },
+  {
+    "word": "implementasi,",
+    "part": "VO_2",
+    "local_start": 8.47,
+    "local_end": 9.62,
+    "start": 65.605,
+    "end": 66.755
+  },
+  {
+    "word": "kesiapan",
+    "part": "VO_2",
+    "local_start": 10.28,
+    "local_end": 10.31,
+    "start": 67.415,
+    "end": 67.445
+  },
+  {
+    "word": "sumber",
+    "part": "VO_2",
+    "local_start": 10.31,
+    "local_end": 10.53,
+    "start": 67.445,
+    "end": 67.665
+  },
+  {
+    "word": "daya",
+    "part": "VO_2",
+    "local_start": 10.53,
+    "local_end": 10.74,
+    "start": 67.665,
+    "end": 67.875
+  },
+  {
+    "word": "manusia",
+    "part": "VO_2",
+    "local_start": 10.74,
+    "local_end": 11.16,
+    "start": 67.875,
+    "end": 68.295
+  },
+  {
+    "word": "yang",
+    "part": "VO_2",
+    "local_start": 11.16,
+    "local_end": 11.42,
+    "start": 68.295,
+    "end": 68.555
+  },
+  {
+    "word": "akan",
+    "part": "VO_2",
+    "local_start": 11.42,
+    "local_end": 11.67,
+    "start": 68.555,
+    "end": 68.805
+  },
+  {
+    "word": "menjalankannya,",
+    "part": "VO_2",
+    "local_start": 11.67,
+    "local_end": 12.72,
+    "start": 68.805,
+    "end": 69.855
+  },
+  {
+    "word": "serta",
+    "part": "VO_2",
+    "local_start": 13.18,
+    "local_end": 13.22,
+    "start": 70.315,
+    "end": 70.355
+  },
+  {
+    "word": "keselarasan",
+    "part": "VO_2",
+    "local_start": 13.22,
+    "local_end": 13.79,
+    "start": 70.355,
+    "end": 70.925
+  },
+  {
+    "word": "opsi",
+    "part": "VO_2",
+    "local_start": 13.79,
+    "local_end": 13.95,
+    "start": 70.925,
+    "end": 71.085
+  },
+  {
+    "word": "tersebut",
+    "part": "VO_2",
+    "local_start": 13.95,
+    "local_end": 14.45,
+    "start": 71.085,
+    "end": 71.585
+  },
+  {
+    "word": "dengan",
+    "part": "VO_2",
+    "local_start": 14.45,
+    "local_end": 14.89,
+    "start": 71.585,
+    "end": 72.025
+  },
+  {
+    "word": "rancangan",
+    "part": "VO_2",
+    "local_start": 14.89,
+    "local_end": 15.4,
+    "start": 72.025,
+    "end": 72.535
+  },
+  {
+    "word": "solusi",
+    "part": "VO_2",
+    "local_start": 15.4,
+    "local_end": 15.78,
+    "start": 72.535,
+    "end": 72.915
+  },
+  {
+    "word": "CRM",
+    "part": "VO_2",
+    "local_start": 15.78,
+    "local_end": 15.96,
+    "start": 72.915,
+    "end": 73.095
+  },
+  {
+    "word": "yang",
+    "part": "VO_2",
+    "local_start": 15.96,
+    "local_end": 16.21,
+    "start": 73.095,
+    "end": 73.345
+  },
+  {
+    "word": "sudah",
+    "part": "VO_2",
+    "local_start": 16.21,
+    "local_end": 16.53,
+    "start": 73.345,
+    "end": 73.665
+  },
+  {
+    "word": "ditetapkan",
+    "part": "VO_2",
+    "local_start": 16.53,
+    "local_end": 17.17,
+    "start": 73.665,
+    "end": 74.305
+  },
+  {
+    "word": "sebelumnya.",
+    "part": "VO_2",
+    "local_start": 17.17,
+    "local_end": 18.12,
+    "start": 74.305,
+    "end": 75.255
+  },
+  {
+    "word": "Namun,",
+    "part": "VO_2",
+    "local_start": 18.68,
+    "local_end": 18.71,
+    "start": 75.815,
+    "end": 75.845
+  },
+  {
+    "word": "rekomendasi",
+    "part": "VO_2",
+    "local_start": 18.71,
+    "local_end": 19.31,
+    "start": 75.845,
+    "end": 76.445
+  },
+  {
+    "word": "yang",
+    "part": "VO_2",
+    "local_start": 19.31,
+    "local_end": 19.58,
+    "start": 76.445,
+    "end": 76.715
+  },
+  {
+    "word": "baik",
+    "part": "VO_2",
+    "local_start": 19.58,
+    "local_end": 19.85,
+    "start": 76.715,
+    "end": 76.985
+  },
+  {
+    "word": "tidak",
+    "part": "VO_2",
+    "local_start": 19.85,
+    "local_end": 20.19,
+    "start": 76.985,
+    "end": 77.325
+  },
+  {
+    "word": "berhenti",
+    "part": "VO_2",
+    "local_start": 20.19,
+    "local_end": 20.72,
+    "start": 77.325,
+    "end": 77.855
+  },
+  {
+    "word": "pada",
+    "part": "VO_2",
+    "local_start": 20.72,
+    "local_end": 20.99,
+    "start": 77.855,
+    "end": 78.125
+  },
+  {
+    "word": "aspek",
+    "part": "VO_2",
+    "local_start": 20.99,
+    "local_end": 21.32,
+    "start": 78.125,
+    "end": 78.455
+  },
+  {
+    "word": "teknologi",
+    "part": "VO_2",
+    "local_start": 21.32,
+    "local_end": 21.92,
+    "start": 78.455,
+    "end": 79.055
+  },
+  {
+    "word": "semata.",
+    "part": "VO_2",
+    "local_start": 21.92,
+    "local_end": 22.5,
+    "start": 79.055,
+    "end": 79.635
+  },
+  {
+    "word": "Penilaian",
+    "part": "VO_2",
+    "local_start": 23.458,
+    "local_end": 23.858,
+    "start": 80.593,
+    "end": 80.993
+  },
+  {
+    "word": "dampak",
+    "part": "VO_2",
+    "local_start": 23.858,
+    "local_end": 24.258,
+    "start": 80.993,
+    "end": 81.393
+  },
+  {
+    "word": "juga",
+    "part": "VO_2",
+    "local_start": 24.258,
+    "local_end": 24.528,
+    "start": 81.393,
+    "end": 81.663
+  },
+  {
+    "word": "perlu",
+    "part": "VO_2",
+    "local_start": 24.528,
+    "local_end": 24.868,
+    "start": 81.663,
+    "end": 82.003
+  },
+  {
+    "word": "dilakukan",
+    "part": "VO_2",
+    "local_start": 24.868,
+    "local_end": 25.498,
+    "start": 82.003,
+    "end": 82.633
+  },
+  {
+    "word": "dari",
+    "part": "VO_2",
+    "local_start": 25.498,
+    "local_end": 25.718,
+    "start": 82.633,
+    "end": 82.853
+  },
+  {
+    "word": "sudut",
+    "part": "VO_2",
+    "local_start": 25.718,
+    "local_end": 25.988,
+    "start": 82.853,
+    "end": 83.123
+  },
+  {
+    "word": "pandang",
+    "part": "VO_2",
+    "local_start": 25.988,
+    "local_end": 26.368,
+    "start": 83.123,
+    "end": 83.503
+  },
+  {
+    "word": "pelanggan,",
+    "part": "VO_2",
+    "local_start": 26.368,
+    "local_end": 27.218,
+    "start": 83.503,
+    "end": 84.353
+  },
+  {
+    "word": "bukan",
+    "part": "VO_2",
+    "local_start": 27.218,
+    "local_end": 27.418,
+    "start": 84.353,
+    "end": 84.553
+  },
+  {
+    "word": "hanya",
+    "part": "VO_2",
+    "local_start": 27.418,
+    "local_end": 27.548,
+    "start": 84.553,
+    "end": 84.683
+  },
+  {
+    "word": "dari",
+    "part": "VO_2",
+    "local_start": 27.548,
+    "local_end": 27.768,
+    "start": 84.683,
+    "end": 84.903
+  },
+  {
+    "word": "sudut",
+    "part": "VO_2",
+    "local_start": 27.768,
+    "local_end": 28.048,
+    "start": 84.903,
+    "end": 85.183
+  },
+  {
+    "word": "pandang",
+    "part": "VO_2",
+    "local_start": 28.048,
+    "local_end": 28.488,
+    "start": 85.183,
+    "end": 85.623
+  },
+  {
+    "word": "kemudahan",
+    "part": "VO_2",
+    "local_start": 28.488,
+    "local_end": 28.938,
+    "start": 85.623,
+    "end": 86.073
+  },
+  {
+    "word": "teknis",
+    "part": "VO_2",
+    "local_start": 28.938,
+    "local_end": 29.298,
+    "start": 86.073,
+    "end": 86.433
+  },
+  {
+    "word": "penerapannya.",
+    "part": "VO_2",
+    "local_start": 29.298,
+    "local_end": 30.198,
+    "start": 86.433,
+    "end": 87.333
+  },
+  {
+    "word": "Sebuah",
+    "part": "VO_2",
+    "local_start": 30.878,
+    "local_end": 30.878,
+    "start": 88.013,
+    "end": 88.013
+  },
+  {
+    "word": "opsi",
+    "part": "VO_2",
+    "local_start": 30.878,
+    "local_end": 31.048,
+    "start": 88.013,
+    "end": 88.183
+  },
+  {
+    "word": "yang",
+    "part": "VO_2",
+    "local_start": 31.048,
+    "local_end": 31.098,
+    "start": 88.183,
+    "end": 88.233
+  },
+  {
+    "word": "murah",
+    "part": "VO_2",
+    "local_start": 31.098,
+    "local_end": 31.358,
+    "start": 88.233,
+    "end": 88.493
+  },
+  {
+    "word": "dan",
+    "part": "VO_2",
+    "local_start": 31.358,
+    "local_end": 31.538,
+    "start": 88.493,
+    "end": 88.673
+  },
+  {
+    "word": "cepat",
+    "part": "VO_2",
+    "local_start": 31.538,
+    "local_end": 31.868,
+    "start": 88.673,
+    "end": 89.003
+  },
+  {
+    "word": "diterapkan",
+    "part": "VO_2",
+    "local_start": 31.868,
+    "local_end": 32.488,
+    "start": 89.003,
+    "end": 89.623
+  },
+  {
+    "word": "tetap",
+    "part": "VO_2",
+    "local_start": 32.488,
+    "local_end": 32.788,
+    "start": 89.623,
+    "end": 89.923
+  },
+  {
+    "word": "perlu",
+    "part": "VO_2",
+    "local_start": 32.788,
+    "local_end": 33.098,
+    "start": 89.923,
+    "end": 90.233
+  },
+  {
+    "word": "dinilai",
+    "part": "VO_2",
+    "local_start": 33.098,
+    "local_end": 33.528,
+    "start": 90.233,
+    "end": 90.663
+  },
+  {
+    "word": "dulu",
+    "part": "VO_2",
+    "local_start": 33.528,
+    "local_end": 33.828,
+    "start": 90.663,
+    "end": 90.963
+  },
+  {
+    "word": "bagaimana",
+    "part": "VO_2",
+    "local_start": 33.828,
+    "local_end": 34.338,
+    "start": 90.963,
+    "end": 91.473
+  },
+  {
+    "word": "pengaruhnya",
+    "part": "VO_2",
+    "local_start": 34.338,
+    "local_end": 35.048,
+    "start": 91.473,
+    "end": 92.183
+  },
+  {
+    "word": "terhadap",
+    "part": "VO_2",
+    "local_start": 35.048,
+    "local_end": 35.518,
+    "start": 92.183,
+    "end": 92.653
+  },
+  {
+    "word": "pengalaman",
+    "part": "VO_2",
+    "local_start": 35.518,
+    "local_end": 36.138,
+    "start": 92.653,
+    "end": 93.273
+  },
+  {
+    "word": "pelanggan",
+    "part": "VO_2",
+    "local_start": 36.138,
+    "local_end": 36.708,
+    "start": 93.273,
+    "end": 93.843
+  },
+  {
+    "word": "setelah",
+    "part": "VO_2",
+    "local_start": 36.708,
+    "local_end": 37.138,
+    "start": 93.843,
+    "end": 94.273
+  },
+  {
+    "word": "diterapkan,",
+    "part": "VO_2",
+    "local_start": 37.138,
+    "local_end": 38.448,
+    "start": 94.273,
+    "end": 95.583
+  },
+  {
+    "word": "sebelum",
+    "part": "VO_2",
+    "local_start": 38.448,
+    "local_end": 38.578,
+    "start": 95.583,
+    "end": 95.713
+  },
+  {
+    "word": "benar-benar",
+    "part": "VO_2",
+    "local_start": 38.578,
+    "local_end": 39.298,
+    "start": 95.713,
+    "end": 96.433
+  },
+  {
+    "word": "diajukan.",
+    "part": "VO_2",
+    "local_start": 39.298,
+    "local_end": 40.078,
+    "start": 96.433,
+    "end": 97.213
+  },
+  {
+    "word": "Seluruh",
+    "part": "VO_3",
+    "local_start": 0.07,
+    "local_end": 0.46,
+    "start": 98.076,
+    "end": 98.466
+  },
+  {
+    "word": "proses",
+    "part": "VO_3",
+    "local_start": 0.46,
+    "local_end": 0.86,
+    "start": 98.466,
+    "end": 98.866
+  },
+  {
+    "word": "ini",
+    "part": "VO_3",
+    "local_start": 0.86,
+    "local_end": 1.06,
+    "start": 98.866,
+    "end": 99.066
+  },
+  {
+    "word": "mulai",
+    "part": "VO_3",
+    "local_start": 1.06,
+    "local_end": 1.52,
+    "start": 99.066,
+    "end": 99.526
+  },
+  {
+    "word": "dari",
+    "part": "VO_3",
+    "local_start": 1.52,
+    "local_end": 1.66,
+    "start": 99.526,
+    "end": 99.666
+  },
+  {
+    "word": "identifikasi",
+    "part": "VO_3",
+    "local_start": 1.66,
+    "local_end": 2.51,
+    "start": 99.666,
+    "end": 100.516
+  },
+  {
+    "word": "jenis",
+    "part": "VO_3",
+    "local_start": 2.51,
+    "local_end": 2.8,
+    "start": 100.516,
+    "end": 100.806
+  },
+  {
+    "word": "kesenjangan,",
+    "part": "VO_3",
+    "local_start": 2.8,
+    "local_end": 3.82,
+    "start": 100.806,
+    "end": 101.826
+  },
+  {
+    "word": "analisis",
+    "part": "VO_3",
+    "local_start": 3.82,
+    "local_end": 4.36,
+    "start": 101.826,
+    "end": 102.366
+  },
+  {
+    "word": "lintas",
+    "part": "VO_3",
+    "local_start": 4.36,
+    "local_end": 4.76,
+    "start": 102.366,
+    "end": 102.766
+  },
+  {
+    "word": "instrumen",
+    "part": "VO_3",
+    "local_start": 4.76,
+    "local_end": 5.37,
+    "start": 102.766,
+    "end": 103.376
+  },
+  {
+    "word": "komunikasi",
+    "part": "VO_3",
+    "local_start": 5.37,
+    "local_end": 6.04,
+    "start": 103.376,
+    "end": 104.046
+  },
+  {
+    "word": "dan",
+    "part": "VO_3",
+    "local_start": 6.04,
+    "local_end": 6.24,
+    "start": 104.046,
+    "end": 104.246
+  },
+  {
+    "word": "tatap",
+    "part": "VO_3",
+    "local_start": 6.24,
+    "local_end": 6.57,
+    "start": 104.246,
+    "end": 104.576
+  },
+  {
+    "word": "muka,",
+    "part": "VO_3",
+    "local_start": 6.57,
+    "local_end": 7.07,
+    "start": 104.576,
+    "end": 105.076
+  },
+  {
+    "word": "hingga",
+    "part": "VO_3",
+    "local_start": 7.07,
+    "local_end": 7.59,
+    "start": 105.076,
+    "end": 105.596
+  },
+  {
+    "word": "penilaian",
+    "part": "VO_3",
+    "local_start": 7.59,
+    "local_end": 8.23,
+    "start": 105.596,
+    "end": 106.236
+  },
+  {
+    "word": "kelayakan",
+    "part": "VO_3",
+    "local_start": 8.23,
+    "local_end": 8.91,
+    "start": 106.236,
+    "end": 106.916
+  },
+  {
+    "word": "opsi.",
+    "part": "VO_3",
+    "local_start": 8.91,
+    "local_end": 9.26,
+    "start": 106.916,
+    "end": 107.266
+  },
+  {
+    "word": "Pada",
+    "part": "VO_3",
+    "local_start": 9.26,
+    "local_end": 9.5,
+    "start": 107.266,
+    "end": 107.506
+  },
+  {
+    "word": "akhirnya",
+    "part": "VO_3",
+    "local_start": 9.5,
+    "local_end": 9.98,
+    "start": 107.506,
+    "end": 107.986
+  },
+  {
+    "word": "dituangkan",
+    "part": "VO_3",
+    "local_start": 9.98,
+    "local_end": 10.78,
+    "start": 107.986,
+    "end": 108.786
+  },
+  {
+    "word": "dalam",
+    "part": "VO_3",
+    "local_start": 10.78,
+    "local_end": 10.88,
+    "start": 108.786,
+    "end": 108.886
+  },
+  {
+    "word": "satu",
+    "part": "VO_3",
+    "local_start": 10.88,
+    "local_end": 11.12,
+    "start": 108.886,
+    "end": 109.126
+  },
+  {
+    "word": "laporan",
+    "part": "VO_3",
+    "local_start": 11.12,
+    "local_end": 11.54,
+    "start": 109.126,
+    "end": 109.546
+  },
+  {
+    "word": "rekomendasi",
+    "part": "VO_3",
+    "local_start": 11.54,
+    "local_end": 12.2,
+    "start": 109.546,
+    "end": 110.206
+  },
+  {
+    "word": "yang",
+    "part": "VO_3",
+    "local_start": 12.2,
+    "local_end": 12.44,
+    "start": 110.206,
+    "end": 110.446
+  },
+  {
+    "word": "merangkum",
+    "part": "VO_3",
+    "local_start": 12.44,
+    "local_end": 12.98,
+    "start": 110.446,
+    "end": 110.986
+  },
+  {
+    "word": "kesenjangan",
+    "part": "VO_3",
+    "local_start": 12.98,
+    "local_end": 13.64,
+    "start": 110.986,
+    "end": 111.646
+  },
+  {
+    "word": "yang",
+    "part": "VO_3",
+    "local_start": 13.64,
+    "local_end": 13.88,
+    "start": 111.646,
+    "end": 111.886
+  },
+  {
+    "word": "ditemukan,",
+    "part": "VO_3",
+    "local_start": 13.88,
+    "local_end": 14.62,
+    "start": 111.886,
+    "end": 112.626
+  },
+  {
+    "word": "prioritasnya,",
+    "part": "VO_3",
+    "local_start": 14.62,
+    "local_end": 15.66,
+    "start": 112.626,
+    "end": 113.666
+  },
+  {
+    "word": "opsi",
+    "part": "VO_3",
+    "local_start": 15.66,
+    "local_end": 15.93,
+    "start": 113.666,
+    "end": 113.936
+  },
+  {
+    "word": "penutupan",
+    "part": "VO_3",
+    "local_start": 15.93,
+    "local_end": 16.79,
+    "start": 113.936,
+    "end": 114.796
+  },
+  {
+    "word": "yang",
+    "part": "VO_3",
+    "local_start": 16.79,
+    "local_end": 16.85,
+    "start": 114.796,
+    "end": 114.856
+  },
+  {
+    "word": "diajukan,",
+    "part": "VO_3",
+    "local_start": 16.85,
+    "local_end": 17.48,
+    "start": 114.856,
+    "end": 115.486
+  },
+  {
+    "word": "serta",
+    "part": "VO_3",
+    "local_start": 17.48,
+    "local_end": 17.84,
+    "start": 115.486,
+    "end": 115.846
+  },
+  {
+    "word": "penilaian",
+    "part": "VO_3",
+    "local_start": 17.84,
+    "local_end": 18.47,
+    "start": 115.846,
+    "end": 116.476
+  },
+  {
+    "word": "kelayakan",
+    "part": "VO_3",
+    "local_start": 18.47,
+    "local_end": 19.25,
+    "start": 116.476,
+    "end": 117.256
+  },
+  {
+    "word": "dan",
+    "part": "VO_3",
+    "local_start": 19.25,
+    "local_end": 19.31,
+    "start": 117.256,
+    "end": 117.316
+  },
+  {
+    "word": "dampaknya.",
+    "part": "VO_3",
+    "local_start": 19.31,
+    "local_end": 20.3,
+    "start": 117.316,
+    "end": 118.306
+  },
+  {
+    "word": "Laporan",
+    "part": "VO_3",
+    "local_start": 20.593,
+    "local_end": 21.043,
+    "start": 118.599,
+    "end": 119.049
+  },
+  {
+    "word": "ini",
+    "part": "VO_3",
+    "local_start": 21.043,
+    "local_end": 21.153,
+    "start": 119.049,
+    "end": 119.159
+  },
+  {
+    "word": "disusun",
+    "part": "VO_3",
+    "local_start": 21.153,
+    "local_end": 21.573,
+    "start": 119.159,
+    "end": 119.579
+  },
+  {
+    "word": "dengan",
+    "part": "VO_3",
+    "local_start": 21.573,
+    "local_end": 21.943,
+    "start": 119.579,
+    "end": 119.949
+  },
+  {
+    "word": "tanggung",
+    "part": "VO_3",
+    "local_start": 21.943,
+    "local_end": 22.433,
+    "start": 119.949,
+    "end": 120.439
+  },
+  {
+    "word": "jawab",
+    "part": "VO_3",
+    "local_start": 22.433,
+    "local_end": 22.733,
+    "start": 120.439,
+    "end": 120.739
+  },
+  {
+    "word": "penuh",
+    "part": "VO_3",
+    "local_start": 22.733,
+    "local_end": 23.163,
+    "start": 120.739,
+    "end": 121.169
+  },
+  {
+    "word": "atas",
+    "part": "VO_3",
+    "local_start": 23.163,
+    "local_end": 23.343,
+    "start": 121.169,
+    "end": 121.349
+  },
+  {
+    "word": "simpulan",
+    "part": "VO_3",
+    "local_start": 23.343,
+    "local_end": 23.823,
+    "start": 121.349,
+    "end": 121.829
+  },
+  {
+    "word": "dan",
+    "part": "VO_3",
+    "local_start": 23.823,
+    "local_end": 23.983,
+    "start": 121.829,
+    "end": 121.989
+  },
+  {
+    "word": "rekomendasi",
+    "part": "VO_3",
+    "local_start": 23.983,
+    "local_end": 24.573,
+    "start": 121.989,
+    "end": 122.579
+  },
+  {
+    "word": "yang",
+    "part": "VO_3",
+    "local_start": 24.573,
+    "local_end": 24.773,
+    "start": 122.579,
+    "end": 122.779
+  },
+  {
+    "word": "diajukan.",
+    "part": "VO_3",
+    "local_start": 24.773,
+    "local_end": 25.243,
+    "start": 122.779,
+    "end": 123.249
+  },
+  {
+    "word": "Siap",
+    "part": "VO_3",
+    "local_start": 26.023,
+    "local_end": 26.023,
+    "start": 124.029,
+    "end": 124.029
+  },
+  {
+    "word": "disampaikan",
+    "part": "VO_3",
+    "local_start": 26.023,
+    "local_end": 26.513,
+    "start": 124.029,
+    "end": 124.519
+  },
+  {
+    "word": "langsung",
+    "part": "VO_3",
+    "local_start": 26.513,
+    "local_end": 26.783,
+    "start": 124.519,
+    "end": 124.789
+  },
+  {
+    "word": "kepada",
+    "part": "VO_3",
+    "local_start": 26.783,
+    "local_end": 27.193,
+    "start": 124.789,
+    "end": 125.199
+  },
+  {
+    "word": "pelanggan",
+    "part": "VO_3",
+    "local_start": 27.193,
+    "local_end": 27.813,
+    "start": 125.199,
+    "end": 125.819
+  },
+  {
+    "word": "atau",
+    "part": "VO_3",
+    "local_start": 27.813,
+    "local_end": 28.063,
+    "start": 125.819,
+    "end": 126.069
+  },
+  {
+    "word": "organisasi",
+    "part": "VO_3",
+    "local_start": 28.063,
+    "local_end": 28.843,
+    "start": 126.069,
+    "end": 126.849
+  },
+  {
+    "word": "sebagai",
+    "part": "VO_3",
+    "local_start": 28.843,
+    "local_end": 29.243,
+    "start": 126.849,
+    "end": 127.249
+  },
+  {
+    "word": "keluaran",
+    "part": "VO_3",
+    "local_start": 29.243,
+    "local_end": 29.703,
+    "start": 127.249,
+    "end": 127.709
+  },
+  {
+    "word": "akhir",
+    "part": "VO_3",
+    "local_start": 29.703,
+    "local_end": 29.993,
+    "start": 127.709,
+    "end": 127.999
+  },
+  {
+    "word": "dari",
+    "part": "VO_3",
+    "local_start": 29.993,
+    "local_end": 30.223,
+    "start": 127.999,
+    "end": 128.229
+  },
+  {
+    "word": "keseluruhan",
+    "part": "VO_3",
+    "local_start": 30.223,
+    "local_end": 30.953,
+    "start": 128.229,
+    "end": 128.959
+  },
+  {
+    "word": "proses",
+    "part": "VO_3",
+    "local_start": 30.953,
+    "local_end": 31.203,
+    "start": 128.959,
+    "end": 129.209
+  },
+  {
+    "word": "analisis.",
+    "part": "VO_3",
+    "local_start": 31.203,
+    "local_end": 31.883,
+    "start": 129.209,
+    "end": 129.889
+  },
+  {
+    "word": "Rekomendasi",
+    "part": "VO_3",
+    "local_start": 32.985,
+    "local_end": 33.065,
+    "start": 130.991,
+    "end": 131.071
+  },
+  {
+    "word": "penutupan",
+    "part": "VO_3",
+    "local_start": 33.065,
+    "local_end": 33.665,
+    "start": 131.071,
+    "end": 131.671
+  },
+  {
+    "word": "kesenjangan",
+    "part": "VO_3",
+    "local_start": 33.665,
+    "local_end": 34.185,
+    "start": 131.671,
+    "end": 132.191
+  },
+  {
+    "word": "yang",
+    "part": "VO_3",
+    "local_start": 34.185,
+    "local_end": 34.435,
+    "start": 132.191,
+    "end": 132.441
+  },
+  {
+    "word": "baik",
+    "part": "VO_3",
+    "local_start": 34.435,
+    "local_end": 34.765,
+    "start": 132.441,
+    "end": 132.771
+  },
+  {
+    "word": "menerjemahkan",
+    "part": "VO_3",
+    "local_start": 34.765,
+    "local_end": 35.725,
+    "start": 132.771,
+    "end": 133.731
+  },
+  {
+    "word": "temuan",
+    "part": "VO_3",
+    "local_start": 35.725,
+    "local_end": 35.905,
+    "start": 133.731,
+    "end": 133.911
+  },
+  {
+    "word": "menjadi",
+    "part": "VO_3",
+    "local_start": 35.905,
+    "local_end": 36.355,
+    "start": 133.911,
+    "end": 134.361
+  },
+  {
+    "word": "opsi",
+    "part": "VO_3",
+    "local_start": 36.355,
+    "local_end": 36.575,
+    "start": 134.361,
+    "end": 134.581
+  },
+  {
+    "word": "konkret.",
+    "part": "VO_3",
+    "local_start": 36.575,
+    "local_end": 37.045,
+    "start": 134.581,
+    "end": 135.051
+  },
+  {
+    "word": "Dinilai",
+    "part": "VO_3",
+    "local_start": 37.645,
+    "local_end": 37.645,
+    "start": 135.651,
+    "end": 135.651
+  },
+  {
+    "word": "kelayakannya",
+    "part": "VO_3",
+    "local_start": 37.645,
+    "local_end": 38.325,
+    "start": 135.651,
+    "end": 136.331
+  },
+  {
+    "word": "dari",
+    "part": "VO_3",
+    "local_start": 38.325,
+    "local_end": 38.555,
+    "start": 136.331,
+    "end": 136.561
+  },
+  {
+    "word": "sisi",
+    "part": "VO_3",
+    "local_start": 38.555,
+    "local_end": 38.835,
+    "start": 136.561,
+    "end": 136.841
+  },
+  {
+    "word": "biaya,",
+    "part": "VO_3",
+    "local_start": 38.835,
+    "local_end": 39.275,
+    "start": 136.841,
+    "end": 137.281
+  },
+  {
+    "word": "kesiapan,",
+    "part": "VO_3",
+    "local_start": 39.275,
+    "local_end": 39.925,
+    "start": 137.281,
+    "end": 137.931
+  },
+  {
+    "word": "dan",
+    "part": "VO_3",
+    "local_start": 39.925,
+    "local_end": 40.385,
+    "start": 137.931,
+    "end": 138.391
+  },
+  {
+    "word": "dampak",
+    "part": "VO_3",
+    "local_start": 40.385,
+    "local_end": 40.515,
+    "start": 138.391,
+    "end": 138.521
+  },
+  {
+    "word": "terhadap",
+    "part": "VO_3",
+    "local_start": 40.515,
+    "local_end": 41.045,
+    "start": 138.521,
+    "end": 139.051
+  },
+  {
+    "word": "pelanggan.",
+    "part": "VO_3",
+    "local_start": 41.045,
+    "local_end": 41.945,
+    "start": 139.051,
+    "end": 139.951
+  },
+  {
+    "word": "Lalu",
+    "part": "VO_3",
+    "local_start": 42.525,
+    "local_end": 42.525,
+    "start": 140.531,
+    "end": 140.531
+  },
+  {
+    "word": "dirangkum",
+    "part": "VO_3",
+    "local_start": 42.525,
+    "local_end": 42.745,
+    "start": 140.531,
+    "end": 140.751
+  },
+  {
+    "word": "dalam",
+    "part": "VO_3",
+    "local_start": 42.745,
+    "local_end": 43.205,
+    "start": 140.751,
+    "end": 141.211
+  },
+  {
+    "word": "laporan",
+    "part": "VO_3",
+    "local_start": 43.205,
+    "local_end": 43.455,
+    "start": 141.211,
+    "end": 141.461
+  },
+  {
+    "word": "yang",
+    "part": "VO_3",
+    "local_start": 43.455,
+    "local_end": 43.715,
+    "start": 141.461,
+    "end": 141.721
+  },
+  {
+    "word": "siap",
+    "part": "VO_3",
+    "local_start": 43.715,
+    "local_end": 43.955,
+    "start": 141.721,
+    "end": 141.961
+  },
+  {
+    "word": "ditindaklanjuti.",
+    "part": "VO_3",
+    "local_start": 43.955,
+    "local_end": 45.165,
+    "start": 141.961,
+    "end": 143.171
+  },
+  {
+    "word": "Sampai",
+    "part": "VO_3",
+    "local_start": 45.805,
+    "local_end": 45.885,
+    "start": 143.811,
+    "end": 143.891
+  },
+  {
+    "word": "jumpa",
+    "part": "VO_3",
+    "local_start": 45.885,
+    "local_end": 46.025,
+    "start": 143.891,
+    "end": 144.031
+  },
+  {
+    "word": "di",
+    "part": "VO_3",
+    "local_start": 46.025,
+    "local_end": 46.485,
+    "start": 144.031,
+    "end": 144.491
+  },
+  {
+    "word": "video",
+    "part": "VO_3",
+    "local_start": 46.485,
+    "local_end": 46.535,
+    "start": 144.491,
+    "end": 144.541
+  },
+  {
+    "word": "lainnya.",
+    "part": "VO_3",
+    "local_start": 46.535,
+    "local_end": 47.385,
+    "start": 144.541,
+    "end": 145.391
+  }
+]

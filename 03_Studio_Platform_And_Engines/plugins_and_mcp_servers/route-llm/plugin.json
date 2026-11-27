@@ -1,0 +1,13 @@
+{
+  "name": "route-llm",
+  "displayName": "Route LLM (Hemat Kredit Otomatis)",
+  "description": "Saklar penghemat kredit cerdas: saat Toggle ON, otomatis mendelegasikan sub-tugas ke model flash_lite (~85% hemat), flash (~60% hemat), dan pro khusus arsitektur kreatif. Geser OFF untuk kembali ke model penuh.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "disabled": true,
+  "suggestedPrompts": [
+    "Konfirmasi status penghemat kredit Route LLM di sesi ini",
+    "Scan dan rekap aset folder proyek dengan mode hemat kredit",
+    "/sogtm-orchestrator-learning-video buat video learning dengan routing hemat kredit"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+ "series": "Seri_Dinda",
+ "title": "Script Video Pembelajaran — Seri \"Dinda\"",
+ "meta": {
+  "Sumber materi": "Modul TC-119 Database Management, Level Intermediate, Course 3, Modul 1 — Menerapkan Backup, Restore, dan Disaster Recovery Database",
+  "Model video": "Intermediate — studi kasus bertokoh, gaya storytelling",
+  "Format": "Voice over (narator orang ketiga) + stock footage + motion graphic",
+  "Tokoh": "Dinda, DBA 4 tahun di Perusahaan A (fiksi)",
+  "Tone": "Drama tenang, reflektif"
+ },
+ "note": "Durasi per scene adalah estimasi untuk narasi bertempo pelan (± 110–120 kata/menit) ditambah jeda. Durasi final bergantung pada hasil rekaman VO.",
+ "tts_note": "Tag dalam [kurung siku] adalah arahan suara untuk TTS (mis. ElevenLabs v3) dan tidak dibacakan. Kata berhuruf KAPITAL diberi penekanan. Teks asli tidak diubah.",
+ "episodes": [
+  {
+   "no": 1,
+   "judul": "Status: Berhasil",
+   "topik": "Topik 1 — Menyusun Strategi Backup Berdasarkan Kebutuhan Pemulihan",
+   "durasi": "± 2:55",
+   "pelajaran": "Strategi backup diturunkan dari kebutuhan pemulihan, dan keberhasilan backup tidak bisa dinilai dari status pekerjaan saja.",
+   "scenes": [
+    {
+     "t": "0:00–0:15",
+     "vo": "Selama empat tahun menjadi DBA di Perusahaan A, Dinda punya satu kebiasaan kecil. Setiap pagi, ia membuka dasbor backup. Dan setiap pagi, jawabannya sama: hijau. Berhasil.",
+     "sf": "pagi hari di kantor, perempuan muda berkemeja kasual menaruh kopi di meja lalu membuka laptop (close-up tangan dan cangkir, cahaya hangat dari jendela).",
+     "mg": "layar laptop di-zoom-in lalu berganti menjadi UI dasbor datar (flat) bergaya minimalis. Tiga baris job backup muncul berurutan (stagger 0,2 dtk) dengan badge hijau 'SUCCESS' yang ber-pulse lembut satu kali. Di pojok kiri bawah muncul lower-third nama tokoh: slide-in dari kiri, garis aksen tipis memanjang di bawah teks.",
+     "tx": "Dinda — Database Administrator, 4 tahun",
+     "vo_tts": "[calm, warm] Selama empat tahun menjadi DBA di Perusahaan A, Dinda punya satu kebiasaan kecil. [short pause] Setiap pagi, ia membuka dasbor backup. Dan setiap pagi, jawabannya sama: [softly] hijau. [short pause] Berhasil."
+    },
+    {
+     "t": "0:15–0:35",
+     "vo": "Siang itu, unit layanan enterprise datang dengan permintaan baru. Kalau terjadi gangguan, data yang hilang tidak boleh lebih dari lima belas menit. Dan layanan harus pulih dalam empat jam. Dinda hampir mengangguk. Hampir.",
+     "sf": "ruang rapat kecil, dua orang berbicara di seberang meja; cut ke close-up wajah perempuan yang mendengarkan, lalu jeda sejenak sebelum mengangguk.",
+     "mg": "dua kartu target melayang masuk dari atas dan berhenti di tengah layar: kartu kiri berikon jam pasir bertuliskan 'Data hilang maks. 15 menit' (RPO), kartu kanan berikon stopwatch bertuliskan 'Pulih dalam 4 jam' (RTO). Pada kata 'Hampir', semua gerakan membeku dan layar sedikit desaturasi (freeze frame 0,5 dtk).",
+     "tx": "RPO: 15 menit · RTO: 4 jam",
+     "vo_tts": "[matter-of-fact] Siang itu, unit layanan enterprise datang dengan permintaan baru. Kalau terjadi gangguan, data yang hilang tidak boleh lebih dari LIMA BELAS menit. Dan layanan harus pulih dalam empat jam. [short pause] Dinda hampir mengangguk. [long pause] [quietly] Hampir."
+    },
+    {
+     "t": "0:35–1:05",
+     "vo": "Malamnya, ia membuka riwayat backup, sesuatu yang jarang ia lakukan karena statusnya selalu hijau. Database-nya 1,8 terabyte, tumbuh sekitar empat persen setiap bulan. Backup penuh kini butuh tujuh jam empat puluh menit, padahal jendelanya hanya enam jam. Berkas backup disimpan di volume yang sama dengan database-nya sendiri, dengan retensi tujuh hari, dan tiga akun operasional bisa menghapusnya.",
+     "sf": "ruang kerja gelap, wajah diterangi cahaya monitor; tangan menggulir trackpad pelan.",
+     "mg": "timeline horizontal 24 jam. Blok 'Jendela backup 6 jam' (garis putus-putus) digambar lebih dulu, lalu bar backup memanjang dari kiri dan melewati batas jendela; bagian yang melewati batas berubah warna menjadi amber dan diberi label '+1 j 40 m'. Transisi: diagram dua silinder (Database dan Backup) muncul di dalam SATU kotak bertuliskan 'Volume yang sama', lalu tiga ikon akun pengguna muncul dengan garis penghubung ke silinder Backup dan ikon tempat sampah kecil.",
+     "tx": "1,8 TB · +4%/bulan · Backup 7 j 40 m > jendela 6 j · 1 volume · retensi 7 hari · 3 akun bisa menghapus",
+     "vo_tts": "[thoughtful] Malamnya, ia membuka riwayat backup, sesuatu yang jarang ia lakukan karena statusnya selalu hijau. [short pause] Database-nya 1,8 terabyte, tumbuh sekitar empat persen setiap bulan. Backup penuh kini butuh tujuh jam empat puluh menit, [short pause] padahal jendelanya hanya ENAM jam. [concerned] Berkas backup disimpan di volume yang sama dengan database-nya sendiri, dengan retensi tujuh hari, dan tiga akun operasional bisa menghapusnya."
+    },
+    {
+     "t": "1:05–1:35",
+     "vo": "Lalu matanya berhenti pada satu baris. Dua minggu lalu, ukuran berkas backup turun dari 410 gigabyte menjadi 240 gigabyte. Hampir separuh data menghilang dari salinan. Statusnya? Berhasil. Tidak ada alarm. Tidak ada yang bertanya.",
+     "sf": "extreme close-up mata yang berhenti bergerak; pantulan layar di kacamata.",
+     "mg": "bar chart ukuran berkas harian (14–20 batang) tumbuh dari bawah secara berurutan dengan tinggi stabil ~410 GB. Satu batang tiba-tiba jatuh ke 240 GB dan diberi highlight amber serta callout '≈ −40%'. Di atas setiap batang, termasuk batang yang jatuh, badge kecil 'SUCCESS' berwarna hijau tetap menyala, kontras yang disengaja. Kamera virtual melakukan slow push-in ke batang tersebut.",
+     "tx": "410 GB → 240 GB · Status: SUCCESS",
+     "vo_tts": "[slowly] Lalu matanya berhenti pada satu baris. [short pause] Dua minggu lalu, ukuran berkas backup turun dari 410 gigabyte menjadi 240 gigabyte. [inhales deeply] Hampir separuh data menghilang dari salinan. [short pause] Statusnya? [flatly] Berhasil. [short pause] Tidak ada alarm. Tidak ada yang bertanya."
+    },
+    {
+     "t": "1:35–2:05",
+     "vo": "Dinda mulai menghitung. Jika backup hanya berjalan sekali semalam, salinan terakhir bisa berumur sampai dua puluh empat jam. Target lima belas menit itu bukan soal kerja keras. Secara matematis, mekanisme yang ada tidak akan pernah mencapainya, kecuali log transaksi diarsipkan terus-menerus. Dan pengarsipan log itu, saat ini, tidak aktif.",
+     "sf": "tangan menulis di buku catatan; coretan angka; pulpen berhenti.",
+     "mg": "garis waktu satu hari dengan titik backup tunggal pukul 01.00. Kursor 'Gangguan' bergeser ke kanan dan area 'data yang hilang' (diarsir) melebar hingga 24 jam; angka '15 menit' tampak sangat kecil di sampingnya. Lalu muncul alternatif: garis putus-putus kecil setiap beberapa menit bertuliskan 'Arsip log transaksi' dengan saklar (toggle) berposisi OFF berwarna abu-abu.",
+     "tx": "Interval backup: 24 jam ≠ target 15 menit · Pengarsipan log: OFF",
+     "vo_tts": "[thoughtful] Dinda mulai menghitung. Jika backup hanya berjalan sekali semalam, salinan terakhir bisa berumur sampai dua puluh empat jam. [short pause] Target lima belas menit itu bukan soal kerja keras. [firmly] Secara matematis, mekanisme yang ada tidak akan pernah mencapainya, kecuali log transaksi diarsipkan terus-menerus. [short pause] Dan pengarsipan log itu, saat ini... [sighs] tidak aktif."
+    },
+    {
+     "t": "2:05–2:35",
+     "vo": "Keesokan paginya, Dinda tidak mengangguk. Ia membawa selembar catatan: target mana yang bisa dipenuhi hari ini, mana yang tidak, dan pilihan apa yang tersedia, lengkap dengan biayanya. Pengarsipan log, replika siaga, atau menurunkan target. Karena janji yang tidak didukung mekanisme hanya akan ketahuan pada saat insiden, ketika tidak ada lagi yang bisa diperbaiki.",
+     "sf": "ruang rapat pagi hari; perempuan menyodorkan kertas ke seberang meja; lawan bicara membaca dengan serius.",
+     "mg": "tabel dua kolom 'Target diminta' vs 'Kemampuan saat ini' tergambar baris demi baris; sel yang tidak terpenuhi diberi ikon silang amber. Di bawahnya tiga kartu opsi muncul berurutan: 'Arsip log berkelanjutan', 'Replika siaga', 'Turunkan target', masing-masing dengan ikon koin kecil sebagai penanda biaya.",
+     "tx": "Nyatakan selisih secara terbuka + pilihan + biaya",
+     "vo_tts": "[steady, resolved] Keesokan paginya, Dinda tidak mengangguk. Ia membawa selembar catatan: target mana yang bisa dipenuhi hari ini, mana yang tidak, dan pilihan apa yang tersedia, lengkap dengan biayanya. [short pause] Pengarsipan log, replika siaga, atau menurunkan target. [serious] Karena janji yang tidak didukung mekanisme hanya akan ketahuan pada saat insiden, ketika tidak ada lagi yang bisa diperbaiki."
+    },
+    {
+     "t": "2:35–2:55",
+     "vo": "Malam itu, ia menambahkan tiga angka ke catatan hariannya: ukuran berkas, jumlah objek, dan hasil pemeriksaan keutuhan. Status hijau masih ada di dasbornya. Hanya saja, Dinda tidak lagi memercayainya begitu saja.",
+     "sf": "layar laptop di malam hari, lalu tangan menutup laptop perlahan.",
+     "mg": "checklist tiga baris tercentang satu per satu (animasi centang digambar). Badge hijau 'SUCCESS' mengecil dan bergeser ke pojok, sementara tiga angka membesar di tengah. Fade ke kartu penutup polos: pelajaran kunci muncul kata demi kata (typewriter lembut).",
+     "tx": "Strategi backup berangkat dari kebutuhan pemulihan. Keberhasilan diukur dari ukuran berkas, jumlah objek, dan uji keutuhan, bukan status pekerjaan.",
+     "vo_tts": "[softly, reflective] Malam itu, ia menambahkan tiga angka ke catatan hariannya: ukuran berkas, jumlah objek, dan hasil pemeriksaan keutuhan. [short pause] Status hijau masih ada di dasbornya. [long pause] Hanya saja, Dinda tidak lagi memercayainya begitu saja."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "judul": "Dua Jam yang Ternyata Enam",
+   "topik": "Topik 2 — Menguji Restore dan Menentukan RTO serta RPO Sederhana",
+   "durasi": "± 2:55",
+   "pelajaran": "Waktu pemulihan diukur sampai layanan benar-benar berjalan, bukan sampai perintah restore selesai.",
+   "scenes": [
+    {
+     "t": "0:00–0:20",
+     "vo": "Setelah malam itu, Dinda sadar ada satu pertanyaan yang belum pernah benar-benar ia jawab. Kalau semua backup itu dipulihkan hari ini, berapa lama sampai layanan kembali berjalan? Terakhir kali ada yang mengujinya adalah empat belas bulan lalu.",
+     "sf": "kalender dinding atau kalender digital yang dibalik mundur halaman demi halaman; perempuan duduk menatap layar.",
+     "mg": "angka '14' besar muncul di tengah, lalu kata 'bulan' dan subjudul 'sejak uji pemulihan penuh terakhir'. Latar berupa grid tipis yang perlahan bergerak (parallax lambat).",
+     "tx": "Uji pemulihan penuh terakhir: 14 bulan lalu",
+     "vo_tts": "[calm, thoughtful] Setelah malam itu, Dinda sadar ada satu pertanyaan yang belum pernah benar-benar ia jawab. [short pause] Kalau semua backup itu dipulihkan hari ini, berapa lama sampai layanan kembali berjalan? [short pause] Terakhir kali ada yang mengujinya adalah... EMPAT BELAS bulan lalu."
+    },
+    {
+     "t": "0:20–0:40",
+     "vo": "Dokumen layanan menulis target pemulihan empat jam. Dinda cukup yakin. Proses restore-nya paling-paling dua jam. Ia menyiapkan lingkungan terpisah dengan kapasitas setara, lalu menyalakan stopwatch. Bukan untuk perintah restore saja, tapi untuk seluruh perjalanan sampai layanan dinyatakan berjalan.",
+     "sf": "rak server di ruang data center; close-up jari menekan tombol stopwatch di ponsel.",
+     "mg": "stopwatch besar bergaya garis (line icon) mulai berputar. Di sebelahnya, bar 'Target dokumen: 4 jam' digambar sebagai garis batas vertikal pada sumbu waktu horizontal, dan bayangan tipis bertuliskan 'Perkiraan Dinda: ± 2 jam' muncul lalu memudar.",
+     "tx": "Target di dokumen: RTO 4 jam · RPO 24 jam",
+     "vo_tts": "[matter-of-fact] Dokumen layanan menulis target pemulihan empat jam. [lightly confident] Dinda cukup yakin. Proses restore-nya paling-paling dua jam. [short pause] Ia menyiapkan lingkungan terpisah dengan kapasitas setara, lalu menyalakan stopwatch. [emphasizing] Bukan untuk perintah restore saja, tapi untuk SELURUH perjalanan sampai layanan dinyatakan berjalan."
+    },
+    {
+     "t": "0:40–1:25",
+     "vo": "Dua puluh lima menit pertama habis hanya untuk menemukan berkas yang benar, karena penamaannya tidak konsisten. Mengunduh dari penyimpanan objek: satu jam lima puluh menit. Proses restore: dua jam sepuluh menit, dan sebagian besarnya dipakai untuk membangun ulang index. Lalu menerapkan log: empat puluh menit lagi. Garis empat jam itu sudah terlewati, dan layanan belum juga berjalan.",
+     "sf": "folder berkas dengan nama acak di layar (blur); progress bar unduhan; jam dinding dengan jarum bergerak dalam time-lapse.",
+     "mg": "stacked bar horizontal yang tumbuh segmen demi segmen seiring VO — 'Cari berkas 25 m' (abu-abu), 'Unduh 1 j 50 m' (biru muda), 'Restore 2 j 10 m' (biru; sub-label 'mayoritas: rebuild index'), 'Terapkan log 40 m' (biru tua). Saat total segmen melewati garis batas 4 jam, garis batas berkedip amber dan bar terus memanjang melewatinya. Penghitung waktu kumulatif berjalan di atas bar.",
+     "tx": "25 m + 1 j 50 m + 2 j 10 m + 40 m",
+     "vo_tts": "[measured] Dua puluh lima menit pertama habis hanya untuk menemukan berkas yang benar, karena penamaannya tidak konsisten. [short pause] Mengunduh dari penyimpanan objek: satu jam lima puluh menit. [short pause] Proses restore: dua jam sepuluh menit, dan sebagian besarnya dipakai untuk membangun ulang index. [short pause] Lalu menerapkan log: empat puluh menit lagi. [slower, heavier] Garis empat jam itu sudah terlewati, dan layanan belum juga berjalan."
+    },
+    {
+     "t": "1:25–1:55",
+     "vo": "Restore selesai. Dinda menyalakan aplikasi. Gagal masuk. Peran basis data tidak ikut terbawa. Setelah peran dibuat ulang, muncul masalah baru: data baru ditolak karena melanggar keunikan. Nilai penomoran otomatis kembali ke posisi lama. Padahal jumlah barisnya cocok. Semuanya terlihat benar, sampai aplikasi mencoba bekerja.",
+     "sf": "close-up layar dengan pesan error (generik, tanpa merek); perempuan bersandar ke kursi dan memijat pelipis.",
+     "mg": "dua kartu error muncul bergantian dengan efek shake halus: 'Login gagal — role tidak ditemukan' dan 'Duplicate key — sequence kembali ke posisi lama'. Di sampingnya, panel 'Jumlah baris: ✓ cocok' tetap hijau, lalu diberi coretan diagonal tipis untuk menunjukkan verifikasi itu tidak cukup. Penutup segmen: dua segmen merah pendek ditambahkan ke ujung stacked bar dengan label 'Perbaikan pasca-restore'.",
+     "tx": "Role tidak terbawa · Sequence kembali ke posisi lama · Jumlah baris cocok ≠ layanan berjalan",
+     "vo_tts": "[relieved] Restore selesai. [short pause] Dinda menyalakan aplikasi. [short pause] [flatly] Gagal masuk. Peran basis data tidak ikut terbawa. [sighs] Setelah peran dibuat ulang, muncul masalah baru: data baru ditolak karena melanggar keunikan. Nilai penomoran otomatis kembali ke posisi lama. [short pause] [puzzled] Padahal jumlah barisnya cocok. [quietly] Semuanya terlihat benar, sampai aplikasi mencoba bekerja."
+    },
+    {
+     "t": "1:55–2:25",
+     "vo": "Stopwatch berhenti di enam jam dua puluh menit. Dua jam lebih lama dari yang tertulis di dokumen, dan jauh dari angka dua jam di kepalanya. Sore itu Dinda menulis kalimat yang tidak nyaman untuk dikirim ke pemilik layanan: target empat jam belum bisa dipertahankan, ini rincian waktunya, dan ini tahap yang akan diperbaiki lebih dulu.",
+     "sf": "stopwatch berhenti; tangan mengetik email; jeda di atas tombol kirim, lalu klik.",
+     "mg": "stacked bar lengkap mengecil dan pindah ke atas layar; di bawahnya muncul perbandingan tiga angka yang disusun vertikal: 'Perkiraan: 2 j' (dicoret), 'Target dokumen: 4 j', dan 'Hasil terukur: 6 j 20 m' (paling besar, ditebalkan). Dua segmen terpanjang (Unduh dan Restore) diberi garis sorot sebagai kandidat perbaikan pertama.",
+     "tx": "Hasil uji ujung ke ujung: 6 j 20 m",
+     "vo_tts": "[slowly] Stopwatch berhenti di enam jam dua puluh menit. [short pause] Dua jam lebih lama dari yang tertulis di dokumen, dan jauh dari angka dua jam di kepalanya. [exhales] [steady] Sore itu Dinda menulis kalimat yang tidak nyaman untuk dikirim ke pemilik layanan: [short pause] target empat jam belum bisa dipertahankan, ini rincian waktunya, dan ini tahap yang akan diperbaiki lebih dulu."
+    },
+    {
+     "t": "2:25–2:55",
+     "vo": "Ia juga menambahkan daftar periksa baru setelah setiap pemulihan: peran dan hak akses, nilai penomoran otomatis, view, index, dan tugas terjadwal. Dinda akhirnya mengerti. Restore yang berhasil dalam dua jam hanyalah sepotong cerita. Yang dirasakan bisnis adalah seluruh perjalanannya.",
+     "sf": "papan tulis kecil atau sticky notes berisi daftar; perempuan menempelkan catatan terakhir.",
+     "mg": "checklist lima item tercentang berurutan (role & hak akses, sequence, view, index, tugas terjadwal). Kemudian stacked bar penuh muncul sekali lagi dan diberi bracket dari ujung kiri ke ujung kanan berlabel 'Yang dirasakan bisnis'. Fade ke kartu pelajaran kunci.",
+     "tx": "Ukur waktu pemulihan sampai layanan benar-benar berjalan, bukan sampai perintah restore selesai.",
+     "vo_tts": "[calm, resolved] Ia juga menambahkan daftar periksa baru setelah setiap pemulihan: peran dan hak akses, nilai penomoran otomatis, view, index, dan tugas terjadwal. [short pause] [reflective] Dinda akhirnya mengerti. Restore yang berhasil dalam dua jam hanyalah sepotong cerita. [long pause] [softly] Yang dirasakan bisnis adalah SELURUH perjalanannya."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "judul": "Pukul 03.10",
+   "topik": "Topik 3 — Menyiapkan Runbook Disaster Recovery Database",
+   "durasi": "± 3:00",
+   "pelajaran": "Runbook yang baik adalah runbook yang bisa dijalankan orang lain yang sedang panik pukul tiga pagi.",
+   "scenes": [
+    {
+     "t": "0:00–0:20",
+     "vo": "Pukul tiga lewat sepuluh pagi. Ponsel Dinda bergetar di meja samping tempat tidur. Minggu ini ia petugas jaga. Perangkat penyimpanan pada server database utama gagal. Jam untuk target empat jam mulai berjalan saat itu juga.",
+     "sf": "kamar gelap, ponsel menyala dan bergetar di meja; tangan meraihnya; wajah setengah mengantuk diterangi layar.",
+     "mg": "jam digital besar '03:10' muncul dengan efek flicker ringan. Di bawahnya progress ring bertuliskan 'RTO 4 jam' mulai terisi searah jarum jam. Ring ini tetap tampil kecil di pojok kanan atas sepanjang episode dan terus terisi.",
+     "tx": "03:10 — Kegagalan perangkat penyimpanan · Target pulih: 4 jam",
+     "vo_tts": "[quiet, tense] Pukul tiga lewat sepuluh pagi. [short pause] Ponsel Dinda bergetar di meja samping tempat tidur. Minggu ini ia petugas jaga. [short pause] [serious] Perangkat penyimpanan pada server database utama gagal. [short pause] Jam untuk target empat jam mulai berjalan saat itu juga."
+    },
+    {
+     "t": "0:20–0:45",
+     "vo": "Ia membuka laptop dan mencari runbook disaster recovery. Runbook itu tersimpan di wiki internal. Wiki itu berjalan di infrastruktur yang sama, dan kini ikut mati. Dokumen yang ditulis untuk malam seperti ini justru tidak bisa dibuka pada malam seperti ini.",
+     "sf": "layar browser dengan halaman 'tidak dapat dijangkau' (generik); perempuan menatap layar dan menarik napas panjang.",
+     "mg": "diagram infrastruktur sederhana: blok 'Server database utama' dan blok 'Wiki (runbook)' berada di dalam satu kotak besar 'Infrastruktur yang sama'. Ketika blok database berubah merah dan padam, efek domino membuat blok wiki ikut padam. Ikon dokumen runbook di dalam wiki berubah menjadi ikon gembok abu-abu.",
+     "tx": "Runbook tersimpan di sistem yang ikut mati",
+     "vo_tts": "[urgent but controlled] Ia membuka laptop dan mencari runbook disaster recovery. Runbook itu tersimpan di wiki internal. [short pause] Wiki itu berjalan di infrastruktur yang sama, dan kini... ikut mati. [sighs] [reflective] Dokumen yang ditulis untuk malam seperti ini justru tidak bisa dibuka pada malam seperti ini."
+    },
+    {
+     "t": "0:45–1:15",
+     "vo": "Masalah kedua datang lebih pelan. Dinda tidak berwenang menyatakan aktivasi pemulihan. Ia menelepon pemilik layanan. Tidak diangkat. Menelepon lagi. Tidak diangkat. Panggilan itu baru terjawab pukul empat lewat tiga puluh lima. Delapan puluh lima menit hilang sebelum satu langkah teknis pun dijalankan.",
+     "sf": "layar ponsel dengan panggilan keluar berulang; close-up jam dinding; perempuan menunggu dengan ponsel di telinga.",
+     "mg": "log panggilan tersusun vertikal (Panggilan 1, 2, 3, … tanpa jam spesifik) masing-masing bertanda 'tidak terjawab', lalu '04:35 — terjawab' berwarna hijau. Timeline horizontal 03:10 → 04:35 diarsir amber dengan label '85 menit tanpa langkah teknis'. Progress ring RTO di pojok melompat maju mencapai ± 35%.",
+     "tx": "03:10 → 04:35 = 85 menit · Belum ada langkah teknis",
+     "vo_tts": "[slowly] Masalah kedua datang lebih pelan. Dinda tidak berwenang menyatakan aktivasi pemulihan. [short pause] Ia menelepon pemilik layanan. [short pause] Tidak diangkat. [short pause] Menelepon lagi. [short pause] Tidak diangkat. [long pause] Panggilan itu baru terjawab pukul empat lewat tiga puluh lima. [heavy] Delapan puluh lima menit hilang sebelum SATU langkah teknis pun dijalankan."
+    },
+    {
+     "t": "1:15–1:45",
+     "vo": "Runbook akhirnya didapat dari salinan pribadi seorang rekan. Dinda mengikutinya baris demi baris, sampai langkah ketiga. Nama server tujuan yang tertulis di sana sudah diganti saat migrasi tiga bulan lalu. Runbook itu tidak salah ketika ditulis. Ia hanya tidak pernah ikut diperbarui.",
+     "sf": "pesan chat masuk berisi lampiran dokumen; jari menggulir dokumen; berhenti pada satu baris.",
+     "mg": "dokumen runbook bergaya kertas digital; langkah 1 dan 2 tercentang hijau. Langkah 3 disorot dan nama server di dalamnya bergetar lalu dicoret, lalu panah menunjuk ke label 'Diganti saat migrasi, 3 bulan lalu'. Ikon kalender kecil dengan tanda '−3 bulan' muncul di samping.",
+     "tx": "Langkah 3: server tujuan sudah tidak ada",
+     "vo_tts": "[tired] Runbook akhirnya didapat dari salinan pribadi seorang rekan. Dinda mengikutinya baris demi baris, [short pause] sampai langkah ketiga. [surprised, quietly] Nama server tujuan yang tertulis di sana sudah diganti saat migrasi tiga bulan lalu. [short pause] [thoughtful] Runbook itu tidak salah ketika ditulis. Ia hanya tidak pernah ikut diperbarui."
+    },
+    {
+     "t": "1:45–2:15",
+     "vo": "Lalu pemeriksaan awal menunjukkan satu hal yang mengubah segalanya. Kerusakan hanya menyentuh satu tabel besar dari empat puluh tabel yang ada. Memulihkan seluruh database berarti menanggung waktu pemulihan penuh untuk kerusakan di satu tabel. Tapi runbook itu hanya mengenal satu jalan: pulihkan semuanya.",
+     "sf": "layar monitor dengan daftar tabel (blur, generik); perempuan mencondongkan badan ke depan.",
+     "mg": "grid 40 kotak kecil (8×5) mewakili tabel; 39 kotak berwarna netral dan 1 kotak besar berwarna amber. Lalu dua jalur bercabang muncul: 'Pemulihan penuh' (jalur panjang, tebal, ikon jam besar) dan 'Pemulihan sebagian' (jalur pendek bergaris putus-putus dengan tanda tanya karena belum ada di runbook). Jalur sebagian diberi label 'Cabang yang seharusnya ada'.",
+     "tx": "Rusak: 1 dari 40 tabel · Runbook hanya punya jalur pemulihan penuh",
+     "vo_tts": "[intrigued] Lalu pemeriksaan awal menunjukkan satu hal yang mengubah segalanya. [short pause] Kerusakan hanya menyentuh SATU tabel besar dari empat puluh tabel yang ada. [thoughtful] Memulihkan seluruh database berarti menanggung waktu pemulihan penuh untuk kerusakan di satu tabel. [short pause] [wry] Tapi runbook itu hanya mengenal satu jalan: pulihkan semuanya."
+    },
+    {
+     "t": "2:15–2:40",
+     "vo": "Minggu berikutnya, Dinda menulis ulang runbook itu. Kriteria aktivasi yang jelas, dengan siapa yang berwenang, siapa penggantinya, dan berapa lama menunggu sebelum kewenangan berpindah. Langkah yang ditulis sebagai perintah, dengan hasil yang diharapkan di setiap langkah. Cabang untuk pemulihan sebagian. Dan salinan yang disimpan di tempat yang tidak ikut mati.",
+     "sf": "siang hari, ruang kerja terang; perempuan mengetik dengan tenang; sticky notes di monitor.",
+     "mg": "dokumen runbook baru dibangun dari atas ke bawah dengan empat blok yang masuk berurutan: 'Kriteria aktivasi + pihak berwenang + pengganti + batas tunggu', 'Langkah imperatif + hasil yang diharapkan', 'Cabang: penuh / sebagian', 'Salinan di lokasi terpisah'. Ikon dokumen lalu terduplikasi ke kotak kedua yang terpisah dari diagram infrastruktur sebelumnya.",
+     "tx": "Kriteria aktivasi · Langkah imperatif · Cabang sebagian · Salinan terpisah",
+     "vo_tts": "[calm, resolved] Minggu berikutnya, Dinda menulis ulang runbook itu. [short pause] Kriteria aktivasi yang jelas, dengan siapa yang berwenang, siapa penggantinya, dan berapa lama menunggu sebelum kewenangan berpindah. [short pause] Langkah yang ditulis sebagai perintah, dengan hasil yang diharapkan di setiap langkah. [short pause] Cabang untuk pemulihan sebagian. [short pause] Dan salinan yang disimpan di tempat yang tidak ikut mati."
+    },
+    {
+     "t": "2:40–3:00",
+     "vo": "Lalu ia melakukan hal yang belum pernah dilakukan siapa pun. Ia menyerahkan runbook itu kepada rekan yang belum pernah melihatnya, dan meminta ia menjalankannya tanpa bertanya. Karena runbook yang baik bukan runbook yang dimengerti penulisnya, melainkan runbook yang bisa dijalankan orang lain yang sedang panik, pukul tiga pagi.",
+     "sf": "dua orang di depan satu laptop; satu orang menyerahkan kursinya; yang lain mulai membaca dan mengetik sementara Dinda mengamati tanpa bicara.",
+     "mg": "ikon dua orang; ikon dokumen berpindah dari satu orang ke orang lain dengan animasi lengkung. Label 'Uji keterbacaan' muncul; titik-titik kecil menandai langkah yang berhasil diikuti. Jam '03:10' dari awal episode muncul sekilas lalu memudar menjadi kartu pelajaran kunci.",
+     "tx": "Runbook yang baik bisa dijalankan orang lain yang sedang panik pukul tiga pagi.",
+     "vo_tts": "[warm, reflective] Lalu ia melakukan hal yang belum pernah dilakukan siapa pun. Ia menyerahkan runbook itu kepada rekan yang belum pernah melihatnya, dan meminta ia menjalankannya tanpa bertanya. [long pause] [softly] Karena runbook yang baik bukan runbook yang dimengerti penulisnya, [short pause] melainkan runbook yang bisa dijalankan orang lain yang sedang panik, [short pause] pukul tiga pagi."
+    }
+   ]
+  }
+ ]
+}

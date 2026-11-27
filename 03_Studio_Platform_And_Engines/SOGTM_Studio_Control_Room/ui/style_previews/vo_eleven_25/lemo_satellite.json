@@ -1,0 +1,30 @@
+{
+  "style_id": "lemo_satellite",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "voice_name": "Adi (ElevenLabs ID Narrative)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Peta Perluasan Akses Digital 60% & Kapasitas Wilayah NusaNet",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/lemo_satellite.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Akses Digital 60%",
+      "tts": "Perluasan akses digital mencapai enam puluh persen dan mendorong lonjakan permintaan aktivasi baru.",
+      "sub": "perluasan akses digital mencapai 60 persen",
+      "slot_dur": 5.0,
+      "spoken_dur": 3.898,
+      "raw_eleven_dur": 4.412
+    },
+    {
+      "babak": 2,
+      "label": "Uji Kapasitas Fungsi",
+      "tts": "Ubah tren ekspansi digital ini menjadi pertanyaan kapasitas bagi fungsi aktivasi di wilayahmu.",
+      "sub": "ubah tren menjadi pertanyaan kapasitas fungsi",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.28,
+      "raw_eleven_dur": 4.783
+    }
+  ]
+}

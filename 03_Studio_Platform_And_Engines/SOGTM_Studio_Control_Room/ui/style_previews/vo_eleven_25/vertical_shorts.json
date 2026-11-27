@@ -1,0 +1,30 @@
+{
+  "style_id": "vertical_shorts",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "voice_name": "Arunika (ElevenLabs ID TV)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Shorts 9:16: Pesaing Klaim 24 Jam, Haruskah Kita Ikut-Ikutan?",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/vertical_shorts.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Klaim 24 Jam?",
+      "tts": "Pesaing klaim aktivasi dua puluh empat jam, haruskah kita langsung ikut-ikutan tanpa bukti data?",
+      "sub": "haruskah langsung ikut pesaing tanpa bukti data",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.783,
+      "raw_eleven_dur": 5.387
+    },
+    {
+      "babak": 2,
+      "label": "Kunci Garis Dasar!",
+      "tts": "Tunggu dulu! Cek tiga sisi kinerja, saring dengan empat pertanyaan bukti, lalu kunci garis dasarmu!",
+      "sub": "cek tiga sisi saring bukti kunci garis dasar",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.779,
+      "raw_eleven_dur": 6.084
+    }
+  ]
+}

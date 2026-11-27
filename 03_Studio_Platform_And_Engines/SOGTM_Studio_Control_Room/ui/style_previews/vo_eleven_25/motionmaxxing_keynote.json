@@ -1,0 +1,30 @@
+{
+  "style_id": "motionmaxxing_keynote",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "voice_name": "Adi (ElevenLabs ID Narrative)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Prinsip Eksekutif: Angka Global Hanyalah Pertanyaan Awal",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/motionmaxxing_keynote.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Pertanyaan Awal",
+      "tts": "Ingat prinsip utama ini: angka survei global hanyalah pertanyaan awal bagi fungsimu.",
+      "sub": "angka global hanyalah pertanyaan awal bagi fungsi",
+      "slot_dur": 5.0,
+      "spoken_dur": 3.846,
+      "raw_eleven_dur": 4.319
+    },
+    {
+      "babak": 2,
+      "label": "Garis Dasar Bukti",
+      "tts": "Tetapkan garis dasar dengan definisi, periode, serta pembanding yang didukung bukti internal.",
+      "sub": "tetapkan garis dasar dengan definisi dan pembanding",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.277,
+      "raw_eleven_dur": 4.83
+    }
+  ]
+}

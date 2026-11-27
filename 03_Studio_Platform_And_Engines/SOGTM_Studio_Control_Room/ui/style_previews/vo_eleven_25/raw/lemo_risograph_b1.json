@@ -1,0 +1,37 @@
+{
+  "text": "Pegang kebiasaan ini: lihat kinerja dari tiga sisi, dan saring setiap tren dengan bukti.",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 5.433,
+  "char_count": 88,
+  "starts": [
+    0.0,
+    0.221,
+    0.29,
+    0.337,
+    0.395,
+    0.418,
+    0.441,
+    0.476,
+    0.499,
+    0.557,
+    0.604,
+    0.662,
+    0.72,
+    0.766,
+    0.836,
+    0.871,
+    0.906,
+    0.964,
+    1.01,
+    1.08
+  ],
+  "ends": [
+    4.807,
+    4.865,
+    4.934,
+    5.12,
+    5.433
+  ]
+}

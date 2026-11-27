@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/macbookpro/.nurropro/cache/whisper/ggml-large-v3-turbo.bin",
+		"language": "id",
+		"translate": false
+	},
+	"result": {
+		"language": "id"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,640"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 640
+			},
+			"text": " Data"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,640",
+				"to": "00:00:02,540"
+			},
+			"offsets": {
+				"from": 640,
+				"to": 2540
+			},
+			"text": " segmentasi,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,540",
+				"to": "00:00:04,000"
+			},
+			"offsets": {
+				"from": 2540,
+				"to": 4000
+			},
+			"text": " persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,000",
+				"to": "00:00:04,340"
+			},
+			"offsets": {
+				"from": 4000,
+				"to": 4340
+			},
+			"text": " dan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,340",
+				"to": "00:00:04,700"
+			},
+			"offsets": {
+				"from": 4340,
+				"to": 4700
+			},
+			"text": " riwayat"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,700",
+				"to": "00:00:05,370"
+			},
+			"offsets": {
+				"from": 4700,
+				"to": 5370
+			},
+			"text": " interaksi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,370",
+				"to": "00:00:06,000"
+			},
+			"offsets": {
+				"from": 5370,
+				"to": 6000
+			},
+			"text": " pelanggan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,000",
+				"to": "00:00:07,210"
+			},
+			"offsets": {
+				"from": 6000,
+				"to": 7210
+			},
+			"text": " sudah"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,210",
+				"to": "00:00:07,990"
+			},
+			"offsets": {
+				"from": 7210,
+				"to": 7990
+			},
+			"text": " ada"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,990",
+				"to": "00:00:08,490"
+			},
+			"offsets": {
+				"from": 7990,
+				"to": 8490
+			},
+			"text": " di"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,490",
+				"to": "00:00:10,000"
+			},
+			"offsets": {
+				"from": 8490,
+				"to": 10000
+			},
+			"text": " tangan."
+		}
+	]
+}

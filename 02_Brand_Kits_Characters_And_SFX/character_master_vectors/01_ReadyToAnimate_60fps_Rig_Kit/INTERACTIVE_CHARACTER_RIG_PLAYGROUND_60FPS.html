@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>SOGTM 60fps Parametric Character Rig Playground (Zero Masking · Pure Bezier & 2.5D Parallax)</title>
+<style>
+  /* Enforce SOGTM Lineless Chibi Palette & Zero Stroke */
+  .st1, .st3 { fill: #1F2855 !important; stroke: none !important; }
+  .st2, .st4 { fill: #FDFEFE !important; stroke: none !important; }
+  .st7 { fill: #969799 !important; stroke: none !important; }
+  .st5, .st6, .st46 { stroke: none !important; fill: none !important; display: none !important; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif; }
+  body {
+    background: #081126;
+    color: #FDFEFE;
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    height: 100vh;
+    overflow: hidden;
+  }
+  aside {
+    background: #0E1A38;
+    border-right: 1px solid rgba(92, 225, 230, 0.2);
+    padding: 20px 18px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  h1 { font-size: 16px; font-weight: 600; letter-spacing: 0.036em; color: #5CE1E6; }
+  p.sub { font-size: 12px; color: #9FB3C8; line-height: 1.5; }
+  .ctrl { display: flex; flex-direction: column; gap: 4px; }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 500;
+    color: #DCE6F2;
+    letter-spacing: 0.03em;
+  }
+  .ctrl select, .ctrl input[type="range"] {
+    width: 100%;
+    accent-color: #2EB3C0;
+  }
+  .ctrl select {
+    background: #15254E;
+    color: #FDFEFE;
+    border: 1px solid rgba(92, 225, 230, 0.3);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 12.5px;
+  }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  button.preset {
+    background: #057A7C;
+    color: #FDFEFE;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+  }
+  button.preset:hover { background: #128C94; }
+  main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: radial-gradient(circle at 50% 45%, #15254E 0%, #081126 100%);
+  }
+  #viewport {
+    width: 100%;
+    max-width: 1120px;
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(180deg, #EBF3F5 0%, #F3F8FA 62%, #DCE8F1 62%, #CFDCE8 100%);
+    border-radius: 16px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    position: relative;
+  }
+  svg#stageSvg { width: 100%; height: 100%; display: block; shape-rendering: geometricPrecision; }
+  .badge {
+    position: absolute;
+    top: 16px;
+    left: 20px;
+    background: #15254E;
+    color: #FDFEFE;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<aside>
+  <div>
+    <h1>SOGTM 60fps Rig Playground</h1>
+    <p class="sub">100% Parametric Quadratic Bezier Limbs + Decomposed 2.5D Vector Head Parallax (Bukan Masking Gambar Statis · 0% Stroke).</p>
+  </div>
+
+  <div class="row2">
+    <button class="preset" onclick="applyPreset('walk')">🚶 Jalan 3/4</button>
+    <button class="preset" onclick="applyPreset('explain')">💬 Presentasi</button>
+    <button class="preset" onclick="applyPreset('sit')">🪑 Duduk 2-Fase</button>
+    <button class="preset" onclick="applyPreset('wave')">👋 Sampai Jumpa</button>
+  </div>
+
+  <div class="ctrl">
+    <label>Karakter (12 Cast Profiles)</label>
+    <select id="selRole">
+      <option value="rani">Rani (Lead Female · Glasses & Teal Blazer)</option>
+      <option value="nadia">Nadia (Navy Executive Blazer)</option>
+      <option value="laras">Bu Laras (Seamless A-Line Pashmina Hijab)</option>
+      <option value="wulan">Wulan (Terracotta Blazer & Hair Bun)</option>
+      <option value="sinta">Sinta (Teal Specialist)</option>
+      <option value="riko">Riko (Lead Male · Teal Glasses & Tie)</option>
+      <option value="darma">Pak Darma (Senior · Batik, Mustache & Glasses)</option>
+      <option value="bram">Bram (Executive Slate Suit)</option>
+      <option value="joko">Joko (Ops Field · Safety Vest)</option>
+      <option value="petugas_air">Petugas Lapangan (Field Cap)</option>
+      <option value="pak_tani">Pak Tani (Caping Hat)</option>
+      <option value="figuran">Staf Pendamping</option>
+    </select>
+  </div>
+
+  <div class="ctrl">
+    <label>Mode Pandang Rig</label>
+    <select id="selMode">
+      <option value="front34">Front / 3-4 / Side Seamless (1-Rig)</option>
+      <option value="rear">180° Rear-View Walk (Portal / Back View)</option>
+    </select>
+  </div>
+
+  <div class="ctrl">
+    <label><span>Arah Badan (uBodyDir)</span><span id="vBody">0.28</span></label>
+    <input type="range" id="rngBody" min="-1" max="1" step="0.01" value="0.28">
+  </div>
+  <div class="ctrl">
+    <label><span>Tolehan Kepala 2.5D (uHeadDir)</span><span id="vHead">0.32</span></label>
+    <input type="range" id="rngHead" min="-1" max="1" step="0.01" value="0.32">
+  </div>
+  <div class="ctrl">
+    <label><span>Lirikan Mata (uGaze)</span><span id="vGaze">0.35</span></label>
+    <input type="range" id="rngGaze" min="-1" max="1" step="0.01" value="0.35">
+  </div>
+  <div class="ctrl">
+    <label><span>Jalan Mulus (walkAmt)</span><span id="vWalk">0.00</span></label>
+    <input type="range" id="rngWalk" min="0" max="1" step="0.01" value="0">
+  </div>
+  <div class="ctrl">
+    <label><span>Duduk 2-Fase + Kursi (sitAmt)</span><span id="vSit">0.00</span></label>
+    <input type="range" id="rngSit" min="0" max="1" step="0.01" value="0">
+  </div>
+
+  <div class="ctrl">
+    <label>Gestur Lengan & IK</label>
+    <select id="selGesture">
+      <option value="explain">explain (Menjelaskan Materi)</option>
+      <option value="idle">idle (Berdiri Tenang Bernapas)</option>
+      <option value="chinPonder">chinPonder (Berpikir / Analisis)</option>
+      <option value="wave">wave (Melambai Halus)</option>
+      <option value="celebrate">celebrate (Apresiasi / Berhasil)</option>
+      <option value="politeRefuse">politeRefuse (Batas Wewenang)</option>
+      <option value="phoneEar">phoneEar (Menerima Telepon)</option>
+    </select>
+  </div>
+
+  <div class="ctrl">
+    <label>Ekspresi Wajah (Mood)</label>
+    <select id="selMood">
+      <option value="smile">smile (Ramah / Positif)</option>
+      <option value="neutral">neutral (Tenang)</option>
+      <option value="focused">focused (Fokus Analisis)</option>
+      <option value="proud">proud (Bangga / Solusi)</option>
+      <option value="concerned">concerned (Bingung / Kendala + Gloom)</option>
+      <option value="frustrated">frustrated (Kewalahan)</option>
+    </select>
+  </div>
+
+  <div class="row2">
+    <div class="ctrl">
+      <label>Prop Kanan</label>
+      <select id="selPropR">
+        <option value="">Tanpa Prop</option>
+        <option value="folder">Map Berkas</option>
+        <option value="guideBook">Buku Panduan</option>
+        <option value="phone">Smartphone</option>
+      </select>
+    </div>
+    <div class="ctrl">
+      <label>Lip-Sync VO</label>
+      <select id="selTalk">
+        <option value="1">Aktif Bicara</option>
+        <option value="0">Diam</option>
+      </select>
+    </div>
+  </div>
+</aside>
+
+<main>
+  <div id="viewport">
+    <div class="badge">60 FPS CONTINUOUS SVG RIG · ZERO MASKING ARTIFACTS</div>
+    <svg id="stageSvg" viewBox="0 0 1920 1080">
+      <defs id="sceneDefs"></defs>
+      <line x1="220" y1="845" x2="1700" y2="845" stroke="#B8CADB" stroke-width="3" />
+      <g id="actorLayer"></g>
+    </svg>
+  </div>
+</main>
+
+<script src="sogtm_head_templates_inline.js"></script>
+<script src="sogtm_narrative_character_rig_v5.js"></script>
+<script>
+  const defs = document.getElementById('sceneDefs');
+  const layer = document.getElementById('actorLayer');
+  window.mountSogtmCharacterDefs(defs);
+
+  let actor = null;
+  function rebuildActor() {
+    layer.innerHTML = '';
+    const role = document.getElementById('selRole').value;
+    const mode = document.getElementById('selMode').value;
+    actor = window.TC032_NARRATIVE.createNarrativeActor(layer, defs, role, 960, 840, 1.38, { mode });
+  }
+
+  document.getElementById('selRole').addEventListener('change', rebuildActor);
+  document.getElementById('selMode').addEventListener('change', rebuildActor);
+
+  window.applyPreset = function (name) {
+    if (name === 'walk') {
+      document.getElementById('selMode').value = 'front34';
+      document.getElementById('rngWalk').value = '0.92';
+      document.getElementById('rngSit').value = '0';
+      document.getElementById('rngBody').value = '0.45';
+      document.getElementById('rngHead').value = '0.42';
+      document.getElementById('selGesture').value = 'idle';
+      document.getElementById('selMood').value = 'smile';
+    } else if (name === 'explain') {
+      document.getElementById('selMode').value = 'front34';
+      document.getElementById('rngWalk').value = '0';
+      document.getElementById('rngSit').value = '0';
+      document.getElementById('rngBody').value = '0.26';
+      document.getElementById('rngHead').value = '0.22';
+      document.getElementById('selGesture').value = 'explain';
+      document.getElementById('selMood').value = 'smile';
+    } else if (name === 'sit') {
+      document.getElementById('selMode').value = 'front34';
+      document.getElementById('rngWalk').value = '0';
+      document.getElementById('rngSit').value = '1';
+      document.getElementById('rngBody').value = '0.35';
+      document.getElementById('rngHead').value = '0.30';
+      document.getElementById('selGesture').value = 'chinPonder';
+      document.getElementById('selMood').value = 'focused';
+    } else if (name === 'wave') {
+      document.getElementById('selMode').value = 'front34';
+      document.getElementById('rngWalk').value = '0';
+      document.getElementById('rngSit').value = '0';
+      document.getElementById('rngBody').value = '0.12';
+      document.getElementById('rngHead').value = '0.08';
+      document.getElementById('selGesture').value = 'wave';
+      document.getElementById('selMood').value = 'proud';
+    }
+    rebuildActor();
+  };
+
+  rebuildActor();
+
+  const t0 = performance.now();
+  function tick(now) {
+    const tSec = (now - t0) / 1000;
+    const uBodyDir = parseFloat(document.getElementById('rngBody').value);
+    const uHeadDir = parseFloat(document.getElementById('rngHead').value);
+    const uGaze = parseFloat(document.getElementById('rngGaze').value);
+    const walkAmt = parseFloat(document.getElementById('rngWalk').value);
+    const sitAmt = parseFloat(document.getElementById('rngSit').value);
+    const gesture = document.getElementById('selGesture').value;
+    const mood = document.getElementById('selMood').value;
+    const propR = document.getElementById('selPropR').value || null;
+    const isTalk = document.getElementById('selTalk').value === '1';
+
+    document.getElementById('vBody').textContent = uBodyDir.toFixed(2);
+    document.getElementById('vHead').textContent = uHeadDir.toFixed(2);
+    document.getElementById('vGaze').textContent = uGaze.toFixed(2);
+    document.getElementById('vWalk').textContent = walkAmt.toFixed(2);
+    document.getElementById('vSit').textContent = sitAmt.toFixed(2);
+
+    if (actor) {
+      if (actor.mode === 'rear') {
+        actor.updateRear(tSec, Math.max(0.35, walkAmt));
+      } else {
+        const talkWave = isTalk ? Math.max(0, Math.sin(tSec * 12.5) * 0.65 + Math.sin(tSec * 7.3) * 0.35) : 0;
+        actor.update({
+          t: tSec,
+          walkAmt,
+          sitAmt,
+          uBodyDir,
+          uHeadDir,
+          uGaze,
+          uBangs: uHeadDir * 1.05,
+          uBackHair: uHeadDir * 0.92,
+          mood,
+          gesture,
+          propR,
+          talkOpen: talkWave,
+          sweat: mood === 'frustrated'
+        });
+      }
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+</script>
+</body>
+</html>

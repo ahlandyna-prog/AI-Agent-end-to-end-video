@@ -1,0 +1,30 @@
+{
+  "style_id": "flat2d_story",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "voice_name": "Adi (ElevenLabs ID Narrative)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Mengubah Pertanyaan Kesan Menjadi Berbasis Data",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/flat2d_story.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Jebakan Kesan",
+      "tts": "Pertanyaan ya atau tidak hanya mengundang jawaban cepat berdasarkan kesan semata.",
+      "sub": "pertanyaan ya atau tidak mengundang kesan",
+      "slot_dur": 5.0,
+      "spoken_dur": 3.217,
+      "raw_eleven_dur": 3.715
+    },
+    {
+      "babak": 2,
+      "label": "Berbasis Data",
+      "tts": "Tugasmu mengubahnya menjadi pertanyaan berbasis data: seberapa kuat bukti trennya?",
+      "sub": "ubah menjadi pertanyaan berbasis bukti data",
+      "slot_dur": 5.0,
+      "spoken_dur": 3.72,
+      "raw_eleven_dur": 4.226
+    }
+  ]
+}

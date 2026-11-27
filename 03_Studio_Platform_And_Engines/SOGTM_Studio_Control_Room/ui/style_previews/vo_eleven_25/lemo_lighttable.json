@@ -1,0 +1,30 @@
+{
+  "style_id": "lemo_lighttable",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "voice_name": "Arunika (ElevenLabs ID TV)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Langkah 4: Saring Tren dengan 4 Pertanyaan Bukti",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/lemo_lighttable.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "4 Saringan Bukti",
+      "tts": "Langkah keempat, saring tren dengan empat pertanyaan: apakah memengaruhi ukuran kinerja fungsi?",
+      "sub": "saring tren dengan empat pertanyaan kunci",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.791,
+      "raw_eleven_dur": 5.48
+    },
+    {
+      "babak": 2,
+      "label": "Dampak & Waktu",
+      "tts": "Apakah ada bukti kredibel dari data sendiri, dampaknya besar, dan waktunya cukup dekat?",
+      "sub": "cek bukti kredibel dampak besar dan waktu dekat",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.776,
+      "raw_eleven_dur": 5.016
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "text": "Apakah ada bukti kredibel dari data sendiri, dampaknya besar, dan waktunya cukup dekat?",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 5.016,
+  "char_count": 87,
+  "starts": [
+    0.0,
+    0.116,
+    0.163,
+    0.232,
+    0.279,
+    0.348,
+    0.372,
+    0.406,
+    0.453,
+    0.499,
+    0.546,
+    0.592,
+    0.639,
+    0.697,
+    0.743,
+    0.789,
+    0.836,
+    0.882,
+    0.929,
+    0.987
+  ],
+  "ends": [
+    4.644,
+    4.702,
+    4.807,
+    4.911,
+    5.016
+  ]
+}

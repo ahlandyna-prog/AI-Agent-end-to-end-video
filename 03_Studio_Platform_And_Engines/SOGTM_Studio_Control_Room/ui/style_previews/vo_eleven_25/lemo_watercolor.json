@@ -1,0 +1,30 @@
+{
+  "style_id": "lemo_watercolor",
+  "voice_id": "WwYTGZjDYP0WzvTp4vRz",
+  "voice_name": "Lani (ElevenLabs ID Warm)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Analogi Petani: Memperbaiki Pematang & Membaca Langit",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/lemo_watercolor.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Pematang & Langit",
+      "tts": "Petani yang bijak memperbaiki pematang yang bocor, tetapi juga membaca langit sebelum musim berganti.",
+      "sub": "memperbaiki pematang sekaligus membaca langit",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.801,
+      "raw_eleven_dur": 5.294
+    },
+    {
+      "babak": 2,
+      "label": "5 Langkah Mandiri",
+      "tts": "Kita membahas lima langkah membaca tren kinerja sampai menemukan garis dasar yang siap dipakai.",
+      "sub": "lima langkah menemukan garis dasar kinerja",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.778,
+      "raw_eleven_dur": 5.341
+    }
+  ]
+}

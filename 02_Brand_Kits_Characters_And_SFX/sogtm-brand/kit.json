@@ -1,0 +1,14 @@
+{
+  "name": "sogtm-brand",
+  "title": "SOGTM Studio & Telkom CorpU Official Brand Kit",
+  "version": "3.3.0",
+  "description": "Reusable deterministic brand tokens, typography, CapCut subtitle pill specs, Telkom CorpU HSL colour rules, 24 zero-glitch 60fps kinetic text templates, and real recorded Woven_SFX organic foley for SOGTM Studio Development.",
+  "tokens": "tokens.json",
+  "style": "style.md",
+  "kineticTextEngine": "sogtm_kinetic_text.js",
+  "kineticTextEngineVersion": "3.3.0-telkom-corpu-silk-woven-sfx",
+  "kineticSfxMap": "sogtm_kinetic_sfx_map.json",
+  "kineticSfxMixer": "sogtm_kinetic_sfx.py",
+  "kineticSfxVersion": "3.1.0-woven-6family-editorial-sfx",
+  "assets": []
+}

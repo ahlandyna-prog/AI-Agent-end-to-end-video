@@ -1,0 +1,5432 @@
+{
+  "project": "TC032_L3_KB1_LU1",
+  "title": "TC-032 L3 · KB1 · LU1 — Merencanakan Interaksi dengan Pelanggan Bisnis",
+  "crew": "5-Role Film Crew (Director × DoP × Art Director × Designer × Animator)",
+  "style": "Kok Bisa × SOGTM 2D/2.5D Narrative Storytelling (Show, Don't Tell)",
+  "voice": "Gemini_Kore_Female_142WPM_Articulation_124WPM_Storytelling",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 221.07,
+  "totalFrames": 6632,
+  "scenes": [
+    {
+      "idx": 1,
+      "id": "01A",
+      "code": "01A",
+      "file": "s01a.jpg",
+      "scene": "SC01 · Minggu ke-2 di Kantor Rani",
+      "title": "Pagi di Area Kerja Rani: Jalan Masuk Halus & Aktif Bekerja di Depan Monitor Kalender",
+      "setSetup": "Studio B2B Rani Pagi → 50mm Active OTS Monitor Meja",
+      "size": "Medium Follow → Active OTS",
+      "angle": "Eye-level 35mm → OTS 50mm",
+      "camMove": "Calm Follow Walk z1.08→1.02 → Active OTS Drift z1.00→1.06",
+      "lens": "35mm / 50mm",
+      "start": 0,
+      "end": 8.4,
+      "inT": 0.7,
+      "midT": 4.35,
+      "peakT": 7.55,
+      "sfx": [
+        {
+          "t": 0.48,
+          "type": "footstep",
+          "x": 700,
+          "label": "01A Rani calm morning walk step 1"
+        },
+        {
+          "t": 1.24,
+          "type": "footstep",
+          "x": 605,
+          "label": "01A Rani calm morning walk step 2"
+        },
+        {
+          "t": 2,
+          "type": "footstep",
+          "x": 515,
+          "label": "01A Rani calm morning walk step 3"
+        },
+        {
+          "t": 2.58,
+          "type": "cloth",
+          "x": 500,
+          "label": "01A Rani sits at oak desk"
+        },
+        {
+          "t": 3.9,
+          "type": "card_pop",
+          "x": 1140,
+          "label": "01A OTS Monitor Kalender Minggu ke-2"
+        },
+        {
+          "t": 5.55,
+          "type": "sub_pop",
+          "x": 1140,
+          "label": "01A Blok Panggilan & Rapat Padat"
+        },
+        {
+          "t": 6.25,
+          "type": "typing",
+          "x": 720,
+          "dur": 1.7,
+          "label": "01A Rani checks busy schedule"
+        }
+      ],
+      "label": "01A · Pagi di Area Kerja Rani: Jalan Masuk Halus & Aktif Bekerja di Depan Monitor Kalender",
+      "vStart": 0,
+      "vEnd": 8.4,
+      "dur": 8.4,
+      "frames": 252,
+      "vo_text": "Dua minggu mengelola akun baru, kalendermu penuh panggilan dan rapat.",
+      "vo": "Dua minggu mengelola akun baru, kalendermu penuh panggilan dan rapat.",
+      "words": [
+        {
+          "word": "Dua",
+          "w": "Dua",
+          "start": 3.566,
+          "end": 3.699,
+          "t0": 3.566,
+          "t1": 3.699,
+          "lt_s": 3.566,
+          "lt_e": 3.699
+        },
+        {
+          "word": "minggu",
+          "w": "minggu",
+          "start": 3.699,
+          "end": 4.098,
+          "t0": 3.699,
+          "t1": 4.098,
+          "lt_s": 3.699,
+          "lt_e": 4.098
+        },
+        {
+          "word": "mengelola",
+          "w": "mengelola",
+          "start": 4.098,
+          "end": 4.707,
+          "t0": 4.098,
+          "t1": 4.707,
+          "lt_s": 4.098,
+          "lt_e": 4.707
+        },
+        {
+          "word": "akun",
+          "w": "akun",
+          "start": 4.707,
+          "end": 4.973,
+          "t0": 4.707,
+          "t1": 4.973,
+          "lt_s": 4.707,
+          "lt_e": 4.973
+        },
+        {
+          "word": "baru,",
+          "w": "baru,",
+          "start": 4.973,
+          "end": 5.449,
+          "t0": 4.973,
+          "t1": 5.449,
+          "lt_s": 4.973,
+          "lt_e": 5.449
+        },
+        {
+          "word": "kalendermu",
+          "w": "kalendermu",
+          "start": 5.449,
+          "end": 6.036,
+          "t0": 5.449,
+          "t1": 6.036,
+          "lt_s": 5.449,
+          "lt_e": 6.036
+        },
+        {
+          "word": "penuh",
+          "w": "penuh",
+          "start": 6.036,
+          "end": 6.324,
+          "t0": 6.036,
+          "t1": 6.324,
+          "lt_s": 6.036,
+          "lt_e": 6.324
+        },
+        {
+          "word": "panggilan",
+          "w": "panggilan",
+          "start": 6.324,
+          "end": 6.845,
+          "t0": 6.324,
+          "t1": 6.845,
+          "lt_s": 6.324,
+          "lt_e": 6.845
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 6.845,
+          "end": 7.022,
+          "t0": 6.845,
+          "t1": 7.022,
+          "lt_s": 6.845,
+          "lt_e": 7.022
+        },
+        {
+          "word": "rapat.",
+          "w": "rapat.",
+          "start": 7.022,
+          "end": 7.576,
+          "t0": 7.022,
+          "t1": 7.576,
+          "lt_s": 7.022,
+          "lt_e": 7.576
+        }
+      ]
+    },
+    {
+      "idx": 2,
+      "id": "02A",
+      "code": "02A",
+      "file": "s02a.jpg",
+      "scene": "SC01 · Paradoks Dua Pihak Pelanggan",
+      "title": "Full-Screen Kepala Operasional Bisu → Split-In Gudang Mas Joko → Split-Out",
+      "setSetup": "Full-Screen Ruang Pak Darma → Split-In ↔ Split-Out Gudang Mas Joko",
+      "size": "Full → 50/50 Split → Full",
+      "angle": "Eye-level 50mm",
+      "camMove": "Direct Push-In Pak Darma z1.00→1.18 → Pull-Back Split-In z1.00 → Split-Out Push z1.14",
+      "lens": "50mm",
+      "start": 8.4,
+      "end": 16.6,
+      "inT": 10.8,
+      "midT": 14.3,
+      "peakT": 16.25,
+      "sfx": [
+        {
+          "t": 10.2,
+          "type": "cross",
+          "x": 960,
+          "label": "02A Pak Darma 0 balasan"
+        },
+        {
+          "t": 12.58,
+          "type": "wipe",
+          "x": 960,
+          "dur": 0.44,
+          "label": "02A Motivated Split-In opens Mas Joko"
+        },
+        {
+          "t": 12.95,
+          "type": "phone",
+          "x": 1385,
+          "label": "02A J-Cut Mas Joko phone call"
+        },
+        {
+          "t": 13.45,
+          "type": "sub_pop",
+          "x": 1385,
+          "label": "02A Bubble Mas Joko"
+        },
+        {
+          "t": 14.55,
+          "type": "check",
+          "x": 1385,
+          "label": "02A Panggilan tiap hari"
+        }
+      ],
+      "label": "02A · Full-Screen Kepala Operasional Bisu → Split-In Gudang Mas Joko → Split-Out",
+      "vStart": 8.4,
+      "vEnd": 16.6,
+      "dur": 8.2,
+      "frames": 246,
+      "vo_text": "Namun, Kepala Operasional Pelanggan belum pernah membalas pesanmu, sementara koordinator gudang menelepon hampir setiap hari.",
+      "vo": "Namun, Kepala Operasional Pelanggan belum pernah membalas pesanmu, sementara koordinator gudang menelepon hampir setiap hari.",
+      "words": [
+        {
+          "word": "Namun,",
+          "w": "Namun,",
+          "start": 8.847,
+          "end": 8.887,
+          "t0": 8.847,
+          "t1": 8.887,
+          "lt_s": 0.447,
+          "lt_e": 0.487
+        },
+        {
+          "word": "Kepala",
+          "w": "Kepala",
+          "start": 8.887,
+          "end": 9.322,
+          "t0": 8.887,
+          "t1": 9.322,
+          "lt_s": 0.487,
+          "lt_e": 0.922
+        },
+        {
+          "word": "Operasional",
+          "w": "Operasional",
+          "start": 9.322,
+          "end": 9.754,
+          "t0": 9.322,
+          "t1": 9.754,
+          "lt_s": 0.922,
+          "lt_e": 1.354
+        },
+        {
+          "word": "Pelanggan",
+          "w": "Pelanggan",
+          "start": 9.754,
+          "end": 10.252,
+          "t0": 9.754,
+          "t1": 10.252,
+          "lt_s": 1.354,
+          "lt_e": 1.852
+        },
+        {
+          "word": "belum",
+          "w": "belum",
+          "start": 10.252,
+          "end": 10.529,
+          "t0": 10.252,
+          "t1": 10.529,
+          "lt_s": 1.852,
+          "lt_e": 2.129
+        },
+        {
+          "word": "pernah",
+          "w": "pernah",
+          "start": 10.529,
+          "end": 10.861,
+          "t0": 10.529,
+          "t1": 10.861,
+          "lt_s": 2.129,
+          "lt_e": 2.461
+        },
+        {
+          "word": "membalas",
+          "w": "membalas",
+          "start": 10.861,
+          "end": 11.303,
+          "t0": 10.861,
+          "t1": 11.303,
+          "lt_s": 2.461,
+          "lt_e": 2.903
+        },
+        {
+          "word": "pesanmu,",
+          "w": "pesanmu,",
+          "start": 11.303,
+          "end": 11.857,
+          "t0": 11.303,
+          "t1": 11.857,
+          "lt_s": 2.903,
+          "lt_e": 3.457
+        },
+        {
+          "word": "sementara",
+          "w": "sementara",
+          "start": 13.011,
+          "end": 13.154,
+          "t0": 13.011,
+          "t1": 13.154,
+          "lt_s": 4.611,
+          "lt_e": 4.754
+        },
+        {
+          "word": "koordinator",
+          "w": "koordinator",
+          "start": 13.154,
+          "end": 13.763,
+          "t0": 13.154,
+          "t1": 13.763,
+          "lt_s": 4.754,
+          "lt_e": 5.363
+        },
+        {
+          "word": "gudang",
+          "w": "gudang",
+          "start": 13.763,
+          "end": 14.095,
+          "t0": 13.763,
+          "t1": 14.095,
+          "lt_s": 5.363,
+          "lt_e": 5.695
+        },
+        {
+          "word": "menelepon",
+          "w": "menelepon",
+          "start": 14.095,
+          "end": 14.593,
+          "t0": 14.095,
+          "t1": 14.593,
+          "lt_s": 5.695,
+          "lt_e": 6.193
+        },
+        {
+          "word": "hampir",
+          "w": "hampir",
+          "start": 14.593,
+          "end": 14.869,
+          "t0": 14.593,
+          "t1": 14.869,
+          "lt_s": 6.193,
+          "lt_e": 6.469
+        },
+        {
+          "word": "setiap",
+          "w": "setiap",
+          "start": 14.869,
+          "end": 15.268,
+          "t0": 14.869,
+          "t1": 15.268,
+          "lt_s": 6.469,
+          "lt_e": 6.868
+        },
+        {
+          "word": "hari.",
+          "w": "hari.",
+          "start": 15.268,
+          "end": 15.688,
+          "t0": 15.268,
+          "t1": 15.688,
+          "lt_s": 6.868,
+          "lt_e": 7.288
+        }
+      ]
+    },
+    {
+      "idx": 3,
+      "id": "02B",
+      "code": "02B",
+      "file": "s02b.jpg",
+      "scene": "SC02 · Tiga Fokus Rencana Interaksi",
+      "title": "Sudut Pandang Meja Rani (90° POV): Menyusun 3 Fokus Rencana dengan Tangan Proporsional",
+      "setSetup": "Meja Kayu Rani 90° Top-Down + Duduk Natural",
+      "size": "Wide 90° Desk POV",
+      "angle": "Top-Down 90°",
+      "camMove": "Direct Guided Push-In & Pan Across Fokus 01 → 02 → 03 z1.20 → Pull-Back z1.00",
+      "lens": "35mm Overhead",
+      "start": 16.6,
+      "end": 28.6,
+      "inT": 18.2,
+      "midT": 22.65,
+      "peakT": 28.15,
+      "sfx": [
+        {
+          "t": 17.05,
+          "type": "paper",
+          "x": 960,
+          "label": "02B Lembar Rencana Interaksi settles"
+        },
+        {
+          "t": 21.85,
+          "type": "card_pop",
+          "x": 580,
+          "label": "02B Kolom 1 Siapa Dihubungi"
+        },
+        {
+          "t": 23.45,
+          "type": "card_pop",
+          "x": 960,
+          "label": "02B Kolom 2 Kekuatan Hubungan"
+        },
+        {
+          "t": 25.55,
+          "type": "card_pop",
+          "x": 1340,
+          "label": "02B Kolom 3 Sesuai Etika"
+        }
+      ],
+      "label": "02B · Sudut Pandang Meja Rani (90° POV): Menyusun 3 Fokus Rencana dengan Tangan Proporsional",
+      "vStart": 16.6,
+      "vEnd": 28.6,
+      "dur": 12,
+      "frames": 360,
+      "vo_text": "Di video ini, kita akan membahas cara menyusun rencana interaksi yang terarah, siapa yang perlu dihubungi, seberapa kuat hubungannya, dan bagaimana menjaganya tetap sesuai etika.",
+      "vo": "Di video ini, kita akan membahas cara menyusun rencana interaksi yang terarah, siapa yang perlu dihubungi, seberapa kuat hubungannya, dan bagaimana menjaganya tetap sesuai etika.",
+      "words": [
+        {
+          "word": "Di",
+          "w": "Di",
+          "start": 17.053,
+          "end": 17.093,
+          "t0": 17.053,
+          "t1": 17.093,
+          "lt_s": 0.453,
+          "lt_e": 0.493
+        },
+        {
+          "word": "video",
+          "w": "video",
+          "start": 17.093,
+          "end": 17.175,
+          "t0": 17.093,
+          "t1": 17.175,
+          "lt_s": 0.493,
+          "lt_e": 0.575
+        },
+        {
+          "word": "ini,",
+          "w": "ini,",
+          "start": 17.175,
+          "end": 17.53,
+          "t0": 17.175,
+          "t1": 17.53,
+          "lt_s": 0.575,
+          "lt_e": 0.93
+        },
+        {
+          "word": "kita",
+          "w": "kita",
+          "start": 17.53,
+          "end": 17.574,
+          "t0": 17.53,
+          "t1": 17.574,
+          "lt_s": 0.93,
+          "lt_e": 0.974
+        },
+        {
+          "word": "akan",
+          "w": "akan",
+          "start": 17.574,
+          "end": 17.807,
+          "t0": 17.574,
+          "t1": 17.807,
+          "lt_s": 0.974,
+          "lt_e": 1.207
+        },
+        {
+          "word": "membahas",
+          "w": "membahas",
+          "start": 17.807,
+          "end": 18.295,
+          "t0": 17.807,
+          "t1": 18.295,
+          "lt_s": 1.207,
+          "lt_e": 1.695
+        },
+        {
+          "word": "cara",
+          "w": "cara",
+          "start": 18.295,
+          "end": 18.539,
+          "t0": 18.295,
+          "t1": 18.539,
+          "lt_s": 1.695,
+          "lt_e": 1.939
+        },
+        {
+          "word": "menyusun",
+          "w": "menyusun",
+          "start": 18.539,
+          "end": 19.026,
+          "t0": 18.539,
+          "t1": 19.026,
+          "lt_s": 1.939,
+          "lt_e": 2.426
+        },
+        {
+          "word": "rencana",
+          "w": "rencana",
+          "start": 19.026,
+          "end": 19.437,
+          "t0": 19.026,
+          "t1": 19.437,
+          "lt_s": 2.426,
+          "lt_e": 2.837
+        },
+        {
+          "word": "interaksi",
+          "w": "interaksi",
+          "start": 19.437,
+          "end": 19.991,
+          "t0": 19.437,
+          "t1": 19.991,
+          "lt_s": 2.837,
+          "lt_e": 3.391
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 19.991,
+          "end": 20.235,
+          "t0": 19.991,
+          "t1": 20.235,
+          "lt_s": 3.391,
+          "lt_e": 3.635
+        },
+        {
+          "word": "terarah,",
+          "w": "terarah,",
+          "start": 20.235,
+          "end": 20.911,
+          "t0": 20.235,
+          "t1": 20.911,
+          "lt_s": 3.635,
+          "lt_e": 4.311
+        },
+        {
+          "word": "siapa",
+          "w": "siapa",
+          "start": 21.924,
+          "end": 22.045,
+          "t0": 21.924,
+          "t1": 22.045,
+          "lt_s": 5.324,
+          "lt_e": 5.445
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 22.045,
+          "end": 22.387,
+          "t0": 22.045,
+          "t1": 22.387,
+          "lt_s": 5.445,
+          "lt_e": 5.787
+        },
+        {
+          "word": "perlu",
+          "w": "perlu",
+          "start": 22.387,
+          "end": 22.427,
+          "t0": 22.387,
+          "t1": 22.427,
+          "lt_s": 5.787,
+          "lt_e": 5.827
+        },
+        {
+          "word": "dihubungi,",
+          "w": "dihubungi,",
+          "start": 22.427,
+          "end": 23.136,
+          "t0": 22.427,
+          "t1": 23.136,
+          "lt_s": 5.827,
+          "lt_e": 6.536
+        },
+        {
+          "word": "seberapa",
+          "w": "seberapa",
+          "start": 23.52,
+          "end": 23.928,
+          "t0": 23.52,
+          "t1": 23.928,
+          "lt_s": 6.92,
+          "lt_e": 7.328
+        },
+        {
+          "word": "kuat",
+          "w": "kuat",
+          "start": 23.928,
+          "end": 24.148,
+          "t0": 23.928,
+          "t1": 24.148,
+          "lt_s": 7.328,
+          "lt_e": 7.548
+        },
+        {
+          "word": "hubungannya,",
+          "w": "hubungannya,",
+          "start": 24.148,
+          "end": 24.899,
+          "t0": 24.148,
+          "t1": 24.899,
+          "lt_s": 7.548,
+          "lt_e": 8.299
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 25.624,
+          "end": 25.664,
+          "t0": 25.624,
+          "t1": 25.664,
+          "lt_s": 9.024,
+          "lt_e": 9.064
+        },
+        {
+          "word": "bagaimana",
+          "w": "bagaimana",
+          "start": 25.664,
+          "end": 26.099,
+          "t0": 25.664,
+          "t1": 26.099,
+          "lt_s": 9.064,
+          "lt_e": 9.499
+        },
+        {
+          "word": "menjaganya",
+          "w": "menjaganya",
+          "start": 26.099,
+          "end": 26.518,
+          "t0": 26.099,
+          "t1": 26.518,
+          "lt_s": 9.499,
+          "lt_e": 9.918
+        },
+        {
+          "word": "tetap",
+          "w": "tetap",
+          "start": 26.518,
+          "end": 26.805,
+          "t0": 26.518,
+          "t1": 26.805,
+          "lt_s": 9.918,
+          "lt_e": 10.205
+        },
+        {
+          "word": "sesuai",
+          "w": "sesuai",
+          "start": 26.805,
+          "end": 27.202,
+          "t0": 26.805,
+          "t1": 27.202,
+          "lt_s": 10.205,
+          "lt_e": 10.602
+        },
+        {
+          "word": "etika.",
+          "w": "etika.",
+          "start": 27.202,
+          "end": 27.676,
+          "t0": 27.202,
+          "t1": 27.676,
+          "lt_s": 10.602,
+          "lt_e": 11.076
+        }
+      ]
+    },
+    {
+      "idx": 4,
+      "id": "03A",
+      "code": "03A",
+      "file": "s03a.jpg",
+      "scene": "SC03 · Siklus Panjang B2B",
+      "title": "Gedung 2 Lantai PT Mitra Logistik: Jejak Langkah Interaksi Terhubung Berkedip Halus",
+      "setSetup": "Cutaway 2 Lantai PT Mitra Logistik",
+      "size": "Wide 2-Floor Cutaway",
+      "angle": "Eye-level 28mm",
+      "camMove": "Direct Follow Lt.1 Mas Joko z1.24 → Crane-Pan Up Lt.2 z1.20 → Wide Trail Overview z1.00",
+      "lens": "28mm",
+      "start": 28.6,
+      "end": 40.25,
+      "inT": 30.2,
+      "midT": 35.6,
+      "peakT": 39.2,
+      "sfx": [
+        {
+          "t": 29.3,
+          "type": "sub_pop",
+          "x": 560,
+          "label": "03A Lt.1 Mas Joko"
+        },
+        {
+          "t": 31.8,
+          "type": "sub_pop",
+          "x": 980,
+          "label": "03A Lt.2 Bu Wulan & Riko"
+        },
+        {
+          "t": 33.4,
+          "type": "sub_pop",
+          "x": 1480,
+          "label": "03A Lt.2 Pak Darma"
+        },
+        {
+          "t": 35.75,
+          "type": "check",
+          "x": 620,
+          "label": "03A Jejak Interaksi Konsisten"
+        },
+        {
+          "t": 38.45,
+          "type": "cross",
+          "x": 1320,
+          "label": "03A Satu Pertemuan Sesaat"
+        }
+      ],
+      "label": "03A · Gedung 2 Lantai PT Mitra Logistik: Jejak Langkah Interaksi Terhubung Berkedip Halus",
+      "vStart": 28.6,
+      "vEnd": 40.25,
+      "dur": 11.65,
+      "frames": 349,
+      "vo_text": "Situasi itu lazim dalam penjualan B2B. Keputusan melibatkan banyak orang dan siklusnya panjang, sehingga jejak interaksi yang konsisten lebih bernilai daripada satu pertemuan yang mengesankan.",
+      "vo": "Situasi itu lazim dalam penjualan B2B. Keputusan melibatkan banyak orang dan siklusnya panjang, sehingga jejak interaksi yang konsisten lebih bernilai daripada satu pertemuan yang mengesankan.",
+      "words": [
+        {
+          "word": "Situasi",
+          "w": "Situasi",
+          "start": 29.222,
+          "end": 29.262,
+          "t0": 29.222,
+          "t1": 29.262,
+          "lt_s": 0.622,
+          "lt_e": 0.662
+        },
+        {
+          "word": "itu",
+          "w": "itu",
+          "start": 29.262,
+          "end": 29.344,
+          "t0": 29.262,
+          "t1": 29.344,
+          "lt_s": 0.662,
+          "lt_e": 0.744
+        },
+        {
+          "word": "lazim",
+          "w": "lazim",
+          "start": 29.344,
+          "end": 29.697,
+          "t0": 29.344,
+          "t1": 29.697,
+          "lt_s": 0.744,
+          "lt_e": 1.097
+        },
+        {
+          "word": "dalam",
+          "w": "dalam",
+          "start": 29.697,
+          "end": 29.874,
+          "t0": 29.697,
+          "t1": 29.874,
+          "lt_s": 1.097,
+          "lt_e": 1.274
+        },
+        {
+          "word": "penjualan",
+          "w": "penjualan",
+          "start": 29.874,
+          "end": 30.426,
+          "t0": 29.874,
+          "t1": 30.426,
+          "lt_s": 1.274,
+          "lt_e": 1.826
+        },
+        {
+          "word": "B2B.",
+          "w": "B2B.",
+          "start": 30.426,
+          "end": 31.056,
+          "t0": 30.426,
+          "t1": 31.056,
+          "lt_s": 1.826,
+          "lt_e": 2.456
+        },
+        {
+          "word": "Keputusan",
+          "w": "Keputusan",
+          "start": 31.875,
+          "end": 31.997,
+          "t0": 31.875,
+          "t1": 31.997,
+          "lt_s": 3.275,
+          "lt_e": 3.397
+        },
+        {
+          "word": "melibatkan",
+          "w": "melibatkan",
+          "start": 31.997,
+          "end": 32.538,
+          "t0": 31.997,
+          "t1": 32.538,
+          "lt_s": 3.397,
+          "lt_e": 3.938
+        },
+        {
+          "word": "banyak",
+          "w": "banyak",
+          "start": 32.538,
+          "end": 32.891,
+          "t0": 32.538,
+          "t1": 32.891,
+          "lt_s": 3.938,
+          "lt_e": 4.291
+        },
+        {
+          "word": "orang",
+          "w": "orang",
+          "start": 32.891,
+          "end": 33.178,
+          "t0": 32.891,
+          "t1": 33.178,
+          "lt_s": 4.291,
+          "lt_e": 4.578
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 33.178,
+          "end": 33.355,
+          "t0": 33.178,
+          "t1": 33.355,
+          "lt_s": 4.578,
+          "lt_e": 4.755
+        },
+        {
+          "word": "siklusnya",
+          "w": "siklusnya",
+          "start": 33.355,
+          "end": 33.874,
+          "t0": 33.355,
+          "t1": 33.874,
+          "lt_s": 4.755,
+          "lt_e": 5.274
+        },
+        {
+          "word": "panjang,",
+          "w": "panjang,",
+          "start": 33.874,
+          "end": 34.481,
+          "t0": 33.874,
+          "t1": 34.481,
+          "lt_s": 5.274,
+          "lt_e": 5.881
+        },
+        {
+          "word": "sehingga",
+          "w": "sehingga",
+          "start": 35.507,
+          "end": 35.629,
+          "t0": 35.507,
+          "t1": 35.629,
+          "lt_s": 6.907,
+          "lt_e": 7.029
+        },
+        {
+          "word": "jejak",
+          "w": "jejak",
+          "start": 35.629,
+          "end": 35.983,
+          "t0": 35.629,
+          "t1": 35.983,
+          "lt_s": 7.029,
+          "lt_e": 7.383
+        },
+        {
+          "word": "interaksi",
+          "w": "interaksi",
+          "start": 35.983,
+          "end": 36.36,
+          "t0": 35.983,
+          "t1": 36.36,
+          "lt_s": 7.383,
+          "lt_e": 7.76
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 36.36,
+          "end": 36.581,
+          "t0": 36.36,
+          "t1": 36.581,
+          "lt_s": 7.76,
+          "lt_e": 7.981
+        },
+        {
+          "word": "konsisten",
+          "w": "konsisten",
+          "start": 36.581,
+          "end": 37.146,
+          "t0": 36.581,
+          "t1": 37.146,
+          "lt_s": 7.981,
+          "lt_e": 8.546
+        },
+        {
+          "word": "lebih",
+          "w": "lebih",
+          "start": 37.146,
+          "end": 37.434,
+          "t0": 37.146,
+          "t1": 37.434,
+          "lt_s": 8.546,
+          "lt_e": 8.834
+        },
+        {
+          "word": "bernilai",
+          "w": "bernilai",
+          "start": 37.434,
+          "end": 37.921,
+          "t0": 37.434,
+          "t1": 37.921,
+          "lt_s": 8.834,
+          "lt_e": 9.321
+        },
+        {
+          "word": "daripada",
+          "w": "daripada",
+          "start": 37.921,
+          "end": 38.397,
+          "t0": 37.921,
+          "t1": 38.397,
+          "lt_s": 9.321,
+          "lt_e": 9.797
+        },
+        {
+          "word": "satu",
+          "w": "satu",
+          "start": 38.397,
+          "end": 38.437,
+          "t0": 38.397,
+          "t1": 38.437,
+          "lt_s": 9.797,
+          "lt_e": 9.837
+        },
+        {
+          "word": "pertemuan",
+          "w": "pertemuan",
+          "start": 38.437,
+          "end": 38.773,
+          "t0": 38.437,
+          "t1": 38.773,
+          "lt_s": 9.837,
+          "lt_e": 10.173
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 38.773,
+          "end": 38.94,
+          "t0": 38.773,
+          "t1": 38.94,
+          "lt_s": 10.173,
+          "lt_e": 10.34
+        },
+        {
+          "word": "mengesankan.",
+          "w": "mengesankan.",
+          "start": 38.94,
+          "end": 39.582,
+          "t0": 38.94,
+          "t1": 39.582,
+          "lt_s": 10.34,
+          "lt_e": 10.982
+        }
+      ]
+    },
+    {
+      "idx": 5,
+      "id": "03B",
+      "code": "03B",
+      "file": "s03b.jpg",
+      "scene": "SC04 · Reaktif vs Terencana",
+      "title": "Full Screen ke Split Screen: Membayangkan Panggilan (Hitam-Putih) vs Hanya ke Gudang",
+      "setSetup": "Full Screen Kantor Rani → Split Gudang Mas Joko",
+      "size": "Full Screen → 50/50 Split",
+      "angle": "Eye-level 35mm",
+      "camMove": "Direct Medium Focus Rani z1.20 → Pull-Back Split-In z1.00 → Split-Out Warehouse",
+      "lens": "35mm",
+      "start": 40.25,
+      "end": 49.75,
+      "inT": 43.1,
+      "midT": 47.4,
+      "peakT": 49.3,
+      "sfx": [
+        {
+          "t": 41.2,
+          "type": "sub_pop",
+          "x": 960,
+          "label": "03B Thought bubble customer call"
+        },
+        {
+          "t": 42.6,
+          "type": "tick",
+          "x": 960,
+          "label": "03B Clock ticking on silent desk"
+        },
+        {
+          "t": 44.1,
+          "type": "cross",
+          "x": 960,
+          "label": "03B Menunggu Dihubungi"
+        },
+        {
+          "t": 45.75,
+          "type": "wipe",
+          "x": 960,
+          "dur": 0.45,
+          "label": "03B Split screen opens to warehouse"
+        },
+        {
+          "t": 47.8,
+          "type": "cross",
+          "x": 1415,
+          "label": "03B Hanya Pihak Mudah"
+        }
+      ],
+      "label": "03B · Full Screen ke Split Screen: Membayangkan Panggilan (Hitam-Putih) vs Hanya ke Gudang",
+      "vStart": 40.25,
+      "vEnd": 49.75,
+      "dur": 9.5,
+      "frames": 285,
+      "vo_text": "Tanpa rencana, interaksi menjadi reaktif. Kamu menunggu pelanggan menghubungi lebih dahulu, dan terlalu sering menemui pihak yang paling mudah dijangkau.",
+      "vo": "Tanpa rencana, interaksi menjadi reaktif. Kamu menunggu pelanggan menghubungi lebih dahulu, dan terlalu sering menemui pihak yang paling mudah dijangkau.",
+      "words": [
+        {
+          "word": "Tanpa",
+          "w": "Tanpa",
+          "start": 40.564,
+          "end": 41.007,
+          "t0": 40.564,
+          "t1": 41.007,
+          "lt_s": 0.314,
+          "lt_e": 0.757
+        },
+        {
+          "word": "rencana,",
+          "w": "rencana,",
+          "start": 41.007,
+          "end": 41.538,
+          "t0": 41.007,
+          "t1": 41.538,
+          "lt_s": 0.757,
+          "lt_e": 1.288
+        },
+        {
+          "word": "interaksi",
+          "w": "interaksi",
+          "start": 41.538,
+          "end": 42.158,
+          "t0": 41.538,
+          "t1": 42.158,
+          "lt_s": 1.288,
+          "lt_e": 1.908
+        },
+        {
+          "word": "menjadi",
+          "w": "menjadi",
+          "start": 42.158,
+          "end": 42.788,
+          "t0": 42.158,
+          "t1": 42.788,
+          "lt_s": 1.908,
+          "lt_e": 2.538
+        },
+        {
+          "word": "reaktif.",
+          "w": "reaktif.",
+          "start": 42.788,
+          "end": 43.23,
+          "t0": 42.788,
+          "t1": 43.23,
+          "lt_s": 2.538,
+          "lt_e": 2.98
+        },
+        {
+          "word": "Kamu",
+          "w": "Kamu",
+          "start": 44.001,
+          "end": 44.045,
+          "t0": 44.001,
+          "t1": 44.045,
+          "lt_s": 3.751,
+          "lt_e": 3.795
+        },
+        {
+          "word": "menunggu",
+          "w": "menunggu",
+          "start": 44.045,
+          "end": 44.353,
+          "t0": 44.045,
+          "t1": 44.353,
+          "lt_s": 3.795,
+          "lt_e": 4.103
+        },
+        {
+          "word": "pelanggan",
+          "w": "pelanggan",
+          "start": 44.353,
+          "end": 44.717,
+          "t0": 44.353,
+          "t1": 44.717,
+          "lt_s": 4.103,
+          "lt_e": 4.467
+        },
+        {
+          "word": "menghubungi",
+          "w": "menghubungi",
+          "start": 44.717,
+          "end": 45.146,
+          "t0": 44.717,
+          "t1": 45.146,
+          "lt_s": 4.467,
+          "lt_e": 4.896
+        },
+        {
+          "word": "lebih",
+          "w": "lebih",
+          "start": 45.146,
+          "end": 45.356,
+          "t0": 45.146,
+          "t1": 45.356,
+          "lt_s": 4.896,
+          "lt_e": 5.106
+        },
+        {
+          "word": "dahulu,",
+          "w": "dahulu,",
+          "start": 45.356,
+          "end": 45.752,
+          "t0": 45.356,
+          "t1": 45.752,
+          "lt_s": 5.106,
+          "lt_e": 5.502
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 46.462,
+          "end": 46.502,
+          "t0": 46.462,
+          "t1": 46.502,
+          "lt_s": 6.212,
+          "lt_e": 6.252
+        },
+        {
+          "word": "terlalu",
+          "w": "terlalu",
+          "start": 46.502,
+          "end": 46.627,
+          "t0": 46.502,
+          "t1": 46.627,
+          "lt_s": 6.252,
+          "lt_e": 6.377
+        },
+        {
+          "word": "sering",
+          "w": "sering",
+          "start": 46.627,
+          "end": 46.937,
+          "t0": 46.627,
+          "t1": 46.937,
+          "lt_s": 6.377,
+          "lt_e": 6.687
+        },
+        {
+          "word": "menemui",
+          "w": "menemui",
+          "start": 46.937,
+          "end": 47.258,
+          "t0": 46.937,
+          "t1": 47.258,
+          "lt_s": 6.687,
+          "lt_e": 7.008
+        },
+        {
+          "word": "pihak",
+          "w": "pihak",
+          "start": 47.258,
+          "end": 47.501,
+          "t0": 47.258,
+          "t1": 47.501,
+          "lt_s": 7.008,
+          "lt_e": 7.251
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 47.501,
+          "end": 47.7,
+          "t0": 47.501,
+          "t1": 47.7,
+          "lt_s": 7.251,
+          "lt_e": 7.45
+        },
+        {
+          "word": "paling",
+          "w": "paling",
+          "start": 47.7,
+          "end": 48.043,
+          "t0": 47.7,
+          "t1": 48.043,
+          "lt_s": 7.45,
+          "lt_e": 7.793
+        },
+        {
+          "word": "mudah",
+          "w": "mudah",
+          "start": 48.043,
+          "end": 48.242,
+          "t0": 48.043,
+          "t1": 48.242,
+          "lt_s": 7.793,
+          "lt_e": 7.992
+        },
+        {
+          "word": "dijangkau.",
+          "w": "dijangkau.",
+          "start": 48.242,
+          "end": 48.983,
+          "t0": 48.242,
+          "t1": 48.983,
+          "lt_s": 7.992,
+          "lt_e": 8.733
+        }
+      ]
+    },
+    {
+      "idx": 6,
+      "id": "03C",
+      "code": "03C",
+      "file": "s03c.jpg",
+      "scene": "SC04 · Interaksi Terencana & Kewenangan",
+      "title": "Ruang Diskusi Nadia: Memutuskan Siapa, Kapan, Saluran & Tujuan di Papan Kaca Dinding",
+      "setSetup": "Ruang Diskusi Kaca Team Lead Nadia",
+      "size": "Wide Two-Shot",
+      "angle": "Eye-level 35mm",
+      "camMove": "Character-First Follow Walk z1.20 → Direct Push-In Glassboard z1.24 → Wide Two-Shot z1.00",
+      "lens": "35mm",
+      "start": 49.75,
+      "end": 61.95,
+      "inT": 51,
+      "midT": 57.4,
+      "peakT": 61.1,
+      "sfx": [
+        {
+          "t": 50.1,
+          "type": "footstep",
+          "x": 340,
+          "label": "03C Rani enters Nadia room 1"
+        },
+        {
+          "t": 50.55,
+          "type": "footstep",
+          "x": 430,
+          "label": "03C Rani enters Nadia room 2"
+        },
+        {
+          "t": 53.55,
+          "type": "sub_pop",
+          "x": 1005,
+          "label": "03C Siapa & Kapan"
+        },
+        {
+          "t": 55.55,
+          "type": "sub_pop",
+          "x": 1005,
+          "label": "03C Saluran & Tujuan"
+        },
+        {
+          "t": 58.75,
+          "type": "lock",
+          "x": 1005,
+          "label": "03C Batas Kewenangan & Kebijakan"
+        }
+      ],
+      "label": "03C · Ruang Diskusi Nadia: Memutuskan Siapa, Kapan, Saluran & Tujuan di Papan Kaca Dinding",
+      "vStart": 49.75,
+      "vEnd": 61.95,
+      "dur": 12.2,
+      "frames": 366,
+      "vo_text": "Interaksi terencana berarti kamu sendiri yang memutuskan, siapa yang dihubungi, kapan, melalui saluran apa, dan untuk tujuan apa. Tetap dalam batas kewenangan dan kebijakan perusahaan.",
+      "vo": "Interaksi terencana berarti kamu sendiri yang memutuskan, siapa yang dihubungi, kapan, melalui saluran apa, dan untuk tujuan apa. Tetap dalam batas kewenangan dan kebijakan perusahaan.",
+      "words": [
+        {
+          "word": "Interaksi",
+          "w": "Interaksi",
+          "start": 50.354,
+          "end": 50.464,
+          "t0": 50.354,
+          "t1": 50.464,
+          "lt_s": 0.604,
+          "lt_e": 0.714
+        },
+        {
+          "word": "terencana",
+          "w": "terencana",
+          "start": 50.464,
+          "end": 50.907,
+          "t0": 50.464,
+          "t1": 50.907,
+          "lt_s": 0.714,
+          "lt_e": 1.157
+        },
+        {
+          "word": "berarti",
+          "w": "berarti",
+          "start": 50.907,
+          "end": 51.35,
+          "t0": 50.907,
+          "t1": 51.35,
+          "lt_s": 1.157,
+          "lt_e": 1.6
+        },
+        {
+          "word": "kamu",
+          "w": "kamu",
+          "start": 51.35,
+          "end": 51.571,
+          "t0": 51.35,
+          "t1": 51.571,
+          "lt_s": 1.6,
+          "lt_e": 1.821
+        },
+        {
+          "word": "sendiri",
+          "w": "sendiri",
+          "start": 51.571,
+          "end": 51.992,
+          "t0": 51.571,
+          "t1": 51.992,
+          "lt_s": 1.821,
+          "lt_e": 2.242
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 51.992,
+          "end": 52.235,
+          "t0": 51.992,
+          "t1": 52.235,
+          "lt_s": 2.242,
+          "lt_e": 2.485
+        },
+        {
+          "word": "memutuskan,",
+          "w": "memutuskan,",
+          "start": 52.235,
+          "end": 52.888,
+          "t0": 52.235,
+          "t1": 52.888,
+          "lt_s": 2.485,
+          "lt_e": 3.138
+        },
+        {
+          "word": "siapa",
+          "w": "siapa",
+          "start": 53.571,
+          "end": 53.692,
+          "t0": 53.571,
+          "t1": 53.692,
+          "lt_s": 3.821,
+          "lt_e": 3.942
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 53.692,
+          "end": 53.991,
+          "t0": 53.692,
+          "t1": 53.991,
+          "lt_s": 3.942,
+          "lt_e": 4.241
+        },
+        {
+          "word": "dihubungi,",
+          "w": "dihubungi,",
+          "start": 53.991,
+          "end": 54.6,
+          "t0": 53.991,
+          "t1": 54.6,
+          "lt_s": 4.241,
+          "lt_e": 4.85
+        },
+        {
+          "word": "kapan,",
+          "w": "kapan,",
+          "start": 54.6,
+          "end": 55.076,
+          "t0": 54.6,
+          "t1": 55.076,
+          "lt_s": 4.85,
+          "lt_e": 5.326
+        },
+        {
+          "word": "melalui",
+          "w": "melalui",
+          "start": 55.076,
+          "end": 55.552,
+          "t0": 55.076,
+          "t1": 55.552,
+          "lt_s": 5.326,
+          "lt_e": 5.802
+        },
+        {
+          "word": "saluran",
+          "w": "saluran",
+          "start": 55.552,
+          "end": 56.039,
+          "t0": 55.552,
+          "t1": 56.039,
+          "lt_s": 5.802,
+          "lt_e": 6.289
+        },
+        {
+          "word": "apa,",
+          "w": "apa,",
+          "start": 56.039,
+          "end": 56.471,
+          "t0": 56.039,
+          "t1": 56.471,
+          "lt_s": 6.289,
+          "lt_e": 6.721
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 56.471,
+          "end": 56.67,
+          "t0": 56.471,
+          "t1": 56.67,
+          "lt_s": 6.721,
+          "lt_e": 6.92
+        },
+        {
+          "word": "untuk",
+          "w": "untuk",
+          "start": 56.67,
+          "end": 56.969,
+          "t0": 56.67,
+          "t1": 56.969,
+          "lt_s": 6.92,
+          "lt_e": 7.219
+        },
+        {
+          "word": "tujuan",
+          "w": "tujuan",
+          "start": 56.969,
+          "end": 57.334,
+          "t0": 56.969,
+          "t1": 57.334,
+          "lt_s": 7.219,
+          "lt_e": 7.584
+        },
+        {
+          "word": "apa.",
+          "w": "apa.",
+          "start": 57.334,
+          "end": 57.732,
+          "t0": 57.334,
+          "t1": 57.732,
+          "lt_s": 7.584,
+          "lt_e": 7.982
+        },
+        {
+          "word": "Tetap",
+          "w": "Tetap",
+          "start": 58.647,
+          "end": 58.747,
+          "t0": 58.647,
+          "t1": 58.747,
+          "lt_s": 8.897,
+          "lt_e": 8.997
+        },
+        {
+          "word": "dalam",
+          "w": "dalam",
+          "start": 58.747,
+          "end": 58.787,
+          "t0": 58.747,
+          "t1": 58.787,
+          "lt_s": 8.997,
+          "lt_e": 9.037
+        },
+        {
+          "word": "batas",
+          "w": "batas",
+          "start": 58.787,
+          "end": 59.123,
+          "t0": 58.787,
+          "t1": 59.123,
+          "lt_s": 9.037,
+          "lt_e": 9.373
+        },
+        {
+          "word": "kewenangan",
+          "w": "kewenangan",
+          "start": 59.123,
+          "end": 59.587,
+          "t0": 59.123,
+          "t1": 59.587,
+          "lt_s": 9.373,
+          "lt_e": 9.837
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 59.587,
+          "end": 59.753,
+          "t0": 59.587,
+          "t1": 59.753,
+          "lt_s": 9.837,
+          "lt_e": 10.003
+        },
+        {
+          "word": "kebijakan",
+          "w": "kebijakan",
+          "start": 59.753,
+          "end": 60.262,
+          "t0": 59.753,
+          "t1": 60.262,
+          "lt_s": 10.003,
+          "lt_e": 10.512
+        },
+        {
+          "word": "perusahaan.",
+          "w": "perusahaan.",
+          "start": 60.262,
+          "end": 61.102,
+          "t0": 60.262,
+          "t1": 61.102,
+          "lt_s": 10.512,
+          "lt_e": 11.352
+        }
+      ]
+    },
+    {
+      "idx": 7,
+      "id": "04A",
+      "code": "04A",
+      "file": "s04a.jpg",
+      "scene": "SC05 · Langkah 1 — Buying Center",
+      "title": "Langkah 1: Aktivitas Sibuk 5 Ruangan & 5 Badge Peran di Atas Kepala Karakter",
+      "setSetup": "Cutaway 2 Lantai Buying Center Aktif",
+      "size": "Wide Multi-Room Ensemble",
+      "angle": "Eye-level 28mm",
+      "camMove": "Guided Room Tour Lt.1 z1.22 → Lt.2 z1.20 → Pull-Back 5-Role Reveal z1.00",
+      "lens": "28mm",
+      "start": 61.95,
+      "end": 75.8,
+      "inT": 64.2,
+      "midT": 72.3,
+      "peakT": 75.25,
+      "sfx": [
+        {
+          "t": 62.1,
+          "type": "tick",
+          "x": 160,
+          "label": "04A Step 1/6 badge"
+        },
+        {
+          "t": 63.4,
+          "type": "typing",
+          "x": 520,
+          "dur": 1.8,
+          "label": "04A Busy IT & Procurement activity"
+        },
+        {
+          "t": 70.85,
+          "type": "card_pop",
+          "x": 565,
+          "label": "04A Pengguna"
+        },
+        {
+          "t": 71.38,
+          "type": "card_pop",
+          "x": 495,
+          "label": "04A Pemberi Pengaruh"
+        },
+        {
+          "t": 72.35,
+          "type": "card_pop",
+          "x": 985,
+          "label": "04A Pembeli"
+        },
+        {
+          "t": 73.16,
+          "type": "card_pop",
+          "x": 1485,
+          "label": "04A Pengambil Keputusan"
+        },
+        {
+          "t": 74.21,
+          "type": "card_pop",
+          "x": 1345,
+          "label": "04A Penjaga Akses"
+        }
+      ],
+      "label": "04A · Langkah 1: Aktivitas Sibuk 5 Ruangan & 5 Badge Peran di Atas Kepala Karakter",
+      "vStart": 61.95,
+      "vEnd": 75.8,
+      "dur": 13.85,
+      "frames": 415,
+      "vo_text": "Langkah pertama, kenali pihak yang terlibat. Pembelian organisasi melibatkan buying center, yaitu sekelompok orang dengan peran berbeda, pengguna, pemberi pengaruh, pembeli, pengambil keputusan, dan penjaga akses.",
+      "vo": "Langkah pertama, kenali pihak yang terlibat. Pembelian organisasi melibatkan buying center, yaitu sekelompok orang dengan peran berbeda, pengguna, pemberi pengaruh, pembeli, pengambil keputusan, dan penjaga akses.",
+      "words": [
+        {
+          "word": "Langkah",
+          "w": "Langkah",
+          "start": 62.495,
+          "end": 62.97,
+          "t0": 62.495,
+          "t1": 62.97,
+          "lt_s": 0.545,
+          "lt_e": 1.02
+        },
+        {
+          "word": "pertama,",
+          "w": "pertama,",
+          "start": 62.97,
+          "end": 63.091,
+          "t0": 62.97,
+          "t1": 63.091,
+          "lt_s": 1.02,
+          "lt_e": 1.141
+        },
+        {
+          "word": "kenali",
+          "w": "kenali",
+          "start": 63.091,
+          "end": 63.401,
+          "t0": 63.091,
+          "t1": 63.401,
+          "lt_s": 1.141,
+          "lt_e": 1.451
+        },
+        {
+          "word": "pihak",
+          "w": "pihak",
+          "start": 63.401,
+          "end": 63.655,
+          "t0": 63.401,
+          "t1": 63.655,
+          "lt_s": 1.451,
+          "lt_e": 1.705
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 63.655,
+          "end": 63.865,
+          "t0": 63.655,
+          "t1": 63.865,
+          "lt_s": 1.705,
+          "lt_e": 1.915
+        },
+        {
+          "word": "terlibat.",
+          "w": "terlibat.",
+          "start": 63.865,
+          "end": 64.55,
+          "t0": 63.865,
+          "t1": 64.55,
+          "lt_s": 1.915,
+          "lt_e": 2.6
+        },
+        {
+          "word": "Pembelian",
+          "w": "Pembelian",
+          "start": 65.625,
+          "end": 66.1,
+          "t0": 65.625,
+          "t1": 66.1,
+          "lt_s": 3.675,
+          "lt_e": 4.15
+        },
+        {
+          "word": "organisasi",
+          "w": "organisasi",
+          "start": 66.1,
+          "end": 66.31,
+          "t0": 66.1,
+          "t1": 66.31,
+          "lt_s": 4.15,
+          "lt_e": 4.36
+        },
+        {
+          "word": "melibatkan",
+          "w": "melibatkan",
+          "start": 66.31,
+          "end": 66.862,
+          "t0": 66.31,
+          "t1": 66.862,
+          "lt_s": 4.36,
+          "lt_e": 4.912
+        },
+        {
+          "word": "buying",
+          "w": "buying",
+          "start": 66.862,
+          "end": 67.204,
+          "t0": 66.862,
+          "t1": 67.204,
+          "lt_s": 4.912,
+          "lt_e": 5.254
+        },
+        {
+          "word": "center,",
+          "w": "center,",
+          "start": 67.204,
+          "end": 67.723,
+          "t0": 67.204,
+          "t1": 67.723,
+          "lt_s": 5.254,
+          "lt_e": 5.773
+        },
+        {
+          "word": "yaitu",
+          "w": "yaitu",
+          "start": 68.426,
+          "end": 68.466,
+          "t0": 68.426,
+          "t1": 68.466,
+          "lt_s": 6.476,
+          "lt_e": 6.516
+        },
+        {
+          "word": "sekelompok",
+          "w": "sekelompok",
+          "start": 68.466,
+          "end": 68.9,
+          "t0": 68.466,
+          "t1": 68.9,
+          "lt_s": 6.516,
+          "lt_e": 6.95
+        },
+        {
+          "word": "orang",
+          "w": "orang",
+          "start": 68.9,
+          "end": 69.12,
+          "t0": 68.9,
+          "t1": 69.12,
+          "lt_s": 6.95,
+          "lt_e": 7.17
+        },
+        {
+          "word": "dengan",
+          "w": "dengan",
+          "start": 69.12,
+          "end": 69.451,
+          "t0": 69.12,
+          "t1": 69.451,
+          "lt_s": 7.17,
+          "lt_e": 7.501
+        },
+        {
+          "word": "peran",
+          "w": "peran",
+          "start": 69.451,
+          "end": 69.715,
+          "t0": 69.451,
+          "t1": 69.715,
+          "lt_s": 7.501,
+          "lt_e": 7.765
+        },
+        {
+          "word": "berbeda,",
+          "w": "berbeda,",
+          "start": 69.715,
+          "end": 70.277,
+          "t0": 69.715,
+          "t1": 70.277,
+          "lt_s": 7.765,
+          "lt_e": 8.327
+        },
+        {
+          "word": "pengguna,",
+          "w": "pengguna,",
+          "start": 70.904,
+          "end": 71.379,
+          "t0": 70.904,
+          "t1": 71.379,
+          "lt_s": 8.954,
+          "lt_e": 9.429
+        },
+        {
+          "word": "pemberi",
+          "w": "pemberi",
+          "start": 71.379,
+          "end": 71.744,
+          "t0": 71.379,
+          "t1": 71.744,
+          "lt_s": 9.429,
+          "lt_e": 9.794
+        },
+        {
+          "word": "pengaruh,",
+          "w": "pengaruh,",
+          "start": 71.744,
+          "end": 72.352,
+          "t0": 71.744,
+          "t1": 72.352,
+          "lt_s": 9.794,
+          "lt_e": 10.402
+        },
+        {
+          "word": "pembeli,",
+          "w": "pembeli,",
+          "start": 72.352,
+          "end": 73.159,
+          "t0": 72.352,
+          "t1": 73.159,
+          "lt_s": 10.402,
+          "lt_e": 11.209
+        },
+        {
+          "word": "pengambil",
+          "w": "pengambil",
+          "start": 73.159,
+          "end": 73.436,
+          "t0": 73.159,
+          "t1": 73.436,
+          "lt_s": 11.209,
+          "lt_e": 11.486
+        },
+        {
+          "word": "keputusan,",
+          "w": "keputusan,",
+          "start": 73.436,
+          "end": 74.022,
+          "t0": 73.436,
+          "t1": 74.022,
+          "lt_s": 11.486,
+          "lt_e": 12.072
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 74.022,
+          "end": 74.21,
+          "t0": 74.022,
+          "t1": 74.21,
+          "lt_s": 12.072,
+          "lt_e": 12.26
+        },
+        {
+          "word": "penjaga",
+          "w": "penjaga",
+          "start": 74.21,
+          "end": 74.641,
+          "t0": 74.21,
+          "t1": 74.641,
+          "lt_s": 12.26,
+          "lt_e": 12.691
+        },
+        {
+          "word": "akses.",
+          "w": "akses.",
+          "start": 74.641,
+          "end": 75.172,
+          "t0": 74.641,
+          "t1": 75.172,
+          "lt_s": 12.691,
+          "lt_e": 13.222
+        }
+      ]
+    },
+    {
+      "idx": 8,
+      "id": "04B",
+      "code": "04B",
+      "file": "s04b.jpg",
+      "scene": "SC05 · Peran Champion Internal",
+      "title": "Kamera Menembus Kaca Koridor Masuk ke Ruang Rapat & Menyorot Champion Mas Joko",
+      "setSetup": "Koridor Kaca → Masuk Menembus Kaca ke Mas Joko",
+      "size": "Wide Corridor → Medium Close-Up Champion → Room Wide",
+      "angle": "Eye-level 50mm",
+      "camMove": "Corridor Wide z1.00 → Zoom Pass-Through Glass onto Mas Joko z1.38 → Boardroom z1.12",
+      "lens": "50mm",
+      "start": 75.8,
+      "end": 84.7,
+      "inT": 76.7,
+      "midT": 80.5,
+      "peakT": 84.1,
+      "sfx": [
+        {
+          "t": 77.6,
+          "type": "sub_pop",
+          "x": 640,
+          "label": "04B Bubble Joko defends solution"
+        },
+        {
+          "t": 79.05,
+          "type": "check",
+          "x": 685,
+          "label": "04B Champion Internal badge"
+        }
+      ],
+      "label": "04B · Kamera Menembus Kaca Koridor Masuk ke Ruang Rapat & Menyorot Champion Mas Joko",
+      "vStart": 75.8,
+      "vEnd": 84.7,
+      "dur": 8.9,
+      "frames": 267,
+      "vo_text": "Banyak pengelola hubungan menambahkan satu peran lagi, yaitu champion, pihak internal pelanggan yang membela solusimu di ruang rapat yang tidak kamu hadiri.",
+      "vo": "Banyak pengelola hubungan menambahkan satu peran lagi, yaitu champion, pihak internal pelanggan yang membela solusimu di ruang rapat yang tidak kamu hadiri.",
+      "words": [
+        {
+          "word": "Banyak",
+          "w": "Banyak",
+          "start": 76.132,
+          "end": 76.553,
+          "t0": 76.132,
+          "t1": 76.553,
+          "lt_s": 0.332,
+          "lt_e": 0.753
+        },
+        {
+          "word": "pengelola",
+          "w": "pengelola",
+          "start": 76.553,
+          "end": 76.808,
+          "t0": 76.553,
+          "t1": 76.808,
+          "lt_s": 0.753,
+          "lt_e": 1.008
+        },
+        {
+          "word": "hubungan",
+          "w": "hubungan",
+          "start": 76.808,
+          "end": 77.218,
+          "t0": 76.808,
+          "t1": 77.218,
+          "lt_s": 1.008,
+          "lt_e": 1.418
+        },
+        {
+          "word": "menambahkan",
+          "w": "menambahkan",
+          "start": 77.218,
+          "end": 77.783,
+          "t0": 77.218,
+          "t1": 77.783,
+          "lt_s": 1.418,
+          "lt_e": 1.983
+        },
+        {
+          "word": "satu",
+          "w": "satu",
+          "start": 77.783,
+          "end": 77.993,
+          "t0": 77.783,
+          "t1": 77.993,
+          "lt_s": 1.983,
+          "lt_e": 2.193
+        },
+        {
+          "word": "peran",
+          "w": "peran",
+          "start": 77.993,
+          "end": 78.392,
+          "t0": 77.993,
+          "t1": 78.392,
+          "lt_s": 2.193,
+          "lt_e": 2.592
+        },
+        {
+          "word": "lagi,",
+          "w": "lagi,",
+          "start": 78.392,
+          "end": 78.724,
+          "t0": 78.392,
+          "t1": 78.724,
+          "lt_s": 2.592,
+          "lt_e": 2.924
+        },
+        {
+          "word": "yaitu",
+          "w": "yaitu",
+          "start": 78.724,
+          "end": 79.023,
+          "t0": 78.724,
+          "t1": 79.023,
+          "lt_s": 2.924,
+          "lt_e": 3.223
+        },
+        {
+          "word": "champion,",
+          "w": "champion,",
+          "start": 79.023,
+          "end": 79.676,
+          "t0": 79.023,
+          "t1": 79.676,
+          "lt_s": 3.223,
+          "lt_e": 3.876
+        },
+        {
+          "word": "pihak",
+          "w": "pihak",
+          "start": 80.608,
+          "end": 80.996,
+          "t0": 80.608,
+          "t1": 80.996,
+          "lt_s": 4.808,
+          "lt_e": 5.196
+        },
+        {
+          "word": "internal",
+          "w": "internal",
+          "start": 80.996,
+          "end": 81.106,
+          "t0": 80.996,
+          "t1": 81.106,
+          "lt_s": 5.196,
+          "lt_e": 5.306
+        },
+        {
+          "word": "pelanggan",
+          "w": "pelanggan",
+          "start": 81.106,
+          "end": 81.527,
+          "t0": 81.106,
+          "t1": 81.527,
+          "lt_s": 5.306,
+          "lt_e": 5.727
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 81.527,
+          "end": 81.682,
+          "t0": 81.527,
+          "t1": 81.682,
+          "lt_s": 5.727,
+          "lt_e": 5.882
+        },
+        {
+          "word": "membela",
+          "w": "membela",
+          "start": 81.682,
+          "end": 81.992,
+          "t0": 81.682,
+          "t1": 81.992,
+          "lt_s": 5.882,
+          "lt_e": 6.192
+        },
+        {
+          "word": "solusimu",
+          "w": "solusimu",
+          "start": 81.992,
+          "end": 82.347,
+          "t0": 81.992,
+          "t1": 82.347,
+          "lt_s": 6.192,
+          "lt_e": 6.547
+        },
+        {
+          "word": "di",
+          "w": "di",
+          "start": 82.347,
+          "end": 82.435,
+          "t0": 82.347,
+          "t1": 82.435,
+          "lt_s": 6.547,
+          "lt_e": 6.635
+        },
+        {
+          "word": "ruang",
+          "w": "ruang",
+          "start": 82.435,
+          "end": 82.779,
+          "t0": 82.435,
+          "t1": 82.779,
+          "lt_s": 6.635,
+          "lt_e": 6.979
+        },
+        {
+          "word": "rapat",
+          "w": "rapat",
+          "start": 82.779,
+          "end": 82.878,
+          "t0": 82.779,
+          "t1": 82.878,
+          "lt_s": 6.979,
+          "lt_e": 7.078
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 82.878,
+          "end": 83.056,
+          "t0": 82.878,
+          "t1": 83.056,
+          "lt_s": 7.078,
+          "lt_e": 7.256
+        },
+        {
+          "word": "tidak",
+          "w": "tidak",
+          "start": 83.056,
+          "end": 83.299,
+          "t0": 83.056,
+          "t1": 83.299,
+          "lt_s": 7.256,
+          "lt_e": 7.499
+        },
+        {
+          "word": "kamu",
+          "w": "kamu",
+          "start": 83.299,
+          "end": 83.454,
+          "t0": 83.299,
+          "t1": 83.454,
+          "lt_s": 7.499,
+          "lt_e": 7.654
+        },
+        {
+          "word": "hadiri.",
+          "w": "hadiri.",
+          "start": 83.454,
+          "end": 83.997,
+          "t0": 83.454,
+          "t1": 83.997,
+          "lt_s": 7.654,
+          "lt_e": 8.197
+        }
+      ]
+    },
+    {
+      "idx": 9,
+      "id": "04C",
+      "code": "04C",
+      "file": "s04c.jpg",
+      "scene": "SC05 · Pemetaan 3 Tokoh PT Mitra Logistik",
+      "title": "Active OTS Rani Bekerja di Komputer → Rack-Focus Zoom Masuk ke Layar Langkah 2",
+      "setSetup": "50mm Active OTS Meja Rani → Zoom-In ke Layar Monitor",
+      "size": "Active OTS → Zoom-Into-Screen",
+      "angle": "Over-The-Shoulder 50mm",
+      "camMove": "Active OTS Work z1.00→1.05 → Rack-Focus Zoom-In Into Monitor z1.56",
+      "lens": "50mm",
+      "start": 84.7,
+      "end": 93.6,
+      "inT": 85.65,
+      "midT": 88.5,
+      "peakT": 92.4,
+      "sfx": [
+        {
+          "t": 85.5,
+          "type": "typing",
+          "x": 720,
+          "dur": 1.8,
+          "label": "04C Rani types CRM Buying Center"
+        },
+        {
+          "t": 86.35,
+          "type": "card_pop",
+          "x": 760,
+          "label": "04C Pak Darma Pengambil Keputusan"
+        },
+        {
+          "t": 89.2,
+          "type": "card_pop",
+          "x": 1155,
+          "label": "04C Bu Wulan Pembeli"
+        },
+        {
+          "t": 91.15,
+          "type": "card_pop",
+          "x": 1545,
+          "label": "04C Mas Joko Pengguna"
+        }
+      ],
+      "label": "04C · Active OTS Rani Bekerja di Komputer → Rack-Focus Zoom Masuk ke Layar Langkah 2",
+      "vStart": 84.7,
+      "vEnd": 93.6,
+      "dur": 8.9,
+      "frames": 267,
+      "vo_text": "Pada PT Mitra Logistik, kepala operasional adalah pengambil keputusan, manajer pengadaan adalah pembeli, dan koordinator gudang adalah pengguna.",
+      "vo": "Pada PT Mitra Logistik, kepala operasional adalah pengambil keputusan, manajer pengadaan adalah pembeli, dan koordinator gudang adalah pengguna.",
+      "words": [
+        {
+          "word": "Pada",
+          "w": "Pada",
+          "start": 85.284,
+          "end": 85.324,
+          "t0": 85.284,
+          "t1": 85.324,
+          "lt_s": 0.584,
+          "lt_e": 0.624
+        },
+        {
+          "word": "PT",
+          "w": "PT",
+          "start": 85.324,
+          "end": 85.406,
+          "t0": 85.324,
+          "t1": 85.406,
+          "lt_s": 0.624,
+          "lt_e": 0.706
+        },
+        {
+          "word": "Mitra",
+          "w": "Mitra",
+          "start": 85.406,
+          "end": 85.76,
+          "t0": 85.406,
+          "t1": 85.76,
+          "lt_s": 0.706,
+          "lt_e": 1.06
+        },
+        {
+          "word": "Logistik,",
+          "w": "Logistik,",
+          "start": 85.76,
+          "end": 86.368,
+          "t0": 85.76,
+          "t1": 86.368,
+          "lt_s": 1.06,
+          "lt_e": 1.668
+        },
+        {
+          "word": "kepala",
+          "w": "kepala",
+          "start": 86.368,
+          "end": 86.656,
+          "t0": 86.368,
+          "t1": 86.656,
+          "lt_s": 1.668,
+          "lt_e": 1.956
+        },
+        {
+          "word": "operasional",
+          "w": "operasional",
+          "start": 86.656,
+          "end": 87.164,
+          "t0": 86.656,
+          "t1": 87.164,
+          "lt_s": 1.956,
+          "lt_e": 2.464
+        },
+        {
+          "word": "adalah",
+          "w": "adalah",
+          "start": 87.164,
+          "end": 87.54,
+          "t0": 87.164,
+          "t1": 87.54,
+          "lt_s": 2.464,
+          "lt_e": 2.84
+        },
+        {
+          "word": "pengambil",
+          "w": "pengambil",
+          "start": 87.54,
+          "end": 87.872,
+          "t0": 87.54,
+          "t1": 87.872,
+          "lt_s": 2.84,
+          "lt_e": 3.172
+        },
+        {
+          "word": "keputusan,",
+          "w": "keputusan,",
+          "start": 87.872,
+          "end": 88.447,
+          "t0": 87.872,
+          "t1": 88.447,
+          "lt_s": 3.172,
+          "lt_e": 3.747
+        },
+        {
+          "word": "manajer",
+          "w": "manajer",
+          "start": 89.217,
+          "end": 89.339,
+          "t0": 89.217,
+          "t1": 89.339,
+          "lt_s": 4.517,
+          "lt_e": 4.639
+        },
+        {
+          "word": "pengadaan",
+          "w": "pengadaan",
+          "start": 89.339,
+          "end": 89.714,
+          "t0": 89.339,
+          "t1": 89.714,
+          "lt_s": 4.639,
+          "lt_e": 5.014
+        },
+        {
+          "word": "adalah",
+          "w": "adalah",
+          "start": 89.714,
+          "end": 90.068,
+          "t0": 89.714,
+          "t1": 90.068,
+          "lt_s": 5.014,
+          "lt_e": 5.368
+        },
+        {
+          "word": "pembeli,",
+          "w": "pembeli,",
+          "start": 90.068,
+          "end": 90.653,
+          "t0": 90.068,
+          "t1": 90.653,
+          "lt_s": 5.368,
+          "lt_e": 5.953
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 91.02,
+          "end": 91.146,
+          "t0": 91.02,
+          "t1": 91.146,
+          "lt_s": 6.32,
+          "lt_e": 6.446
+        },
+        {
+          "word": "koordinator",
+          "w": "koordinator",
+          "start": 91.146,
+          "end": 91.739,
+          "t0": 91.146,
+          "t1": 91.739,
+          "lt_s": 6.446,
+          "lt_e": 7.039
+        },
+        {
+          "word": "gudang",
+          "w": "gudang",
+          "start": 91.739,
+          "end": 91.981,
+          "t0": 91.739,
+          "t1": 91.981,
+          "lt_s": 7.039,
+          "lt_e": 7.281
+        },
+        {
+          "word": "adalah",
+          "w": "adalah",
+          "start": 91.981,
+          "end": 92.332,
+          "t0": 91.981,
+          "t1": 92.332,
+          "lt_s": 7.281,
+          "lt_e": 7.632
+        },
+        {
+          "word": "pengguna.",
+          "w": "pengguna.",
+          "start": 92.332,
+          "end": 92.892,
+          "t0": 92.332,
+          "t1": 92.892,
+          "lt_s": 7.632,
+          "lt_e": 8.192
+        }
+      ]
+    },
+    {
+      "idx": 10,
+      "id": "05A",
+      "code": "05A",
+      "file": "s05a.jpg",
+      "scene": "SC06 · Langkah 2 — Bukti Perilaku vs Keramahan",
+      "title": "Layar Penuh Skala -3..+3 & 3 Bukti → Shutter Flash → Full ke Split Lobi Ramah vs 0 Balasan",
+      "setSetup": "Layar Penuh CRM Langkah 2 → Shutter Flash → Full-to-Split Lobi",
+      "size": "Full-Screen UI → Full-to-Split Live",
+      "angle": "Screen Full 0° → Eye-level 35mm",
+      "camMove": "Seamless Zoom-Into-Screen Full UI z1.00 → Camera Shutter Flash → Full-to-Split Reveal",
+      "lens": "35mm",
+      "start": 93.6,
+      "end": 115.9,
+      "inT": 99.8,
+      "midT": 110.8,
+      "peakT": 115.4,
+      "sfx": [
+        {
+          "t": 93.8,
+          "type": "tick",
+          "x": 160,
+          "label": "05A Step 2/6 badge"
+        },
+        {
+          "t": 97.2,
+          "type": "sub_pop",
+          "x": 960,
+          "label": "05A Skala -3 s.d. +3"
+        },
+        {
+          "t": 99.8,
+          "type": "card_pop",
+          "x": 1580,
+          "label": "05A Kode U Belum Dikenal"
+        },
+        {
+          "t": 105,
+          "type": "sub_pop",
+          "x": 420,
+          "label": "05A Bukti 1 Mulai Kontak"
+        },
+        {
+          "t": 107.8,
+          "type": "sub_pop",
+          "x": 960,
+          "label": "05A Bukti 2 Bagi Informasi"
+        },
+        {
+          "t": 110,
+          "type": "check",
+          "x": 1500,
+          "label": "05A Bukti 3 Sebut Baik Perusahaan"
+        },
+        {
+          "t": 112.34,
+          "type": "shutter_flash",
+          "x": 960,
+          "label": "05A Camera shutter flash transition"
+        },
+        {
+          "t": 113.75,
+          "type": "wipe",
+          "x": 960,
+          "dur": 0.42,
+          "label": "05A Full to split screen open"
+        },
+        {
+          "t": 114.2,
+          "type": "cross",
+          "x": 1445,
+          "label": "05A Keramahan Bukanlah Bukti"
+        }
+      ],
+      "label": "05A · Layar Penuh Skala -3..+3 & 3 Bukti → Shutter Flash → Full ke Split Lobi Ramah vs 0 Balasan",
+      "vStart": 93.6,
+      "vEnd": 115.9,
+      "dur": 22.3,
+      "frames": 669,
+      "vo_text": "Langkah kedua, ukur kekuatan hubungan dengan skala minus 3 sampai plus 3, dan huruf U untuk pihak yang belum dikenal. Dasarnya adalah bukti perilaku, yaitu seberapa sering ia memulai kontak, seberapa terbuka berbagi informasi, dan bagaimana ia menyebut perusahaanmu. Keramahan bukanlah bukti.",
+      "vo": "Langkah kedua, ukur kekuatan hubungan dengan skala minus 3 sampai plus 3, dan huruf U untuk pihak yang belum dikenal. Dasarnya adalah bukti perilaku, yaitu seberapa sering ia memulai kontak, seberapa terbuka berbagi informasi, dan bagaimana ia menyebut perusahaanmu. Keramahan bukanlah bukti.",
+      "words": [
+        {
+          "word": "Langkah",
+          "w": "Langkah",
+          "start": 94.181,
+          "end": 94.502,
+          "t0": 94.181,
+          "t1": 94.502,
+          "lt_s": 0.581,
+          "lt_e": 0.902
+        },
+        {
+          "word": "kedua,",
+          "w": "kedua,",
+          "start": 94.502,
+          "end": 94.978,
+          "t0": 94.502,
+          "t1": 94.978,
+          "lt_s": 0.902,
+          "lt_e": 1.378
+        },
+        {
+          "word": "ukur",
+          "w": "ukur",
+          "start": 94.978,
+          "end": 95.243,
+          "t0": 94.978,
+          "t1": 95.243,
+          "lt_s": 1.378,
+          "lt_e": 1.643
+        },
+        {
+          "word": "kekuatan",
+          "w": "kekuatan",
+          "start": 95.243,
+          "end": 95.786,
+          "t0": 95.243,
+          "t1": 95.786,
+          "lt_s": 1.643,
+          "lt_e": 2.186
+        },
+        {
+          "word": "hubungan",
+          "w": "hubungan",
+          "start": 95.786,
+          "end": 96.427,
+          "t0": 95.786,
+          "t1": 96.427,
+          "lt_s": 2.186,
+          "lt_e": 2.827
+        },
+        {
+          "word": "dengan",
+          "w": "dengan",
+          "start": 96.427,
+          "end": 96.881,
+          "t0": 96.427,
+          "t1": 96.881,
+          "lt_s": 2.827,
+          "lt_e": 3.281
+        },
+        {
+          "word": "skala",
+          "w": "skala",
+          "start": 96.881,
+          "end": 97.246,
+          "t0": 96.881,
+          "t1": 97.246,
+          "lt_s": 3.281,
+          "lt_e": 3.646
+        },
+        {
+          "word": "minus",
+          "w": "minus",
+          "start": 97.246,
+          "end": 97.623,
+          "t0": 97.246,
+          "t1": 97.623,
+          "lt_s": 3.646,
+          "lt_e": 4.023
+        },
+        {
+          "word": "3",
+          "w": "3",
+          "start": 97.623,
+          "end": 97.933,
+          "t0": 97.623,
+          "t1": 97.933,
+          "lt_s": 4.023,
+          "lt_e": 4.333
+        },
+        {
+          "word": "sampai",
+          "w": "sampai",
+          "start": 97.933,
+          "end": 98.408,
+          "t0": 97.933,
+          "t1": 98.408,
+          "lt_s": 4.333,
+          "lt_e": 4.808
+        },
+        {
+          "word": "plus",
+          "w": "plus",
+          "start": 98.408,
+          "end": 98.652,
+          "t0": 98.408,
+          "t1": 98.652,
+          "lt_s": 4.808,
+          "lt_e": 5.052
+        },
+        {
+          "word": "3,",
+          "w": "3,",
+          "start": 98.652,
+          "end": 98.862,
+          "t0": 98.652,
+          "t1": 98.862,
+          "lt_s": 5.052,
+          "lt_e": 5.262
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 99.688,
+          "end": 99.728,
+          "t0": 99.688,
+          "t1": 99.728,
+          "lt_s": 6.088,
+          "lt_e": 6.128
+        },
+        {
+          "word": "huruf",
+          "w": "huruf",
+          "start": 99.728,
+          "end": 99.854,
+          "t0": 99.728,
+          "t1": 99.854,
+          "lt_s": 6.128,
+          "lt_e": 6.254
+        },
+        {
+          "word": "U",
+          "w": "U",
+          "start": 99.854,
+          "end": 99.909,
+          "t0": 99.854,
+          "t1": 99.909,
+          "lt_s": 6.254,
+          "lt_e": 6.309
+        },
+        {
+          "word": "untuk",
+          "w": "untuk",
+          "start": 99.909,
+          "end": 100.252,
+          "t0": 99.909,
+          "t1": 100.252,
+          "lt_s": 6.309,
+          "lt_e": 6.652
+        },
+        {
+          "word": "pihak",
+          "w": "pihak",
+          "start": 100.252,
+          "end": 100.562,
+          "t0": 100.252,
+          "t1": 100.562,
+          "lt_s": 6.652,
+          "lt_e": 6.962
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 100.562,
+          "end": 100.916,
+          "t0": 100.562,
+          "t1": 100.916,
+          "lt_s": 6.962,
+          "lt_e": 7.316
+        },
+        {
+          "word": "belum",
+          "w": "belum",
+          "start": 100.916,
+          "end": 101.17,
+          "t0": 100.916,
+          "t1": 101.17,
+          "lt_s": 7.316,
+          "lt_e": 7.57
+        },
+        {
+          "word": "dikenal.",
+          "w": "dikenal.",
+          "start": 101.17,
+          "end": 101.9,
+          "t0": 101.17,
+          "t1": 101.9,
+          "lt_s": 7.57,
+          "lt_e": 8.3
+        },
+        {
+          "word": "Dasarnya",
+          "w": "Dasarnya",
+          "start": 103.209,
+          "end": 103.375,
+          "t0": 103.209,
+          "t1": 103.375,
+          "lt_s": 9.609,
+          "lt_e": 9.775
+        },
+        {
+          "word": "adalah",
+          "w": "adalah",
+          "start": 103.375,
+          "end": 103.774,
+          "t0": 103.375,
+          "t1": 103.774,
+          "lt_s": 9.775,
+          "lt_e": 10.174
+        },
+        {
+          "word": "bukti",
+          "w": "bukti",
+          "start": 103.774,
+          "end": 104.061,
+          "t0": 103.774,
+          "t1": 104.061,
+          "lt_s": 10.174,
+          "lt_e": 10.461
+        },
+        {
+          "word": "perilaku,",
+          "w": "perilaku,",
+          "start": 104.061,
+          "end": 104.825,
+          "t0": 104.061,
+          "t1": 104.825,
+          "lt_s": 10.461,
+          "lt_e": 11.225
+        },
+        {
+          "word": "yaitu",
+          "w": "yaitu",
+          "start": 104.825,
+          "end": 105.124,
+          "t0": 104.825,
+          "t1": 105.124,
+          "lt_s": 11.225,
+          "lt_e": 11.524
+        },
+        {
+          "word": "seberapa",
+          "w": "seberapa",
+          "start": 105.124,
+          "end": 105.622,
+          "t0": 105.124,
+          "t1": 105.622,
+          "lt_s": 11.524,
+          "lt_e": 12.022
+        },
+        {
+          "word": "sering",
+          "w": "sering",
+          "start": 105.622,
+          "end": 105.998,
+          "t0": 105.622,
+          "t1": 105.998,
+          "lt_s": 12.022,
+          "lt_e": 12.398
+        },
+        {
+          "word": "ia",
+          "w": "ia",
+          "start": 105.998,
+          "end": 106.12,
+          "t0": 105.998,
+          "t1": 106.12,
+          "lt_s": 12.398,
+          "lt_e": 12.52
+        },
+        {
+          "word": "memulai",
+          "w": "memulai",
+          "start": 106.12,
+          "end": 106.64,
+          "t0": 106.12,
+          "t1": 106.64,
+          "lt_s": 12.52,
+          "lt_e": 13.04
+        },
+        {
+          "word": "kontak,",
+          "w": "kontak,",
+          "start": 106.64,
+          "end": 107.194,
+          "t0": 106.64,
+          "t1": 107.194,
+          "lt_s": 13.04,
+          "lt_e": 13.594
+        },
+        {
+          "word": "seberapa",
+          "w": "seberapa",
+          "start": 107.883,
+          "end": 108.049,
+          "t0": 107.883,
+          "t1": 108.049,
+          "lt_s": 14.283,
+          "lt_e": 14.449
+        },
+        {
+          "word": "terbuka",
+          "w": "terbuka",
+          "start": 108.049,
+          "end": 108.447,
+          "t0": 108.049,
+          "t1": 108.447,
+          "lt_s": 14.449,
+          "lt_e": 14.847
+        },
+        {
+          "word": "berbagi",
+          "w": "berbagi",
+          "start": 108.447,
+          "end": 109.111,
+          "t0": 108.447,
+          "t1": 109.111,
+          "lt_s": 14.847,
+          "lt_e": 15.511
+        },
+        {
+          "word": "informasi,",
+          "w": "informasi,",
+          "start": 109.111,
+          "end": 109.586,
+          "t0": 109.111,
+          "t1": 109.586,
+          "lt_s": 15.511,
+          "lt_e": 15.986
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 110.001,
+          "end": 110.132,
+          "t0": 110.001,
+          "t1": 110.132,
+          "lt_s": 16.401,
+          "lt_e": 16.532
+        },
+        {
+          "word": "bagaimana",
+          "w": "bagaimana",
+          "start": 110.132,
+          "end": 110.652,
+          "t0": 110.132,
+          "t1": 110.652,
+          "lt_s": 16.532,
+          "lt_e": 17.052
+        },
+        {
+          "word": "ia",
+          "w": "ia",
+          "start": 110.652,
+          "end": 110.773,
+          "t0": 110.652,
+          "t1": 110.773,
+          "lt_s": 17.052,
+          "lt_e": 17.173
+        },
+        {
+          "word": "menyebut",
+          "w": "menyebut",
+          "start": 110.773,
+          "end": 111.249,
+          "t0": 110.773,
+          "t1": 111.249,
+          "lt_s": 17.173,
+          "lt_e": 17.649
+        },
+        {
+          "word": "perusahaanmu.",
+          "w": "perusahaanmu.",
+          "start": 111.249,
+          "end": 112.221,
+          "t0": 111.249,
+          "t1": 112.221,
+          "lt_s": 17.649,
+          "lt_e": 18.621
+        },
+        {
+          "word": "Keramahan",
+          "w": "Keramahan",
+          "start": 113.741,
+          "end": 113.962,
+          "t0": 113.741,
+          "t1": 113.962,
+          "lt_s": 20.141,
+          "lt_e": 20.362
+        },
+        {
+          "word": "bukanlah",
+          "w": "bukanlah",
+          "start": 113.962,
+          "end": 114.535,
+          "t0": 113.962,
+          "t1": 114.535,
+          "lt_s": 20.362,
+          "lt_e": 20.935
+        },
+        {
+          "word": "bukti.",
+          "w": "bukti.",
+          "start": 114.535,
+          "end": 115.151,
+          "t0": 114.535,
+          "t1": 115.151,
+          "lt_s": 20.935,
+          "lt_e": 21.551
+        }
+      ]
+    },
+    {
+      "idx": 11,
+      "id": "05B",
+      "code": "05B",
+      "file": "s05b.jpg",
+      "scene": "SC06 · Pencatatan Skor, Tanggal & Bukti Utama",
+      "title": "Active OTS Monitor CRM Rani: Profil Pak Darma (Skor 0) vs Mas Joko (Skor +2)",
+      "setSetup": "50mm Active OTS Meja Rani & Profil CRM",
+      "size": "Active OTS Workstation",
+      "angle": "Over-The-Shoulder 50mm",
+      "camMove": "Direct Push-In Skor 0 z1.22 → Pan Skor +2 z1.22 → Pull-Back Bukti Utama z1.00",
+      "lens": "50mm",
+      "start": 115.9,
+      "end": 130.2,
+      "inT": 119.2,
+      "midT": 125.81,
+      "peakT": 129.2,
+      "sfx": [
+        {
+          "t": 118.65,
+          "type": "tick",
+          "x": 860,
+          "label": "05B Skor 0 Pak Darma"
+        },
+        {
+          "t": 124.4,
+          "type": "check",
+          "x": 1380,
+          "label": "05B Skor +2 Mas Joko"
+        },
+        {
+          "t": 126.45,
+          "type": "typing",
+          "x": 720,
+          "dur": 2.4,
+          "label": "05B Rani types date & primary evidence"
+        }
+      ],
+      "label": "05B · Active OTS Monitor CRM Rani: Profil Pak Darma (Skor 0) vs Mas Joko (Skor +2)",
+      "vStart": 115.9,
+      "vEnd": 130.2,
+      "dur": 14.3,
+      "frames": 429,
+      "vo_text": "Kepala operasional yang belum pernah membalas diberi skor 0, sedangkan koordinator gudang yang rutin menelpun dan terbuka bermagi keluhan diberi skor plus 2. Catat setiap skor bersama tanggal dan satu bukti utamanya.",
+      "vo": "Kepala operasional yang belum pernah membalas diberi skor 0, sedangkan koordinator gudang yang rutin menelpun dan terbuka bermagi keluhan diberi skor plus 2. Catat setiap skor bersama tanggal dan satu bukti utamanya.",
+      "words": [
+        {
+          "word": "Kepala",
+          "w": "Kepala",
+          "start": 116.464,
+          "end": 116.575,
+          "t0": 116.464,
+          "t1": 116.575,
+          "lt_s": 0.564,
+          "lt_e": 0.675
+        },
+        {
+          "word": "operasional",
+          "w": "operasional",
+          "start": 116.575,
+          "end": 117.028,
+          "t0": 116.575,
+          "t1": 117.028,
+          "lt_s": 0.675,
+          "lt_e": 1.128
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 117.028,
+          "end": 117.216,
+          "t0": 117.028,
+          "t1": 117.216,
+          "lt_s": 1.128,
+          "lt_e": 1.316
+        },
+        {
+          "word": "belum",
+          "w": "belum",
+          "start": 117.216,
+          "end": 117.691,
+          "t0": 117.216,
+          "t1": 117.691,
+          "lt_s": 1.316,
+          "lt_e": 1.791
+        },
+        {
+          "word": "pernah",
+          "w": "pernah",
+          "start": 117.691,
+          "end": 117.868,
+          "t0": 117.691,
+          "t1": 117.868,
+          "lt_s": 1.791,
+          "lt_e": 1.968
+        },
+        {
+          "word": "membalas",
+          "w": "membalas",
+          "start": 117.868,
+          "end": 118.332,
+          "t0": 117.868,
+          "t1": 118.332,
+          "lt_s": 1.968,
+          "lt_e": 2.432
+        },
+        {
+          "word": "diberi",
+          "w": "diberi",
+          "start": 118.332,
+          "end": 118.686,
+          "t0": 118.332,
+          "t1": 118.686,
+          "lt_s": 2.432,
+          "lt_e": 2.786
+        },
+        {
+          "word": "skor",
+          "w": "skor",
+          "start": 118.686,
+          "end": 118.918,
+          "t0": 118.686,
+          "t1": 118.918,
+          "lt_s": 2.786,
+          "lt_e": 3.018
+        },
+        {
+          "word": "0,",
+          "w": "0,",
+          "start": 118.918,
+          "end": 119.338,
+          "t0": 118.918,
+          "t1": 119.338,
+          "lt_s": 3.018,
+          "lt_e": 3.438
+        },
+        {
+          "word": "sedangkan",
+          "w": "sedangkan",
+          "start": 120.265,
+          "end": 120.431,
+          "t0": 120.265,
+          "t1": 120.431,
+          "lt_s": 4.365,
+          "lt_e": 4.531
+        },
+        {
+          "word": "koordinator",
+          "w": "koordinator",
+          "start": 120.431,
+          "end": 121.051,
+          "t0": 120.431,
+          "t1": 121.051,
+          "lt_s": 4.531,
+          "lt_e": 5.151
+        },
+        {
+          "word": "gudang",
+          "w": "gudang",
+          "start": 121.051,
+          "end": 121.495,
+          "t0": 121.051,
+          "t1": 121.495,
+          "lt_s": 5.151,
+          "lt_e": 5.595
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 121.495,
+          "end": 121.672,
+          "t0": 121.495,
+          "t1": 121.672,
+          "lt_s": 5.595,
+          "lt_e": 5.772
+        },
+        {
+          "word": "rutin",
+          "w": "rutin",
+          "start": 121.672,
+          "end": 121.905,
+          "t0": 121.672,
+          "t1": 121.905,
+          "lt_s": 5.772,
+          "lt_e": 6.005
+        },
+        {
+          "word": "menelpun",
+          "w": "menelpun",
+          "start": 121.905,
+          "end": 122.381,
+          "t0": 121.905,
+          "t1": 122.381,
+          "lt_s": 6.005,
+          "lt_e": 6.481
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 122.381,
+          "end": 122.558,
+          "t0": 122.381,
+          "t1": 122.558,
+          "lt_s": 6.481,
+          "lt_e": 6.658
+        },
+        {
+          "word": "terbuka",
+          "w": "terbuka",
+          "start": 122.558,
+          "end": 122.968,
+          "t0": 122.558,
+          "t1": 122.968,
+          "lt_s": 6.658,
+          "lt_e": 7.068
+        },
+        {
+          "word": "bermagi",
+          "w": "bermagi",
+          "start": 122.968,
+          "end": 123.378,
+          "t0": 122.968,
+          "t1": 123.378,
+          "lt_s": 7.068,
+          "lt_e": 7.478
+        },
+        {
+          "word": "keluhan",
+          "w": "keluhan",
+          "start": 123.378,
+          "end": 123.855,
+          "t0": 123.378,
+          "t1": 123.855,
+          "lt_s": 7.478,
+          "lt_e": 7.955
+        },
+        {
+          "word": "diberi",
+          "w": "diberi",
+          "start": 123.855,
+          "end": 124.231,
+          "t0": 123.855,
+          "t1": 124.231,
+          "lt_s": 7.955,
+          "lt_e": 8.331
+        },
+        {
+          "word": "skor",
+          "w": "skor",
+          "start": 124.231,
+          "end": 124.486,
+          "t0": 124.231,
+          "t1": 124.486,
+          "lt_s": 8.331,
+          "lt_e": 8.586
+        },
+        {
+          "word": "plus",
+          "w": "plus",
+          "start": 124.486,
+          "end": 124.752,
+          "t0": 124.486,
+          "t1": 124.752,
+          "lt_s": 8.586,
+          "lt_e": 8.852
+        },
+        {
+          "word": "2.",
+          "w": "2.",
+          "start": 124.752,
+          "end": 125.184,
+          "t0": 124.752,
+          "t1": 125.184,
+          "lt_s": 8.852,
+          "lt_e": 9.284
+        },
+        {
+          "word": "Catat",
+          "w": "Catat",
+          "start": 126.422,
+          "end": 126.471,
+          "t0": 126.422,
+          "t1": 126.471,
+          "lt_s": 10.522,
+          "lt_e": 10.571
+        },
+        {
+          "word": "setiap",
+          "w": "setiap",
+          "start": 126.471,
+          "end": 126.665,
+          "t0": 126.471,
+          "t1": 126.665,
+          "lt_s": 10.571,
+          "lt_e": 10.765
+        },
+        {
+          "word": "skor",
+          "w": "skor",
+          "start": 126.665,
+          "end": 126.986,
+          "t0": 126.665,
+          "t1": 126.986,
+          "lt_s": 10.765,
+          "lt_e": 11.086
+        },
+        {
+          "word": "bersama",
+          "w": "bersama",
+          "start": 126.986,
+          "end": 127.385,
+          "t0": 126.986,
+          "t1": 127.385,
+          "lt_s": 11.086,
+          "lt_e": 11.485
+        },
+        {
+          "word": "tanggal",
+          "w": "tanggal",
+          "start": 127.385,
+          "end": 127.861,
+          "t0": 127.385,
+          "t1": 127.861,
+          "lt_s": 11.485,
+          "lt_e": 11.961
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 127.861,
+          "end": 128.06,
+          "t0": 127.861,
+          "t1": 128.06,
+          "lt_s": 11.961,
+          "lt_e": 12.16
+        },
+        {
+          "word": "satu",
+          "w": "satu",
+          "start": 128.06,
+          "end": 128.326,
+          "t0": 128.06,
+          "t1": 128.326,
+          "lt_s": 12.16,
+          "lt_e": 12.426
+        },
+        {
+          "word": "bukti",
+          "w": "bukti",
+          "start": 128.326,
+          "end": 128.658,
+          "t0": 128.326,
+          "t1": 128.658,
+          "lt_s": 12.426,
+          "lt_e": 12.758
+        },
+        {
+          "word": "utamanya.",
+          "w": "utamanya.",
+          "start": 128.658,
+          "end": 129.455,
+          "t0": 128.658,
+          "t1": 129.455,
+          "lt_s": 12.758,
+          "lt_e": 13.555
+        }
+      ]
+    },
+    {
+      "idx": 12,
+      "id": "06A",
+      "code": "06A",
+      "file": "s06a.jpg",
+      "scene": "SC07 · Langkah 3 — Target +1 & Prioritas Kontak",
+      "title": "Papan Target Muncul Satu per Satu → Zoom-In Dissolve ke Aksi Nyata Kontak 3x vs 1x",
+      "setSetup": "Ruang Diskusi Nadia → Live Split Aksi Kontak Pak Darma & Mas Joko",
+      "size": "Wide Board → Zoom-Dissolve → Live Split",
+      "angle": "Eye-level 35mm",
+      "camMove": "Board 1-by-1 Reveal z1.04 → Zoom-In Board z1.54 + Dissolve → Live Real-World Action z1.00",
+      "lens": "35mm",
+      "start": 130.2,
+      "end": 148.85,
+      "inT": 140.2,
+      "midT": 143.5,
+      "peakT": 146.3,
+      "sfx": [
+        {
+          "t": 130.4,
+          "type": "tick",
+          "x": 160,
+          "label": "06A Step 3/6 badge"
+        },
+        {
+          "t": 133.1,
+          "type": "sub_pop",
+          "x": 840,
+          "label": "06A Card 1 Target Realistis"
+        },
+        {
+          "t": 134.2,
+          "type": "check",
+          "x": 1180,
+          "label": "06A Card 2 Skor 0 ke +1"
+        },
+        {
+          "t": 136.8,
+          "type": "card_pop",
+          "x": 830,
+          "label": "06A Card 3 PJ Utama Rani"
+        },
+        {
+          "t": 138.15,
+          "type": "card_pop",
+          "x": 1180,
+          "label": "06A Card 4 PJ Cadangan Nadia"
+        },
+        {
+          "t": 140.1,
+          "type": "wipe",
+          "x": 960,
+          "dur": 0.48,
+          "label": "06A Zoom-dissolve to live action"
+        },
+        {
+          "t": 143.9,
+          "type": "check",
+          "x": 480,
+          "label": "06A Pak Darma 3x/Bulan"
+        },
+        {
+          "t": 147.2,
+          "type": "check",
+          "x": 1440,
+          "label": "06A Mas Joko cukup dijaga 1x/Bulan"
+        }
+      ],
+      "label": "06A · Papan Target Muncul Satu per Satu → Zoom-In Dissolve ke Aksi Nyata Kontak 3x vs 1x",
+      "vStart": 130.2,
+      "vEnd": 148.85,
+      "dur": 18.65,
+      "frames": 560,
+      "vo_text": "Langkah ketiga, tetapkan arah. Targetkan kenaikan satu langkah skala dalam satu periode peninjauan dan tunjuk penanggung jawab utama beserta cadangannya. Pihak yang paling menentukan keputusan dan masih jauh dari target perlu dihubungi lebih sering, sedangkan hubungan yang sudah kuat cukup dijaga.",
+      "vo": "Langkah ketiga, tetapkan arah. Targetkan kenaikan satu langkah skala dalam satu periode peninjauan dan tunjuk penanggung jawab utama beserta cadangannya. Pihak yang paling menentukan keputusan dan masih jauh dari target perlu dihubungi lebih sering, sedangkan hubungan yang sudah kuat cukup dijaga.",
+      "words": [
+        {
+          "word": "Langkah",
+          "w": "Langkah",
+          "start": 130.836,
+          "end": 131.001,
+          "t0": 130.836,
+          "t1": 131.001,
+          "lt_s": 0.636,
+          "lt_e": 0.801
+        },
+        {
+          "word": "ketiga,",
+          "w": "ketiga,",
+          "start": 131.001,
+          "end": 131.398,
+          "t0": 131.001,
+          "t1": 131.398,
+          "lt_s": 0.801,
+          "lt_e": 1.198
+        },
+        {
+          "word": "tetapkan",
+          "w": "tetapkan",
+          "start": 131.398,
+          "end": 132.059,
+          "t0": 131.398,
+          "t1": 132.059,
+          "lt_s": 1.198,
+          "lt_e": 1.859
+        },
+        {
+          "word": "arah.",
+          "w": "arah.",
+          "start": 132.059,
+          "end": 132.533,
+          "t0": 132.059,
+          "t1": 132.533,
+          "lt_s": 1.859,
+          "lt_e": 2.333
+        },
+        {
+          "word": "Targetkan",
+          "w": "Targetkan",
+          "start": 133.099,
+          "end": 133.498,
+          "t0": 133.099,
+          "t1": 133.498,
+          "lt_s": 2.899,
+          "lt_e": 3.298
+        },
+        {
+          "word": "kenaikan",
+          "w": "kenaikan",
+          "start": 133.498,
+          "end": 134.163,
+          "t0": 133.498,
+          "t1": 134.163,
+          "lt_s": 3.298,
+          "lt_e": 3.963
+        },
+        {
+          "word": "satu",
+          "w": "satu",
+          "start": 134.163,
+          "end": 134.207,
+          "t0": 134.163,
+          "t1": 134.207,
+          "lt_s": 3.963,
+          "lt_e": 4.007
+        },
+        {
+          "word": "langkah",
+          "w": "langkah",
+          "start": 134.207,
+          "end": 134.64,
+          "t0": 134.207,
+          "t1": 134.64,
+          "lt_s": 4.007,
+          "lt_e": 4.44
+        },
+        {
+          "word": "skala",
+          "w": "skala",
+          "start": 134.64,
+          "end": 134.917,
+          "t0": 134.64,
+          "t1": 134.917,
+          "lt_s": 4.44,
+          "lt_e": 4.717
+        },
+        {
+          "word": "dalam",
+          "w": "dalam",
+          "start": 134.917,
+          "end": 135.227,
+          "t0": 134.917,
+          "t1": 135.227,
+          "lt_s": 4.717,
+          "lt_e": 5.027
+        },
+        {
+          "word": "satu",
+          "w": "satu",
+          "start": 135.227,
+          "end": 135.471,
+          "t0": 135.227,
+          "t1": 135.471,
+          "lt_s": 5.027,
+          "lt_e": 5.271
+        },
+        {
+          "word": "periode",
+          "w": "periode",
+          "start": 135.471,
+          "end": 135.881,
+          "t0": 135.471,
+          "t1": 135.881,
+          "lt_s": 5.271,
+          "lt_e": 5.681
+        },
+        {
+          "word": "peninjauan",
+          "w": "peninjauan",
+          "start": 135.881,
+          "end": 136.612,
+          "t0": 135.881,
+          "t1": 136.612,
+          "lt_s": 5.681,
+          "lt_e": 6.412
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 136.612,
+          "end": 136.778,
+          "t0": 136.612,
+          "t1": 136.778,
+          "lt_s": 6.412,
+          "lt_e": 6.578
+        },
+        {
+          "word": "tunjuk",
+          "w": "tunjuk",
+          "start": 136.778,
+          "end": 137.177,
+          "t0": 136.778,
+          "t1": 137.177,
+          "lt_s": 6.578,
+          "lt_e": 6.977
+        },
+        {
+          "word": "penanggung",
+          "w": "penanggung",
+          "start": 137.177,
+          "end": 137.831,
+          "t0": 137.177,
+          "t1": 137.831,
+          "lt_s": 6.977,
+          "lt_e": 7.631
+        },
+        {
+          "word": "jawab",
+          "w": "jawab",
+          "start": 137.831,
+          "end": 138.019,
+          "t0": 137.831,
+          "t1": 138.019,
+          "lt_s": 7.631,
+          "lt_e": 7.819
+        },
+        {
+          "word": "utama",
+          "w": "utama",
+          "start": 138.019,
+          "end": 138.219,
+          "t0": 138.019,
+          "t1": 138.219,
+          "lt_s": 7.819,
+          "lt_e": 8.019
+        },
+        {
+          "word": "beserta",
+          "w": "beserta",
+          "start": 138.219,
+          "end": 138.607,
+          "t0": 138.219,
+          "t1": 138.607,
+          "lt_s": 8.019,
+          "lt_e": 8.407
+        },
+        {
+          "word": "cadangannya.",
+          "w": "cadangannya.",
+          "start": 138.607,
+          "end": 139.427,
+          "t0": 138.607,
+          "t1": 139.427,
+          "lt_s": 8.407,
+          "lt_e": 9.227
+        },
+        {
+          "word": "Pihak",
+          "w": "Pihak",
+          "start": 140.714,
+          "end": 140.77,
+          "t0": 140.714,
+          "t1": 140.77,
+          "lt_s": 10.514,
+          "lt_e": 10.57
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 140.77,
+          "end": 140.88,
+          "t0": 140.77,
+          "t1": 140.88,
+          "lt_s": 10.57,
+          "lt_e": 10.68
+        },
+        {
+          "word": "paling",
+          "w": "paling",
+          "start": 140.88,
+          "end": 141.135,
+          "t0": 140.88,
+          "t1": 141.135,
+          "lt_s": 10.68,
+          "lt_e": 10.935
+        },
+        {
+          "word": "menentukan",
+          "w": "menentukan",
+          "start": 141.135,
+          "end": 141.855,
+          "t0": 141.135,
+          "t1": 141.855,
+          "lt_s": 10.935,
+          "lt_e": 11.655
+        },
+        {
+          "word": "keputusan",
+          "w": "keputusan",
+          "start": 141.855,
+          "end": 142.309,
+          "t0": 141.855,
+          "t1": 142.309,
+          "lt_s": 11.655,
+          "lt_e": 12.109
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 142.309,
+          "end": 142.453,
+          "t0": 142.309,
+          "t1": 142.453,
+          "lt_s": 12.109,
+          "lt_e": 12.253
+        },
+        {
+          "word": "masih",
+          "w": "masih",
+          "start": 142.453,
+          "end": 142.753,
+          "t0": 142.453,
+          "t1": 142.753,
+          "lt_s": 12.253,
+          "lt_e": 12.553
+        },
+        {
+          "word": "jauh",
+          "w": "jauh",
+          "start": 142.753,
+          "end": 142.985,
+          "t0": 142.753,
+          "t1": 142.985,
+          "lt_s": 12.553,
+          "lt_e": 12.785
+        },
+        {
+          "word": "dari",
+          "w": "dari",
+          "start": 142.985,
+          "end": 143.229,
+          "t0": 142.985,
+          "t1": 143.229,
+          "lt_s": 12.785,
+          "lt_e": 13.029
+        },
+        {
+          "word": "target",
+          "w": "target",
+          "start": 143.229,
+          "end": 143.661,
+          "t0": 143.229,
+          "t1": 143.661,
+          "lt_s": 13.029,
+          "lt_e": 13.461
+        },
+        {
+          "word": "perlu",
+          "w": "perlu",
+          "start": 143.661,
+          "end": 143.905,
+          "t0": 143.661,
+          "t1": 143.905,
+          "lt_s": 13.461,
+          "lt_e": 13.705
+        },
+        {
+          "word": "dihubungi",
+          "w": "dihubungi",
+          "start": 143.905,
+          "end": 144.337,
+          "t0": 143.905,
+          "t1": 144.337,
+          "lt_s": 13.705,
+          "lt_e": 14.137
+        },
+        {
+          "word": "lebih",
+          "w": "lebih",
+          "start": 144.337,
+          "end": 144.592,
+          "t0": 144.337,
+          "t1": 144.592,
+          "lt_s": 14.137,
+          "lt_e": 14.392
+        },
+        {
+          "word": "sering,",
+          "w": "sering,",
+          "start": 144.592,
+          "end": 145.013,
+          "t0": 144.592,
+          "t1": 145.013,
+          "lt_s": 14.392,
+          "lt_e": 14.813
+        },
+        {
+          "word": "sedangkan",
+          "w": "sedangkan",
+          "start": 146.017,
+          "end": 146.183,
+          "t0": 146.017,
+          "t1": 146.183,
+          "lt_s": 15.817,
+          "lt_e": 15.983
+        },
+        {
+          "word": "hubungan",
+          "w": "hubungan",
+          "start": 146.183,
+          "end": 146.603,
+          "t0": 146.183,
+          "t1": 146.603,
+          "lt_s": 15.983,
+          "lt_e": 16.403
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 146.603,
+          "end": 146.823,
+          "t0": 146.603,
+          "t1": 146.823,
+          "lt_s": 16.403,
+          "lt_e": 16.623
+        },
+        {
+          "word": "sudah",
+          "w": "sudah",
+          "start": 146.823,
+          "end": 147.21,
+          "t0": 146.823,
+          "t1": 147.21,
+          "lt_s": 16.623,
+          "lt_e": 17.01
+        },
+        {
+          "word": "kuat",
+          "w": "kuat",
+          "start": 147.21,
+          "end": 147.321,
+          "t0": 147.21,
+          "t1": 147.321,
+          "lt_s": 17.01,
+          "lt_e": 17.121
+        },
+        {
+          "word": "cukup",
+          "w": "cukup",
+          "start": 147.321,
+          "end": 147.608,
+          "t0": 147.321,
+          "t1": 147.608,
+          "lt_s": 17.121,
+          "lt_e": 17.408
+        },
+        {
+          "word": "dijaga.",
+          "w": "dijaga.",
+          "start": 147.608,
+          "end": 148.116,
+          "t0": 147.608,
+          "t1": 148.116,
+          "lt_s": 17.408,
+          "lt_e": 17.916
+        }
+      ]
+    },
+    {
+      "idx": 13,
+      "id": "07A",
+      "code": "07A",
+      "file": "s07a.jpg",
+      "scene": "SC08 · Langkah 4 — Rencana 1 Halaman & Pesan Berguna",
+      "title": "Langkah 4: Merangkai 7 Blok Kontras Tinggi di Lembar Rencana 1 Halaman",
+      "setSetup": "Meja Kayu Rani 90° Top-Down + Kartu Kontras Tinggi",
+      "size": "Wide 90° Desk POV",
+      "angle": "Top-Down 90°",
+      "camMove": "Direct Push-In Row 1–3 z1.18 → Tilt-Down Row 4–7 z1.20 → Pull-Back Full Plan z1.00",
+      "lens": "35mm Overhead",
+      "start": 148.85,
+      "end": 168,
+      "inT": 151.2,
+      "midT": 161.5,
+      "peakT": 166.9,
+      "sfx": [
+        {
+          "t": 149.15,
+          "type": "paper",
+          "x": 960,
+          "label": "07A Rencana 1 Halaman settles"
+        },
+        {
+          "t": 153.4,
+          "type": "typing",
+          "x": 960,
+          "dur": 6,
+          "label": "07A Writing 7 elements"
+        },
+        {
+          "t": 163.35,
+          "type": "check",
+          "x": 660,
+          "label": "07A Pesan Berguna bagi Pelanggan"
+        },
+        {
+          "t": 165.7,
+          "type": "cross",
+          "x": 1280,
+          "label": "07A Bukan Sekadar Minta Bertemu"
+        }
+      ],
+      "label": "07A · Langkah 4: Merangkai 7 Blok Kontras Tinggi di Lembar Rencana 1 Halaman",
+      "vStart": 148.85,
+      "vEnd": 168,
+      "dur": 19.15,
+      "frames": 575,
+      "vo_text": "Langkah keempat, rangkai semuanya menjadi rencana satu halaman, yaitu pihak dan peran, skor dan target, pesan yang dibawa, saluran dan frekuensi, penanggung jawab, bukti keberhasilan, serta jadwal tinjauan. Pastikan pesanmu berguna bagi pihak tersebut, bukan sekedar permintaan untuk bertemu.",
+      "vo": "Langkah keempat, rangkai semuanya menjadi rencana satu halaman, yaitu pihak dan peran, skor dan target, pesan yang dibawa, saluran dan frekuensi, penanggung jawab, bukti keberhasilan, serta jadwal tinjauan. Pastikan pesanmu berguna bagi pihak tersebut, bukan sekedar permintaan untuk bertemu.",
+      "words": [
+        {
+          "word": "Langkah",
+          "w": "Langkah",
+          "start": 149.376,
+          "end": 149.542,
+          "t0": 149.376,
+          "t1": 149.542,
+          "lt_s": 0.526,
+          "lt_e": 0.692
+        },
+        {
+          "word": "keempat,",
+          "w": "keempat,",
+          "start": 149.542,
+          "end": 149.951,
+          "t0": 149.542,
+          "t1": 149.951,
+          "lt_s": 0.692,
+          "lt_e": 1.101
+        },
+        {
+          "word": "rangkai",
+          "w": "rangkai",
+          "start": 149.951,
+          "end": 150.339,
+          "t0": 149.951,
+          "t1": 150.339,
+          "lt_s": 1.101,
+          "lt_e": 1.489
+        },
+        {
+          "word": "semuanya",
+          "w": "semuanya",
+          "start": 150.339,
+          "end": 150.781,
+          "t0": 150.339,
+          "t1": 150.781,
+          "lt_s": 1.489,
+          "lt_e": 1.931
+        },
+        {
+          "word": "menjadi",
+          "w": "menjadi",
+          "start": 150.781,
+          "end": 151.18,
+          "t0": 150.781,
+          "t1": 151.18,
+          "lt_s": 1.931,
+          "lt_e": 2.33
+        },
+        {
+          "word": "rencana",
+          "w": "rencana",
+          "start": 151.18,
+          "end": 151.567,
+          "t0": 151.18,
+          "t1": 151.567,
+          "lt_s": 2.33,
+          "lt_e": 2.717
+        },
+        {
+          "word": "satu",
+          "w": "satu",
+          "start": 151.567,
+          "end": 151.789,
+          "t0": 151.567,
+          "t1": 151.789,
+          "lt_s": 2.717,
+          "lt_e": 2.939
+        },
+        {
+          "word": "halaman,",
+          "w": "halaman,",
+          "start": 151.789,
+          "end": 152.431,
+          "t0": 151.789,
+          "t1": 152.431,
+          "lt_s": 2.939,
+          "lt_e": 3.581
+        },
+        {
+          "word": "yaitu",
+          "w": "yaitu",
+          "start": 153.213,
+          "end": 153.379,
+          "t0": 153.213,
+          "t1": 153.379,
+          "lt_s": 4.363,
+          "lt_e": 4.529
+        },
+        {
+          "word": "pihak",
+          "w": "pihak",
+          "start": 153.379,
+          "end": 153.623,
+          "t0": 153.379,
+          "t1": 153.623,
+          "lt_s": 4.529,
+          "lt_e": 4.773
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 153.623,
+          "end": 153.822,
+          "t0": 153.623,
+          "t1": 153.822,
+          "lt_s": 4.773,
+          "lt_e": 4.972
+        },
+        {
+          "word": "peran,",
+          "w": "peran,",
+          "start": 153.822,
+          "end": 154.443,
+          "t0": 153.822,
+          "t1": 154.443,
+          "lt_s": 4.972,
+          "lt_e": 5.593
+        },
+        {
+          "word": "skor",
+          "w": "skor",
+          "start": 154.443,
+          "end": 154.62,
+          "t0": 154.443,
+          "t1": 154.62,
+          "lt_s": 5.593,
+          "lt_e": 5.77
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 154.62,
+          "end": 154.842,
+          "t0": 154.62,
+          "t1": 154.842,
+          "lt_s": 5.77,
+          "lt_e": 5.992
+        },
+        {
+          "word": "target,",
+          "w": "target,",
+          "start": 154.842,
+          "end": 155.496,
+          "t0": 154.842,
+          "t1": 155.496,
+          "lt_s": 5.992,
+          "lt_e": 6.646
+        },
+        {
+          "word": "pesan",
+          "w": "pesan",
+          "start": 155.496,
+          "end": 155.773,
+          "t0": 155.496,
+          "t1": 155.773,
+          "lt_s": 6.646,
+          "lt_e": 6.923
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 155.773,
+          "end": 156.006,
+          "t0": 155.773,
+          "t1": 156.006,
+          "lt_s": 6.923,
+          "lt_e": 7.156
+        },
+        {
+          "word": "dibawa,",
+          "w": "dibawa,",
+          "start": 156.006,
+          "end": 156.494,
+          "t0": 156.006,
+          "t1": 156.494,
+          "lt_s": 7.156,
+          "lt_e": 7.644
+        },
+        {
+          "word": "saluran",
+          "w": "saluran",
+          "start": 156.494,
+          "end": 156.959,
+          "t0": 156.494,
+          "t1": 156.959,
+          "lt_s": 7.644,
+          "lt_e": 8.109
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 156.959,
+          "end": 157.159,
+          "t0": 156.959,
+          "t1": 157.159,
+          "lt_s": 8.109,
+          "lt_e": 8.309
+        },
+        {
+          "word": "frekuensi,",
+          "w": "frekuensi,",
+          "start": 157.159,
+          "end": 157.913,
+          "t0": 157.159,
+          "t1": 157.913,
+          "lt_s": 8.309,
+          "lt_e": 9.063
+        },
+        {
+          "word": "penanggung",
+          "w": "penanggung",
+          "start": 158.507,
+          "end": 158.816,
+          "t0": 158.507,
+          "t1": 158.816,
+          "lt_s": 9.657,
+          "lt_e": 9.966
+        },
+        {
+          "word": "jawab,",
+          "w": "jawab,",
+          "start": 158.816,
+          "end": 159.203,
+          "t0": 158.816,
+          "t1": 159.203,
+          "lt_s": 9.966,
+          "lt_e": 10.353
+        },
+        {
+          "word": "bukti",
+          "w": "bukti",
+          "start": 159.203,
+          "end": 159.468,
+          "t0": 159.203,
+          "t1": 159.468,
+          "lt_s": 10.353,
+          "lt_e": 10.618
+        },
+        {
+          "word": "keberhasilan,",
+          "w": "keberhasilan,",
+          "start": 159.468,
+          "end": 160.264,
+          "t0": 159.468,
+          "t1": 160.264,
+          "lt_s": 10.618,
+          "lt_e": 11.414
+        },
+        {
+          "word": "serta",
+          "w": "serta",
+          "start": 160.264,
+          "end": 160.54,
+          "t0": 160.264,
+          "t1": 160.54,
+          "lt_s": 11.414,
+          "lt_e": 11.69
+        },
+        {
+          "word": "jadwal",
+          "w": "jadwal",
+          "start": 160.54,
+          "end": 160.872,
+          "t0": 160.54,
+          "t1": 160.872,
+          "lt_s": 11.69,
+          "lt_e": 12.022
+        },
+        {
+          "word": "tinjauan.",
+          "w": "tinjauan.",
+          "start": 160.872,
+          "end": 161.668,
+          "t0": 160.872,
+          "t1": 161.668,
+          "lt_s": 12.022,
+          "lt_e": 12.818
+        },
+        {
+          "word": "Pastikan",
+          "w": "Pastikan",
+          "start": 162.897,
+          "end": 163.053,
+          "t0": 162.897,
+          "t1": 163.053,
+          "lt_s": 14.047,
+          "lt_e": 14.203
+        },
+        {
+          "word": "pesanmu",
+          "w": "pesanmu",
+          "start": 163.053,
+          "end": 163.374,
+          "t0": 163.053,
+          "t1": 163.374,
+          "lt_s": 14.203,
+          "lt_e": 14.524
+        },
+        {
+          "word": "berguna",
+          "w": "berguna",
+          "start": 163.374,
+          "end": 163.783,
+          "t0": 163.374,
+          "t1": 163.783,
+          "lt_s": 14.524,
+          "lt_e": 14.933
+        },
+        {
+          "word": "bagi",
+          "w": "bagi",
+          "start": 163.783,
+          "end": 164.114,
+          "t0": 163.783,
+          "t1": 164.114,
+          "lt_s": 14.933,
+          "lt_e": 15.264
+        },
+        {
+          "word": "pihak",
+          "w": "pihak",
+          "start": 164.114,
+          "end": 164.313,
+          "t0": 164.114,
+          "t1": 164.313,
+          "lt_s": 15.264,
+          "lt_e": 15.463
+        },
+        {
+          "word": "tersebut,",
+          "w": "tersebut,",
+          "start": 164.313,
+          "end": 164.965,
+          "t0": 164.313,
+          "t1": 164.965,
+          "lt_s": 15.463,
+          "lt_e": 16.115
+        },
+        {
+          "word": "bukan",
+          "w": "bukan",
+          "start": 165.471,
+          "end": 165.696,
+          "t0": 165.471,
+          "t1": 165.696,
+          "lt_s": 16.621,
+          "lt_e": 16.846
+        },
+        {
+          "word": "sekedar",
+          "w": "sekedar",
+          "start": 165.696,
+          "end": 166.08,
+          "t0": 165.696,
+          "t1": 166.08,
+          "lt_s": 16.846,
+          "lt_e": 17.23
+        },
+        {
+          "word": "permintaan",
+          "w": "permintaan",
+          "start": 166.08,
+          "end": 166.486,
+          "t0": 166.08,
+          "t1": 166.486,
+          "lt_s": 17.23,
+          "lt_e": 17.636
+        },
+        {
+          "word": "untuk",
+          "w": "untuk",
+          "start": 166.486,
+          "end": 166.804,
+          "t0": 166.486,
+          "t1": 166.804,
+          "lt_s": 17.636,
+          "lt_e": 17.954
+        },
+        {
+          "word": "bertemu.",
+          "w": "bertemu.",
+          "start": 166.804,
+          "end": 167.243,
+          "t0": 166.804,
+          "t1": 167.243,
+          "lt_s": 17.954,
+          "lt_e": 18.393
+        }
+      ]
+    },
+    {
+      "idx": 14,
+      "id": "08A",
+      "code": "08A",
+      "file": "s08a.jpg",
+      "scene": "SC09 · Langkah 5 — Etika, UU PDP & Antigratifikasi",
+      "title": "Praktek Etika Nyata: Kunci CRM Resmi → Hancurkan Gosip Pribadi → Tolak Bingkisan",
+      "setSetup": "Meja CRM Resmi → Sudut Mesin Shredder → Lobi Antigratifikasi",
+      "size": "Medium Action Vignettes",
+      "angle": "Eye-level 35mm",
+      "camMove": "Shutter Flash In → 3 Live Workplace Storytelling Acts z1.04→1.00",
+      "lens": "35mm",
+      "start": 168,
+      "end": 188.25,
+      "inT": 173.5,
+      "midT": 180.5,
+      "peakT": 186.8,
+      "sfx": [
+        {
+          "t": 168,
+          "type": "shutter_flash",
+          "x": 960,
+          "label": "08A Camera shutter flash transition"
+        },
+        {
+          "t": 168.55,
+          "type": "tick",
+          "x": 160,
+          "label": "08A Step 5/6 badge"
+        },
+        {
+          "t": 172.8,
+          "type": "typing",
+          "x": 620,
+          "dur": 2,
+          "label": "08A Rani types relevant work notes"
+        },
+        {
+          "t": 175.75,
+          "type": "lock",
+          "x": 1080,
+          "label": "08A Sistem CRM Resmi padlock clicks shut"
+        },
+        {
+          "t": 179.4,
+          "type": "shred",
+          "x": 925,
+          "label": "08A Shred personal rumor slip"
+        },
+        {
+          "t": 184.8,
+          "type": "cloth",
+          "x": 820,
+          "label": "08A Polite chest refusal of luxury hamper"
+        }
+      ],
+      "label": "08A · Praktek Etika Nyata: Kunci CRM Resmi → Hancurkan Gosip Pribadi → Tolak Bingkisan",
+      "vStart": 168,
+      "vEnd": 188.25,
+      "dur": 20.25,
+      "frames": 608,
+      "vo_text": "Langkah kelima, jaga etika dan perlindungan data pribadi. Catat hanya data yang relevan dengan hubungan kerja. Simpan di sistem resmi perusahaan, dan hindari mencatat keyakinan, kondisi keluarga dari kabar tidak resmi, atau opini pribadi. Hadiah dan jamuan pun mengikuti kebijakan anti-gratifikasi.",
+      "vo": "Langkah kelima, jaga etika dan perlindungan data pribadi. Catat hanya data yang relevan dengan hubungan kerja. Simpan di sistem resmi perusahaan, dan hindari mencatat keyakinan, kondisi keluarga dari kabar tidak resmi, atau opini pribadi. Hadiah dan jamuan pun mengikuti kebijakan anti-gratifikasi.",
+      "words": [
+        {
+          "word": "Langkah",
+          "w": "Langkah",
+          "start": 168.637,
+          "end": 168.825,
+          "t0": 168.637,
+          "t1": 168.825,
+          "lt_s": 0.637,
+          "lt_e": 0.825
+        },
+        {
+          "word": "kelima,",
+          "w": "kelima,",
+          "start": 168.825,
+          "end": 169.312,
+          "t0": 168.825,
+          "t1": 169.312,
+          "lt_s": 0.825,
+          "lt_e": 1.312
+        },
+        {
+          "word": "jaga",
+          "w": "jaga",
+          "start": 169.312,
+          "end": 169.677,
+          "t0": 169.312,
+          "t1": 169.677,
+          "lt_s": 1.312,
+          "lt_e": 1.677
+        },
+        {
+          "word": "etika",
+          "w": "etika",
+          "start": 169.677,
+          "end": 169.866,
+          "t0": 169.677,
+          "t1": 169.866,
+          "lt_s": 1.677,
+          "lt_e": 1.866
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 169.866,
+          "end": 170.054,
+          "t0": 169.866,
+          "t1": 170.054,
+          "lt_s": 1.866,
+          "lt_e": 2.054
+        },
+        {
+          "word": "perlindungan",
+          "w": "perlindungan",
+          "start": 170.054,
+          "end": 170.807,
+          "t0": 170.054,
+          "t1": 170.807,
+          "lt_s": 2.054,
+          "lt_e": 2.807
+        },
+        {
+          "word": "data",
+          "w": "data",
+          "start": 170.807,
+          "end": 171.062,
+          "t0": 170.807,
+          "t1": 171.062,
+          "lt_s": 2.807,
+          "lt_e": 3.062
+        },
+        {
+          "word": "pribadi.",
+          "w": "pribadi.",
+          "start": 171.062,
+          "end": 171.837,
+          "t0": 171.062,
+          "t1": 171.837,
+          "lt_s": 3.062,
+          "lt_e": 3.837
+        },
+        {
+          "word": "Catat",
+          "w": "Catat",
+          "start": 172.752,
+          "end": 172.84,
+          "t0": 172.752,
+          "t1": 172.84,
+          "lt_s": 4.752,
+          "lt_e": 4.84
+        },
+        {
+          "word": "hanya",
+          "w": "hanya",
+          "start": 172.84,
+          "end": 173.016,
+          "t0": 172.84,
+          "t1": 173.016,
+          "lt_s": 4.84,
+          "lt_e": 5.016
+        },
+        {
+          "word": "data",
+          "w": "data",
+          "start": 173.016,
+          "end": 173.065,
+          "t0": 173.016,
+          "t1": 173.065,
+          "lt_s": 5.016,
+          "lt_e": 5.065
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 173.065,
+          "end": 173.281,
+          "t0": 173.065,
+          "t1": 173.281,
+          "lt_s": 5.065,
+          "lt_e": 5.281
+        },
+        {
+          "word": "relevan",
+          "w": "relevan",
+          "start": 173.281,
+          "end": 173.667,
+          "t0": 173.281,
+          "t1": 173.667,
+          "lt_s": 5.281,
+          "lt_e": 5.667
+        },
+        {
+          "word": "dengan",
+          "w": "dengan",
+          "start": 173.667,
+          "end": 174.086,
+          "t0": 173.667,
+          "t1": 174.086,
+          "lt_s": 5.667,
+          "lt_e": 6.086
+        },
+        {
+          "word": "hubungan",
+          "w": "hubungan",
+          "start": 174.086,
+          "end": 174.45,
+          "t0": 174.086,
+          "t1": 174.45,
+          "lt_s": 6.086,
+          "lt_e": 6.45
+        },
+        {
+          "word": "kerja.",
+          "w": "kerja.",
+          "start": 174.45,
+          "end": 174.979,
+          "t0": 174.45,
+          "t1": 174.979,
+          "lt_s": 6.45,
+          "lt_e": 6.979
+        },
+        {
+          "word": "Simpan",
+          "w": "Simpan",
+          "start": 175.777,
+          "end": 175.865,
+          "t0": 175.777,
+          "t1": 175.865,
+          "lt_s": 7.777,
+          "lt_e": 7.865
+        },
+        {
+          "word": "di",
+          "w": "di",
+          "start": 175.865,
+          "end": 176.042,
+          "t0": 175.865,
+          "t1": 176.042,
+          "lt_s": 7.865,
+          "lt_e": 8.042
+        },
+        {
+          "word": "sistem",
+          "w": "sistem",
+          "start": 176.042,
+          "end": 176.307,
+          "t0": 176.042,
+          "t1": 176.307,
+          "lt_s": 8.042,
+          "lt_e": 8.307
+        },
+        {
+          "word": "resmi",
+          "w": "resmi",
+          "start": 176.307,
+          "end": 176.639,
+          "t0": 176.307,
+          "t1": 176.639,
+          "lt_s": 8.307,
+          "lt_e": 8.639
+        },
+        {
+          "word": "perusahaan,",
+          "w": "perusahaan,",
+          "start": 176.639,
+          "end": 177.369,
+          "t0": 176.639,
+          "t1": 177.369,
+          "lt_s": 8.639,
+          "lt_e": 9.369
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 178.196,
+          "end": 178.346,
+          "t0": 178.196,
+          "t1": 178.346,
+          "lt_s": 10.196,
+          "lt_e": 10.346
+        },
+        {
+          "word": "hindari",
+          "w": "hindari",
+          "start": 178.346,
+          "end": 178.766,
+          "t0": 178.346,
+          "t1": 178.766,
+          "lt_s": 10.346,
+          "lt_e": 10.766
+        },
+        {
+          "word": "mencatat",
+          "w": "mencatat",
+          "start": 178.766,
+          "end": 179.242,
+          "t0": 178.766,
+          "t1": 179.242,
+          "lt_s": 10.766,
+          "lt_e": 11.242
+        },
+        {
+          "word": "keyakinan,",
+          "w": "keyakinan,",
+          "start": 179.242,
+          "end": 179.984,
+          "t0": 179.242,
+          "t1": 179.984,
+          "lt_s": 11.242,
+          "lt_e": 11.984
+        },
+        {
+          "word": "kondisi",
+          "w": "kondisi",
+          "start": 180.649,
+          "end": 180.915,
+          "t0": 180.649,
+          "t1": 180.915,
+          "lt_s": 12.649,
+          "lt_e": 12.915
+        },
+        {
+          "word": "keluarga",
+          "w": "keluarga",
+          "start": 180.915,
+          "end": 181.214,
+          "t0": 180.915,
+          "t1": 181.214,
+          "lt_s": 12.915,
+          "lt_e": 13.214
+        },
+        {
+          "word": "dari",
+          "w": "dari",
+          "start": 181.214,
+          "end": 181.436,
+          "t0": 181.214,
+          "t1": 181.436,
+          "lt_s": 13.214,
+          "lt_e": 13.436
+        },
+        {
+          "word": "kabar",
+          "w": "kabar",
+          "start": 181.436,
+          "end": 181.713,
+          "t0": 181.436,
+          "t1": 181.713,
+          "lt_s": 13.436,
+          "lt_e": 13.713
+        },
+        {
+          "word": "tidak",
+          "w": "tidak",
+          "start": 181.713,
+          "end": 181.99,
+          "t0": 181.713,
+          "t1": 181.99,
+          "lt_s": 13.713,
+          "lt_e": 13.99
+        },
+        {
+          "word": "resmi,",
+          "w": "resmi,",
+          "start": 181.99,
+          "end": 182.378,
+          "t0": 181.99,
+          "t1": 182.378,
+          "lt_s": 13.99,
+          "lt_e": 14.378
+        },
+        {
+          "word": "atau",
+          "w": "atau",
+          "start": 182.378,
+          "end": 182.599,
+          "t0": 182.378,
+          "t1": 182.599,
+          "lt_s": 14.378,
+          "lt_e": 14.599
+        },
+        {
+          "word": "opini",
+          "w": "opini",
+          "start": 182.599,
+          "end": 182.876,
+          "t0": 182.599,
+          "t1": 182.876,
+          "lt_s": 14.599,
+          "lt_e": 14.876
+        },
+        {
+          "word": "pribadi.",
+          "w": "pribadi.",
+          "start": 182.876,
+          "end": 183.441,
+          "t0": 182.876,
+          "t1": 183.441,
+          "lt_s": 14.876,
+          "lt_e": 15.441
+        },
+        {
+          "word": "Hadiah",
+          "w": "Hadiah",
+          "start": 184.728,
+          "end": 184.772,
+          "t0": 184.728,
+          "t1": 184.772,
+          "lt_s": 16.728,
+          "lt_e": 16.772
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 184.772,
+          "end": 184.938,
+          "t0": 184.772,
+          "t1": 184.938,
+          "lt_s": 16.772,
+          "lt_e": 16.938
+        },
+        {
+          "word": "jamuan",
+          "w": "jamuan",
+          "start": 184.938,
+          "end": 185.114,
+          "t0": 184.938,
+          "t1": 185.114,
+          "lt_s": 16.938,
+          "lt_e": 17.114
+        },
+        {
+          "word": "pun",
+          "w": "pun",
+          "start": 185.114,
+          "end": 185.291,
+          "t0": 185.114,
+          "t1": 185.291,
+          "lt_s": 17.114,
+          "lt_e": 17.291
+        },
+        {
+          "word": "mengikuti",
+          "w": "mengikuti",
+          "start": 185.291,
+          "end": 185.81,
+          "t0": 185.291,
+          "t1": 185.81,
+          "lt_s": 17.291,
+          "lt_e": 17.81
+        },
+        {
+          "word": "kebijakan",
+          "w": "kebijakan",
+          "start": 185.81,
+          "end": 186.33,
+          "t0": 185.81,
+          "t1": 186.33,
+          "lt_s": 17.81,
+          "lt_e": 18.33
+        },
+        {
+          "word": "anti-gratifikasi.",
+          "w": "anti-gratifikasi.",
+          "start": 186.33,
+          "end": 187.534,
+          "t0": 186.33,
+          "t1": 187.534,
+          "lt_s": 18.33,
+          "lt_e": 19.534
+        }
+      ]
+    },
+    {
+      "idx": 15,
+      "id": "09A",
+      "code": "09A",
+      "file": "s09a.jpg",
+      "scene": "SC10 · Langkah 6 — Uji Rencana dengan Kenyataan",
+      "title": "Uji Kenyataan: Ganti Isi Interaksi (Bukan Spam 5x) & Cek Jadwal Lapangan 08:00 vs 15:00",
+      "setSetup": "Meja Rani (Aha! Grafik) → Split Cek Lapangan 08:00 vs 15:00 Pak Darma",
+      "size": "Full Screen → 50/50 Split Action",
+      "angle": "Eye-level 50mm",
+      "camMove": "Direct Push-In Aha Pivot z1.20 → Pull-Back Split-In (08:00→15:00) → Split-Out Desk z1.14",
+      "lens": "50mm",
+      "start": 188.25,
+      "end": 201.6,
+      "inT": 193.3,
+      "midT": 199.1,
+      "peakT": 201.2,
+      "sfx": [
+        {
+          "t": 188.45,
+          "type": "tick",
+          "x": 160,
+          "label": "09A Step 6/6 badge"
+        },
+        {
+          "t": 191.95,
+          "type": "cross",
+          "x": 1180,
+          "label": "09A Skor 0 & Spam 5x ditolak"
+        },
+        {
+          "t": 193.25,
+          "type": "check",
+          "x": 960,
+          "label": "09A Lightbulb Aha ubah isi grafik"
+        },
+        {
+          "t": 195.6,
+          "type": "wipe",
+          "x": 960,
+          "dur": 0.44,
+          "label": "09A Split field investigation opens"
+        },
+        {
+          "t": 198.65,
+          "type": "check",
+          "x": 1440,
+          "label": "09A Temuan 15:00 sore di meja"
+        }
+      ],
+      "label": "09A · Uji Kenyataan: Ganti Isi Interaksi (Bukan Spam 5x) & Cek Jadwal Lapangan 08:00 vs 15:00",
+      "vStart": 188.25,
+      "vEnd": 201.6,
+      "dur": 13.35,
+      "frames": 400,
+      "vo_text": "Terakhir, uji rencana dengan kenyataan. Jika skor tidak bergerak, ubah isi dan cara interaksinya, bukan sekadar frekuensinya, dan uji dugaan penyebabnya lebih dahulu sebelum mengubah pendekatan.",
+      "vo": "Terakhir, uji rencana dengan kenyataan. Jika skor tidak bergerak, ubah isi dan cara interaksinya, bukan sekadar frekuensinya, dan uji dugaan penyebabnya lebih dahulu sebelum mengubah pendekatan.",
+      "words": [
+        {
+          "word": "Terakhir,",
+          "w": "Terakhir,",
+          "start": 188.898,
+          "end": 189.162,
+          "t0": 188.898,
+          "t1": 189.162,
+          "lt_s": 0.648,
+          "lt_e": 0.912
+        },
+        {
+          "word": "uji",
+          "w": "uji",
+          "start": 189.162,
+          "end": 189.295,
+          "t0": 189.162,
+          "t1": 189.295,
+          "lt_s": 0.912,
+          "lt_e": 1.045
+        },
+        {
+          "word": "rencana",
+          "w": "rencana",
+          "start": 189.295,
+          "end": 189.758,
+          "t0": 189.295,
+          "t1": 189.758,
+          "lt_s": 1.045,
+          "lt_e": 1.508
+        },
+        {
+          "word": "dengan",
+          "w": "dengan",
+          "start": 189.758,
+          "end": 190.232,
+          "t0": 189.758,
+          "t1": 190.232,
+          "lt_s": 1.508,
+          "lt_e": 1.982
+        },
+        {
+          "word": "kenyataan.",
+          "w": "kenyataan.",
+          "start": 190.232,
+          "end": 191.082,
+          "t0": 190.232,
+          "t1": 191.082,
+          "lt_s": 1.982,
+          "lt_e": 2.832
+        },
+        {
+          "word": "Jika",
+          "w": "Jika",
+          "start": 191.974,
+          "end": 192.014,
+          "t0": 191.974,
+          "t1": 192.014,
+          "lt_s": 3.724,
+          "lt_e": 3.764
+        },
+        {
+          "word": "skor",
+          "w": "skor",
+          "start": 192.014,
+          "end": 192.24,
+          "t0": 192.014,
+          "t1": 192.24,
+          "lt_s": 3.764,
+          "lt_e": 3.99
+        },
+        {
+          "word": "tidak",
+          "w": "tidak",
+          "start": 192.24,
+          "end": 192.339,
+          "t0": 192.24,
+          "t1": 192.339,
+          "lt_s": 3.99,
+          "lt_e": 4.089
+        },
+        {
+          "word": "bergerak,",
+          "w": "bergerak,",
+          "start": 192.339,
+          "end": 192.959,
+          "t0": 192.339,
+          "t1": 192.959,
+          "lt_s": 4.089,
+          "lt_e": 4.709
+        },
+        {
+          "word": "ubah",
+          "w": "ubah",
+          "start": 192.959,
+          "end": 193.313,
+          "t0": 192.959,
+          "t1": 193.313,
+          "lt_s": 4.709,
+          "lt_e": 5.063
+        },
+        {
+          "word": "isi",
+          "w": "isi",
+          "start": 193.313,
+          "end": 193.379,
+          "t0": 193.313,
+          "t1": 193.379,
+          "lt_s": 5.063,
+          "lt_e": 5.129
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 193.379,
+          "end": 193.568,
+          "t0": 193.379,
+          "t1": 193.568,
+          "lt_s": 5.129,
+          "lt_e": 5.318
+        },
+        {
+          "word": "cara",
+          "w": "cara",
+          "start": 193.568,
+          "end": 193.822,
+          "t0": 193.568,
+          "t1": 193.822,
+          "lt_s": 5.318,
+          "lt_e": 5.572
+        },
+        {
+          "word": "interaksinya,",
+          "w": "interaksinya,",
+          "start": 193.822,
+          "end": 194.851,
+          "t0": 193.822,
+          "t1": 194.851,
+          "lt_s": 5.572,
+          "lt_e": 6.601
+        },
+        {
+          "word": "bukan",
+          "w": "bukan",
+          "start": 195.583,
+          "end": 195.671,
+          "t0": 195.583,
+          "t1": 195.671,
+          "lt_s": 7.333,
+          "lt_e": 7.421
+        },
+        {
+          "word": "sekadar",
+          "w": "sekadar",
+          "start": 195.671,
+          "end": 195.924,
+          "t0": 195.671,
+          "t1": 195.924,
+          "lt_s": 7.421,
+          "lt_e": 7.674
+        },
+        {
+          "word": "frekuensinya,",
+          "w": "frekuensinya,",
+          "start": 195.924,
+          "end": 196.916,
+          "t0": 195.924,
+          "t1": 196.916,
+          "lt_s": 7.674,
+          "lt_e": 8.666
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 197.566,
+          "end": 197.632,
+          "t0": 197.566,
+          "t1": 197.632,
+          "lt_s": 9.316,
+          "lt_e": 9.382
+        },
+        {
+          "word": "uji",
+          "w": "uji",
+          "start": 197.632,
+          "end": 197.831,
+          "t0": 197.632,
+          "t1": 197.831,
+          "lt_s": 9.382,
+          "lt_e": 9.581
+        },
+        {
+          "word": "dugaan",
+          "w": "dugaan",
+          "start": 197.831,
+          "end": 198.241,
+          "t0": 197.831,
+          "t1": 198.241,
+          "lt_s": 9.581,
+          "lt_e": 9.991
+        },
+        {
+          "word": "penyebabnya",
+          "w": "penyebabnya",
+          "start": 198.241,
+          "end": 199.06,
+          "t0": 198.241,
+          "t1": 199.06,
+          "lt_s": 9.991,
+          "lt_e": 10.81
+        },
+        {
+          "word": "lebih",
+          "w": "lebih",
+          "start": 199.06,
+          "end": 199.315,
+          "t0": 199.06,
+          "t1": 199.315,
+          "lt_s": 10.81,
+          "lt_e": 11.065
+        },
+        {
+          "word": "dahulu",
+          "w": "dahulu",
+          "start": 199.315,
+          "end": 199.58,
+          "t0": 199.315,
+          "t1": 199.58,
+          "lt_s": 11.065,
+          "lt_e": 11.33
+        },
+        {
+          "word": "sebelum",
+          "w": "sebelum",
+          "start": 199.58,
+          "end": 199.879,
+          "t0": 199.58,
+          "t1": 199.879,
+          "lt_s": 11.33,
+          "lt_e": 11.629
+        },
+        {
+          "word": "mengubah",
+          "w": "mengubah",
+          "start": 199.879,
+          "end": 200.2,
+          "t0": 199.879,
+          "t1": 200.2,
+          "lt_s": 11.629,
+          "lt_e": 11.95
+        },
+        {
+          "word": "pendekatan.",
+          "w": "pendekatan.",
+          "start": 200.2,
+          "end": 200.809,
+          "t0": 200.2,
+          "t1": 200.809,
+          "lt_s": 11.95,
+          "lt_e": 12.559
+        }
+      ]
+    },
+    {
+      "idx": 16,
+      "id": "10A",
+      "code": "10A",
+      "file": "s10a.jpg",
+      "scene": "SC10 · Arah Terukur & Jembatan ke Video 2",
+      "title": "4 Medali Visual → Pak Darma Senyum Setuju Kamis 15:00 → Sampai Jumpa!",
+      "setSetup": "Studio Rani & Nadia → Live Payoff Pak Darma → Studio Sore Sampai Jumpa",
+      "size": "Wide Two-Shot → Live Split → Medium Finale",
+      "angle": "Eye-level 35mm",
+      "camMove": "Calm Studio Medallions z1.02 → Live Payoff Split z1.00 → Warm Finale Drift z1.05→1.00",
+      "lens": "35mm",
+      "start": 201.6,
+      "end": 221.07,
+      "inT": 209.2,
+      "midT": 213.2,
+      "peakT": 219.6,
+      "sfx": [
+        {
+          "t": 203.85,
+          "type": "sub_pop",
+          "x": 520,
+          "label": "10A Medallion 1 Peta Pihak"
+        },
+        {
+          "t": 205.55,
+          "type": "sub_pop",
+          "x": 810,
+          "label": "10A Medallion 2 Bukti Nyata"
+        },
+        {
+          "t": 207.25,
+          "type": "sub_pop",
+          "x": 1110,
+          "label": "10A Medallion 3 Tujuan +1"
+        },
+        {
+          "t": 208.45,
+          "type": "check",
+          "x": 1400,
+          "label": "10A Medallion 4 Catat Etis"
+        },
+        {
+          "t": 211.55,
+          "type": "wipe",
+          "x": 960,
+          "dur": 0.42,
+          "label": "10A Motivated Split-In to Pak Darma"
+        },
+        {
+          "t": 212.05,
+          "type": "check",
+          "x": 1440,
+          "label": "10A Pak Darma smiles & confirms Kamis 15:00"
+        },
+        {
+          "t": 216.05,
+          "type": "card_pop",
+          "x": 775,
+          "label": "10A Kapsul Sampai Jumpa!"
+        },
+        {
+          "t": 219.1,
+          "type": "phone",
+          "x": 1485,
+          "label": "10A Cliffhanger incoming call Bu Wulan"
+        }
+      ],
+      "label": "10A · 4 Medali Visual → Pak Darma Senyum Setuju Kamis 15:00 → Sampai Jumpa!",
+      "vStart": 201.6,
+      "vEnd": 221.07,
+      "dur": 19.47,
+      "frames": 584,
+      "vo_text": "Interaksi yang terencana bertumpu pada pemetaan pihak, penilaian hubungan berbasis bukti perilaku, tujuan yang jelas, dan pencatatan yang etis. Dengan begitu, setiap panggilan dan pertemuan memiliki arah yang dapat dijelaskan. Sampai jumpa di video berikutnya.",
+      "vo": "Interaksi yang terencana bertumpu pada pemetaan pihak, penilaian hubungan berbasis bukti perilaku, tujuan yang jelas, dan pencatatan yang etis. Dengan begitu, setiap panggilan dan pertemuan memiliki arah yang dapat dijelaskan. Sampai jumpa di video berikutnya.",
+      "words": [
+        {
+          "word": "Interaksi",
+          "w": "Interaksi",
+          "start": 202.262,
+          "end": 202.527,
+          "t0": 202.262,
+          "t1": 202.527,
+          "lt_s": 0.662,
+          "lt_e": 0.927
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 202.527,
+          "end": 202.567,
+          "t0": 202.527,
+          "t1": 202.567,
+          "lt_s": 0.927,
+          "lt_e": 0.967
+        },
+        {
+          "word": "terencana",
+          "w": "terencana",
+          "start": 202.567,
+          "end": 203.101,
+          "t0": 202.567,
+          "t1": 203.101,
+          "lt_s": 0.967,
+          "lt_e": 1.501
+        },
+        {
+          "word": "bertumpu",
+          "w": "bertumpu",
+          "start": 203.101,
+          "end": 203.597,
+          "t0": 203.101,
+          "t1": 203.597,
+          "lt_s": 1.501,
+          "lt_e": 1.997
+        },
+        {
+          "word": "pada",
+          "w": "pada",
+          "start": 203.597,
+          "end": 203.851,
+          "t0": 203.597,
+          "t1": 203.851,
+          "lt_s": 1.997,
+          "lt_e": 2.251
+        },
+        {
+          "word": "pemetaan",
+          "w": "pemetaan",
+          "start": 203.851,
+          "end": 204.358,
+          "t0": 203.851,
+          "t1": 204.358,
+          "lt_s": 2.251,
+          "lt_e": 2.758
+        },
+        {
+          "word": "pihak,",
+          "w": "pihak,",
+          "start": 204.358,
+          "end": 204.932,
+          "t0": 204.358,
+          "t1": 204.932,
+          "lt_s": 2.758,
+          "lt_e": 3.332
+        },
+        {
+          "word": "penilaian",
+          "w": "penilaian",
+          "start": 205.381,
+          "end": 205.713,
+          "t0": 205.381,
+          "t1": 205.713,
+          "lt_s": 3.781,
+          "lt_e": 4.113
+        },
+        {
+          "word": "hubungan",
+          "w": "hubungan",
+          "start": 205.713,
+          "end": 206.089,
+          "t0": 205.713,
+          "t1": 206.089,
+          "lt_s": 4.113,
+          "lt_e": 4.489
+        },
+        {
+          "word": "berbasis",
+          "w": "berbasis",
+          "start": 206.089,
+          "end": 206.565,
+          "t0": 206.089,
+          "t1": 206.565,
+          "lt_s": 4.489,
+          "lt_e": 4.965
+        },
+        {
+          "word": "bukti",
+          "w": "bukti",
+          "start": 206.565,
+          "end": 206.698,
+          "t0": 206.565,
+          "t1": 206.698,
+          "lt_s": 4.965,
+          "lt_e": 5.098
+        },
+        {
+          "word": "perilaku,",
+          "w": "perilaku,",
+          "start": 206.698,
+          "end": 207.273,
+          "t0": 206.698,
+          "t1": 207.273,
+          "lt_s": 5.098,
+          "lt_e": 5.673
+        },
+        {
+          "word": "tujuan",
+          "w": "tujuan",
+          "start": 207.273,
+          "end": 207.605,
+          "t0": 207.273,
+          "t1": 207.605,
+          "lt_s": 5.673,
+          "lt_e": 6.005
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 207.605,
+          "end": 207.837,
+          "t0": 207.605,
+          "t1": 207.837,
+          "lt_s": 6.005,
+          "lt_e": 6.237
+        },
+        {
+          "word": "jelas,",
+          "w": "jelas,",
+          "start": 207.837,
+          "end": 208.279,
+          "t0": 207.837,
+          "t1": 208.279,
+          "lt_s": 6.237,
+          "lt_e": 6.679
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 208.279,
+          "end": 208.401,
+          "t0": 208.279,
+          "t1": 208.401,
+          "lt_s": 6.679,
+          "lt_e": 6.801
+        },
+        {
+          "word": "pencatatan",
+          "w": "pencatatan",
+          "start": 208.401,
+          "end": 209.198,
+          "t0": 208.401,
+          "t1": 209.198,
+          "lt_s": 6.801,
+          "lt_e": 7.598
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 209.198,
+          "end": 209.238,
+          "t0": 209.198,
+          "t1": 209.238,
+          "lt_s": 7.598,
+          "lt_e": 7.638
+        },
+        {
+          "word": "etis.",
+          "w": "etis.",
+          "start": 209.238,
+          "end": 209.662,
+          "t0": 209.238,
+          "t1": 209.662,
+          "lt_s": 7.638,
+          "lt_e": 8.062
+        },
+        {
+          "word": "Dengan",
+          "w": "Dengan",
+          "start": 211.005,
+          "end": 211.237,
+          "t0": 211.005,
+          "t1": 211.237,
+          "lt_s": 9.405,
+          "lt_e": 9.637
+        },
+        {
+          "word": "begitu,",
+          "w": "begitu,",
+          "start": 211.237,
+          "end": 211.348,
+          "t0": 211.237,
+          "t1": 211.348,
+          "lt_s": 9.637,
+          "lt_e": 9.748
+        },
+        {
+          "word": "setiap",
+          "w": "setiap",
+          "start": 211.348,
+          "end": 211.68,
+          "t0": 211.348,
+          "t1": 211.68,
+          "lt_s": 9.748,
+          "lt_e": 10.08
+        },
+        {
+          "word": "panggilan",
+          "w": "panggilan",
+          "start": 211.68,
+          "end": 212.345,
+          "t0": 211.68,
+          "t1": 212.345,
+          "lt_s": 10.08,
+          "lt_e": 10.745
+        },
+        {
+          "word": "dan",
+          "w": "dan",
+          "start": 212.345,
+          "end": 212.385,
+          "t0": 212.345,
+          "t1": 212.385,
+          "lt_s": 10.745,
+          "lt_e": 10.785
+        },
+        {
+          "word": "pertemuan",
+          "w": "pertemuan",
+          "start": 212.385,
+          "end": 212.865,
+          "t0": 212.385,
+          "t1": 212.865,
+          "lt_s": 10.785,
+          "lt_e": 11.265
+        },
+        {
+          "word": "memiliki",
+          "w": "memiliki",
+          "start": 212.865,
+          "end": 213.308,
+          "t0": 212.865,
+          "t1": 213.308,
+          "lt_s": 11.265,
+          "lt_e": 11.708
+        },
+        {
+          "word": "arah",
+          "w": "arah",
+          "start": 213.308,
+          "end": 213.529,
+          "t0": 213.308,
+          "t1": 213.529,
+          "lt_s": 11.708,
+          "lt_e": 11.929
+        },
+        {
+          "word": "yang",
+          "w": "yang",
+          "start": 213.529,
+          "end": 213.762,
+          "t0": 213.529,
+          "t1": 213.762,
+          "lt_s": 11.929,
+          "lt_e": 12.162
+        },
+        {
+          "word": "dapat",
+          "w": "dapat",
+          "start": 213.762,
+          "end": 214.05,
+          "t0": 213.762,
+          "t1": 214.05,
+          "lt_s": 12.162,
+          "lt_e": 12.45
+        },
+        {
+          "word": "dijelaskan.",
+          "w": "dijelaskan.",
+          "start": 214.05,
+          "end": 214.968,
+          "t0": 214.05,
+          "t1": 214.968,
+          "lt_s": 12.45,
+          "lt_e": 13.368
+        },
+        {
+          "word": "Sampai",
+          "w": "Sampai",
+          "start": 216.003,
+          "end": 216.201,
+          "t0": 216.003,
+          "t1": 216.201,
+          "lt_s": 14.403,
+          "lt_e": 14.601
+        },
+        {
+          "word": "jumpa",
+          "w": "jumpa",
+          "start": 216.201,
+          "end": 216.266,
+          "t0": 216.201,
+          "t1": 216.266,
+          "lt_s": 14.601,
+          "lt_e": 14.666
+        },
+        {
+          "word": "di",
+          "w": "di",
+          "start": 216.266,
+          "end": 216.343,
+          "t0": 216.266,
+          "t1": 216.343,
+          "lt_s": 14.666,
+          "lt_e": 14.743
+        },
+        {
+          "word": "video",
+          "w": "video",
+          "start": 216.343,
+          "end": 216.584,
+          "t0": 216.343,
+          "t1": 216.584,
+          "lt_s": 14.743,
+          "lt_e": 14.984
+        },
+        {
+          "word": "berikutnya.",
+          "w": "berikutnya.",
+          "start": 216.584,
+          "end": 217.275,
+          "t0": 216.584,
+          "t1": 217.275,
+          "lt_s": 14.984,
+          "lt_e": 15.675
+        }
+      ]
+    }
+  ]
+}

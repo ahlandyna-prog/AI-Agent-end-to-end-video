@@ -1,0 +1,37 @@
+{
+  "text": "Langkah keempat, saring tren dengan empat pertanyaan: apakah memengaruhi ukuran kinerja fungsi?",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 5.48,
+  "char_count": 95,
+  "starts": [
+    0.0,
+    0.104,
+    0.174,
+    0.197,
+    0.232,
+    0.279,
+    0.337,
+    0.36,
+    0.406,
+    0.441,
+    0.499,
+    0.534,
+    0.592,
+    0.662,
+    0.778,
+    0.848,
+    0.906,
+    0.964,
+    1.022,
+    1.103
+  ],
+  "ends": [
+    4.899,
+    4.946,
+    5.027,
+    5.213,
+    5.48
+  ]
+}

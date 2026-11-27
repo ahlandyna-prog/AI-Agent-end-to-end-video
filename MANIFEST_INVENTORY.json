@@ -1,0 +1,135 @@
+{
+  "package_name": "SOGTM_Developer_Handover_Pack",
+  "updated_at": "2026-11-27T19:05:45",
+  "latest_memory_included": "MEM-067 (2026-11-27 18:08 WIB)",
+  "security_certificate": "SECURITY_AUDIT_CERTIFICATE.json (CLEAN_SAFE_APPROVED — 0 Malware, 0 Phishing, 0 Cloud-AV False-Positive Triggers)",
+  "hygiene_verification": {
+    "conversation_history_files": 0,
+    "project_output_videos": 0,
+    "user_api_keys_or_secrets": 0,
+    "malware_virus_or_phishing_scripts": 0,
+    "google_drive_av_blocked_extensions": 0,
+    "nvidia_skillspector_included": true,
+    "blender_3d_or_blender_mcp_included": false,
+    "non_blender_mcp_servers_included": [
+      "flow-mcp",
+      "woven-sfx-mcp",
+      "illustrator-mcp",
+      "chrome-devtools-plugin"
+    ],
+    "character_rig_60fps_ready_zero_masking": true,
+    "official_brand_bumper_stinger_templates_included": [
+      "02_Brand_Kits_Characters_And_SFX/sogtm-brand/assets/stinger_in_sogtm_1080p.mov",
+      "02_Brand_Kits_Characters_And_SFX/sogtm-brand/assets/bumper_in_telkom_corpu_1080p.mp4",
+      "02_Brand_Kits_Characters_And_SFX/sogtm-brand/assets/stinger_out_sogtm_1080p.mov",
+      "02_Brand_Kits_Characters_And_SFX/sogtm-brand/assets/bumper_out_telkom_corpu_1080p.mp4",
+      "03_Studio_Platform_And_Engines/SOGTM_Studio_Development/assets/brand/stinger_in_sogtm_1080p.mov",
+      "03_Studio_Platform_And_Engines/SOGTM_Studio_Development/assets/brand/bumper_in_telkom_corpu_1080p.mp4",
+      "03_Studio_Platform_And_Engines/SOGTM_Studio_Development/assets/brand/stinger_out_sogtm_1080p.mov",
+      "03_Studio_Platform_And_Engines/SOGTM_Studio_Development/assets/brand/bumper_out_telkom_corpu_1080p.mp4"
+    ]
+  },
+  "summary_counts": {
+    "total_files": 5636,
+    "uncompressed_size_mb": 373.13,
+    "core_sogtm_skills_count": 51,
+    "supporting_non_blender_skills_count": 107,
+    "total_skills_count": 158,
+    "engineering_memories_count": 67,
+    "reference_blueprints_count": 6,
+    "plugins_and_mcp_entries": [
+      "chrome-devtools-plugin",
+      "flow-mcp",
+      "illustrator-mcp",
+      "lumenstick-animation-studio",
+      "mcp.config.example.json",
+      "mcp_tool_schemas",
+      "route-llm",
+      "sogtm-agent-office",
+      "woven-sfx-mcp"
+    ]
+  },
+  "sections": {
+    "01_Orchestrator_And_Core_Rules": {
+      "files": 3399,
+      "size_mb": 58.43
+    },
+    "02_Brand_Kits_Characters_And_SFX": {
+      "files": 374,
+      "size_mb": 197.07
+    },
+    "03_Studio_Platform_And_Engines": {
+      "files": 1593,
+      "size_mb": 93.55
+    },
+    "04_EndToEnd_Reference_Blueprints": {
+      "files": 266,
+      "size_mb": 24.06
+    },
+    "root_docs": {
+      "files": 2,
+      "size_mb": 0.03
+    }
+  },
+  "core_51_sogtm_skills": [
+    "add-sfx",
+    "anidoodle",
+    "artikel-pembelajaran-level",
+    "bang-motion",
+    "bank-soal-exam-assessment-hpl",
+    "collage-broll",
+    "embedded-captions",
+    "hpl-video-tcuc",
+    "hyperframes",
+    "hyperframes-core",
+    "illustrator-whimsical-animator",
+    "instructional-design-addie",
+    "kokbisa-2d-storytelling",
+    "lemo-opuscar",
+    "lower-thirds",
+    "master-video-editor",
+    "modul-pembelajaran-tcuc",
+    "motion-art-direction",
+    "motionmaxxing",
+    "mve-pin01-arch-blueprint-split",
+    "mve-pin02-amber-polaroid-editorial",
+    "mve-pin03-museum-spotlight-grid",
+    "mve-pin04-swiss-kinetic-invert",
+    "mve-pin05-masked-depth-scribble",
+    "mve-pin06-dark-bracket-neon-3d",
+    "mve-pin07-pixallow-widescreen-pip",
+    "mve-pin08-gridbox-icon-cutout",
+    "mve-pro-finishing",
+    "onetake",
+    "openmontage",
+    "produksi-3d-google-flow",
+    "remotion-to-hyperframes",
+    "review-konten-pembelajaran-tcuc",
+    "route-llm",
+    "scriptforge-youtube-scriptwriter",
+    "shot-composition",
+    "skill-inspector",
+    "sogtm-kinetic-text-pack",
+    "sogtm-orchestrator-learning-video",
+    "sogtm-setup-koneksi",
+    "sogtm-sound-designer",
+    "sogtm-studio",
+    "sogtm-studio-assets",
+    "sogtm-studio-monitor",
+    "talking-head",
+    "talking-head-b-roll",
+    "tts-script-enhancer",
+    "video-script-builder",
+    "video-shotcraft",
+    "viral-3d-creator-no-blender",
+    "viral-video-editor"
+  ],
+  "reference_blueprints": [
+    "01_Format_2S_SOGTM_2D_Style_Golden_LU2",
+    "02_Format_2A_Flat2D_And_Keynote_LU3",
+    "03A_Format_2_Dirkom_L2_Guided_Execution_KB1_LU1",
+    "03B_Format_2_Narrative_Puppet_World_TC032_KB1_LU1",
+    "04_Format_1_TalkingHead_CleanTH_Plus_BRoll",
+    "05_Format_2_25D_Workspace_Storytelling"
+  ]
+}

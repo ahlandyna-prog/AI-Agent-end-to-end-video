@@ -1,0 +1,30 @@
+{
+  "style_id": "ui_walkthrough_4x",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "voice_name": "Adi (ElevenLabs ID Narrative)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Audit Trail: Catat Sumber, Tanggal, Definisi & Periode",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/ui_walkthrough_4x.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Catat Sumber Data",
+      "tts": "Catat sumber, tanggal, dan alasan setiap keputusan agar mudah ditinjau oleh atasan.",
+      "sub": "catat sumber tanggal dan alasan setiap keputusan",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.395,
+      "raw_eleven_dur": 4.876
+    },
+    {
+      "babak": 2,
+      "label": "Samakan Definisi",
+      "tts": "Samakan definisi dan periode ukuran, serta pastikan tiap sisi punya satu ukuran penggerak.",
+      "sub": "samakan definisi periode dan satu ukuran penggerak",
+      "slot_dur": 5.0,
+      "spoken_dur": 3.933,
+      "raw_eleven_dur": 4.365
+    }
+  ]
+}

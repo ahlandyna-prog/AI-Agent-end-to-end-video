@@ -1,0 +1,3991 @@
+{
+  "voice": "Gemini_Kore_Female_142WPM_Articulation_124WPM_Storytelling",
+  "articulationWpm": 147.8,
+  "effectiveStorytellingWpm": 124.1,
+  "duration": 221.07,
+  "frames": 6632,
+  "fps": 30,
+  "sampleRate": 48000,
+  "introPad": 3.5,
+  "outroPad": 3.514,
+  "words": [
+    {
+      "word": "Dua",
+      "start": 3.566,
+      "end": 3.699,
+      "part": "VO_1",
+      "w": "Dua",
+      "t0": 3.566,
+      "t1": 3.699
+    },
+    {
+      "word": "minggu",
+      "start": 3.699,
+      "end": 4.098,
+      "part": "VO_1",
+      "w": "minggu",
+      "t0": 3.699,
+      "t1": 4.098
+    },
+    {
+      "word": "mengelola",
+      "start": 4.098,
+      "end": 4.707,
+      "part": "VO_1",
+      "w": "mengelola",
+      "t0": 4.098,
+      "t1": 4.707
+    },
+    {
+      "word": "akun",
+      "start": 4.707,
+      "end": 4.973,
+      "part": "VO_1",
+      "w": "akun",
+      "t0": 4.707,
+      "t1": 4.973
+    },
+    {
+      "word": "baru,",
+      "start": 4.973,
+      "end": 5.449,
+      "part": "VO_1",
+      "w": "baru,",
+      "t0": 4.973,
+      "t1": 5.449
+    },
+    {
+      "word": "kalendermu",
+      "start": 5.449,
+      "end": 6.036,
+      "part": "VO_1",
+      "w": "kalendermu",
+      "t0": 5.449,
+      "t1": 6.036
+    },
+    {
+      "word": "penuh",
+      "start": 6.036,
+      "end": 6.324,
+      "part": "VO_1",
+      "w": "penuh",
+      "t0": 6.036,
+      "t1": 6.324
+    },
+    {
+      "word": "panggilan",
+      "start": 6.324,
+      "end": 6.845,
+      "part": "VO_1",
+      "w": "panggilan",
+      "t0": 6.324,
+      "t1": 6.845
+    },
+    {
+      "word": "dan",
+      "start": 6.845,
+      "end": 7.022,
+      "part": "VO_1",
+      "w": "dan",
+      "t0": 6.845,
+      "t1": 7.022
+    },
+    {
+      "word": "rapat.",
+      "start": 7.022,
+      "end": 7.576,
+      "part": "VO_1",
+      "w": "rapat.",
+      "t0": 7.022,
+      "t1": 7.576
+    },
+    {
+      "word": "Namun,",
+      "start": 8.847,
+      "end": 8.887,
+      "part": "VO_1",
+      "w": "Namun,",
+      "t0": 8.847,
+      "t1": 8.887
+    },
+    {
+      "word": "Kepala",
+      "start": 8.887,
+      "end": 9.322,
+      "part": "VO_1",
+      "w": "Kepala",
+      "t0": 8.887,
+      "t1": 9.322
+    },
+    {
+      "word": "Operasional",
+      "start": 9.322,
+      "end": 9.754,
+      "part": "VO_1",
+      "w": "Operasional",
+      "t0": 9.322,
+      "t1": 9.754
+    },
+    {
+      "word": "Pelanggan",
+      "start": 9.754,
+      "end": 10.252,
+      "part": "VO_1",
+      "w": "Pelanggan",
+      "t0": 9.754,
+      "t1": 10.252
+    },
+    {
+      "word": "belum",
+      "start": 10.252,
+      "end": 10.529,
+      "part": "VO_1",
+      "w": "belum",
+      "t0": 10.252,
+      "t1": 10.529
+    },
+    {
+      "word": "pernah",
+      "start": 10.529,
+      "end": 10.861,
+      "part": "VO_1",
+      "w": "pernah",
+      "t0": 10.529,
+      "t1": 10.861
+    },
+    {
+      "word": "membalas",
+      "start": 10.861,
+      "end": 11.303,
+      "part": "VO_1",
+      "w": "membalas",
+      "t0": 10.861,
+      "t1": 11.303
+    },
+    {
+      "word": "pesanmu,",
+      "start": 11.303,
+      "end": 11.857,
+      "part": "VO_1",
+      "w": "pesanmu,",
+      "t0": 11.303,
+      "t1": 11.857
+    },
+    {
+      "word": "sementara",
+      "start": 13.011,
+      "end": 13.154,
+      "part": "VO_1",
+      "w": "sementara",
+      "t0": 13.011,
+      "t1": 13.154
+    },
+    {
+      "word": "koordinator",
+      "start": 13.154,
+      "end": 13.763,
+      "part": "VO_1",
+      "w": "koordinator",
+      "t0": 13.154,
+      "t1": 13.763
+    },
+    {
+      "word": "gudang",
+      "start": 13.763,
+      "end": 14.095,
+      "part": "VO_1",
+      "w": "gudang",
+      "t0": 13.763,
+      "t1": 14.095
+    },
+    {
+      "word": "menelepon",
+      "start": 14.095,
+      "end": 14.593,
+      "part": "VO_1",
+      "w": "menelepon",
+      "t0": 14.095,
+      "t1": 14.593
+    },
+    {
+      "word": "hampir",
+      "start": 14.593,
+      "end": 14.869,
+      "part": "VO_1",
+      "w": "hampir",
+      "t0": 14.593,
+      "t1": 14.869
+    },
+    {
+      "word": "setiap",
+      "start": 14.869,
+      "end": 15.268,
+      "part": "VO_1",
+      "w": "setiap",
+      "t0": 14.869,
+      "t1": 15.268
+    },
+    {
+      "word": "hari.",
+      "start": 15.268,
+      "end": 15.688,
+      "part": "VO_1",
+      "w": "hari.",
+      "t0": 15.268,
+      "t1": 15.688
+    },
+    {
+      "word": "Di",
+      "start": 17.053,
+      "end": 17.093,
+      "part": "VO_1",
+      "w": "Di",
+      "t0": 17.053,
+      "t1": 17.093
+    },
+    {
+      "word": "video",
+      "start": 17.093,
+      "end": 17.175,
+      "part": "VO_1",
+      "w": "video",
+      "t0": 17.093,
+      "t1": 17.175
+    },
+    {
+      "word": "ini,",
+      "start": 17.175,
+      "end": 17.53,
+      "part": "VO_1",
+      "w": "ini,",
+      "t0": 17.175,
+      "t1": 17.53
+    },
+    {
+      "word": "kita",
+      "start": 17.53,
+      "end": 17.574,
+      "part": "VO_1",
+      "w": "kita",
+      "t0": 17.53,
+      "t1": 17.574
+    },
+    {
+      "word": "akan",
+      "start": 17.574,
+      "end": 17.807,
+      "part": "VO_1",
+      "w": "akan",
+      "t0": 17.574,
+      "t1": 17.807
+    },
+    {
+      "word": "membahas",
+      "start": 17.807,
+      "end": 18.295,
+      "part": "VO_1",
+      "w": "membahas",
+      "t0": 17.807,
+      "t1": 18.295
+    },
+    {
+      "word": "cara",
+      "start": 18.295,
+      "end": 18.539,
+      "part": "VO_1",
+      "w": "cara",
+      "t0": 18.295,
+      "t1": 18.539
+    },
+    {
+      "word": "menyusun",
+      "start": 18.539,
+      "end": 19.026,
+      "part": "VO_1",
+      "w": "menyusun",
+      "t0": 18.539,
+      "t1": 19.026
+    },
+    {
+      "word": "rencana",
+      "start": 19.026,
+      "end": 19.437,
+      "part": "VO_1",
+      "w": "rencana",
+      "t0": 19.026,
+      "t1": 19.437
+    },
+    {
+      "word": "interaksi",
+      "start": 19.437,
+      "end": 19.991,
+      "part": "VO_1",
+      "w": "interaksi",
+      "t0": 19.437,
+      "t1": 19.991
+    },
+    {
+      "word": "yang",
+      "start": 19.991,
+      "end": 20.235,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 19.991,
+      "t1": 20.235
+    },
+    {
+      "word": "terarah,",
+      "start": 20.235,
+      "end": 20.911,
+      "part": "VO_1",
+      "w": "terarah,",
+      "t0": 20.235,
+      "t1": 20.911
+    },
+    {
+      "word": "siapa",
+      "start": 21.924,
+      "end": 22.045,
+      "part": "VO_1",
+      "w": "siapa",
+      "t0": 21.924,
+      "t1": 22.045
+    },
+    {
+      "word": "yang",
+      "start": 22.045,
+      "end": 22.387,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 22.045,
+      "t1": 22.387
+    },
+    {
+      "word": "perlu",
+      "start": 22.387,
+      "end": 22.427,
+      "part": "VO_1",
+      "w": "perlu",
+      "t0": 22.387,
+      "t1": 22.427
+    },
+    {
+      "word": "dihubungi,",
+      "start": 22.427,
+      "end": 23.136,
+      "part": "VO_1",
+      "w": "dihubungi,",
+      "t0": 22.427,
+      "t1": 23.136
+    },
+    {
+      "word": "seberapa",
+      "start": 23.52,
+      "end": 23.928,
+      "part": "VO_1",
+      "w": "seberapa",
+      "t0": 23.52,
+      "t1": 23.928
+    },
+    {
+      "word": "kuat",
+      "start": 23.928,
+      "end": 24.148,
+      "part": "VO_1",
+      "w": "kuat",
+      "t0": 23.928,
+      "t1": 24.148
+    },
+    {
+      "word": "hubungannya,",
+      "start": 24.148,
+      "end": 24.899,
+      "part": "VO_1",
+      "w": "hubungannya,",
+      "t0": 24.148,
+      "t1": 24.899
+    },
+    {
+      "word": "dan",
+      "start": 25.624,
+      "end": 25.664,
+      "part": "VO_1",
+      "w": "dan",
+      "t0": 25.624,
+      "t1": 25.664
+    },
+    {
+      "word": "bagaimana",
+      "start": 25.664,
+      "end": 26.099,
+      "part": "VO_1",
+      "w": "bagaimana",
+      "t0": 25.664,
+      "t1": 26.099
+    },
+    {
+      "word": "menjaganya",
+      "start": 26.099,
+      "end": 26.518,
+      "part": "VO_1",
+      "w": "menjaganya",
+      "t0": 26.099,
+      "t1": 26.518
+    },
+    {
+      "word": "tetap",
+      "start": 26.518,
+      "end": 26.805,
+      "part": "VO_1",
+      "w": "tetap",
+      "t0": 26.518,
+      "t1": 26.805
+    },
+    {
+      "word": "sesuai",
+      "start": 26.805,
+      "end": 27.202,
+      "part": "VO_1",
+      "w": "sesuai",
+      "t0": 26.805,
+      "t1": 27.202
+    },
+    {
+      "word": "etika.",
+      "start": 27.202,
+      "end": 27.676,
+      "part": "VO_1",
+      "w": "etika.",
+      "t0": 27.202,
+      "t1": 27.676
+    },
+    {
+      "word": "Situasi",
+      "start": 29.222,
+      "end": 29.262,
+      "part": "VO_1",
+      "w": "Situasi",
+      "t0": 29.222,
+      "t1": 29.262
+    },
+    {
+      "word": "itu",
+      "start": 29.262,
+      "end": 29.344,
+      "part": "VO_1",
+      "w": "itu",
+      "t0": 29.262,
+      "t1": 29.344
+    },
+    {
+      "word": "lazim",
+      "start": 29.344,
+      "end": 29.697,
+      "part": "VO_1",
+      "w": "lazim",
+      "t0": 29.344,
+      "t1": 29.697
+    },
+    {
+      "word": "dalam",
+      "start": 29.697,
+      "end": 29.874,
+      "part": "VO_1",
+      "w": "dalam",
+      "t0": 29.697,
+      "t1": 29.874
+    },
+    {
+      "word": "penjualan",
+      "start": 29.874,
+      "end": 30.426,
+      "part": "VO_1",
+      "w": "penjualan",
+      "t0": 29.874,
+      "t1": 30.426
+    },
+    {
+      "word": "B2B.",
+      "start": 30.426,
+      "end": 31.056,
+      "part": "VO_1",
+      "w": "B2B.",
+      "t0": 30.426,
+      "t1": 31.056
+    },
+    {
+      "word": "Keputusan",
+      "start": 31.875,
+      "end": 31.997,
+      "part": "VO_1",
+      "w": "Keputusan",
+      "t0": 31.875,
+      "t1": 31.997
+    },
+    {
+      "word": "melibatkan",
+      "start": 31.997,
+      "end": 32.538,
+      "part": "VO_1",
+      "w": "melibatkan",
+      "t0": 31.997,
+      "t1": 32.538
+    },
+    {
+      "word": "banyak",
+      "start": 32.538,
+      "end": 32.891,
+      "part": "VO_1",
+      "w": "banyak",
+      "t0": 32.538,
+      "t1": 32.891
+    },
+    {
+      "word": "orang",
+      "start": 32.891,
+      "end": 33.178,
+      "part": "VO_1",
+      "w": "orang",
+      "t0": 32.891,
+      "t1": 33.178
+    },
+    {
+      "word": "dan",
+      "start": 33.178,
+      "end": 33.355,
+      "part": "VO_1",
+      "w": "dan",
+      "t0": 33.178,
+      "t1": 33.355
+    },
+    {
+      "word": "siklusnya",
+      "start": 33.355,
+      "end": 33.874,
+      "part": "VO_1",
+      "w": "siklusnya",
+      "t0": 33.355,
+      "t1": 33.874
+    },
+    {
+      "word": "panjang,",
+      "start": 33.874,
+      "end": 34.481,
+      "part": "VO_1",
+      "w": "panjang,",
+      "t0": 33.874,
+      "t1": 34.481
+    },
+    {
+      "word": "sehingga",
+      "start": 35.507,
+      "end": 35.629,
+      "part": "VO_1",
+      "w": "sehingga",
+      "t0": 35.507,
+      "t1": 35.629
+    },
+    {
+      "word": "jejak",
+      "start": 35.629,
+      "end": 35.983,
+      "part": "VO_1",
+      "w": "jejak",
+      "t0": 35.629,
+      "t1": 35.983
+    },
+    {
+      "word": "interaksi",
+      "start": 35.983,
+      "end": 36.36,
+      "part": "VO_1",
+      "w": "interaksi",
+      "t0": 35.983,
+      "t1": 36.36
+    },
+    {
+      "word": "yang",
+      "start": 36.36,
+      "end": 36.581,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 36.36,
+      "t1": 36.581
+    },
+    {
+      "word": "konsisten",
+      "start": 36.581,
+      "end": 37.146,
+      "part": "VO_1",
+      "w": "konsisten",
+      "t0": 36.581,
+      "t1": 37.146
+    },
+    {
+      "word": "lebih",
+      "start": 37.146,
+      "end": 37.434,
+      "part": "VO_1",
+      "w": "lebih",
+      "t0": 37.146,
+      "t1": 37.434
+    },
+    {
+      "word": "bernilai",
+      "start": 37.434,
+      "end": 37.921,
+      "part": "VO_1",
+      "w": "bernilai",
+      "t0": 37.434,
+      "t1": 37.921
+    },
+    {
+      "word": "daripada",
+      "start": 37.921,
+      "end": 38.397,
+      "part": "VO_1",
+      "w": "daripada",
+      "t0": 37.921,
+      "t1": 38.397
+    },
+    {
+      "word": "satu",
+      "start": 38.397,
+      "end": 38.437,
+      "part": "VO_1",
+      "w": "satu",
+      "t0": 38.397,
+      "t1": 38.437
+    },
+    {
+      "word": "pertemuan",
+      "start": 38.437,
+      "end": 38.773,
+      "part": "VO_1",
+      "w": "pertemuan",
+      "t0": 38.437,
+      "t1": 38.773
+    },
+    {
+      "word": "yang",
+      "start": 38.773,
+      "end": 38.94,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 38.773,
+      "t1": 38.94
+    },
+    {
+      "word": "mengesankan.",
+      "start": 38.94,
+      "end": 39.582,
+      "part": "VO_1",
+      "w": "mengesankan.",
+      "t0": 38.94,
+      "t1": 39.582
+    },
+    {
+      "word": "Tanpa",
+      "start": 40.564,
+      "end": 41.007,
+      "part": "VO_1",
+      "w": "Tanpa",
+      "t0": 40.564,
+      "t1": 41.007
+    },
+    {
+      "word": "rencana,",
+      "start": 41.007,
+      "end": 41.538,
+      "part": "VO_1",
+      "w": "rencana,",
+      "t0": 41.007,
+      "t1": 41.538
+    },
+    {
+      "word": "interaksi",
+      "start": 41.538,
+      "end": 42.158,
+      "part": "VO_1",
+      "w": "interaksi",
+      "t0": 41.538,
+      "t1": 42.158
+    },
+    {
+      "word": "menjadi",
+      "start": 42.158,
+      "end": 42.788,
+      "part": "VO_1",
+      "w": "menjadi",
+      "t0": 42.158,
+      "t1": 42.788
+    },
+    {
+      "word": "reaktif.",
+      "start": 42.788,
+      "end": 43.23,
+      "part": "VO_1",
+      "w": "reaktif.",
+      "t0": 42.788,
+      "t1": 43.23
+    },
+    {
+      "word": "Kamu",
+      "start": 44.001,
+      "end": 44.045,
+      "part": "VO_1",
+      "w": "Kamu",
+      "t0": 44.001,
+      "t1": 44.045
+    },
+    {
+      "word": "menunggu",
+      "start": 44.045,
+      "end": 44.353,
+      "part": "VO_1",
+      "w": "menunggu",
+      "t0": 44.045,
+      "t1": 44.353
+    },
+    {
+      "word": "pelanggan",
+      "start": 44.353,
+      "end": 44.717,
+      "part": "VO_1",
+      "w": "pelanggan",
+      "t0": 44.353,
+      "t1": 44.717
+    },
+    {
+      "word": "menghubungi",
+      "start": 44.717,
+      "end": 45.146,
+      "part": "VO_1",
+      "w": "menghubungi",
+      "t0": 44.717,
+      "t1": 45.146
+    },
+    {
+      "word": "lebih",
+      "start": 45.146,
+      "end": 45.356,
+      "part": "VO_1",
+      "w": "lebih",
+      "t0": 45.146,
+      "t1": 45.356
+    },
+    {
+      "word": "dahulu,",
+      "start": 45.356,
+      "end": 45.752,
+      "part": "VO_1",
+      "w": "dahulu,",
+      "t0": 45.356,
+      "t1": 45.752
+    },
+    {
+      "word": "dan",
+      "start": 46.462,
+      "end": 46.502,
+      "part": "VO_1",
+      "w": "dan",
+      "t0": 46.462,
+      "t1": 46.502
+    },
+    {
+      "word": "terlalu",
+      "start": 46.502,
+      "end": 46.627,
+      "part": "VO_1",
+      "w": "terlalu",
+      "t0": 46.502,
+      "t1": 46.627
+    },
+    {
+      "word": "sering",
+      "start": 46.627,
+      "end": 46.937,
+      "part": "VO_1",
+      "w": "sering",
+      "t0": 46.627,
+      "t1": 46.937
+    },
+    {
+      "word": "menemui",
+      "start": 46.937,
+      "end": 47.258,
+      "part": "VO_1",
+      "w": "menemui",
+      "t0": 46.937,
+      "t1": 47.258
+    },
+    {
+      "word": "pihak",
+      "start": 47.258,
+      "end": 47.501,
+      "part": "VO_1",
+      "w": "pihak",
+      "t0": 47.258,
+      "t1": 47.501
+    },
+    {
+      "word": "yang",
+      "start": 47.501,
+      "end": 47.7,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 47.501,
+      "t1": 47.7
+    },
+    {
+      "word": "paling",
+      "start": 47.7,
+      "end": 48.043,
+      "part": "VO_1",
+      "w": "paling",
+      "t0": 47.7,
+      "t1": 48.043
+    },
+    {
+      "word": "mudah",
+      "start": 48.043,
+      "end": 48.242,
+      "part": "VO_1",
+      "w": "mudah",
+      "t0": 48.043,
+      "t1": 48.242
+    },
+    {
+      "word": "dijangkau.",
+      "start": 48.242,
+      "end": 48.983,
+      "part": "VO_1",
+      "w": "dijangkau.",
+      "t0": 48.242,
+      "t1": 48.983
+    },
+    {
+      "word": "Interaksi",
+      "start": 50.354,
+      "end": 50.464,
+      "part": "VO_1",
+      "w": "Interaksi",
+      "t0": 50.354,
+      "t1": 50.464
+    },
+    {
+      "word": "terencana",
+      "start": 50.464,
+      "end": 50.907,
+      "part": "VO_1",
+      "w": "terencana",
+      "t0": 50.464,
+      "t1": 50.907
+    },
+    {
+      "word": "berarti",
+      "start": 50.907,
+      "end": 51.35,
+      "part": "VO_1",
+      "w": "berarti",
+      "t0": 50.907,
+      "t1": 51.35
+    },
+    {
+      "word": "kamu",
+      "start": 51.35,
+      "end": 51.571,
+      "part": "VO_1",
+      "w": "kamu",
+      "t0": 51.35,
+      "t1": 51.571
+    },
+    {
+      "word": "sendiri",
+      "start": 51.571,
+      "end": 51.992,
+      "part": "VO_1",
+      "w": "sendiri",
+      "t0": 51.571,
+      "t1": 51.992
+    },
+    {
+      "word": "yang",
+      "start": 51.992,
+      "end": 52.235,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 51.992,
+      "t1": 52.235
+    },
+    {
+      "word": "memutuskan,",
+      "start": 52.235,
+      "end": 52.888,
+      "part": "VO_1",
+      "w": "memutuskan,",
+      "t0": 52.235,
+      "t1": 52.888
+    },
+    {
+      "word": "siapa",
+      "start": 53.571,
+      "end": 53.692,
+      "part": "VO_1",
+      "w": "siapa",
+      "t0": 53.571,
+      "t1": 53.692
+    },
+    {
+      "word": "yang",
+      "start": 53.692,
+      "end": 53.991,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 53.692,
+      "t1": 53.991
+    },
+    {
+      "word": "dihubungi,",
+      "start": 53.991,
+      "end": 54.6,
+      "part": "VO_1",
+      "w": "dihubungi,",
+      "t0": 53.991,
+      "t1": 54.6
+    },
+    {
+      "word": "kapan,",
+      "start": 54.6,
+      "end": 55.076,
+      "part": "VO_1",
+      "w": "kapan,",
+      "t0": 54.6,
+      "t1": 55.076
+    },
+    {
+      "word": "melalui",
+      "start": 55.076,
+      "end": 55.552,
+      "part": "VO_1",
+      "w": "melalui",
+      "t0": 55.076,
+      "t1": 55.552
+    },
+    {
+      "word": "saluran",
+      "start": 55.552,
+      "end": 56.039,
+      "part": "VO_1",
+      "w": "saluran",
+      "t0": 55.552,
+      "t1": 56.039
+    },
+    {
+      "word": "apa,",
+      "start": 56.039,
+      "end": 56.471,
+      "part": "VO_1",
+      "w": "apa,",
+      "t0": 56.039,
+      "t1": 56.471
+    },
+    {
+      "word": "dan",
+      "start": 56.471,
+      "end": 56.67,
+      "part": "VO_1",
+      "w": "dan",
+      "t0": 56.471,
+      "t1": 56.67
+    },
+    {
+      "word": "untuk",
+      "start": 56.67,
+      "end": 56.969,
+      "part": "VO_1",
+      "w": "untuk",
+      "t0": 56.67,
+      "t1": 56.969
+    },
+    {
+      "word": "tujuan",
+      "start": 56.969,
+      "end": 57.334,
+      "part": "VO_1",
+      "w": "tujuan",
+      "t0": 56.969,
+      "t1": 57.334
+    },
+    {
+      "word": "apa.",
+      "start": 57.334,
+      "end": 57.732,
+      "part": "VO_1",
+      "w": "apa.",
+      "t0": 57.334,
+      "t1": 57.732
+    },
+    {
+      "word": "Tetap",
+      "start": 58.647,
+      "end": 58.747,
+      "part": "VO_1",
+      "w": "Tetap",
+      "t0": 58.647,
+      "t1": 58.747
+    },
+    {
+      "word": "dalam",
+      "start": 58.747,
+      "end": 58.787,
+      "part": "VO_1",
+      "w": "dalam",
+      "t0": 58.747,
+      "t1": 58.787
+    },
+    {
+      "word": "batas",
+      "start": 58.787,
+      "end": 59.123,
+      "part": "VO_1",
+      "w": "batas",
+      "t0": 58.787,
+      "t1": 59.123
+    },
+    {
+      "word": "kewenangan",
+      "start": 59.123,
+      "end": 59.587,
+      "part": "VO_1",
+      "w": "kewenangan",
+      "t0": 59.123,
+      "t1": 59.587
+    },
+    {
+      "word": "dan",
+      "start": 59.587,
+      "end": 59.753,
+      "part": "VO_1",
+      "w": "dan",
+      "t0": 59.587,
+      "t1": 59.753
+    },
+    {
+      "word": "kebijakan",
+      "start": 59.753,
+      "end": 60.262,
+      "part": "VO_1",
+      "w": "kebijakan",
+      "t0": 59.753,
+      "t1": 60.262
+    },
+    {
+      "word": "perusahaan.",
+      "start": 60.262,
+      "end": 61.102,
+      "part": "VO_1",
+      "w": "perusahaan.",
+      "t0": 60.262,
+      "t1": 61.102
+    },
+    {
+      "word": "Langkah",
+      "start": 62.495,
+      "end": 62.97,
+      "part": "VO_1",
+      "w": "Langkah",
+      "t0": 62.495,
+      "t1": 62.97
+    },
+    {
+      "word": "pertama,",
+      "start": 62.97,
+      "end": 63.091,
+      "part": "VO_1",
+      "w": "pertama,",
+      "t0": 62.97,
+      "t1": 63.091
+    },
+    {
+      "word": "kenali",
+      "start": 63.091,
+      "end": 63.401,
+      "part": "VO_1",
+      "w": "kenali",
+      "t0": 63.091,
+      "t1": 63.401
+    },
+    {
+      "word": "pihak",
+      "start": 63.401,
+      "end": 63.655,
+      "part": "VO_1",
+      "w": "pihak",
+      "t0": 63.401,
+      "t1": 63.655
+    },
+    {
+      "word": "yang",
+      "start": 63.655,
+      "end": 63.865,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 63.655,
+      "t1": 63.865
+    },
+    {
+      "word": "terlibat.",
+      "start": 63.865,
+      "end": 64.55,
+      "part": "VO_1",
+      "w": "terlibat.",
+      "t0": 63.865,
+      "t1": 64.55
+    },
+    {
+      "word": "Pembelian",
+      "start": 65.625,
+      "end": 66.1,
+      "part": "VO_1",
+      "w": "Pembelian",
+      "t0": 65.625,
+      "t1": 66.1
+    },
+    {
+      "word": "organisasi",
+      "start": 66.1,
+      "end": 66.31,
+      "part": "VO_1",
+      "w": "organisasi",
+      "t0": 66.1,
+      "t1": 66.31
+    },
+    {
+      "word": "melibatkan",
+      "start": 66.31,
+      "end": 66.862,
+      "part": "VO_1",
+      "w": "melibatkan",
+      "t0": 66.31,
+      "t1": 66.862
+    },
+    {
+      "word": "buying",
+      "start": 66.862,
+      "end": 67.204,
+      "part": "VO_1",
+      "w": "buying",
+      "t0": 66.862,
+      "t1": 67.204
+    },
+    {
+      "word": "center,",
+      "start": 67.204,
+      "end": 67.723,
+      "part": "VO_1",
+      "w": "center,",
+      "t0": 67.204,
+      "t1": 67.723
+    },
+    {
+      "word": "yaitu",
+      "start": 68.426,
+      "end": 68.466,
+      "part": "VO_1",
+      "w": "yaitu",
+      "t0": 68.426,
+      "t1": 68.466
+    },
+    {
+      "word": "sekelompok",
+      "start": 68.466,
+      "end": 68.9,
+      "part": "VO_1",
+      "w": "sekelompok",
+      "t0": 68.466,
+      "t1": 68.9
+    },
+    {
+      "word": "orang",
+      "start": 68.9,
+      "end": 69.12,
+      "part": "VO_1",
+      "w": "orang",
+      "t0": 68.9,
+      "t1": 69.12
+    },
+    {
+      "word": "dengan",
+      "start": 69.12,
+      "end": 69.451,
+      "part": "VO_1",
+      "w": "dengan",
+      "t0": 69.12,
+      "t1": 69.451
+    },
+    {
+      "word": "peran",
+      "start": 69.451,
+      "end": 69.715,
+      "part": "VO_1",
+      "w": "peran",
+      "t0": 69.451,
+      "t1": 69.715
+    },
+    {
+      "word": "berbeda,",
+      "start": 69.715,
+      "end": 70.277,
+      "part": "VO_1",
+      "w": "berbeda,",
+      "t0": 69.715,
+      "t1": 70.277
+    },
+    {
+      "word": "pengguna,",
+      "start": 70.904,
+      "end": 71.379,
+      "part": "VO_1",
+      "w": "pengguna,",
+      "t0": 70.904,
+      "t1": 71.379
+    },
+    {
+      "word": "pemberi",
+      "start": 71.379,
+      "end": 71.744,
+      "part": "VO_1",
+      "w": "pemberi",
+      "t0": 71.379,
+      "t1": 71.744
+    },
+    {
+      "word": "pengaruh,",
+      "start": 71.744,
+      "end": 72.352,
+      "part": "VO_1",
+      "w": "pengaruh,",
+      "t0": 71.744,
+      "t1": 72.352
+    },
+    {
+      "word": "pembeli,",
+      "start": 72.352,
+      "end": 73.159,
+      "part": "VO_1",
+      "w": "pembeli,",
+      "t0": 72.352,
+      "t1": 73.159
+    },
+    {
+      "word": "pengambil",
+      "start": 73.159,
+      "end": 73.436,
+      "part": "VO_1",
+      "w": "pengambil",
+      "t0": 73.159,
+      "t1": 73.436
+    },
+    {
+      "word": "keputusan,",
+      "start": 73.436,
+      "end": 74.022,
+      "part": "VO_1",
+      "w": "keputusan,",
+      "t0": 73.436,
+      "t1": 74.022
+    },
+    {
+      "word": "dan",
+      "start": 74.022,
+      "end": 74.21,
+      "part": "VO_1",
+      "w": "dan",
+      "t0": 74.022,
+      "t1": 74.21
+    },
+    {
+      "word": "penjaga",
+      "start": 74.21,
+      "end": 74.641,
+      "part": "VO_1",
+      "w": "penjaga",
+      "t0": 74.21,
+      "t1": 74.641
+    },
+    {
+      "word": "akses.",
+      "start": 74.641,
+      "end": 75.172,
+      "part": "VO_1",
+      "w": "akses.",
+      "t0": 74.641,
+      "t1": 75.172
+    },
+    {
+      "word": "Banyak",
+      "start": 76.132,
+      "end": 76.553,
+      "part": "VO_1",
+      "w": "Banyak",
+      "t0": 76.132,
+      "t1": 76.553
+    },
+    {
+      "word": "pengelola",
+      "start": 76.553,
+      "end": 76.808,
+      "part": "VO_1",
+      "w": "pengelola",
+      "t0": 76.553,
+      "t1": 76.808
+    },
+    {
+      "word": "hubungan",
+      "start": 76.808,
+      "end": 77.218,
+      "part": "VO_1",
+      "w": "hubungan",
+      "t0": 76.808,
+      "t1": 77.218
+    },
+    {
+      "word": "menambahkan",
+      "start": 77.218,
+      "end": 77.783,
+      "part": "VO_1",
+      "w": "menambahkan",
+      "t0": 77.218,
+      "t1": 77.783
+    },
+    {
+      "word": "satu",
+      "start": 77.783,
+      "end": 77.993,
+      "part": "VO_1",
+      "w": "satu",
+      "t0": 77.783,
+      "t1": 77.993
+    },
+    {
+      "word": "peran",
+      "start": 77.993,
+      "end": 78.392,
+      "part": "VO_1",
+      "w": "peran",
+      "t0": 77.993,
+      "t1": 78.392
+    },
+    {
+      "word": "lagi,",
+      "start": 78.392,
+      "end": 78.724,
+      "part": "VO_1",
+      "w": "lagi,",
+      "t0": 78.392,
+      "t1": 78.724
+    },
+    {
+      "word": "yaitu",
+      "start": 78.724,
+      "end": 79.023,
+      "part": "VO_1",
+      "w": "yaitu",
+      "t0": 78.724,
+      "t1": 79.023
+    },
+    {
+      "word": "champion,",
+      "start": 79.023,
+      "end": 79.676,
+      "part": "VO_1",
+      "w": "champion,",
+      "t0": 79.023,
+      "t1": 79.676
+    },
+    {
+      "word": "pihak",
+      "start": 80.608,
+      "end": 80.996,
+      "part": "VO_1",
+      "w": "pihak",
+      "t0": 80.608,
+      "t1": 80.996
+    },
+    {
+      "word": "internal",
+      "start": 80.996,
+      "end": 81.106,
+      "part": "VO_1",
+      "w": "internal",
+      "t0": 80.996,
+      "t1": 81.106
+    },
+    {
+      "word": "pelanggan",
+      "start": 81.106,
+      "end": 81.527,
+      "part": "VO_1",
+      "w": "pelanggan",
+      "t0": 81.106,
+      "t1": 81.527
+    },
+    {
+      "word": "yang",
+      "start": 81.527,
+      "end": 81.682,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 81.527,
+      "t1": 81.682
+    },
+    {
+      "word": "membela",
+      "start": 81.682,
+      "end": 81.992,
+      "part": "VO_1",
+      "w": "membela",
+      "t0": 81.682,
+      "t1": 81.992
+    },
+    {
+      "word": "solusimu",
+      "start": 81.992,
+      "end": 82.347,
+      "part": "VO_1",
+      "w": "solusimu",
+      "t0": 81.992,
+      "t1": 82.347
+    },
+    {
+      "word": "di",
+      "start": 82.347,
+      "end": 82.435,
+      "part": "VO_1",
+      "w": "di",
+      "t0": 82.347,
+      "t1": 82.435
+    },
+    {
+      "word": "ruang",
+      "start": 82.435,
+      "end": 82.779,
+      "part": "VO_1",
+      "w": "ruang",
+      "t0": 82.435,
+      "t1": 82.779
+    },
+    {
+      "word": "rapat",
+      "start": 82.779,
+      "end": 82.878,
+      "part": "VO_1",
+      "w": "rapat",
+      "t0": 82.779,
+      "t1": 82.878
+    },
+    {
+      "word": "yang",
+      "start": 82.878,
+      "end": 83.056,
+      "part": "VO_1",
+      "w": "yang",
+      "t0": 82.878,
+      "t1": 83.056
+    },
+    {
+      "word": "tidak",
+      "start": 83.056,
+      "end": 83.299,
+      "part": "VO_1",
+      "w": "tidak",
+      "t0": 83.056,
+      "t1": 83.299
+    },
+    {
+      "word": "kamu",
+      "start": 83.299,
+      "end": 83.454,
+      "part": "VO_1",
+      "w": "kamu",
+      "t0": 83.299,
+      "t1": 83.454
+    },
+    {
+      "word": "hadiri.",
+      "start": 83.454,
+      "end": 83.997,
+      "part": "VO_1",
+      "w": "hadiri.",
+      "t0": 83.454,
+      "t1": 83.997
+    },
+    {
+      "word": "Pada",
+      "start": 85.284,
+      "end": 85.324,
+      "part": "VO_1",
+      "w": "Pada",
+      "t0": 85.284,
+      "t1": 85.324
+    },
+    {
+      "word": "PT",
+      "start": 85.324,
+      "end": 85.406,
+      "part": "VO_1",
+      "w": "PT",
+      "t0": 85.324,
+      "t1": 85.406
+    },
+    {
+      "word": "Mitra",
+      "start": 85.406,
+      "end": 85.76,
+      "part": "VO_1",
+      "w": "Mitra",
+      "t0": 85.406,
+      "t1": 85.76
+    },
+    {
+      "word": "Logistik,",
+      "start": 85.76,
+      "end": 86.368,
+      "part": "VO_1",
+      "w": "Logistik,",
+      "t0": 85.76,
+      "t1": 86.368
+    },
+    {
+      "word": "kepala",
+      "start": 86.368,
+      "end": 86.656,
+      "part": "VO_1",
+      "w": "kepala",
+      "t0": 86.368,
+      "t1": 86.656
+    },
+    {
+      "word": "operasional",
+      "start": 86.656,
+      "end": 87.164,
+      "part": "VO_1",
+      "w": "operasional",
+      "t0": 86.656,
+      "t1": 87.164
+    },
+    {
+      "word": "adalah",
+      "start": 87.164,
+      "end": 87.54,
+      "part": "VO_1",
+      "w": "adalah",
+      "t0": 87.164,
+      "t1": 87.54
+    },
+    {
+      "word": "pengambil",
+      "start": 87.54,
+      "end": 87.872,
+      "part": "VO_1",
+      "w": "pengambil",
+      "t0": 87.54,
+      "t1": 87.872
+    },
+    {
+      "word": "keputusan,",
+      "start": 87.872,
+      "end": 88.447,
+      "part": "VO_1",
+      "w": "keputusan,",
+      "t0": 87.872,
+      "t1": 88.447
+    },
+    {
+      "word": "manajer",
+      "start": 89.217,
+      "end": 89.339,
+      "part": "VO_1",
+      "w": "manajer",
+      "t0": 89.217,
+      "t1": 89.339
+    },
+    {
+      "word": "pengadaan",
+      "start": 89.339,
+      "end": 89.714,
+      "part": "VO_1",
+      "w": "pengadaan",
+      "t0": 89.339,
+      "t1": 89.714
+    },
+    {
+      "word": "adalah",
+      "start": 89.714,
+      "end": 90.068,
+      "part": "VO_1",
+      "w": "adalah",
+      "t0": 89.714,
+      "t1": 90.068
+    },
+    {
+      "word": "pembeli,",
+      "start": 90.068,
+      "end": 90.653,
+      "part": "VO_1",
+      "w": "pembeli,",
+      "t0": 90.068,
+      "t1": 90.653
+    },
+    {
+      "word": "dan",
+      "start": 91.02,
+      "end": 91.146,
+      "part": "VO_1",
+      "w": "dan",
+      "t0": 91.02,
+      "t1": 91.146
+    },
+    {
+      "word": "koordinator",
+      "start": 91.146,
+      "end": 91.739,
+      "part": "VO_1",
+      "w": "koordinator",
+      "t0": 91.146,
+      "t1": 91.739
+    },
+    {
+      "word": "gudang",
+      "start": 91.739,
+      "end": 91.981,
+      "part": "VO_1",
+      "w": "gudang",
+      "t0": 91.739,
+      "t1": 91.981
+    },
+    {
+      "word": "adalah",
+      "start": 91.981,
+      "end": 92.332,
+      "part": "VO_1",
+      "w": "adalah",
+      "t0": 91.981,
+      "t1": 92.332
+    },
+    {
+      "word": "pengguna.",
+      "start": 92.332,
+      "end": 92.892,
+      "part": "VO_1",
+      "w": "pengguna.",
+      "t0": 92.332,
+      "t1": 92.892
+    },
+    {
+      "word": "Langkah",
+      "start": 94.181,
+      "end": 94.502,
+      "part": "VO_2",
+      "w": "Langkah",
+      "t0": 94.181,
+      "t1": 94.502
+    },
+    {
+      "word": "kedua,",
+      "start": 94.502,
+      "end": 94.978,
+      "part": "VO_2",
+      "w": "kedua,",
+      "t0": 94.502,
+      "t1": 94.978
+    },
+    {
+      "word": "ukur",
+      "start": 94.978,
+      "end": 95.243,
+      "part": "VO_2",
+      "w": "ukur",
+      "t0": 94.978,
+      "t1": 95.243
+    },
+    {
+      "word": "kekuatan",
+      "start": 95.243,
+      "end": 95.786,
+      "part": "VO_2",
+      "w": "kekuatan",
+      "t0": 95.243,
+      "t1": 95.786
+    },
+    {
+      "word": "hubungan",
+      "start": 95.786,
+      "end": 96.427,
+      "part": "VO_2",
+      "w": "hubungan",
+      "t0": 95.786,
+      "t1": 96.427
+    },
+    {
+      "word": "dengan",
+      "start": 96.427,
+      "end": 96.881,
+      "part": "VO_2",
+      "w": "dengan",
+      "t0": 96.427,
+      "t1": 96.881
+    },
+    {
+      "word": "skala",
+      "start": 96.881,
+      "end": 97.246,
+      "part": "VO_2",
+      "w": "skala",
+      "t0": 96.881,
+      "t1": 97.246
+    },
+    {
+      "word": "minus",
+      "start": 97.246,
+      "end": 97.623,
+      "part": "VO_2",
+      "w": "minus",
+      "t0": 97.246,
+      "t1": 97.623
+    },
+    {
+      "word": "3",
+      "start": 97.623,
+      "end": 97.933,
+      "part": "VO_2",
+      "w": "3",
+      "t0": 97.623,
+      "t1": 97.933
+    },
+    {
+      "word": "sampai",
+      "start": 97.933,
+      "end": 98.408,
+      "part": "VO_2",
+      "w": "sampai",
+      "t0": 97.933,
+      "t1": 98.408
+    },
+    {
+      "word": "plus",
+      "start": 98.408,
+      "end": 98.652,
+      "part": "VO_2",
+      "w": "plus",
+      "t0": 98.408,
+      "t1": 98.652
+    },
+    {
+      "word": "3,",
+      "start": 98.652,
+      "end": 98.862,
+      "part": "VO_2",
+      "w": "3,",
+      "t0": 98.652,
+      "t1": 98.862
+    },
+    {
+      "word": "dan",
+      "start": 99.688,
+      "end": 99.728,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 99.688,
+      "t1": 99.728
+    },
+    {
+      "word": "huruf",
+      "start": 99.728,
+      "end": 99.854,
+      "part": "VO_2",
+      "w": "huruf",
+      "t0": 99.728,
+      "t1": 99.854
+    },
+    {
+      "word": "U",
+      "start": 99.854,
+      "end": 99.909,
+      "part": "VO_2",
+      "w": "U",
+      "t0": 99.854,
+      "t1": 99.909
+    },
+    {
+      "word": "untuk",
+      "start": 99.909,
+      "end": 100.252,
+      "part": "VO_2",
+      "w": "untuk",
+      "t0": 99.909,
+      "t1": 100.252
+    },
+    {
+      "word": "pihak",
+      "start": 100.252,
+      "end": 100.562,
+      "part": "VO_2",
+      "w": "pihak",
+      "t0": 100.252,
+      "t1": 100.562
+    },
+    {
+      "word": "yang",
+      "start": 100.562,
+      "end": 100.916,
+      "part": "VO_2",
+      "w": "yang",
+      "t0": 100.562,
+      "t1": 100.916
+    },
+    {
+      "word": "belum",
+      "start": 100.916,
+      "end": 101.17,
+      "part": "VO_2",
+      "w": "belum",
+      "t0": 100.916,
+      "t1": 101.17
+    },
+    {
+      "word": "dikenal.",
+      "start": 101.17,
+      "end": 101.9,
+      "part": "VO_2",
+      "w": "dikenal.",
+      "t0": 101.17,
+      "t1": 101.9
+    },
+    {
+      "word": "Dasarnya",
+      "start": 103.209,
+      "end": 103.375,
+      "part": "VO_2",
+      "w": "Dasarnya",
+      "t0": 103.209,
+      "t1": 103.375
+    },
+    {
+      "word": "adalah",
+      "start": 103.375,
+      "end": 103.774,
+      "part": "VO_2",
+      "w": "adalah",
+      "t0": 103.375,
+      "t1": 103.774
+    },
+    {
+      "word": "bukti",
+      "start": 103.774,
+      "end": 104.061,
+      "part": "VO_2",
+      "w": "bukti",
+      "t0": 103.774,
+      "t1": 104.061
+    },
+    {
+      "word": "perilaku,",
+      "start": 104.061,
+      "end": 104.825,
+      "part": "VO_2",
+      "w": "perilaku,",
+      "t0": 104.061,
+      "t1": 104.825
+    },
+    {
+      "word": "yaitu",
+      "start": 104.825,
+      "end": 105.124,
+      "part": "VO_2",
+      "w": "yaitu",
+      "t0": 104.825,
+      "t1": 105.124
+    },
+    {
+      "word": "seberapa",
+      "start": 105.124,
+      "end": 105.622,
+      "part": "VO_2",
+      "w": "seberapa",
+      "t0": 105.124,
+      "t1": 105.622
+    },
+    {
+      "word": "sering",
+      "start": 105.622,
+      "end": 105.998,
+      "part": "VO_2",
+      "w": "sering",
+      "t0": 105.622,
+      "t1": 105.998
+    },
+    {
+      "word": "ia",
+      "start": 105.998,
+      "end": 106.12,
+      "part": "VO_2",
+      "w": "ia",
+      "t0": 105.998,
+      "t1": 106.12
+    },
+    {
+      "word": "memulai",
+      "start": 106.12,
+      "end": 106.64,
+      "part": "VO_2",
+      "w": "memulai",
+      "t0": 106.12,
+      "t1": 106.64
+    },
+    {
+      "word": "kontak,",
+      "start": 106.64,
+      "end": 107.194,
+      "part": "VO_2",
+      "w": "kontak,",
+      "t0": 106.64,
+      "t1": 107.194
+    },
+    {
+      "word": "seberapa",
+      "start": 107.883,
+      "end": 108.049,
+      "part": "VO_2",
+      "w": "seberapa",
+      "t0": 107.883,
+      "t1": 108.049
+    },
+    {
+      "word": "terbuka",
+      "start": 108.049,
+      "end": 108.447,
+      "part": "VO_2",
+      "w": "terbuka",
+      "t0": 108.049,
+      "t1": 108.447
+    },
+    {
+      "word": "berbagi",
+      "start": 108.447,
+      "end": 109.111,
+      "part": "VO_2",
+      "w": "berbagi",
+      "t0": 108.447,
+      "t1": 109.111
+    },
+    {
+      "word": "informasi,",
+      "start": 109.111,
+      "end": 109.586,
+      "part": "VO_2",
+      "w": "informasi,",
+      "t0": 109.111,
+      "t1": 109.586
+    },
+    {
+      "word": "dan",
+      "start": 110.001,
+      "end": 110.132,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 110.001,
+      "t1": 110.132
+    },
+    {
+      "word": "bagaimana",
+      "start": 110.132,
+      "end": 110.652,
+      "part": "VO_2",
+      "w": "bagaimana",
+      "t0": 110.132,
+      "t1": 110.652
+    },
+    {
+      "word": "ia",
+      "start": 110.652,
+      "end": 110.773,
+      "part": "VO_2",
+      "w": "ia",
+      "t0": 110.652,
+      "t1": 110.773
+    },
+    {
+      "word": "menyebut",
+      "start": 110.773,
+      "end": 111.249,
+      "part": "VO_2",
+      "w": "menyebut",
+      "t0": 110.773,
+      "t1": 111.249
+    },
+    {
+      "word": "perusahaanmu.",
+      "start": 111.249,
+      "end": 112.221,
+      "part": "VO_2",
+      "w": "perusahaanmu.",
+      "t0": 111.249,
+      "t1": 112.221
+    },
+    {
+      "word": "Keramahan",
+      "start": 113.741,
+      "end": 113.962,
+      "part": "VO_2",
+      "w": "Keramahan",
+      "t0": 113.741,
+      "t1": 113.962
+    },
+    {
+      "word": "bukanlah",
+      "start": 113.962,
+      "end": 114.535,
+      "part": "VO_2",
+      "w": "bukanlah",
+      "t0": 113.962,
+      "t1": 114.535
+    },
+    {
+      "word": "bukti.",
+      "start": 114.535,
+      "end": 115.151,
+      "part": "VO_2",
+      "w": "bukti.",
+      "t0": 114.535,
+      "t1": 115.151
+    },
+    {
+      "word": "Kepala",
+      "start": 116.464,
+      "end": 116.575,
+      "part": "VO_2",
+      "w": "Kepala",
+      "t0": 116.464,
+      "t1": 116.575
+    },
+    {
+      "word": "operasional",
+      "start": 116.575,
+      "end": 117.028,
+      "part": "VO_2",
+      "w": "operasional",
+      "t0": 116.575,
+      "t1": 117.028
+    },
+    {
+      "word": "yang",
+      "start": 117.028,
+      "end": 117.216,
+      "part": "VO_2",
+      "w": "yang",
+      "t0": 117.028,
+      "t1": 117.216
+    },
+    {
+      "word": "belum",
+      "start": 117.216,
+      "end": 117.691,
+      "part": "VO_2",
+      "w": "belum",
+      "t0": 117.216,
+      "t1": 117.691
+    },
+    {
+      "word": "pernah",
+      "start": 117.691,
+      "end": 117.868,
+      "part": "VO_2",
+      "w": "pernah",
+      "t0": 117.691,
+      "t1": 117.868
+    },
+    {
+      "word": "membalas",
+      "start": 117.868,
+      "end": 118.332,
+      "part": "VO_2",
+      "w": "membalas",
+      "t0": 117.868,
+      "t1": 118.332
+    },
+    {
+      "word": "diberi",
+      "start": 118.332,
+      "end": 118.686,
+      "part": "VO_2",
+      "w": "diberi",
+      "t0": 118.332,
+      "t1": 118.686
+    },
+    {
+      "word": "skor",
+      "start": 118.686,
+      "end": 118.918,
+      "part": "VO_2",
+      "w": "skor",
+      "t0": 118.686,
+      "t1": 118.918
+    },
+    {
+      "word": "0,",
+      "start": 118.918,
+      "end": 119.338,
+      "part": "VO_2",
+      "w": "0,",
+      "t0": 118.918,
+      "t1": 119.338
+    },
+    {
+      "word": "sedangkan",
+      "start": 120.265,
+      "end": 120.431,
+      "part": "VO_2",
+      "w": "sedangkan",
+      "t0": 120.265,
+      "t1": 120.431
+    },
+    {
+      "word": "koordinator",
+      "start": 120.431,
+      "end": 121.051,
+      "part": "VO_2",
+      "w": "koordinator",
+      "t0": 120.431,
+      "t1": 121.051
+    },
+    {
+      "word": "gudang",
+      "start": 121.051,
+      "end": 121.495,
+      "part": "VO_2",
+      "w": "gudang",
+      "t0": 121.051,
+      "t1": 121.495
+    },
+    {
+      "word": "yang",
+      "start": 121.495,
+      "end": 121.672,
+      "part": "VO_2",
+      "w": "yang",
+      "t0": 121.495,
+      "t1": 121.672
+    },
+    {
+      "word": "rutin",
+      "start": 121.672,
+      "end": 121.905,
+      "part": "VO_2",
+      "w": "rutin",
+      "t0": 121.672,
+      "t1": 121.905
+    },
+    {
+      "word": "menelpun",
+      "start": 121.905,
+      "end": 122.381,
+      "part": "VO_2",
+      "w": "menelpun",
+      "t0": 121.905,
+      "t1": 122.381
+    },
+    {
+      "word": "dan",
+      "start": 122.381,
+      "end": 122.558,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 122.381,
+      "t1": 122.558
+    },
+    {
+      "word": "terbuka",
+      "start": 122.558,
+      "end": 122.968,
+      "part": "VO_2",
+      "w": "terbuka",
+      "t0": 122.558,
+      "t1": 122.968
+    },
+    {
+      "word": "bermagi",
+      "start": 122.968,
+      "end": 123.378,
+      "part": "VO_2",
+      "w": "bermagi",
+      "t0": 122.968,
+      "t1": 123.378
+    },
+    {
+      "word": "keluhan",
+      "start": 123.378,
+      "end": 123.855,
+      "part": "VO_2",
+      "w": "keluhan",
+      "t0": 123.378,
+      "t1": 123.855
+    },
+    {
+      "word": "diberi",
+      "start": 123.855,
+      "end": 124.231,
+      "part": "VO_2",
+      "w": "diberi",
+      "t0": 123.855,
+      "t1": 124.231
+    },
+    {
+      "word": "skor",
+      "start": 124.231,
+      "end": 124.486,
+      "part": "VO_2",
+      "w": "skor",
+      "t0": 124.231,
+      "t1": 124.486
+    },
+    {
+      "word": "plus",
+      "start": 124.486,
+      "end": 124.752,
+      "part": "VO_2",
+      "w": "plus",
+      "t0": 124.486,
+      "t1": 124.752
+    },
+    {
+      "word": "2.",
+      "start": 124.752,
+      "end": 125.184,
+      "part": "VO_2",
+      "w": "2.",
+      "t0": 124.752,
+      "t1": 125.184
+    },
+    {
+      "word": "Catat",
+      "start": 126.422,
+      "end": 126.471,
+      "part": "VO_2",
+      "w": "Catat",
+      "t0": 126.422,
+      "t1": 126.471
+    },
+    {
+      "word": "setiap",
+      "start": 126.471,
+      "end": 126.665,
+      "part": "VO_2",
+      "w": "setiap",
+      "t0": 126.471,
+      "t1": 126.665
+    },
+    {
+      "word": "skor",
+      "start": 126.665,
+      "end": 126.986,
+      "part": "VO_2",
+      "w": "skor",
+      "t0": 126.665,
+      "t1": 126.986
+    },
+    {
+      "word": "bersama",
+      "start": 126.986,
+      "end": 127.385,
+      "part": "VO_2",
+      "w": "bersama",
+      "t0": 126.986,
+      "t1": 127.385
+    },
+    {
+      "word": "tanggal",
+      "start": 127.385,
+      "end": 127.861,
+      "part": "VO_2",
+      "w": "tanggal",
+      "t0": 127.385,
+      "t1": 127.861
+    },
+    {
+      "word": "dan",
+      "start": 127.861,
+      "end": 128.06,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 127.861,
+      "t1": 128.06
+    },
+    {
+      "word": "satu",
+      "start": 128.06,
+      "end": 128.326,
+      "part": "VO_2",
+      "w": "satu",
+      "t0": 128.06,
+      "t1": 128.326
+    },
+    {
+      "word": "bukti",
+      "start": 128.326,
+      "end": 128.658,
+      "part": "VO_2",
+      "w": "bukti",
+      "t0": 128.326,
+      "t1": 128.658
+    },
+    {
+      "word": "utamanya.",
+      "start": 128.658,
+      "end": 129.455,
+      "part": "VO_2",
+      "w": "utamanya.",
+      "t0": 128.658,
+      "t1": 129.455
+    },
+    {
+      "word": "Langkah",
+      "start": 130.836,
+      "end": 131.001,
+      "part": "VO_2",
+      "w": "Langkah",
+      "t0": 130.836,
+      "t1": 131.001
+    },
+    {
+      "word": "ketiga,",
+      "start": 131.001,
+      "end": 131.398,
+      "part": "VO_2",
+      "w": "ketiga,",
+      "t0": 131.001,
+      "t1": 131.398
+    },
+    {
+      "word": "tetapkan",
+      "start": 131.398,
+      "end": 132.059,
+      "part": "VO_2",
+      "w": "tetapkan",
+      "t0": 131.398,
+      "t1": 132.059
+    },
+    {
+      "word": "arah.",
+      "start": 132.059,
+      "end": 132.533,
+      "part": "VO_2",
+      "w": "arah.",
+      "t0": 132.059,
+      "t1": 132.533
+    },
+    {
+      "word": "Targetkan",
+      "start": 133.099,
+      "end": 133.498,
+      "part": "VO_2",
+      "w": "Targetkan",
+      "t0": 133.099,
+      "t1": 133.498
+    },
+    {
+      "word": "kenaikan",
+      "start": 133.498,
+      "end": 134.163,
+      "part": "VO_2",
+      "w": "kenaikan",
+      "t0": 133.498,
+      "t1": 134.163
+    },
+    {
+      "word": "satu",
+      "start": 134.163,
+      "end": 134.207,
+      "part": "VO_2",
+      "w": "satu",
+      "t0": 134.163,
+      "t1": 134.207
+    },
+    {
+      "word": "langkah",
+      "start": 134.207,
+      "end": 134.64,
+      "part": "VO_2",
+      "w": "langkah",
+      "t0": 134.207,
+      "t1": 134.64
+    },
+    {
+      "word": "skala",
+      "start": 134.64,
+      "end": 134.917,
+      "part": "VO_2",
+      "w": "skala",
+      "t0": 134.64,
+      "t1": 134.917
+    },
+    {
+      "word": "dalam",
+      "start": 134.917,
+      "end": 135.227,
+      "part": "VO_2",
+      "w": "dalam",
+      "t0": 134.917,
+      "t1": 135.227
+    },
+    {
+      "word": "satu",
+      "start": 135.227,
+      "end": 135.471,
+      "part": "VO_2",
+      "w": "satu",
+      "t0": 135.227,
+      "t1": 135.471
+    },
+    {
+      "word": "periode",
+      "start": 135.471,
+      "end": 135.881,
+      "part": "VO_2",
+      "w": "periode",
+      "t0": 135.471,
+      "t1": 135.881
+    },
+    {
+      "word": "peninjauan",
+      "start": 135.881,
+      "end": 136.612,
+      "part": "VO_2",
+      "w": "peninjauan",
+      "t0": 135.881,
+      "t1": 136.612
+    },
+    {
+      "word": "dan",
+      "start": 136.612,
+      "end": 136.778,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 136.612,
+      "t1": 136.778
+    },
+    {
+      "word": "tunjuk",
+      "start": 136.778,
+      "end": 137.177,
+      "part": "VO_2",
+      "w": "tunjuk",
+      "t0": 136.778,
+      "t1": 137.177
+    },
+    {
+      "word": "penanggung",
+      "start": 137.177,
+      "end": 137.831,
+      "part": "VO_2",
+      "w": "penanggung",
+      "t0": 137.177,
+      "t1": 137.831
+    },
+    {
+      "word": "jawab",
+      "start": 137.831,
+      "end": 138.019,
+      "part": "VO_2",
+      "w": "jawab",
+      "t0": 137.831,
+      "t1": 138.019
+    },
+    {
+      "word": "utama",
+      "start": 138.019,
+      "end": 138.219,
+      "part": "VO_2",
+      "w": "utama",
+      "t0": 138.019,
+      "t1": 138.219
+    },
+    {
+      "word": "beserta",
+      "start": 138.219,
+      "end": 138.607,
+      "part": "VO_2",
+      "w": "beserta",
+      "t0": 138.219,
+      "t1": 138.607
+    },
+    {
+      "word": "cadangannya.",
+      "start": 138.607,
+      "end": 139.427,
+      "part": "VO_2",
+      "w": "cadangannya.",
+      "t0": 138.607,
+      "t1": 139.427
+    },
+    {
+      "word": "Pihak",
+      "start": 140.714,
+      "end": 140.77,
+      "part": "VO_2",
+      "w": "Pihak",
+      "t0": 140.714,
+      "t1": 140.77
+    },
+    {
+      "word": "yang",
+      "start": 140.77,
+      "end": 140.88,
+      "part": "VO_2",
+      "w": "yang",
+      "t0": 140.77,
+      "t1": 140.88
+    },
+    {
+      "word": "paling",
+      "start": 140.88,
+      "end": 141.135,
+      "part": "VO_2",
+      "w": "paling",
+      "t0": 140.88,
+      "t1": 141.135
+    },
+    {
+      "word": "menentukan",
+      "start": 141.135,
+      "end": 141.855,
+      "part": "VO_2",
+      "w": "menentukan",
+      "t0": 141.135,
+      "t1": 141.855
+    },
+    {
+      "word": "keputusan",
+      "start": 141.855,
+      "end": 142.309,
+      "part": "VO_2",
+      "w": "keputusan",
+      "t0": 141.855,
+      "t1": 142.309
+    },
+    {
+      "word": "dan",
+      "start": 142.309,
+      "end": 142.453,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 142.309,
+      "t1": 142.453
+    },
+    {
+      "word": "masih",
+      "start": 142.453,
+      "end": 142.753,
+      "part": "VO_2",
+      "w": "masih",
+      "t0": 142.453,
+      "t1": 142.753
+    },
+    {
+      "word": "jauh",
+      "start": 142.753,
+      "end": 142.985,
+      "part": "VO_2",
+      "w": "jauh",
+      "t0": 142.753,
+      "t1": 142.985
+    },
+    {
+      "word": "dari",
+      "start": 142.985,
+      "end": 143.229,
+      "part": "VO_2",
+      "w": "dari",
+      "t0": 142.985,
+      "t1": 143.229
+    },
+    {
+      "word": "target",
+      "start": 143.229,
+      "end": 143.661,
+      "part": "VO_2",
+      "w": "target",
+      "t0": 143.229,
+      "t1": 143.661
+    },
+    {
+      "word": "perlu",
+      "start": 143.661,
+      "end": 143.905,
+      "part": "VO_2",
+      "w": "perlu",
+      "t0": 143.661,
+      "t1": 143.905
+    },
+    {
+      "word": "dihubungi",
+      "start": 143.905,
+      "end": 144.337,
+      "part": "VO_2",
+      "w": "dihubungi",
+      "t0": 143.905,
+      "t1": 144.337
+    },
+    {
+      "word": "lebih",
+      "start": 144.337,
+      "end": 144.592,
+      "part": "VO_2",
+      "w": "lebih",
+      "t0": 144.337,
+      "t1": 144.592
+    },
+    {
+      "word": "sering,",
+      "start": 144.592,
+      "end": 145.013,
+      "part": "VO_2",
+      "w": "sering,",
+      "t0": 144.592,
+      "t1": 145.013
+    },
+    {
+      "word": "sedangkan",
+      "start": 146.017,
+      "end": 146.183,
+      "part": "VO_2",
+      "w": "sedangkan",
+      "t0": 146.017,
+      "t1": 146.183
+    },
+    {
+      "word": "hubungan",
+      "start": 146.183,
+      "end": 146.603,
+      "part": "VO_2",
+      "w": "hubungan",
+      "t0": 146.183,
+      "t1": 146.603
+    },
+    {
+      "word": "yang",
+      "start": 146.603,
+      "end": 146.823,
+      "part": "VO_2",
+      "w": "yang",
+      "t0": 146.603,
+      "t1": 146.823
+    },
+    {
+      "word": "sudah",
+      "start": 146.823,
+      "end": 147.21,
+      "part": "VO_2",
+      "w": "sudah",
+      "t0": 146.823,
+      "t1": 147.21
+    },
+    {
+      "word": "kuat",
+      "start": 147.21,
+      "end": 147.321,
+      "part": "VO_2",
+      "w": "kuat",
+      "t0": 147.21,
+      "t1": 147.321
+    },
+    {
+      "word": "cukup",
+      "start": 147.321,
+      "end": 147.608,
+      "part": "VO_2",
+      "w": "cukup",
+      "t0": 147.321,
+      "t1": 147.608
+    },
+    {
+      "word": "dijaga.",
+      "start": 147.608,
+      "end": 148.116,
+      "part": "VO_2",
+      "w": "dijaga.",
+      "t0": 147.608,
+      "t1": 148.116
+    },
+    {
+      "word": "Langkah",
+      "start": 149.376,
+      "end": 149.542,
+      "part": "VO_2",
+      "w": "Langkah",
+      "t0": 149.376,
+      "t1": 149.542
+    },
+    {
+      "word": "keempat,",
+      "start": 149.542,
+      "end": 149.951,
+      "part": "VO_2",
+      "w": "keempat,",
+      "t0": 149.542,
+      "t1": 149.951
+    },
+    {
+      "word": "rangkai",
+      "start": 149.951,
+      "end": 150.339,
+      "part": "VO_2",
+      "w": "rangkai",
+      "t0": 149.951,
+      "t1": 150.339
+    },
+    {
+      "word": "semuanya",
+      "start": 150.339,
+      "end": 150.781,
+      "part": "VO_2",
+      "w": "semuanya",
+      "t0": 150.339,
+      "t1": 150.781
+    },
+    {
+      "word": "menjadi",
+      "start": 150.781,
+      "end": 151.18,
+      "part": "VO_2",
+      "w": "menjadi",
+      "t0": 150.781,
+      "t1": 151.18
+    },
+    {
+      "word": "rencana",
+      "start": 151.18,
+      "end": 151.567,
+      "part": "VO_2",
+      "w": "rencana",
+      "t0": 151.18,
+      "t1": 151.567
+    },
+    {
+      "word": "satu",
+      "start": 151.567,
+      "end": 151.789,
+      "part": "VO_2",
+      "w": "satu",
+      "t0": 151.567,
+      "t1": 151.789
+    },
+    {
+      "word": "halaman,",
+      "start": 151.789,
+      "end": 152.431,
+      "part": "VO_2",
+      "w": "halaman,",
+      "t0": 151.789,
+      "t1": 152.431
+    },
+    {
+      "word": "yaitu",
+      "start": 153.213,
+      "end": 153.379,
+      "part": "VO_2",
+      "w": "yaitu",
+      "t0": 153.213,
+      "t1": 153.379
+    },
+    {
+      "word": "pihak",
+      "start": 153.379,
+      "end": 153.623,
+      "part": "VO_2",
+      "w": "pihak",
+      "t0": 153.379,
+      "t1": 153.623
+    },
+    {
+      "word": "dan",
+      "start": 153.623,
+      "end": 153.822,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 153.623,
+      "t1": 153.822
+    },
+    {
+      "word": "peran,",
+      "start": 153.822,
+      "end": 154.443,
+      "part": "VO_2",
+      "w": "peran,",
+      "t0": 153.822,
+      "t1": 154.443
+    },
+    {
+      "word": "skor",
+      "start": 154.443,
+      "end": 154.62,
+      "part": "VO_2",
+      "w": "skor",
+      "t0": 154.443,
+      "t1": 154.62
+    },
+    {
+      "word": "dan",
+      "start": 154.62,
+      "end": 154.842,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 154.62,
+      "t1": 154.842
+    },
+    {
+      "word": "target,",
+      "start": 154.842,
+      "end": 155.496,
+      "part": "VO_2",
+      "w": "target,",
+      "t0": 154.842,
+      "t1": 155.496
+    },
+    {
+      "word": "pesan",
+      "start": 155.496,
+      "end": 155.773,
+      "part": "VO_2",
+      "w": "pesan",
+      "t0": 155.496,
+      "t1": 155.773
+    },
+    {
+      "word": "yang",
+      "start": 155.773,
+      "end": 156.006,
+      "part": "VO_2",
+      "w": "yang",
+      "t0": 155.773,
+      "t1": 156.006
+    },
+    {
+      "word": "dibawa,",
+      "start": 156.006,
+      "end": 156.494,
+      "part": "VO_2",
+      "w": "dibawa,",
+      "t0": 156.006,
+      "t1": 156.494
+    },
+    {
+      "word": "saluran",
+      "start": 156.494,
+      "end": 156.959,
+      "part": "VO_2",
+      "w": "saluran",
+      "t0": 156.494,
+      "t1": 156.959
+    },
+    {
+      "word": "dan",
+      "start": 156.959,
+      "end": 157.159,
+      "part": "VO_2",
+      "w": "dan",
+      "t0": 156.959,
+      "t1": 157.159
+    },
+    {
+      "word": "frekuensi,",
+      "start": 157.159,
+      "end": 157.913,
+      "part": "VO_2",
+      "w": "frekuensi,",
+      "t0": 157.159,
+      "t1": 157.913
+    },
+    {
+      "word": "penanggung",
+      "start": 158.507,
+      "end": 158.816,
+      "part": "VO_2",
+      "w": "penanggung",
+      "t0": 158.507,
+      "t1": 158.816
+    },
+    {
+      "word": "jawab,",
+      "start": 158.816,
+      "end": 159.203,
+      "part": "VO_2",
+      "w": "jawab,",
+      "t0": 158.816,
+      "t1": 159.203
+    },
+    {
+      "word": "bukti",
+      "start": 159.203,
+      "end": 159.468,
+      "part": "VO_2",
+      "w": "bukti",
+      "t0": 159.203,
+      "t1": 159.468
+    },
+    {
+      "word": "keberhasilan,",
+      "start": 159.468,
+      "end": 160.264,
+      "part": "VO_2",
+      "w": "keberhasilan,",
+      "t0": 159.468,
+      "t1": 160.264
+    },
+    {
+      "word": "serta",
+      "start": 160.264,
+      "end": 160.54,
+      "part": "VO_2",
+      "w": "serta",
+      "t0": 160.264,
+      "t1": 160.54
+    },
+    {
+      "word": "jadwal",
+      "start": 160.54,
+      "end": 160.872,
+      "part": "VO_2",
+      "w": "jadwal",
+      "t0": 160.54,
+      "t1": 160.872
+    },
+    {
+      "word": "tinjauan.",
+      "start": 160.872,
+      "end": 161.668,
+      "part": "VO_2",
+      "w": "tinjauan.",
+      "t0": 160.872,
+      "t1": 161.668
+    },
+    {
+      "word": "Pastikan",
+      "start": 162.897,
+      "end": 163.053,
+      "part": "VO_2",
+      "w": "Pastikan",
+      "t0": 162.897,
+      "t1": 163.053
+    },
+    {
+      "word": "pesanmu",
+      "start": 163.053,
+      "end": 163.374,
+      "part": "VO_2",
+      "w": "pesanmu",
+      "t0": 163.053,
+      "t1": 163.374
+    },
+    {
+      "word": "berguna",
+      "start": 163.374,
+      "end": 163.783,
+      "part": "VO_2",
+      "w": "berguna",
+      "t0": 163.374,
+      "t1": 163.783
+    },
+    {
+      "word": "bagi",
+      "start": 163.783,
+      "end": 164.114,
+      "part": "VO_2",
+      "w": "bagi",
+      "t0": 163.783,
+      "t1": 164.114
+    },
+    {
+      "word": "pihak",
+      "start": 164.114,
+      "end": 164.313,
+      "part": "VO_2",
+      "w": "pihak",
+      "t0": 164.114,
+      "t1": 164.313
+    },
+    {
+      "word": "tersebut,",
+      "start": 164.313,
+      "end": 164.965,
+      "part": "VO_2",
+      "w": "tersebut,",
+      "t0": 164.313,
+      "t1": 164.965
+    },
+    {
+      "word": "bukan",
+      "start": 165.471,
+      "end": 165.696,
+      "part": "VO_2",
+      "w": "bukan",
+      "t0": 165.471,
+      "t1": 165.696
+    },
+    {
+      "word": "sekedar",
+      "start": 165.696,
+      "end": 166.08,
+      "part": "VO_2",
+      "w": "sekedar",
+      "t0": 165.696,
+      "t1": 166.08
+    },
+    {
+      "word": "permintaan",
+      "start": 166.08,
+      "end": 166.486,
+      "part": "VO_2",
+      "w": "permintaan",
+      "t0": 166.08,
+      "t1": 166.486
+    },
+    {
+      "word": "untuk",
+      "start": 166.486,
+      "end": 166.804,
+      "part": "VO_2",
+      "w": "untuk",
+      "t0": 166.486,
+      "t1": 166.804
+    },
+    {
+      "word": "bertemu.",
+      "start": 166.804,
+      "end": 167.243,
+      "part": "VO_2",
+      "w": "bertemu.",
+      "t0": 166.804,
+      "t1": 167.243
+    },
+    {
+      "word": "Langkah",
+      "start": 168.637,
+      "end": 168.825,
+      "part": "VO_3",
+      "w": "Langkah",
+      "t0": 168.637,
+      "t1": 168.825
+    },
+    {
+      "word": "kelima,",
+      "start": 168.825,
+      "end": 169.312,
+      "part": "VO_3",
+      "w": "kelima,",
+      "t0": 168.825,
+      "t1": 169.312
+    },
+    {
+      "word": "jaga",
+      "start": 169.312,
+      "end": 169.677,
+      "part": "VO_3",
+      "w": "jaga",
+      "t0": 169.312,
+      "t1": 169.677
+    },
+    {
+      "word": "etika",
+      "start": 169.677,
+      "end": 169.866,
+      "part": "VO_3",
+      "w": "etika",
+      "t0": 169.677,
+      "t1": 169.866
+    },
+    {
+      "word": "dan",
+      "start": 169.866,
+      "end": 170.054,
+      "part": "VO_3",
+      "w": "dan",
+      "t0": 169.866,
+      "t1": 170.054
+    },
+    {
+      "word": "perlindungan",
+      "start": 170.054,
+      "end": 170.807,
+      "part": "VO_3",
+      "w": "perlindungan",
+      "t0": 170.054,
+      "t1": 170.807
+    },
+    {
+      "word": "data",
+      "start": 170.807,
+      "end": 171.062,
+      "part": "VO_3",
+      "w": "data",
+      "t0": 170.807,
+      "t1": 171.062
+    },
+    {
+      "word": "pribadi.",
+      "start": 171.062,
+      "end": 171.837,
+      "part": "VO_3",
+      "w": "pribadi.",
+      "t0": 171.062,
+      "t1": 171.837
+    },
+    {
+      "word": "Catat",
+      "start": 172.752,
+      "end": 172.84,
+      "part": "VO_3",
+      "w": "Catat",
+      "t0": 172.752,
+      "t1": 172.84
+    },
+    {
+      "word": "hanya",
+      "start": 172.84,
+      "end": 173.016,
+      "part": "VO_3",
+      "w": "hanya",
+      "t0": 172.84,
+      "t1": 173.016
+    },
+    {
+      "word": "data",
+      "start": 173.016,
+      "end": 173.065,
+      "part": "VO_3",
+      "w": "data",
+      "t0": 173.016,
+      "t1": 173.065
+    },
+    {
+      "word": "yang",
+      "start": 173.065,
+      "end": 173.281,
+      "part": "VO_3",
+      "w": "yang",
+      "t0": 173.065,
+      "t1": 173.281
+    },
+    {
+      "word": "relevan",
+      "start": 173.281,
+      "end": 173.667,
+      "part": "VO_3",
+      "w": "relevan",
+      "t0": 173.281,
+      "t1": 173.667
+    },
+    {
+      "word": "dengan",
+      "start": 173.667,
+      "end": 174.086,
+      "part": "VO_3",
+      "w": "dengan",
+      "t0": 173.667,
+      "t1": 174.086
+    },
+    {
+      "word": "hubungan",
+      "start": 174.086,
+      "end": 174.45,
+      "part": "VO_3",
+      "w": "hubungan",
+      "t0": 174.086,
+      "t1": 174.45
+    },
+    {
+      "word": "kerja.",
+      "start": 174.45,
+      "end": 174.979,
+      "part": "VO_3",
+      "w": "kerja.",
+      "t0": 174.45,
+      "t1": 174.979
+    },
+    {
+      "word": "Simpan",
+      "start": 175.777,
+      "end": 175.865,
+      "part": "VO_3",
+      "w": "Simpan",
+      "t0": 175.777,
+      "t1": 175.865
+    },
+    {
+      "word": "di",
+      "start": 175.865,
+      "end": 176.042,
+      "part": "VO_3",
+      "w": "di",
+      "t0": 175.865,
+      "t1": 176.042
+    },
+    {
+      "word": "sistem",
+      "start": 176.042,
+      "end": 176.307,
+      "part": "VO_3",
+      "w": "sistem",
+      "t0": 176.042,
+      "t1": 176.307
+    },
+    {
+      "word": "resmi",
+      "start": 176.307,
+      "end": 176.639,
+      "part": "VO_3",
+      "w": "resmi",
+      "t0": 176.307,
+      "t1": 176.639
+    },
+    {
+      "word": "perusahaan,",
+      "start": 176.639,
+      "end": 177.369,
+      "part": "VO_3",
+      "w": "perusahaan,",
+      "t0": 176.639,
+      "t1": 177.369
+    },
+    {
+      "word": "dan",
+      "start": 178.196,
+      "end": 178.346,
+      "part": "VO_3",
+      "w": "dan",
+      "t0": 178.196,
+      "t1": 178.346
+    },
+    {
+      "word": "hindari",
+      "start": 178.346,
+      "end": 178.766,
+      "part": "VO_3",
+      "w": "hindari",
+      "t0": 178.346,
+      "t1": 178.766
+    },
+    {
+      "word": "mencatat",
+      "start": 178.766,
+      "end": 179.242,
+      "part": "VO_3",
+      "w": "mencatat",
+      "t0": 178.766,
+      "t1": 179.242
+    },
+    {
+      "word": "keyakinan,",
+      "start": 179.242,
+      "end": 179.984,
+      "part": "VO_3",
+      "w": "keyakinan,",
+      "t0": 179.242,
+      "t1": 179.984
+    },
+    {
+      "word": "kondisi",
+      "start": 180.649,
+      "end": 180.915,
+      "part": "VO_3",
+      "w": "kondisi",
+      "t0": 180.649,
+      "t1": 180.915
+    },
+    {
+      "word": "keluarga",
+      "start": 180.915,
+      "end": 181.214,
+      "part": "VO_3",
+      "w": "keluarga",
+      "t0": 180.915,
+      "t1": 181.214
+    },
+    {
+      "word": "dari",
+      "start": 181.214,
+      "end": 181.436,
+      "part": "VO_3",
+      "w": "dari",
+      "t0": 181.214,
+      "t1": 181.436
+    },
+    {
+      "word": "kabar",
+      "start": 181.436,
+      "end": 181.713,
+      "part": "VO_3",
+      "w": "kabar",
+      "t0": 181.436,
+      "t1": 181.713
+    },
+    {
+      "word": "tidak",
+      "start": 181.713,
+      "end": 181.99,
+      "part": "VO_3",
+      "w": "tidak",
+      "t0": 181.713,
+      "t1": 181.99
+    },
+    {
+      "word": "resmi,",
+      "start": 181.99,
+      "end": 182.378,
+      "part": "VO_3",
+      "w": "resmi,",
+      "t0": 181.99,
+      "t1": 182.378
+    },
+    {
+      "word": "atau",
+      "start": 182.378,
+      "end": 182.599,
+      "part": "VO_3",
+      "w": "atau",
+      "t0": 182.378,
+      "t1": 182.599
+    },
+    {
+      "word": "opini",
+      "start": 182.599,
+      "end": 182.876,
+      "part": "VO_3",
+      "w": "opini",
+      "t0": 182.599,
+      "t1": 182.876
+    },
+    {
+      "word": "pribadi.",
+      "start": 182.876,
+      "end": 183.441,
+      "part": "VO_3",
+      "w": "pribadi.",
+      "t0": 182.876,
+      "t1": 183.441
+    },
+    {
+      "word": "Hadiah",
+      "start": 184.728,
+      "end": 184.772,
+      "part": "VO_3",
+      "w": "Hadiah",
+      "t0": 184.728,
+      "t1": 184.772
+    },
+    {
+      "word": "dan",
+      "start": 184.772,
+      "end": 184.938,
+      "part": "VO_3",
+      "w": "dan",
+      "t0": 184.772,
+      "t1": 184.938
+    },
+    {
+      "word": "jamuan",
+      "start": 184.938,
+      "end": 185.114,
+      "part": "VO_3",
+      "w": "jamuan",
+      "t0": 184.938,
+      "t1": 185.114
+    },
+    {
+      "word": "pun",
+      "start": 185.114,
+      "end": 185.291,
+      "part": "VO_3",
+      "w": "pun",
+      "t0": 185.114,
+      "t1": 185.291
+    },
+    {
+      "word": "mengikuti",
+      "start": 185.291,
+      "end": 185.81,
+      "part": "VO_3",
+      "w": "mengikuti",
+      "t0": 185.291,
+      "t1": 185.81
+    },
+    {
+      "word": "kebijakan",
+      "start": 185.81,
+      "end": 186.33,
+      "part": "VO_3",
+      "w": "kebijakan",
+      "t0": 185.81,
+      "t1": 186.33
+    },
+    {
+      "word": "anti-gratifikasi.",
+      "start": 186.33,
+      "end": 187.534,
+      "part": "VO_3",
+      "w": "anti-gratifikasi.",
+      "t0": 186.33,
+      "t1": 187.534
+    },
+    {
+      "word": "Terakhir,",
+      "start": 188.898,
+      "end": 189.162,
+      "part": "VO_3",
+      "w": "Terakhir,",
+      "t0": 188.898,
+      "t1": 189.162
+    },
+    {
+      "word": "uji",
+      "start": 189.162,
+      "end": 189.295,
+      "part": "VO_3",
+      "w": "uji",
+      "t0": 189.162,
+      "t1": 189.295
+    },
+    {
+      "word": "rencana",
+      "start": 189.295,
+      "end": 189.758,
+      "part": "VO_3",
+      "w": "rencana",
+      "t0": 189.295,
+      "t1": 189.758
+    },
+    {
+      "word": "dengan",
+      "start": 189.758,
+      "end": 190.232,
+      "part": "VO_3",
+      "w": "dengan",
+      "t0": 189.758,
+      "t1": 190.232
+    },
+    {
+      "word": "kenyataan.",
+      "start": 190.232,
+      "end": 191.082,
+      "part": "VO_3",
+      "w": "kenyataan.",
+      "t0": 190.232,
+      "t1": 191.082
+    },
+    {
+      "word": "Jika",
+      "start": 191.974,
+      "end": 192.014,
+      "part": "VO_3",
+      "w": "Jika",
+      "t0": 191.974,
+      "t1": 192.014
+    },
+    {
+      "word": "skor",
+      "start": 192.014,
+      "end": 192.24,
+      "part": "VO_3",
+      "w": "skor",
+      "t0": 192.014,
+      "t1": 192.24
+    },
+    {
+      "word": "tidak",
+      "start": 192.24,
+      "end": 192.339,
+      "part": "VO_3",
+      "w": "tidak",
+      "t0": 192.24,
+      "t1": 192.339
+    },
+    {
+      "word": "bergerak,",
+      "start": 192.339,
+      "end": 192.959,
+      "part": "VO_3",
+      "w": "bergerak,",
+      "t0": 192.339,
+      "t1": 192.959
+    },
+    {
+      "word": "ubah",
+      "start": 192.959,
+      "end": 193.313,
+      "part": "VO_3",
+      "w": "ubah",
+      "t0": 192.959,
+      "t1": 193.313
+    },
+    {
+      "word": "isi",
+      "start": 193.313,
+      "end": 193.379,
+      "part": "VO_3",
+      "w": "isi",
+      "t0": 193.313,
+      "t1": 193.379
+    },
+    {
+      "word": "dan",
+      "start": 193.379,
+      "end": 193.568,
+      "part": "VO_3",
+      "w": "dan",
+      "t0": 193.379,
+      "t1": 193.568
+    },
+    {
+      "word": "cara",
+      "start": 193.568,
+      "end": 193.822,
+      "part": "VO_3",
+      "w": "cara",
+      "t0": 193.568,
+      "t1": 193.822
+    },
+    {
+      "word": "interaksinya,",
+      "start": 193.822,
+      "end": 194.851,
+      "part": "VO_3",
+      "w": "interaksinya,",
+      "t0": 193.822,
+      "t1": 194.851
+    },
+    {
+      "word": "bukan",
+      "start": 195.583,
+      "end": 195.671,
+      "part": "VO_3",
+      "w": "bukan",
+      "t0": 195.583,
+      "t1": 195.671
+    },
+    {
+      "word": "sekadar",
+      "start": 195.671,
+      "end": 195.924,
+      "part": "VO_3",
+      "w": "sekadar",
+      "t0": 195.671,
+      "t1": 195.924
+    },
+    {
+      "word": "frekuensinya,",
+      "start": 195.924,
+      "end": 196.916,
+      "part": "VO_3",
+      "w": "frekuensinya,",
+      "t0": 195.924,
+      "t1": 196.916
+    },
+    {
+      "word": "dan",
+      "start": 197.566,
+      "end": 197.632,
+      "part": "VO_3",
+      "w": "dan",
+      "t0": 197.566,
+      "t1": 197.632
+    },
+    {
+      "word": "uji",
+      "start": 197.632,
+      "end": 197.831,
+      "part": "VO_3",
+      "w": "uji",
+      "t0": 197.632,
+      "t1": 197.831
+    },
+    {
+      "word": "dugaan",
+      "start": 197.831,
+      "end": 198.241,
+      "part": "VO_3",
+      "w": "dugaan",
+      "t0": 197.831,
+      "t1": 198.241
+    },
+    {
+      "word": "penyebabnya",
+      "start": 198.241,
+      "end": 199.06,
+      "part": "VO_3",
+      "w": "penyebabnya",
+      "t0": 198.241,
+      "t1": 199.06
+    },
+    {
+      "word": "lebih",
+      "start": 199.06,
+      "end": 199.315,
+      "part": "VO_3",
+      "w": "lebih",
+      "t0": 199.06,
+      "t1": 199.315
+    },
+    {
+      "word": "dahulu",
+      "start": 199.315,
+      "end": 199.58,
+      "part": "VO_3",
+      "w": "dahulu",
+      "t0": 199.315,
+      "t1": 199.58
+    },
+    {
+      "word": "sebelum",
+      "start": 199.58,
+      "end": 199.879,
+      "part": "VO_3",
+      "w": "sebelum",
+      "t0": 199.58,
+      "t1": 199.879
+    },
+    {
+      "word": "mengubah",
+      "start": 199.879,
+      "end": 200.2,
+      "part": "VO_3",
+      "w": "mengubah",
+      "t0": 199.879,
+      "t1": 200.2
+    },
+    {
+      "word": "pendekatan.",
+      "start": 200.2,
+      "end": 200.809,
+      "part": "VO_3",
+      "w": "pendekatan.",
+      "t0": 200.2,
+      "t1": 200.809
+    },
+    {
+      "word": "Interaksi",
+      "start": 202.262,
+      "end": 202.527,
+      "part": "VO_3",
+      "w": "Interaksi",
+      "t0": 202.262,
+      "t1": 202.527
+    },
+    {
+      "word": "yang",
+      "start": 202.527,
+      "end": 202.567,
+      "part": "VO_3",
+      "w": "yang",
+      "t0": 202.527,
+      "t1": 202.567
+    },
+    {
+      "word": "terencana",
+      "start": 202.567,
+      "end": 203.101,
+      "part": "VO_3",
+      "w": "terencana",
+      "t0": 202.567,
+      "t1": 203.101
+    },
+    {
+      "word": "bertumpu",
+      "start": 203.101,
+      "end": 203.597,
+      "part": "VO_3",
+      "w": "bertumpu",
+      "t0": 203.101,
+      "t1": 203.597
+    },
+    {
+      "word": "pada",
+      "start": 203.597,
+      "end": 203.851,
+      "part": "VO_3",
+      "w": "pada",
+      "t0": 203.597,
+      "t1": 203.851
+    },
+    {
+      "word": "pemetaan",
+      "start": 203.851,
+      "end": 204.358,
+      "part": "VO_3",
+      "w": "pemetaan",
+      "t0": 203.851,
+      "t1": 204.358
+    },
+    {
+      "word": "pihak,",
+      "start": 204.358,
+      "end": 204.932,
+      "part": "VO_3",
+      "w": "pihak,",
+      "t0": 204.358,
+      "t1": 204.932
+    },
+    {
+      "word": "penilaian",
+      "start": 205.381,
+      "end": 205.713,
+      "part": "VO_3",
+      "w": "penilaian",
+      "t0": 205.381,
+      "t1": 205.713
+    },
+    {
+      "word": "hubungan",
+      "start": 205.713,
+      "end": 206.089,
+      "part": "VO_3",
+      "w": "hubungan",
+      "t0": 205.713,
+      "t1": 206.089
+    },
+    {
+      "word": "berbasis",
+      "start": 206.089,
+      "end": 206.565,
+      "part": "VO_3",
+      "w": "berbasis",
+      "t0": 206.089,
+      "t1": 206.565
+    },
+    {
+      "word": "bukti",
+      "start": 206.565,
+      "end": 206.698,
+      "part": "VO_3",
+      "w": "bukti",
+      "t0": 206.565,
+      "t1": 206.698
+    },
+    {
+      "word": "perilaku,",
+      "start": 206.698,
+      "end": 207.273,
+      "part": "VO_3",
+      "w": "perilaku,",
+      "t0": 206.698,
+      "t1": 207.273
+    },
+    {
+      "word": "tujuan",
+      "start": 207.273,
+      "end": 207.605,
+      "part": "VO_3",
+      "w": "tujuan",
+      "t0": 207.273,
+      "t1": 207.605
+    },
+    {
+      "word": "yang",
+      "start": 207.605,
+      "end": 207.837,
+      "part": "VO_3",
+      "w": "yang",
+      "t0": 207.605,
+      "t1": 207.837
+    },
+    {
+      "word": "jelas,",
+      "start": 207.837,
+      "end": 208.279,
+      "part": "VO_3",
+      "w": "jelas,",
+      "t0": 207.837,
+      "t1": 208.279
+    },
+    {
+      "word": "dan",
+      "start": 208.279,
+      "end": 208.401,
+      "part": "VO_3",
+      "w": "dan",
+      "t0": 208.279,
+      "t1": 208.401
+    },
+    {
+      "word": "pencatatan",
+      "start": 208.401,
+      "end": 209.198,
+      "part": "VO_3",
+      "w": "pencatatan",
+      "t0": 208.401,
+      "t1": 209.198
+    },
+    {
+      "word": "yang",
+      "start": 209.198,
+      "end": 209.238,
+      "part": "VO_3",
+      "w": "yang",
+      "t0": 209.198,
+      "t1": 209.238
+    },
+    {
+      "word": "etis.",
+      "start": 209.238,
+      "end": 209.662,
+      "part": "VO_3",
+      "w": "etis.",
+      "t0": 209.238,
+      "t1": 209.662
+    },
+    {
+      "word": "Dengan",
+      "start": 211.005,
+      "end": 211.237,
+      "part": "VO_3",
+      "w": "Dengan",
+      "t0": 211.005,
+      "t1": 211.237
+    },
+    {
+      "word": "begitu,",
+      "start": 211.237,
+      "end": 211.348,
+      "part": "VO_3",
+      "w": "begitu,",
+      "t0": 211.237,
+      "t1": 211.348
+    },
+    {
+      "word": "setiap",
+      "start": 211.348,
+      "end": 211.68,
+      "part": "VO_3",
+      "w": "setiap",
+      "t0": 211.348,
+      "t1": 211.68
+    },
+    {
+      "word": "panggilan",
+      "start": 211.68,
+      "end": 212.345,
+      "part": "VO_3",
+      "w": "panggilan",
+      "t0": 211.68,
+      "t1": 212.345
+    },
+    {
+      "word": "dan",
+      "start": 212.345,
+      "end": 212.385,
+      "part": "VO_3",
+      "w": "dan",
+      "t0": 212.345,
+      "t1": 212.385
+    },
+    {
+      "word": "pertemuan",
+      "start": 212.385,
+      "end": 212.865,
+      "part": "VO_3",
+      "w": "pertemuan",
+      "t0": 212.385,
+      "t1": 212.865
+    },
+    {
+      "word": "memiliki",
+      "start": 212.865,
+      "end": 213.308,
+      "part": "VO_3",
+      "w": "memiliki",
+      "t0": 212.865,
+      "t1": 213.308
+    },
+    {
+      "word": "arah",
+      "start": 213.308,
+      "end": 213.529,
+      "part": "VO_3",
+      "w": "arah",
+      "t0": 213.308,
+      "t1": 213.529
+    },
+    {
+      "word": "yang",
+      "start": 213.529,
+      "end": 213.762,
+      "part": "VO_3",
+      "w": "yang",
+      "t0": 213.529,
+      "t1": 213.762
+    },
+    {
+      "word": "dapat",
+      "start": 213.762,
+      "end": 214.05,
+      "part": "VO_3",
+      "w": "dapat",
+      "t0": 213.762,
+      "t1": 214.05
+    },
+    {
+      "word": "dijelaskan.",
+      "start": 214.05,
+      "end": 214.968,
+      "part": "VO_3",
+      "w": "dijelaskan.",
+      "t0": 214.05,
+      "t1": 214.968
+    },
+    {
+      "word": "Sampai",
+      "start": 216.003,
+      "end": 216.201,
+      "part": "VO_3",
+      "w": "Sampai",
+      "t0": 216.003,
+      "t1": 216.201
+    },
+    {
+      "word": "jumpa",
+      "start": 216.201,
+      "end": 216.266,
+      "part": "VO_3",
+      "w": "jumpa",
+      "t0": 216.201,
+      "t1": 216.266
+    },
+    {
+      "word": "di",
+      "start": 216.266,
+      "end": 216.343,
+      "part": "VO_3",
+      "w": "di",
+      "t0": 216.266,
+      "t1": 216.343
+    },
+    {
+      "word": "video",
+      "start": 216.343,
+      "end": 216.584,
+      "part": "VO_3",
+      "w": "video",
+      "t0": 216.343,
+      "t1": 216.584
+    },
+    {
+      "word": "berikutnya.",
+      "start": 216.584,
+      "end": 217.275,
+      "part": "VO_3",
+      "w": "berikutnya.",
+      "t0": 216.584,
+      "t1": 217.275
+    }
+  ]
+}

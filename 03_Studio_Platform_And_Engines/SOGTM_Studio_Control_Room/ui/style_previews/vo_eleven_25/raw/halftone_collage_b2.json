@@ -1,0 +1,37 @@
+{
+  "text": "Karena itu, alat baru saja tidak cukup; perlakukan angka global sebagai pertanyaan awal.",
+  "voice_id": "WwYTGZjDYP0WzvTp4vRz",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.969,
+  "char_count": 88,
+  "starts": [
+    0.0,
+    0.093,
+    0.197,
+    0.244,
+    0.29,
+    0.337,
+    0.372,
+    0.43,
+    0.488,
+    0.569,
+    0.708,
+    0.755,
+    0.789,
+    0.871,
+    0.94,
+    0.987,
+    1.01,
+    1.057,
+    1.08,
+    1.126
+  ],
+  "ends": [
+    4.331,
+    4.389,
+    4.493,
+    4.609,
+    4.969
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "part": "VO_1",
+  "engine": "gemini:Sadaltager:AcousticLockedUniform",
+  "duration": 48.819,
+  "word_count": 99,
+  "text": "Gambar rumah yang indah belum dapat dibangun sebelum ada denah, ukuran, dan anggaran. Di video ini, kita membahas 6 langkah mengubah peluang menjadi kebutuhan yang terukur dan dirangkum dalam satu halaman. Kita lanjutkan kasus Nusanet, sebuah perusahaan layanan internet fiktif. Perbaikan alur aktifasi dan pelatihan petugas menempati urutan teratas. Rancanganmu akan dibahas bersama penjualan, operasi, dan keuangan sebelum anggaran diajukan. Langkah pertama, tulis pernyataan kebutuhan dengan 5 unsur, yaitu pihak, kebutuhan, tujuan, waktu, serta indikator, garis dasar, dan target. Misalnya, waktu aktifasi 6 hari kerja menjadi 3 dalam 2 kuartal. Hindari solusi terselubung. Tulis hasil yang dibutuhkan, bukan alat.",
+  "words": [
+    {
+      "w": "Gambar",
+      "s": 0.16,
+      "e": 0.4
+    },
+    {
+      "w": "rumah",
+      "s": 0.4,
+      "e": 0.74
+    },
+    {
+      "w": "yang",
+      "s": 0.74,
+      "e": 1.01
+    },
+    {
+      "w": "indah",
+      "s": 1.01,
+      "e": 1.34
+    },
+    {
+      "w": "belum",
+      "s": 1.34,
+      "e": 1.68
+    },
+    {
+      "w": "dapat",
+      "s": 1.68,
+      "e": 2.06
+    },
+    {
+      "w": "dibangun",
+      "s": 2.06,
+      "e": 2.55
+    },
+    {
+      "w": "sebelum",
+      "s": 2.55,
+      "e": 3.02
+    },
+    {
+      "w": "ada",
+      "s": 3.02,
+      "e": 3.22
+    },
+    {
+      "w": "denah,",
+      "s": 3.22,
+      "e": 3.81
+    },
+    {
+      "w": "ukuran,",
+      "s": 3.81,
+      "e": 4.21
+    },
+    {
+      "w": "dan",
+      "s": 4.21,
+      "e": 4.41
+    },
+    {
+      "w": "anggaran.",
+      "s": 4.41,
+      "e": 5.3
+    },
+    {
+      "w": "Di",
+      "s": 5.98,
+      "e": 5.98
+    },
+    {
+      "w": "video",
+      "s": 5.98,
+      "e": 6.03
+    },
+    {
+      "w": "ini,",
+      "s": 6.03,
+      "e": 6.17
+    },
+    {
+      "w": "kita",
+      "s": 6.17,
+      "e": 6.46
+    },
+    {
+      "w": "membahas",
+      "s": 6.46,
+      "e": 7.03
+    },
+    {
+      "w": "6",
+      "s": 7.03,
+      "e": 7.25
+    },
+    {
+      "w": "langkah",
+      "s": 7.25,
+      "e": 7.76
+    },
+    {
+      "w": "mengubah",
+      "s": 7.76,
+      "e": 8.33
+    },
+    {
+      "w": "peluang",
+      "s": 8.33,
+      "e": 8.84
+    },
+    {
+      "w": "menjadi",
+      "s": 8.84,
+      "e": 9.36
+    },
+    {
+      "w": "kebutuhan",
+      "s": 9.36,
+      "e": 10.02
+    },
+    {
+      "w": "yang",
+      "s": 10.02,
+      "e": 10.3
+    },
+    {
+      "w": "terukur",
+      "s": 10.3,
+      "e": 10.98
+    },
+    {
+      "w": "dan",
+      "s": 10.98,
+      "e": 11.17
+    },
+    {
+      "w": "dirangkum",
+      "s": 11.17,
+      "e": 12.02
+    },
+    {
+      "w": "dalam",
+      "s": 12.02,
+      "e": 12.03
+    },
+    {
+      "w": "satu",
+      "s": 12.03,
+      "e": 12.28
+    },
+    {
+      "w": "halaman.",
+      "s": 12.28,
+      "e": 12.94
+    },
+    {
+      "w": "Kita",
+      "s": 13.54,
+      "e": 13.54
+    },
+    {
+      "w": "lanjutkan",
+      "s": 13.54,
+      "e": 13.86
+    },
+    {
+      "w": "kasus",
+      "s": 13.86,
+      "e": 14.21
+    },
+    {
+      "w": "Nusanet,",
+      "s": 14.21,
+      "e": 14.84
+    },
+    {
+      "w": "sebuah",
+      "s": 14.84,
+      "e": 15.26
+    },
+    {
+      "w": "perusahaan",
+      "s": 15.26,
+      "e": 15.96
+    },
+    {
+      "w": "layanan",
+      "s": 15.96,
+      "e": 16.45
+    },
+    {
+      "w": "internet",
+      "s": 16.45,
+      "e": 17.02
+    },
+    {
+      "w": "fiktif.",
+      "s": 17.02,
+      "e": 17.8
+    },
+    {
+      "w": "Perbaikan",
+      "s": 18.12,
+      "e": 18.36
+    },
+    {
+      "w": "alur",
+      "s": 18.36,
+      "e": 18.6
+    },
+    {
+      "w": "aktifasi",
+      "s": 18.6,
+      "e": 19.1
+    },
+    {
+      "w": "dan",
+      "s": 19.1,
+      "e": 19.29
+    },
+    {
+      "w": "pelatihan",
+      "s": 19.29,
+      "e": 19.86
+    },
+    {
+      "w": "petugas",
+      "s": 19.86,
+      "e": 20.29
+    },
+    {
+      "w": "menempati",
+      "s": 20.29,
+      "e": 20.86
+    },
+    {
+      "w": "urutan",
+      "s": 20.86,
+      "e": 21.23
+    },
+    {
+      "w": "teratas.",
+      "s": 21.23,
+      "e": 21.98
+    },
+    {
+      "w": "Rancanganmu",
+      "s": 22.46,
+      "e": 22.75
+    },
+    {
+      "w": "akan",
+      "s": 22.75,
+      "e": 23.03
+    },
+    {
+      "w": "dibahas",
+      "s": 23.03,
+      "e": 23.52
+    },
+    {
+      "w": "bersama",
+      "s": 23.52,
+      "e": 24.03
+    },
+    {
+      "w": "penjualan,",
+      "s": 24.03,
+      "e": 24.78
+    },
+    {
+      "w": "operasi,",
+      "s": 24.78,
+      "e": 25.41
+    },
+    {
+      "w": "dan",
+      "s": 25.41,
+      "e": 25.62
+    },
+    {
+      "w": "keuangan",
+      "s": 25.62,
+      "e": 26.33
+    },
+    {
+      "w": "sebelum",
+      "s": 26.33,
+      "e": 26.67
+    },
+    {
+      "w": "anggaran",
+      "s": 26.67,
+      "e": 27.25
+    },
+    {
+      "w": "diajukan.",
+      "s": 27.25,
+      "e": 28.08
+    },
+    {
+      "w": "Langkah",
+      "s": 28.24,
+      "e": 28.55
+    },
+    {
+      "w": "pertama,",
+      "s": 28.55,
+      "e": 29.16
+    },
+    {
+      "w": "tulis",
+      "s": 29.16,
+      "e": 29.49
+    },
+    {
+      "w": "pernyataan",
+      "s": 29.49,
+      "e": 30.15
+    },
+    {
+      "w": "kebutuhan",
+      "s": 30.15,
+      "e": 30.76
+    },
+    {
+      "w": "dengan",
+      "s": 30.76,
+      "e": 31.16
+    },
+    {
+      "w": "5",
+      "s": 31.16,
+      "e": 31.36
+    },
+    {
+      "w": "unsur,",
+      "s": 31.36,
+      "e": 31.96
+    },
+    {
+      "w": "yaitu",
+      "s": 31.96,
+      "e": 32.42
+    },
+    {
+      "w": "pihak,",
+      "s": 32.42,
+      "e": 33.08
+    },
+    {
+      "w": "kebutuhan,",
+      "s": 33.08,
+      "e": 34.13
+    },
+    {
+      "w": "tujuan,",
+      "s": 34.13,
+      "e": 35.08
+    },
+    {
+      "w": "waktu,",
+      "s": 35.08,
+      "e": 35.53
+    },
+    {
+      "w": "serta",
+      "s": 35.53,
+      "e": 36.0
+    },
+    {
+      "w": "indikator,",
+      "s": 36.0,
+      "e": 37.04
+    },
+    {
+      "w": "garis",
+      "s": 37.04,
+      "e": 37.51
+    },
+    {
+      "w": "dasar,",
+      "s": 37.51,
+      "e": 38.17
+    },
+    {
+      "w": "dan",
+      "s": 38.17,
+      "e": 38.45
+    },
+    {
+      "w": "target.",
+      "s": 38.45,
+      "e": 39.42
+    },
+    {
+      "w": "Misalnya,",
+      "s": 39.82,
+      "e": 40.19
+    },
+    {
+      "w": "waktu",
+      "s": 40.19,
+      "e": 40.58
+    },
+    {
+      "w": "aktifasi",
+      "s": 40.58,
+      "e": 41.19
+    },
+    {
+      "w": "6",
+      "s": 41.19,
+      "e": 41.47
+    },
+    {
+      "w": "hari",
+      "s": 41.47,
+      "e": 41.73
+    },
+    {
+      "w": "kerja",
+      "s": 41.73,
+      "e": 42.11
+    },
+    {
+      "w": "menjadi",
+      "s": 42.11,
+      "e": 42.65
+    },
+    {
+      "w": "3",
+      "s": 42.65,
+      "e": 42.88
+    },
+    {
+      "w": "dalam",
+      "s": 42.88,
+      "e": 43.27
+    },
+    {
+      "w": "2",
+      "s": 43.27,
+      "e": 43.65
+    },
+    {
+      "w": "kuartal.",
+      "s": 43.65,
+      "e": 44.36
+    },
+    {
+      "w": "Hindari",
+      "s": 44.76,
+      "e": 44.92
+    },
+    {
+      "w": "solusi",
+      "s": 44.92,
+      "e": 45.1
+    },
+    {
+      "w": "terselubung.",
+      "s": 45.1,
+      "e": 45.94
+    },
+    {
+      "w": "Tulis",
+      "s": 46.28,
+      "e": 46.44
+    },
+    {
+      "w": "hasil",
+      "s": 46.44,
+      "e": 46.6
+    },
+    {
+      "w": "yang",
+      "s": 46.6,
+      "e": 46.88
+    },
+    {
+      "w": "dibutuhkan,",
+      "s": 46.88,
+      "e": 47.66
+    },
+    {
+      "w": "bukan",
+      "s": 47.66,
+      "e": 48.0
+    },
+    {
+      "w": "alat.",
+      "s": 48.0,
+      "e": 48.54
+    }
+  ]
+}

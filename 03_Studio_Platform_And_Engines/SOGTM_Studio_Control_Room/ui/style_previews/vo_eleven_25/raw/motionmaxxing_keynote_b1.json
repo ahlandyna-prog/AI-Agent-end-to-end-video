@@ -1,0 +1,37 @@
+{
+  "text": "Ingat prinsip utama ini: angka survei global hanyalah pertanyaan awal bagi fungsimu.",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.319,
+  "char_count": 84,
+  "starts": [
+    0.0,
+    0.093,
+    0.139,
+    0.174,
+    0.221,
+    0.244,
+    0.279,
+    0.313,
+    0.36,
+    0.395,
+    0.43,
+    0.476,
+    0.522,
+    0.557,
+    0.592,
+    0.615,
+    0.662,
+    0.708,
+    0.755,
+    0.789
+  ],
+  "ends": [
+    3.808,
+    3.878,
+    3.924,
+    4.029,
+    4.319
+  ]
+}

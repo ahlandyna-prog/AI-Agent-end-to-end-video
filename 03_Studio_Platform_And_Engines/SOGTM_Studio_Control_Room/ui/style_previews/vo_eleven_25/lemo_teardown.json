@@ -1,0 +1,30 @@
+{
+  "style_id": "lemo_teardown",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "voice_name": "Agus (ElevenLabs ID Story)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Bedah 3 Lapisan Garis Dasar & Ukuran Penggerak NusaNet",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/lemo_teardown.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Bedah 3 Lapisan",
+      "tts": "Mari kita bedah tiga lapisan garis dasar NusaNet: organisasi, operasional, dan karyawan.",
+      "sub": "bedah garis dasar organisasi operasional dan karyawan",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.222,
+      "raw_eleven_dur": 4.365
+    },
+    {
+      "babak": 2,
+      "label": "Ukuran Penggerak",
+      "tts": "Samakan definisi dan periode ukurannya, serta pastikan tiap sisi memiliki satu ukuran penggerak.",
+      "sub": "pastikan tiap sisi memiliki satu ukuran penggerak",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.513,
+      "raw_eleven_dur": 4.644
+    }
+  ]
+}

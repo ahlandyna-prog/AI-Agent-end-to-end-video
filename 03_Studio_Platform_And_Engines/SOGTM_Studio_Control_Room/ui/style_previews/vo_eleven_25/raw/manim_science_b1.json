@@ -1,0 +1,37 @@
+{
+  "text": "Langkah kelima, tetapkan garis dasar: di sisi organisasi, skor kepuasan tujuh puluh dengan target delapan puluh.",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 5.759,
+  "char_count": 112,
+  "starts": [
+    0.0,
+    0.104,
+    0.139,
+    0.163,
+    0.186,
+    0.232,
+    0.279,
+    0.302,
+    0.337,
+    0.36,
+    0.406,
+    0.453,
+    0.522,
+    0.58,
+    0.72,
+    0.743,
+    0.789,
+    0.824,
+    0.882,
+    0.929
+  ],
+  "ends": [
+    5.283,
+    5.329,
+    5.352,
+    5.433,
+    5.759
+  ]
+}

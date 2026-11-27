@@ -1,0 +1,99 @@
+{
+  "fps": 30,
+  "sogtm": {
+    "tc": "SOGTM",
+    "level": "L3",
+    "kb": "KB1",
+    "lu": "LU1",
+    "quarter": "Q4",
+    "status": "revision",
+    "pic": "Tim Learning Development SoGTM",
+    "lo": "Memahami standar produksi, review presisi per-frame, dan pengelolaan portofolio Learning Video di SOGTM Studio Development.",
+    "title": "Showcase Standar SOGTM Studio Development"
+  },
+  "scenes": [
+    "scenes/01-judul.html",
+    "scenes/02-grafik.html",
+    "scenes/03-selesai.html"
+  ],
+  "audio": [
+    {
+      "file": "audio/musik.wav",
+      "label": "Musik & Ambience",
+      "role": "music",
+      "start": 0,
+      "volume": 0.6
+    },
+    {
+      "file": "audio/whoosh.wav",
+      "label": "SFX · Whoosh Transisi #1",
+      "role": "sfx",
+      "start": 2.2,
+      "volume": 0.8
+    },
+    {
+      "file": "audio/whoosh.wav",
+      "label": "SFX · Whoosh Transisi #2",
+      "role": "sfx",
+      "start": 5.7,
+      "volume": 0.8
+    },
+    {
+      "file": "audio/tik.wav",
+      "label": "SFX · Chime Outro",
+      "role": "sfx",
+      "start": 7.3,
+      "volume": 0.9
+    }
+  ],
+  "sfxCues": [
+    {
+      "time": 0.12,
+      "dur": 0.25,
+      "label": "Pop Badge",
+      "scene": "01"
+    },
+    {
+      "time": 2.2,
+      "dur": 0.45,
+      "label": "Whoosh Teal",
+      "scene": "01"
+    },
+    {
+      "time": 3.42,
+      "dur": 0.55,
+      "label": "Pop 5 Pilar",
+      "scene": "02"
+    },
+    {
+      "time": 5.72,
+      "dur": 0.45,
+      "label": "Whoosh Navy",
+      "scene": "02"
+    },
+    {
+      "time": 7.3,
+      "dur": 0.35,
+      "label": "Chime ✓",
+      "scene": "03"
+    }
+  ],
+  "sceneRendersCaptions": true,
+  "captions": [
+    {
+      "start": 0.45,
+      "end": 2.45,
+      "text": "standar emas video pembelajaran interaktif"
+    },
+    {
+      "start": 3.25,
+      "end": 5.95,
+      "text": "sinkronisasi kata presisi dengan akselerasi metal gpu"
+    },
+    {
+      "start": 7.4,
+      "end": 8.95,
+      "text": "siap unggah ke LMS resolusi 1080p dan 4K"
+    }
+  ]
+}

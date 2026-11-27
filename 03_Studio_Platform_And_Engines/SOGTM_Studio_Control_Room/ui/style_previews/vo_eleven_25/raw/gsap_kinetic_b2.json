@@ -1,0 +1,37 @@
+{
+  "text": "Asisten virtual hanya dipantau, kenaikan biaya hidup dicatat, dan tulis alasan setiap keputusan.",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.876,
+  "char_count": 96,
+  "starts": [
+    0.0,
+    0.104,
+    0.174,
+    0.244,
+    0.29,
+    0.337,
+    0.383,
+    0.406,
+    0.453,
+    0.476,
+    0.522,
+    0.58,
+    0.627,
+    0.731,
+    0.836,
+    0.882,
+    0.929,
+    0.952,
+    0.998,
+    1.033
+  ],
+  "ends": [
+    4.481,
+    4.54,
+    4.644,
+    4.748,
+    4.876
+  ]
+}

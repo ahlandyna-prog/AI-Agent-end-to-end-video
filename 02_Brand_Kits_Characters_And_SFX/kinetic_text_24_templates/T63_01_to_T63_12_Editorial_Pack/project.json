@@ -1,0 +1,26 @@
+{
+  "fps": 60,
+  "sogtm": {
+    "tc": "SOGTM",
+    "level": "L3",
+    "kb": "T63",
+    "lu": "01-12",
+    "quarter": "Q4",
+    "status": "approved",
+    "pic": "SOGTM MotionClone 63163854 Lab",
+    "lo": "12 Template Teks Minimalis Editorial 60 fps (T63_01\u2013T63_12) hasil dekonstruksi penuh MotionClone dari video 63163854.mp4 untuk /sogtm-orchestrator-learning-video.",
+    "title": "Suite 12 Template Teks 63163854 (MotionClone 60fps)"
+  },
+  "scenes": [
+    "showcase_63163854.html"
+  ],
+  "audio": [
+    {
+      "file": "audio/sfx_t63_pure_only.wav",
+      "label": "Pure SFX Only (0% Musik Latar)",
+      "role": "sfx",
+      "start": 0,
+      "volume": 1.0
+    }
+  ]
+}

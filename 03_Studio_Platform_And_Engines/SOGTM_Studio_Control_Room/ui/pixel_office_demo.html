@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Office — Demo (tanpa kuota AI)</title>
+<style>
+  html,body{margin:0;background:#041311;color:#cbd5e1;font:13px/1.4 Poppins,system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.02em}
+  .wrap{max-width:900px;margin:14px auto;padding:0 12px}
+  .bar{display:flex;align-items:center;gap:10px;margin:0 0 8px;flex-wrap:wrap}
+  .bar b{color:#5eead4;font-weight:600}
+  .pill{background:#0b1120;border:1px solid #14b8a6;border-radius:999px;padding:1px 10px;color:#e2e8f0;font-size:12px}
+  button{background:#0b1120;color:#e2e8f0;border:1px solid #334155;border-radius:6px;padding:2px 9px;font:inherit;cursor:pointer}
+  .frame{background:#0b1120;border:1px solid #134e4a;border-radius:12px;padding:6px}
+  .mini{max-width:560px;margin-top:14px}
+  #log{color:#94a3b8;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <b>Kantor Tim Agent AI</b>
+    <span class="pill" id="lbl">-</span>
+    <button id="prev">&#9664;</button><button id="play">Jeda</button><button id="next">&#9654;</button>
+    <span id="log"></span>
+  </div>
+  <div class="frame"><canvas id="office"></canvas></div>
+  <div class="frame mini" id="miniWrap" hidden><canvas id="office2"></canvas></div>
+</div>
+<script src="pixel_office.js"></script>
+<script>
+(function () {
+  var SHORT = ['Script & VO', 'Timestamp VO', 'Storyboard', 'Aset Visual', 'Animasi', 'Audio Mix', 'QC & Render'];
+  var NAME = ['Agent 1 · Penulis Script & VO', 'Agent 2 · Word Timestamp', 'Agent 3 · Storyboard Artist',
+    'Agent 4 · Aset Visual', 'Agent 5 · Animator', 'Agent 6 · Audio Engineer', 'Agent 7 · QC & Render'];
+  var PHASE = ['pre', 'pre', 'production', 'production', 'production', 'post', 'post'];
+  var SUM_DONE = ['Naskah 9 blok & VO selesai', 'Timestamp 1.204 kata', 'Storyboard 14 scene siap', 'Aset 38 layer siap',
+    'Animasi 14 scene', 'Mix -14.0 LUFS', 'QC lolos, MP4 final'];
+  var STEP = ['1/8 Menulis naskah & VO...', '2/8 Word timestamps...', '3/8 Menyusun storyboard...', '4/8 Storyboard siap direview',
+    '5/8 Membuat aset visual...', '6/8 Render animasi...', '7/8 Mixing audio -14 LUFS...', '8/8 QC frame & render final...'];
+
+  function mk(job, doneUpTo, running, prog, step, errStep) {
+    var agents = [];
+    for (var i = 1; i <= 7; i++) {
+      var st = i <= doneUpTo ? 'done' : (i === running ? 'running' : 'waiting');
+      if (i === errStep) st = 'error';
+      agents.push({ step: i, short: SHORT[i - 1], name: NAME[i - 1], phase: PHASE[i - 1], status: st,
+        progress: st === 'done' ? 100 : st === 'running' ? prog : st === 'error' ? prog : 0,
+        summary: st === 'done' ? SUM_DONE[i - 1] : st === 'running' ? 'Sedang dikerjakan (' + prog + '%)' :
+          st === 'error' ? 'Gagal render scene B07 — cek log' : 'Menunggu giliran' });
+    }
+    return { project: 'TC002 L3 KB1 LU1', job_status: job, current_step: step, agents: agents };
+  }
+  var STATES = [
+    mk('idle', 0, 0, 0, ''),
+    mk('building', 0, 1, 35, STEP[0]),
+    mk('building', 1, 2, 50, STEP[1]),
+    mk('building', 2, 3, 60, STEP[2]),
+    mk('storyboard_ready', 3, 0, 0, STEP[3]),
+    mk('building', 3, 4, 30, STEP[4]),
+    mk('building', 4, 5, 70, STEP[5]),
+    mk('building', 5, 6, 45, STEP[6]),
+    mk('building', 6, 7, 80, STEP[7]),
+    mk('done', 7, 0, 0, 'Selesai - MP4 final siap'),
+    mk('error', 4, 0, 62, '6/8 Render animasi gagal', 5)   // only via ?state=10
+  ];
+  var HOLD = { 4: 6500, 9: 5000 };
+  var CYCLE = 10;   // states 0..9 loop; 10 (error) only on request
+
+  var log = document.getElementById('log');
+  var ctl = PixelOffice.mount(document.getElementById('office'), {
+    onSelectAgent: function (s) { log.textContent = 'Dipilih: Agent ' + s; },
+    onSelectReview: function () { log.textContent = 'Dipilih: Meja Review Anda'; }
+  });
+  var q = new URLSearchParams(location.search);
+  var ctl2 = null;
+  if (q.get('mini')) {
+    document.getElementById('miniWrap').hidden = false;
+    ctl2 = PixelOffice.mount(document.getElementById('office2'), {});
+  }
+  var lbl = document.getElementById('lbl');
+  var idx = 0, playing = true, timer = 0;
+  function apply(i) {
+    idx = (i + STATES.length) % STATES.length;
+    ctl.update(STATES[idx]); if (ctl2) ctl2.update(STATES[idx]);
+    lbl.textContent = 'state ' + idx + ' · ' + STATES[idx].job_status;
+  }
+  function loop() {
+    clearTimeout(timer);
+    if (!playing) return;
+    timer = setTimeout(function () { apply(idx >= CYCLE - 1 ? 0 : idx + 1); loop(); }, HOLD[idx] || 2500);
+  }
+  document.getElementById('prev').onclick = function () { apply(idx - 1); loop(); };
+  document.getElementById('next').onclick = function () { apply(idx + 1); loop(); };
+  document.getElementById('play').onclick = function () { playing = !playing; this.textContent = playing ? 'Jeda' : 'Putar'; loop(); };
+
+  if (q.has('state')) {
+    // freeze a mock state; ?prev=1 first shows state N-1 and switches after `delay` ms (to capture hand-off animation)
+    var n = parseInt(q.get('state'), 10) || 0;
+    playing = false; document.getElementById('play').textContent = 'Putar';
+    if (q.get('prev')) { apply(n - 1); setTimeout(function () { apply(n); }, parseInt(q.get('delay') || '4000', 10)); }
+    else apply(n);
+  } else { apply(0); loop(); }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "style_id": "chalkboard",
+  "voice_id": "WwYTGZjDYP0WzvTp4vRz",
+  "voice_name": "Lani (ElevenLabs ID Warm)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Simpulan Inti: 3 Langkah Pijakan Peluang Perbaikan",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/chalkboard.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "3 Langkah Kunci",
+      "tts": "Lihat kinerja dari tiga sisi, saring tren dengan bukti, lalu tetapkan garis dasar.",
+      "sub": "lihat tiga sisi saring bukti tetapkan garis dasar",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.09,
+      "raw_eleven_dur": 4.505
+    },
+    {
+      "babak": 2,
+      "label": "Pijakan Perbaikan",
+      "tts": "Hasil ini menjadi pijakan kokoh untuk menemukan peluang perbaikan di video selanjutnya.",
+      "sub": "menjadi pijakan untuk menemukan peluang perbaikan",
+      "slot_dur": 5.0,
+      "spoken_dur": 3.805,
+      "raw_eleven_dur": 4.319
+    }
+  ]
+}

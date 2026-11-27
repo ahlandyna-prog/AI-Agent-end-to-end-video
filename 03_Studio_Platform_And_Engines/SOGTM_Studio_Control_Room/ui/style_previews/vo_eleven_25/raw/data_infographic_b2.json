@@ -1,0 +1,37 @@
+{
+  "text": "Disusul perluasan akses digital enam puluh persen, otomasi lima puluh delapan persen, dan biaya hidup lima puluh persen.",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 7.384,
+  "char_count": 120,
+  "starts": [
+    0.0,
+    0.093,
+    0.163,
+    0.221,
+    0.302,
+    0.348,
+    0.418,
+    0.464,
+    0.511,
+    0.546,
+    0.592,
+    0.627,
+    0.673,
+    0.743,
+    0.813,
+    0.882,
+    0.952,
+    0.975,
+    1.033,
+    1.08
+  ],
+  "ends": [
+    6.803,
+    6.873,
+    6.989,
+    7.094,
+    7.384
+  ]
+}

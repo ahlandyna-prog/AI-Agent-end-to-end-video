@@ -1,0 +1,30 @@
+{
+  "style_id": "sogtm_level3",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "voice_name": "Arunika (ElevenLabs ID TV)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Kasus NusaNet: Klaim Pesaing Aktivasi 24 Jam",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/sogtm_level3.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Kasus NusaNet",
+      "tts": "Pada kasus NusaNet, seorang pesaing menjanjikan aktivasi layanan dalam dua puluh empat jam.",
+      "sub": "pesaing menjanjikan aktivasi dalam 24 jam",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.761,
+      "raw_eleven_dur": 5.201
+    },
+    {
+      "babak": 2,
+      "label": "Pertanyaan Pimpinan",
+      "tts": "Pimpinan fungsi Aktivasi dan Onboarding bertanya, perlukah kita langsung mengikutinya?",
+      "sub": "pimpinan bertanya perlukah kita mengikutinya",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.313,
+      "raw_eleven_dur": 4.69
+    }
+  ]
+}

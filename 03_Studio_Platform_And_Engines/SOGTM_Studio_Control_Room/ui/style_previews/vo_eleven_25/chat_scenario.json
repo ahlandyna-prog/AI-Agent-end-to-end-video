@@ -1,0 +1,30 @@
+{
+  "style_id": "chat_scenario",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "voice_name": "Arunika (ElevenLabs ID TV)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Penyelarasan Ukuran Kepuasan, Aktivasi, & Pelatihan",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/chat_scenario.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Kepuasan & Aktivasi",
+      "tts": "Sisi organisasi diukur lewat skor kepuasan, sedangkan sisi operasional lewat waktu aktivasi.",
+      "sub": "skor kepuasan dan waktu aktivasi layanan",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.786,
+      "raw_eleven_dur": 5.526
+    },
+    {
+      "babak": 2,
+      "label": "Jam Pelatihan Tim",
+      "tts": "Sisi karyawan diukur lewat jam pelatihan yang sejajar dengan pembelajaran dan pertumbuhan.",
+      "sub": "jam pelatihan sejajar pembelajaran dan pertumbuhan",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.563,
+      "raw_eleven_dur": 4.969
+    }
+  ]
+}

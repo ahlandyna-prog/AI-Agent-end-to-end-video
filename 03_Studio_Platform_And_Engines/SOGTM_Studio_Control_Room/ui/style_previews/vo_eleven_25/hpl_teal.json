@@ -1,0 +1,30 @@
+{
+  "style_id": "hpl_teal",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "voice_name": "Arunika (ElevenLabs ID TV)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Langkah 2B: 39% Skill Berubah & 63% Hambatan Skill Gap",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/hpl_teal.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "39% Skill Berubah",
+      "tts": "Sebanyak tiga puluh sembilan persen keterampilan diperkirakan berubah hingga tahun dua ribu tiga puluh.",
+      "sub": "39 persen keterampilan diperkirakan berubah",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.786,
+      "raw_eleven_dur": 5.526
+    },
+    {
+      "babak": 2,
+      "label": "63% Skill Gap",
+      "tts": "Enam puluh tiga persen pemberi kerja menyebut kesenjangan keterampilan sebagai hambatan utama.",
+      "sub": "63 persen menyebut kesenjangan keterampilan hambatan utama",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.72,
+      "raw_eleven_dur": 5.108
+    }
+  ]
+}

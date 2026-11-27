@@ -1,0 +1,12 @@
+{
+  "name": "sogtm-illustrator-mcp-runner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adobe Illustrator MCP server runner used by SOGTM vector/character pipeline",
+  "scripts": {
+    "start": "npx -y illustrator-mcp-server@latest"
+  },
+  "dependencies": {
+    "illustrator-mcp-server": "latest"
+  }
+}

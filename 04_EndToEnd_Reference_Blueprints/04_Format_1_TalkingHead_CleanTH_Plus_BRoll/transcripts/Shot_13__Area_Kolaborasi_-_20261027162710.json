@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/macbookpro/.nurropro/cache/whisper/ggml-large-v3-turbo.bin",
+		"language": "id",
+		"translate": false
+	},
+	"result": {
+		"language": "id"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,600",
+				"to": "00:00:01,040"
+			},
+			"offsets": {
+				"from": 600,
+				"to": 1040
+			},
+			"text": " Ketiga,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,040",
+				"to": "00:00:01,480"
+			},
+			"offsets": {
+				"from": 1040,
+				"to": 1480
+			},
+			"text": " gap"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,480",
+				"to": "00:00:02,810"
+			},
+			"offsets": {
+				"from": 1480,
+				"to": 2810
+			},
+			"text": " analysis,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,810",
+				"to": "00:00:03,100"
+			},
+			"offsets": {
+				"from": 2810,
+				"to": 3100
+			},
+			"text": " yaitu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,100",
+				"to": "00:00:04,260"
+			},
+			"offsets": {
+				"from": 3100,
+				"to": 4260
+			},
+			"text": " mengidentifikasi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,260",
+				"to": "00:00:05,120"
+			},
+			"offsets": {
+				"from": 4260,
+				"to": 5120
+			},
+			"text": " kesenjangan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,120",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 5120,
+				"to": 5580
+			},
+			"text": " antara"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,580",
+				"to": "00:00:06,060"
+			},
+			"offsets": {
+				"from": 5580,
+				"to": 6060
+			},
+			"text": " proses"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,060",
+				"to": "00:00:06,460"
+			},
+			"offsets": {
+				"from": 6060,
+				"to": 6460
+			},
+			"text": " kerja"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,460",
+				"to": "00:00:06,810"
+			},
+			"offsets": {
+				"from": 6460,
+				"to": 6810
+			},
+			"text": " saat"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,810",
+				"to": "00:00:07,060"
+			},
+			"offsets": {
+				"from": 6810,
+				"to": 7060
+			},
+			"text": " ini"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,060",
+				"to": "00:00:07,430"
+			},
+			"offsets": {
+				"from": 7060,
+				"to": 7430
+			},
+			"text": " dengan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,430",
+				"to": "00:00:08,120"
+			},
+			"offsets": {
+				"from": 7430,
+				"to": 8120
+			},
+			"text": " kebutuhan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,120",
+				"to": "00:00:08,220"
+			},
+			"offsets": {
+				"from": 8120,
+				"to": 8220
+			},
+			"text": " yang"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,220",
+				"to": "00:00:09,060"
+			},
+			"offsets": {
+				"from": 8220,
+				"to": 9060
+			},
+			"text": " diharapkan."
+		}
+	]
+}

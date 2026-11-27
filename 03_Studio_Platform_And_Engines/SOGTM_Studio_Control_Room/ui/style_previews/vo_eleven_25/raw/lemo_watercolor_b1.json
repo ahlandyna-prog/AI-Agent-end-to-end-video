@@ -1,0 +1,37 @@
+{
+  "text": "Petani yang bijak memperbaiki pematang yang bocor, tetapi juga membaca langit sebelum musim berganti.",
+  "voice_id": "WwYTGZjDYP0WzvTp4vRz",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 5.294,
+  "char_count": 101,
+  "starts": [
+    0.0,
+    0.093,
+    0.151,
+    0.197,
+    0.279,
+    0.36,
+    0.406,
+    0.453,
+    0.488,
+    0.534,
+    0.557,
+    0.58,
+    0.627,
+    0.662,
+    0.72,
+    0.778,
+    0.836,
+    0.859,
+    0.906,
+    0.929
+  ],
+  "ends": [
+    4.69,
+    4.737,
+    4.818,
+    4.969,
+    5.294
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "text": "Sisi organisasi diukur lewat skor kepuasan, sedangkan sisi operasional lewat waktu aktivasi.",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 5.526,
+  "char_count": 92,
+  "starts": [
+    0.0,
+    0.093,
+    0.197,
+    0.244,
+    0.29,
+    0.337,
+    0.372,
+    0.418,
+    0.464,
+    0.511,
+    0.557,
+    0.615,
+    0.673,
+    0.743,
+    0.801,
+    0.859,
+    0.906,
+    0.94,
+    1.01,
+    1.115
+  ],
+  "ends": [
+    4.807,
+    4.911,
+    5.016,
+    5.201,
+    5.526
+  ]
+}

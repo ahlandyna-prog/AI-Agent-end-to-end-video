@@ -1,0 +1,21 @@
+{
+  "name": "lumenstick-2d-modern",
+  "version": "1.0.0",
+  "description": "2D Modern Animation: cinematic stick-figure videos with Lumenstick's finishing standards (voice-first mix, captions, two thumbnails, post text). Requires the aiTrends 2D Studio plugin by aiTrends.",
+  "author": {
+    "name": "Lumenstick Studio"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "animation",
+    "voiceover",
+    "cartoon",
+    "vox",
+    "explainer",
+    "remotion",
+    "three.js",
+    "youtube shorts",
+    "faceless channel"
+  ]
+}

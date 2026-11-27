@@ -1,0 +1,37 @@
+{
+  "text": "Tetapkan garis dasar dengan definisi, periode, serta pembanding yang didukung bukti internal.",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.83,
+  "char_count": 93,
+  "starts": [
+    0.0,
+    0.104,
+    0.163,
+    0.209,
+    0.279,
+    0.313,
+    0.36,
+    0.406,
+    0.441,
+    0.476,
+    0.511,
+    0.557,
+    0.592,
+    0.639,
+    0.673,
+    0.72,
+    0.755,
+    0.813,
+    0.871,
+    0.952
+  ],
+  "ends": [
+    4.272,
+    4.331,
+    4.377,
+    4.481,
+    4.83
+  ]
+}

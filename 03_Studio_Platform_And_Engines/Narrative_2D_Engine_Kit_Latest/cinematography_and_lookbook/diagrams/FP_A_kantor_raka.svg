@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      text { font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .t-kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; fill: #5CE1E6; }
+      .t-title  { font-size: 22px; font-weight: 700; fill: #FDFEFE; }
+      .t-sub    { font-size: 12.5px; font-weight: 400; fill: #9FB4C7; }
+      .t-sec    { font-size: 14px; font-weight: 700; letter-spacing: 0.06em; fill: #CFE3EE; }
+      .t-lbl    { font-size: 13px; font-weight: 600; fill: #FDFEFE; }
+      .t-lbl-sm { font-size: 11.5px; font-weight: 500; fill: #CFE3EE; }
+      .t-dim    { font-size: 12.5px; font-weight: 600; fill: #5CE1E6; }
+      .t-cam    { font-size: 13px; font-weight: 700; fill: #FDFEFE; }
+      .t-lens   { font-size: 11.5px; font-weight: 500; fill: #F4B942; }
+      .t-act    { font-size: 12px; font-weight: 700; fill: #FDFEFE; }
+      .t-180    { font-size: 12px; font-weight: 700; fill: #FF6B76; letter-spacing: 0.03em; }
+      .t-leg-h  { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; fill: #5CE1E6; }
+      .t-leg    { font-size: 12px; font-weight: 400; fill: #CFE3EE; }
+      .t-light  { font-size: 12px; font-weight: 600; fill: #FDFEFE; }
+      .t-lsub   { font-size: 11px; font-weight: 400; fill: #CFE3EE; }
+    </style>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5CE1E6"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F4B942"/>
+    </marker>
+    <marker id="arr-white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FDFEFE"/>
+    </marker>
+    <marker id="arr-dim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#5CE1E6"/>
+    </marker>
+    <pattern id="hatch-safe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="rgba(39, 150, 163, 0.14)" stroke-width="2"/>
+    </pattern>
+    
+  </defs>
+  <rect width="1920" height="1080" fill="#0E1329"/><g id="blueprint-grid"><line x1="22" y1="0" x2="22" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="84" y1="0" x2="84" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="146" y1="0" x2="146" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="208" y1="0" x2="208" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="270" y1="0" x2="270" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="332" y1="0" x2="332" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="394" y1="0" x2="394" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="456" y1="0" x2="456" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="518" y1="0" x2="518" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="580" y1="0" x2="580" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="642" y1="0" x2="642" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="704" y1="0" x2="704" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="766" y1="0" x2="766" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="828" y1="0" x2="828" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="890" y1="0" x2="890" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="952" y1="0" x2="952" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="1014" y1="0" x2="1014" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="1076" y1="0" x2="1076" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="1138" y1="0" x2="1138" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="1200" y1="0" x2="1200" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="1262" y1="0" x2="1262" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="1324" y1="0" x2="1324" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="1386" y1="0" x2="1386" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="1448" y1="0" x2="1448" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="1510" y1="0" x2="1510" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="1572" y1="0" x2="1572" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="1634" y1="0" x2="1634" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="1696" y1="0" x2="1696" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="1758" y1="0" x2="1758" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="1820" y1="0" x2="1820" y2="1080" stroke="#1F2855" stroke-width="0.65"/><line x1="1882" y1="0" x2="1882" y2="1080" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="44" x2="1920" y2="44" stroke="#1F2855" stroke-width="0.65"/><line x1="0" y1="106" x2="1920" y2="106" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="168" x2="1920" y2="168" stroke="#1F2855" stroke-width="0.65"/><line x1="0" y1="230" x2="1920" y2="230" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="292" x2="1920" y2="292" stroke="#1F2855" stroke-width="0.65"/><line x1="0" y1="354" x2="1920" y2="354" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="416" x2="1920" y2="416" stroke="#1F2855" stroke-width="0.65"/><line x1="0" y1="478" x2="1920" y2="478" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="540" x2="1920" y2="540" stroke="#1F2855" stroke-width="0.65"/><line x1="0" y1="602" x2="1920" y2="602" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="664" x2="1920" y2="664" stroke="#1F2855" stroke-width="0.65"/><line x1="0" y1="726" x2="1920" y2="726" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="788" x2="1920" y2="788" stroke="#1F2855" stroke-width="0.65"/><line x1="0" y1="850" x2="1920" y2="850" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="912" x2="1920" y2="912" stroke="#1F2855" stroke-width="0.65"/><line x1="0" y1="974" x2="1920" y2="974" stroke="#2A366E" stroke-width="1.1"/><line x1="0" y1="1036" x2="1920" y2="1036" stroke="#1F2855" stroke-width="0.65"/><rect x="16" y="16" width="1888" height="1048" fill="none" stroke="#2A366E" stroke-width="1.5"/></g><g id="title-block">
+    <rect x="38" y="30" width="845" height="96" rx="8" fill="rgba(14,19,41,0.92)" stroke="#2796A3" stroke-width="1.6"/>
+    <rect x="38" y="30" width="6" height="96" rx="3" fill="#5CE1E6"/>
+    <text x="58" y="54" class="t-kicker">TC-032 L3 · 5-ROLE CREW (DIRECTOR × DOP × ART DIR) · CAMERA PLOT</text>
+    <text x="58" y="84" class="t-title">FLOOR PLAN / CAMERA PLOT — SET A · Kantor Rani</text>
+    <text x="58" y="109" class="t-sub">Dimensi 14 m × 9 m · Dunia Nyata · Skala 1 kotak = 1 m · Kamera A1–A6</text>
+  </g><g class="line-180"><polygon points="285,475 1123,475 1123,778 285,778" fill="url(#hatch-safe)" stroke="none"/><line x1="300" y1="475" x2="1418" y2="475" stroke="#FF4D5A" stroke-width="2.4" stroke-dasharray="10,6"/><rect x="1124.4" y="432" width="317.2" height="24" rx="5" fill="rgba(30,10,18,0.95)" stroke="#FF4D5A" stroke-width="1.3"/><text x="1283" y="448" text-anchor="middle" class="t-180">Garis 180° · Sumbu Rani ↔ Monitor &amp; Nadia</text></g><g id="architecture-set-a"><rect x="270" y="230" width="868" height="558" fill="rgba(18,26,56,0.45)" stroke="#CFE3EE" stroke-width="3.5"/><line x1="310" y1="230" x2="1098" y2="230" stroke="#5CE1E6" stroke-width="6"/><text x="704" y="212" text-anchor="middle" class="t-lbl" style="fill:#5CE1E6;">Dinding Kaca Panjang Utara · Pemandangan Kota &amp; Taman</text><rect x="278" y="345" width="18" height="230" rx="3" fill="#F4B942" fill-opacity="0.3" stroke="#F4B942" stroke-width="2"/><rect x="281" y="355" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><rect x="281" y="378" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><rect x="281" y="401" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><rect x="281" y="424" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><rect x="281" y="447" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><rect x="281" y="470" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><rect x="281" y="493" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><rect x="281" y="516" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><rect x="281" y="539" width="12" height="16" rx="1.5" fill="#F4B942" fill-opacity="0.8"/><text x="248" y="445" text-anchor="end" class="t-lbl" style="fill:#F4B942;">Peta Strategi Akun</text><text x="248" y="463" text-anchor="end" class="t-lbl-sm">Corkboard 9 Slot</text><line x1="898" y1="230" x2="898" y2="385" stroke="#5CE1E6" stroke-width="3.5"/><line x1="898" y1="475" x2="898" y2="565" stroke="#5CE1E6" stroke-width="3.5"/><line x1="898" y1="565" x2="1138" y2="565" stroke="#5CE1E6" stroke-width="3.5"/><line x1="893" y1="385" x2="893" y2="455" stroke="#5CE1E6" stroke-width="2.5" stroke-dasharray="5,3"/><text x="1018" y="264" text-anchor="middle" class="t-sec" style="fill:#5CE1E6;">RUANG KACA NADIA</text><rect x="958" y="315" width="130" height="58" rx="5" fill="rgba(31, 40, 85, 0.55)" stroke="#9BB7C9" stroke-width="1.8"/><text x="1023" y="349" text-anchor="middle" class="t-lbl-sm">Meja Nadia</text><text x="912" y="442" text-anchor="start" class="t-lbl-sm" style="fill:#5CE1E6;">Pintu Geser Kaca</text><line x1="1138" y1="653" x2="1138" y2="743" stroke="#0E1329" stroke-width="6"/><path d="M 1138 653 A 75 75 0 0 1 1203 713" fill="none" stroke="#E2A44B" stroke-width="1.8" stroke-dasharray="4,3"/><line x1="1138" y1="653" x2="1203" y2="713" stroke="#E2A44B" stroke-width="2.4"/><text x="1158" y="673" class="t-lbl" style="fill:#E2A44B;">Pintu ke Ruang Rapat A2</text><text x="1158" y="691" class="t-lbl-sm">Dipakai KB3·V3 Finale</text><rect x="520" y="535" width="210" height="95" rx="6" fill="rgba(31, 40, 85, 0.55)" stroke="#CFE3EE" stroke-width="2.2"/><text x="625" y="652" text-anchor="middle" class="t-lbl">Meja Rani (Hadap Selatan)</text><rect x="542" y="593" width="66" height="16" rx="2" fill="#18324D" stroke="#5CE1E6" stroke-width="1.6"/><text x="575" y="581" text-anchor="middle" class="t-lbl-sm" style="font-size:10.5px;fill:#5CE1E6;">Monitor</text><rect x="625" y="589" width="18" height="28" rx="3" fill="#223059" stroke="#F4B942" stroke-width="1.4"/><text x="634" y="577" text-anchor="middle" class="t-lbl-sm" style="font-size:10px;">Ponsel</text><polygon points="662,587 686,587 682,611 658,611" fill="#283566" stroke="#9BB7C9" stroke-width="1.2"/><circle cx="706" cy="561" r="11" fill="#F4B942" fill-opacity="0.35" stroke="#F4B942" stroke-width="1.5"/><circle cx="706" cy="603" r="7" fill="#FDFEFE" fill-opacity="0.25" stroke="#FDFEFE" stroke-width="1.2"/><rect x="595" y="501" width="52" height="26" rx="8" fill="rgba(31, 40, 85, 0.55)" stroke="#9BB7C9" stroke-width="1.6"/></g><g class="dim-h">
+    <line x1="270" y1="812" x2="270" y2="820" stroke="#5CE1E6" stroke-width="1.3"/>
+    <line x1="1138" y1="812" x2="1138" y2="820" stroke="#5CE1E6" stroke-width="1.3"/>
+    <line x1="276" y1="816" x2="1132" y2="816" stroke="#5CE1E6" stroke-width="1.2" marker-start="url(#arr-dim)" marker-end="url(#arr-dim)"/>
+    <rect x="666" y="805" width="76" height="22" rx="4" fill="#0E1329"/>
+    <text x="704" y="820" text-anchor="middle" class="t-dim">14,0 m</text>
+  </g><g class="dim-v">
+    <line x1="242" y1="230" x2="234" y2="230" stroke="#5CE1E6" stroke-width="1.3"/>
+    <line x1="242" y1="788" x2="234" y2="788" stroke="#5CE1E6" stroke-width="1.3"/>
+    <line x1="238" y1="236" x2="238" y2="782" stroke="#5CE1E6" stroke-width="1.2" marker-start="url(#arr-dim)" marker-end="url(#arr-dim)"/>
+    <rect x="208" y="498" width="60" height="22" rx="4" fill="#0E1329"/>
+    <text x="238" y="513" text-anchor="middle" class="t-dim">9,0 m</text>
+  </g><g class="blocking"><path d="M 621 513 L 348 455 L 860 425" fill="none" stroke="#5CE1E6" stroke-width="2.4" stroke-dasharray="7,5" marker-end="url(#arr-cyan)"/><circle cx="621" cy="513" r="11" fill="#0E1329" stroke="#5CE1E6" stroke-width="2"/><text x="621" y="517" text-anchor="middle" class="t-act" style="font-size:11px;fill:#5CE1E6;">1</text><rect x="500" y="434" width="84" height="19" rx="4" fill="rgba(14,19,41,0.92)" stroke="rgba(92,225,230,0.45)" stroke-width="0.9"/><text x="542" y="447" text-anchor="middle" class="t-lbl-sm" style="font-size:11px;fill:#5CE1E6;">Meja Kerja</text><circle cx="348" cy="455" r="11" fill="#0E1329" stroke="#5CE1E6" stroke-width="2"/><text x="348" y="459" text-anchor="middle" class="t-act" style="font-size:11px;fill:#5CE1E6;">2</text><rect x="336" y="385" width="118" height="19" rx="4" fill="rgba(14,19,41,0.92)" stroke="rgba(92,225,230,0.45)" stroke-width="0.9"/><text x="395" y="398" text-anchor="middle" class="t-lbl-sm" style="font-size:11px;fill:#5CE1E6;">Cek Peta Strategi Akun</text><circle cx="860" cy="425" r="11" fill="#0E1329" stroke="#5CE1E6" stroke-width="2"/><text x="860" y="429" text-anchor="middle" class="t-act" style="font-size:11px;fill:#5CE1E6;">3</text><rect x="697" y="352" width="152" height="19" rx="4" fill="rgba(14,19,41,0.92)" stroke="rgba(92,225,230,0.45)" stroke-width="0.9"/><text x="773" y="365" text-anchor="middle" class="t-lbl-sm" style="font-size:11px;fill:#5CE1E6;">Eskalasi Pintu Nadia</text></g><g class="eyeline"><line x1="608" y1="525" x2="578" y2="591" stroke="#A8F0D4" stroke-width="1.8" stroke-dasharray="3,4" marker-start="url(#arr-white)" marker-end="url(#arr-white)"/><rect x="446.8" y="547" width="110.39999999999999" height="19" rx="4" fill="rgba(14,19,41,0.94)" stroke="#A8F0D4" stroke-opacity="0.6" stroke-width="1"/><text x="502" y="560" text-anchor="middle" class="t-lbl-sm" style="font-size:11px;fill:#A8F0D4;">Rani ↔ Monitor</text></g><g class="eyeline"><line x1="874" y1="425" x2="940" y2="380" stroke="#A8F0D4" stroke-width="1.8" stroke-dasharray="3,4" marker-start="url(#arr-white)" marker-end="url(#arr-white)"/><rect x="883.4" y="392" width="97.19999999999999" height="19" rx="4" fill="rgba(14,19,41,0.94)" stroke="#A8F0D4" stroke-opacity="0.6" stroke-width="1"/><text x="932" y="405" text-anchor="middle" class="t-lbl-sm" style="font-size:11px;fill:#A8F0D4;">Rani ↔ Nadia</text></g><g class="actor">
+    <line x1="621" y1="513" x2="621" y2="541" stroke="#5CE1E6" stroke-width="2.6" marker-end="url(#arr-white)"/>
+    <circle cx="621" cy="513" r="16" fill="#057A7C" stroke="#5CE1E6" stroke-width="2.4"/>
+    <text x="621" y="517.5" text-anchor="middle" class="t-act">RN</text>
+    <rect x="480.2" y="502" width="105.6" height="21" rx="5" fill="rgba(14,19,41,0.94)" stroke="#5CE1E6" stroke-width="1"/>
+    <text x="533" y="516.5" text-anchor="middle" class="t-lbl-sm" style="fill:#FDFEFE;font-weight:600;">Rani · Pos 1</text>
+  </g><g class="actor">
+    <line x1="952" y1="378" x2="926.6233819629738" y2="389.83331132873957" stroke="#C69FE0" stroke-width="2.6" marker-end="url(#arr-white)"/>
+    <circle cx="952" cy="378" r="16" fill="#5B3A6E" stroke="#C69FE0" stroke-width="2.4"/>
+    <text x="952" y="382.5" text-anchor="middle" class="t-act">ND</text>
+    <rect x="959.55" y="341" width="112.89999999999999" height="21" rx="5" fill="rgba(14,19,41,0.94)" stroke="#C69FE0" stroke-width="1"/>
+    <text x="1016" y="355.5" text-anchor="middle" class="t-lbl-sm" style="fill:#FDFEFE;font-weight:600;">Nadia · Pintu</text>
+  </g><g id="phone-continuity">
+    <rect x="1182" y="210" width="256" height="114" rx="8" fill="rgba(14,19,41,0.92)" stroke="#FFB9A8" stroke-width="1.3" stroke-dasharray="5,3"/>
+    <text x="1310" y="232" text-anchor="middle" class="t-kicker" style="font-size:10.5px;">KONTINUITAS TELEPON (B5)</text>
+    <circle cx="1225" cy="272" r="13" fill="#057A7C" stroke="#5CE1E6" stroke-width="2"/>
+    <text x="1225" y="276" text-anchor="middle" class="t-act" style="font-size:10px;">RN</text>
+    <line x1="1244" y1="272" x2="1376" y2="272" stroke="#A8F0D4" stroke-width="1.8" stroke-dasharray="4,3" marker-start="url(#arr-white)" marker-end="url(#arr-white)"/>
+    <circle cx="1395" cy="272" r="13" fill="#B5523B" stroke="#FFB9A8" stroke-width="2"/>
+    <text x="1395" y="276" text-anchor="middle" class="t-act" style="font-size:10px;">WL</text>
+    <text x="1310" y="308" text-anchor="middle" class="t-lbl-sm" style="font-size:10.5px;">Rani hadap kanan → ↔ ← Wulan (Set B)</text>
+  </g><g class="camera">
+    <path d="M 621 866 L 503.8 525.6 A 360 360 0 0 1 738.2 525.6 Z" fill="#F4B942" fill-opacity="0.11" stroke="#F4B942" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <g transform="translate(621,866) rotate(-90)">
+      <rect x="-12" y="-9" width="20" height="18" rx="3" fill="#1F2855" stroke="#F4B942" stroke-width="2"/>
+      <polygon points="8,-6 17,-10 17,10 8,6" fill="#F4B942"/>
+    </g>
+    <rect x="516" y="888" width="210" height="24" rx="5" fill="rgba(14,19,41,0.95)" stroke="#F4B942" stroke-width="1.3"/>
+    <text x="621" y="904" text-anchor="middle" class="t-cam" style="font-size:12px;">A1 <tspan class="t-lens">· 35mm z1.00 Front Med</tspan></text>
+  </g><g class="camera">
+    <path d="M 668 497 L 556.7 644.7 A 185 185 0 0 1 503.2 581.0 Z" fill="#F4B942" fill-opacity="0.11" stroke="#F4B942" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <g transform="translate(668,497) rotate(140)">
+      <rect x="-12" y="-9" width="20" height="18" rx="3" fill="#1F2855" stroke="#F4B942" stroke-width="2"/>
+      <polygon points="8,-6 17,-10 17,10 8,6" fill="#F4B942"/>
+    </g>
+    <rect x="675.4" y="497" width="225.2" height="24" rx="5" fill="rgba(14,19,41,0.95)" stroke="#F4B942" stroke-width="1.3"/>
+    <text x="788" y="513" text-anchor="middle" class="t-cam" style="font-size:12px;">A2 <tspan class="t-lens">· 50mm z1.15 OTS Monitor</tspan></text>
+  </g><g class="camera-overhead">
+    <circle cx="645" cy="595" r="22" fill="#F4B942" fill-opacity="0.12" stroke="#F4B942" stroke-width="1.6" stroke-dasharray="4,3"/>
+    <circle cx="645" cy="595" r="11" fill="#1F2855" stroke="#F4B942" stroke-width="2"/>
+    <line x1="629" y1="595" x2="661" y2="595" stroke="#F4B942" stroke-width="1.2"/>
+    <line x1="645" y1="579" x2="645" y2="611" stroke="#F4B942" stroke-width="1.2"/>
+    <circle cx="645" cy="595" r="3.5" fill="#F4B942"/>
+    <rect x="692" y="587" width="230" height="24" rx="5" fill="rgba(14,19,41,0.95)" stroke="#F4B942" stroke-width="1.3"/>
+    <text x="807" y="603" text-anchor="middle" class="t-cam" style="font-size:12px;">A3 <tspan class="t-lens">· 90° Top-Down Meja z1.30</tspan></text>
+  </g><g class="camera">
+    <path d="M 1098 752 L 625.3 668.6 A 480 480 0 0 1 902.8 313.5 Z" fill="#F4B942" fill-opacity="0.11" stroke="#F4B942" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <g transform="translate(1098,752) rotate(-142)">
+      <rect x="-12" y="-9" width="20" height="18" rx="3" fill="#1F2855" stroke="#F4B942" stroke-width="2"/>
+      <polygon points="8,-6 17,-10 17,10 8,6" fill="#F4B942"/>
+    </g>
+    <rect x="1109.2" y="768" width="217.6" height="24" rx="5" fill="rgba(14,19,41,0.95)" stroke="#F4B942" stroke-width="1.3"/>
+    <text x="1218" y="784" text-anchor="middle" class="t-cam" style="font-size:12px;">A4 <tspan class="t-lens">· 24mm z0.85 Wide Estab</tspan></text>
+  </g><g class="camera">
+    <path d="M 415 575 L 261.9 490.2 A 175 175 0 0 1 295.7 447.0 Z" fill="#F4B942" fill-opacity="0.11" stroke="#F4B942" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <g transform="translate(415,575) rotate(-142)">
+      <rect x="-12" y="-9" width="20" height="18" rx="3" fill="#1F2855" stroke="#F4B942" stroke-width="2"/>
+      <polygon points="8,-6 17,-10 17,10 8,6" fill="#F4B942"/>
+    </g>
+    <rect x="290.6" y="599" width="232.79999999999998" height="24" rx="5" fill="rgba(14,19,41,0.95)" stroke="#F4B942" stroke-width="1.3"/>
+    <text x="407" y="615" text-anchor="middle" class="t-cam" style="font-size:12px;">A5 <tspan class="t-lens">· 85mm z1.45 Insert Papan</tspan></text>
+  </g><g class="camera">
+    <path d="M 848 733 L 828.5 453.7 A 280 280 0 0 1 1004.6 500.9 Z" fill="#F4B942" fill-opacity="0.11" stroke="#F4B942" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <g transform="translate(848,733) rotate(-75)">
+      <rect x="-12" y="-9" width="20" height="18" rx="3" fill="#1F2855" stroke="#F4B942" stroke-width="2"/>
+      <polygon points="8,-6 17,-10 17,10 8,6" fill="#F4B942"/>
+    </g>
+    <rect x="727.8" y="757" width="240.39999999999998" height="24" rx="5" fill="rgba(14,19,41,0.95)" stroke="#F4B942" stroke-width="1.3"/>
+    <text x="848" y="773" text-anchor="middle" class="t-cam" style="font-size:12px;">A6 <tspan class="t-lens">· 35mm Two-Shot Rani-Nadia</tspan></text>
+  </g><g id="scale-compass">
+    <rect x="30" y="968" width="458" height="74" rx="8" fill="rgba(14,19,41,0.92)" stroke="#2A366E" stroke-width="1.2"/>
+    <text x="44" y="990" class="t-kicker">SKALA GRID · 1 m</text>
+    <line x1="44" y1="1008" x2="354" y2="1008" stroke="#CFE3EE" stroke-width="2.2"/>
+    <line x1="44" y1="1002" x2="44" y2="1014" stroke="#5CE1E6" stroke-width="1.8"/><text x="44" y="1030" text-anchor="middle" class="t-lbl-sm">0</text><line x1="106" y1="1002" x2="106" y2="1014" stroke="#5CE1E6" stroke-width="1.8"/><text x="106" y="1030" text-anchor="middle" class="t-lbl-sm">1m</text><line x1="168" y1="1002" x2="168" y2="1014" stroke="#5CE1E6" stroke-width="1.8"/><text x="168" y="1030" text-anchor="middle" class="t-lbl-sm">2m</text><line x1="354" y1="1002" x2="354" y2="1014" stroke="#5CE1E6" stroke-width="1.8"/><text x="354" y="1030" text-anchor="middle" class="t-lbl-sm">5m</text>
+    <g transform="translate(432,1006)">
+      <circle r="20" fill="rgba(31,40,85,0.75)" stroke="#2796A3" stroke-width="1.4"/>
+      <polygon points="0,-15 5,3 0,-1 -5,3" fill="#5CE1E6"/>
+      <polygon points="0,15 4,3 0,6 -4,3" fill="#7E9BB0"/>
+      <text x="0" y="-23" text-anchor="middle" class="t-dim" style="font-size:10.5px;">UTARA</text>
+    </g>
+  </g><g id="legend-box">
+    <rect x="1468" y="707" width="414" height="335" rx="10" fill="rgba(14,19,41,0.94)" stroke="#2796A3" stroke-width="1.5"/>
+    <text x="1486" y="735" class="t-leg-h">LEGENDA FLOOR PLAN &amp; KAMERA</text>
+    <line x1="1486" y1="745" x2="1864" y2="745" stroke="#2A366E" stroke-width="1"/><rect x="1488" y="760" width="14" height="12" rx="2" fill="#1F2855" stroke="#F4B942" stroke-width="1.5"/><polygon points="1502,763 1509,760 1509,772 1502,769" fill="#F4B942"/><text x="1524" y="770" class="t-leg">Kamera + Lensa &amp; Kerucut FOV</text><circle cx="1498" cy="793" r="8" fill="#1F2855" stroke="#F4B942" stroke-width="1.5"/><circle cx="1498" cy="793" r="2.5" fill="#F4B942"/><text x="1524" y="797" class="t-leg">Kamera Overhead Top-Down 90°</text><line x1="1486" y1="820" x2="1512" y2="820" stroke="#FF4D5A" stroke-width="2.2" stroke-dasharray="6,4"/><text x="1524" y="824" class="t-leg">Garis 180° + Zona Aman Kamera</text><line x1="1486" y1="847" x2="1512" y2="847" stroke="#5CE1E6" stroke-width="2.2" stroke-dasharray="5,3"/><text x="1524" y="851" class="t-leg">Jalur Blocking Aktor (1 → 2 → 3)</text><line x1="1486" y1="874" x2="1512" y2="874" stroke="#A8F0D4" stroke-width="1.8" stroke-dasharray="2,3"/><text x="1524" y="878" class="t-leg">Garis Pandang (Eyeline Continuity)</text><line x1="1486" y1="901" x2="1512" y2="901" stroke="#5CE1E6" stroke-width="3.5"/><text x="1524" y="905" class="t-leg">Dinding / Pintu Kaca</text><line x1="1486" y1="923" x2="1864" y2="923" stroke="#2A366E" stroke-width="1"/><text x="1486" y="941" class="t-leg-h" style="font-size:11.5px;">AKTOR &amp; WARNA KOSTUM</text><circle cx="1496" cy="959" r="9.5" fill="#057A7C" stroke="#5CE1E6" stroke-width="1.8"/><text x="1496" y="962.5" text-anchor="middle" class="t-act" style="font-size:8.5px;">RN</text><text x="1516" y="963.5" class="t-leg">Rani (#057A7C)</text><circle cx="1496" cy="986" r="9.5" fill="#5B3A6E" stroke="#C69FE0" stroke-width="1.8"/><text x="1496" y="989.5" text-anchor="middle" class="t-act" style="font-size:8.5px;">ND</text><text x="1516" y="990.5" class="t-leg">Nadia (#5B3A6E)</text><circle cx="1496" cy="1013" r="9.5" fill="#B5523B" stroke="#FFB9A8" stroke-width="1.8"/><text x="1496" y="1016.5" text-anchor="middle" class="t-act" style="font-size:8.5px;">WL</text><text x="1516" y="1017.5" class="t-leg">Bu Wulan (#B5523B)</text></g></svg>

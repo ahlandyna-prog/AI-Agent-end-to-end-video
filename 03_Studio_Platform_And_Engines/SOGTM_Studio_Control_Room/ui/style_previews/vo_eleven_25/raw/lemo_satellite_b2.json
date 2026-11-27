@@ -1,0 +1,37 @@
+{
+  "text": "Ubah tren ekspansi digital ini menjadi pertanyaan kapasitas bagi fungsi aktivasi di wilayahmu.",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.783,
+  "char_count": 94,
+  "starts": [
+    0.0,
+    0.104,
+    0.174,
+    0.221,
+    0.255,
+    0.302,
+    0.337,
+    0.383,
+    0.441,
+    0.464,
+    0.511,
+    0.546,
+    0.58,
+    0.627,
+    0.673,
+    0.72,
+    0.766,
+    0.836,
+    0.871,
+    0.917
+  ],
+  "ends": [
+    4.214,
+    4.249,
+    4.296,
+    4.435,
+    4.783
+  ]
+}

@@ -1,0 +1,3538 @@
+{
+  "duration": 120.12,
+  "f0_hz": 162.7,
+  "word_count": 573,
+  "words": [
+    {
+      "word": "Lang",
+      "start": 0.09,
+      "end": 0.25
+    },
+    {
+      "word": "kah",
+      "start": 0.25,
+      "end": 0.44
+    },
+    {
+      "word": "ke",
+      "start": 0.44,
+      "end": 0.56
+    },
+    {
+      "word": "lim",
+      "start": 0.56,
+      "end": 0.75
+    },
+    {
+      "word": "a",
+      "start": 0.75,
+      "end": 0.81
+    },
+    {
+      "word": ",",
+      "start": 0.81,
+      "end": 0.96
+    },
+    {
+      "word": "ken",
+      "start": 0.96,
+      "end": 1.32
+    },
+    {
+      "word": "ali",
+      "start": 1.32,
+      "end": 1.38
+    },
+    {
+      "word": "sin",
+      "start": 1.38,
+      "end": 1.59
+    },
+    {
+      "word": "yal",
+      "start": 1.59,
+      "end": 1.8
+    },
+    {
+      "word": "dan",
+      "start": 1.8,
+      "end": 2.01
+    },
+    {
+      "word": "kel",
+      "start": 2.01,
+      "end": 2.22
+    },
+    {
+      "word": "omp",
+      "start": 2.22,
+      "end": 2.43
+    },
+    {
+      "word": "ok",
+      "start": 2.43,
+      "end": 2.57
+    },
+    {
+      "word": "an",
+      "start": 2.57,
+      "end": 2.71
+    },
+    {
+      "word": "menjadi",
+      "start": 2.71,
+      "end": 3.2
+    },
+    {
+      "word": "tren",
+      "start": 3.2,
+      "end": 3.5
+    },
+    {
+      "word": ".",
+      "start": 3.5,
+      "end": 3.72
+    },
+    {
+      "word": "S",
+      "start": 4.26,
+      "end": 4.26
+    },
+    {
+      "word": "iny",
+      "start": 4.26,
+      "end": 4.26
+    },
+    {
+      "word": "al",
+      "start": 4.26,
+      "end": 4.35
+    },
+    {
+      "word": "adalah",
+      "start": 4.35,
+      "end": 4.7
+    },
+    {
+      "word": "satu",
+      "start": 4.7,
+      "end": 5.03
+    },
+    {
+      "word": "ke",
+      "start": 5.03,
+      "end": 5.19
+    },
+    {
+      "word": "j",
+      "start": 5.19,
+      "end": 5.59
+    },
+    {
+      "word": "adian",
+      "start": 5.59,
+      "end": 5.68
+    },
+    {
+      "word": "yang",
+      "start": 5.68,
+      "end": 6.05
+    },
+    {
+      "word": "diam",
+      "start": 6.05,
+      "end": 6.34
+    },
+    {
+      "word": "ati",
+      "start": 6.34,
+      "end": 6.64
+    },
+    {
+      "word": ",",
+      "start": 6.64,
+      "end": 6.64
+    },
+    {
+      "word": "sed",
+      "start": 7.1,
+      "end": 7.1
+    },
+    {
+      "word": "ang",
+      "start": 7.1,
+      "end": 7.19
+    },
+    {
+      "word": "kan",
+      "start": 7.19,
+      "end": 7.24
+    },
+    {
+      "word": "tren",
+      "start": 7.24,
+      "end": 7.5
+    },
+    {
+      "word": "adalah",
+      "start": 7.5,
+      "end": 7.9
+    },
+    {
+      "word": "pol",
+      "start": 7.9,
+      "end": 8.09
+    },
+    {
+      "word": "a",
+      "start": 8.09,
+      "end": 8.42
+    },
+    {
+      "word": "dari",
+      "start": 8.42,
+      "end": 8.43
+    },
+    {
+      "word": "beber",
+      "start": 8.43,
+      "end": 8.75
+    },
+    {
+      "word": "apa",
+      "start": 8.75,
+      "end": 8.95
+    },
+    {
+      "word": "sin",
+      "start": 8.95,
+      "end": 9.15
+    },
+    {
+      "word": "yal",
+      "start": 9.15,
+      "end": 9.34
+    },
+    {
+      "word": "yang",
+      "start": 9.34,
+      "end": 9.66
+    },
+    {
+      "word": "se",
+      "start": 9.66,
+      "end": 9.74
+    },
+    {
+      "word": "arah",
+      "start": 9.74,
+      "end": 10.05
+    },
+    {
+      "word": ".",
+      "start": 10.05,
+      "end": 10.26
+    },
+    {
+      "word": "Tah",
+      "start": 10.84,
+      "end": 10.84
+    },
+    {
+      "word": "ap",
+      "start": 10.84,
+      "end": 10.93
+    },
+    {
+      "word": "annya",
+      "start": 10.93,
+      "end": 10.99
+    },
+    {
+      "word": ",",
+      "start": 10.99,
+      "end": 11.13
+    },
+    {
+      "word": "tet",
+      "start": 11.13,
+      "end": 11.38
+    },
+    {
+      "word": "ap",
+      "start": 11.38,
+      "end": 11.49
+    },
+    {
+      "word": "kan",
+      "start": 11.49,
+      "end": 11.71
+    },
+    {
+      "word": "ru",
+      "start": 11.71,
+      "end": 12.07
+    },
+    {
+      "word": "ang",
+      "start": 12.07,
+      "end": 12.17
+    },
+    {
+      "word": "ling",
+      "start": 12.17,
+      "end": 12.36
+    },
+    {
+      "word": "k",
+      "start": 12.36,
+      "end": 12.43
+    },
+    {
+      "word": "up",
+      "start": 12.43,
+      "end": 12.57
+    },
+    {
+      "word": ",",
+      "start": 12.57,
+      "end": 12.78
+    },
+    {
+      "word": "p",
+      "start": 13.18,
+      "end": 13.18
+    },
+    {
+      "word": "ind",
+      "start": 13.18,
+      "end": 13.24
+    },
+    {
+      "word": "ai",
+      "start": 13.24,
+      "end": 13.27
+    },
+    {
+      "word": "sec",
+      "start": 13.27,
+      "end": 13.48
+    },
+    {
+      "word": "ara",
+      "start": 13.48,
+      "end": 13.72
+    },
+    {
+      "word": "lu",
+      "start": 13.72,
+      "end": 13.87
+    },
+    {
+      "word": "as",
+      "start": 13.87,
+      "end": 14.02
+    },
+    {
+      "word": ",",
+      "start": 14.02,
+      "end": 14.29
+    },
+    {
+      "word": "s",
+      "start": 14.29,
+      "end": 14.51
+    },
+    {
+      "word": "aring",
+      "start": 14.51,
+      "end": 14.64
+    },
+    {
+      "word": "dan",
+      "start": 14.64,
+      "end": 14.85
+    },
+    {
+      "word": "mak",
+      "start": 14.85,
+      "end": 15.06
+    },
+    {
+      "word": "nai",
+      "start": 15.06,
+      "end": 15.27
+    },
+    {
+      "word": ",",
+      "start": 15.27,
+      "end": 15.43
+    },
+    {
+      "word": "l",
+      "start": 15.43,
+      "end": 15.51
+    },
+    {
+      "word": "alu",
+      "start": 15.51,
+      "end": 15.74
+    },
+    {
+      "word": "priorit",
+      "start": 15.74,
+      "end": 16.21
+    },
+    {
+      "word": "ask",
+      "start": 16.21,
+      "end": 16.42
+    },
+    {
+      "word": "an",
+      "start": 16.42,
+      "end": 16.68
+    },
+    {
+      "word": ".",
+      "start": 16.68,
+      "end": 16.78
+    },
+    {
+      "word": "T",
+      "start": 17.4,
+      "end": 17.4
+    },
+    {
+      "word": "iga",
+      "start": 17.4,
+      "end": 17.4
+    },
+    {
+      "word": "sin",
+      "start": 17.4,
+      "end": 17.49
+    },
+    {
+      "word": "yal",
+      "start": 17.49,
+      "end": 17.51
+    },
+    {
+      "word": "digital",
+      "start": 17.51,
+      "end": 18.02
+    },
+    {
+      "word": "menjadi",
+      "start": 18.02,
+      "end": 18.73
+    },
+    {
+      "word": "satu",
+      "start": 18.73,
+      "end": 18.84
+    },
+    {
+      "word": "tren",
+      "start": 18.84,
+      "end": 19.13
+    },
+    {
+      "word": "per",
+      "start": 19.13,
+      "end": 19.35
+    },
+    {
+      "word": "ges",
+      "start": 19.35,
+      "end": 19.57
+    },
+    {
+      "word": "er",
+      "start": 19.57,
+      "end": 19.71
+    },
+    {
+      "word": "an",
+      "start": 19.71,
+      "end": 19.85
+    },
+    {
+      "word": "sal",
+      "start": 19.85,
+      "end": 20.07
+    },
+    {
+      "word": "uran",
+      "start": 20.07,
+      "end": 20.44
+    },
+    {
+      "word": ",",
+      "start": 20.44,
+      "end": 20.44
+    },
+    {
+      "word": "dan",
+      "start": 20.44,
+      "end": 20.62
+    },
+    {
+      "word": "k",
+      "start": 20.62,
+      "end": 20.68
+    },
+    {
+      "word": "ena",
+      "start": 20.68,
+      "end": 20.86
+    },
+    {
+      "word": "ikan",
+      "start": 20.86,
+      "end": 21.1
+    },
+    {
+      "word": "pert",
+      "start": 21.1,
+      "end": 21.34
+    },
+    {
+      "word": "anya",
+      "start": 21.34,
+      "end": 21.7
+    },
+    {
+      "word": "an",
+      "start": 21.7,
+      "end": 21.77
+    },
+    {
+      "word": "tag",
+      "start": 21.77,
+      "end": 21.88
+    },
+    {
+      "word": "i",
+      "start": 21.88,
+      "end": 21.94
+    },
+    {
+      "word": "han",
+      "start": 21.94,
+      "end": 22.12
+    },
+    {
+      "word": "menjadi",
+      "start": 22.12,
+      "end": 22.54
+    },
+    {
+      "word": "tren",
+      "start": 22.54,
+      "end": 22.78
+    },
+    {
+      "word": "sensit",
+      "start": 22.78,
+      "end": 23.14
+    },
+    {
+      "word": "iv",
+      "start": 23.14,
+      "end": 23.26
+    },
+    {
+      "word": "itas",
+      "start": 23.26,
+      "end": 23.5
+    },
+    {
+      "word": "bi",
+      "start": 23.5,
+      "end": 23.62
+    },
+    {
+      "word": "aya",
+      "start": 23.62,
+      "end": 23.8
+    },
+    {
+      "word": ".",
+      "start": 23.8,
+      "end": 24.04
+    },
+    {
+      "word": "T",
+      "start": 24.7,
+      "end": 24.7
+    },
+    {
+      "word": "ren",
+      "start": 24.7,
+      "end": 24.75
+    },
+    {
+      "word": "global",
+      "start": 24.75,
+      "end": 24.79
+    },
+    {
+      "word": "tidak",
+      "start": 24.79,
+      "end": 25.11
+    },
+    {
+      "word": "boleh",
+      "start": 25.11,
+      "end": 25.47
+    },
+    {
+      "word": "dis",
+      "start": 25.47,
+      "end": 25.68
+    },
+    {
+      "word": "alin",
+      "start": 25.68,
+      "end": 26.03
+    },
+    {
+      "word": ",",
+      "start": 26.03,
+      "end": 26.14
+    },
+    {
+      "word": "tim",
+      "start": 26.54,
+      "end": 26.56
+    },
+    {
+      "word": "bang",
+      "start": 26.56,
+      "end": 26.63
+    },
+    {
+      "word": "dulu",
+      "start": 26.63,
+      "end": 26.8
+    },
+    {
+      "word": "rele",
+      "start": 26.8,
+      "end": 27.08
+    },
+    {
+      "word": "vas",
+      "start": 27.08,
+      "end": 27.22
+    },
+    {
+      "word": "inya",
+      "start": 27.22,
+      "end": 27.46
+    },
+    {
+      "word": "bag",
+      "start": 27.46,
+      "end": 27.7
+    },
+    {
+      "word": "i",
+      "start": 27.7,
+      "end": 27.86
+    },
+    {
+      "word": "fun",
+      "start": 27.86,
+      "end": 27.88
+    },
+    {
+      "word": "gs",
+      "start": 27.88,
+      "end": 28.0
+    },
+    {
+      "word": "im",
+      "start": 28.0,
+      "end": 28.12
+    },
+    {
+      "word": "u",
+      "start": 28.12,
+      "end": 28.18
+    },
+    {
+      "word": ".",
+      "start": 28.18,
+      "end": 28.4
+    },
+    {
+      "word": "Lang",
+      "start": 29.23,
+      "end": 29.37
+    },
+    {
+      "word": "kah",
+      "start": 29.37,
+      "end": 29.54
+    },
+    {
+      "word": "keen",
+      "start": 29.54,
+      "end": 29.77
+    },
+    {
+      "word": "am",
+      "start": 29.77,
+      "end": 29.88
+    },
+    {
+      "word": ",",
+      "start": 29.88,
+      "end": 29.99
+    },
+    {
+      "word": "priorit",
+      "start": 29.99,
+      "end": 30.47
+    },
+    {
+      "word": "ask",
+      "start": 30.47,
+      "end": 30.57
+    },
+    {
+      "word": "an",
+      "start": 30.57,
+      "end": 30.68
+    },
+    {
+      "word": "tren",
+      "start": 30.68,
+      "end": 30.93
+    },
+    {
+      "word": "dengan",
+      "start": 30.93,
+      "end": 31.26
+    },
+    {
+      "word": "mat",
+      "start": 31.26,
+      "end": 31.43
+    },
+    {
+      "word": "ri",
+      "start": 31.43,
+      "end": 31.54
+    },
+    {
+      "word": "ks",
+      "start": 31.54,
+      "end": 31.7
+    },
+    {
+      "word": "damp",
+      "start": 31.7,
+      "end": 31.88
+    },
+    {
+      "word": "ak",
+      "start": 31.88,
+      "end": 31.99
+    },
+    {
+      "word": "dan",
+      "start": 31.99,
+      "end": 32.16
+    },
+    {
+      "word": "ke",
+      "start": 32.16,
+      "end": 32.27
+    },
+    {
+      "word": "m",
+      "start": 32.27,
+      "end": 32.32
+    },
+    {
+      "word": "ungkin",
+      "start": 32.32,
+      "end": 32.64
+    },
+    {
+      "word": "an",
+      "start": 32.64,
+      "end": 32.78
+    },
+    {
+      "word": ".",
+      "start": 32.78,
+      "end": 33.1
+    },
+    {
+      "word": "D",
+      "start": 33.7,
+      "end": 33.7
+    },
+    {
+      "word": "amp",
+      "start": 33.7,
+      "end": 33.7
+    },
+    {
+      "word": "ak",
+      "start": 33.7,
+      "end": 33.7
+    },
+    {
+      "word": "dan",
+      "start": 33.7,
+      "end": 33.79
+    },
+    {
+      "word": "ke",
+      "start": 33.79,
+      "end": 33.82
+    },
+    {
+      "word": "m",
+      "start": 33.82,
+      "end": 33.88
+    },
+    {
+      "word": "ungkin",
+      "start": 33.88,
+      "end": 34.29
+    },
+    {
+      "word": "an",
+      "start": 34.29,
+      "end": 34.42
+    },
+    {
+      "word": "ting",
+      "start": 34.42,
+      "end": 34.69
+    },
+    {
+      "word": "gi",
+      "start": 34.69,
+      "end": 35.02
+    },
+    {
+      "word": ",",
+      "start": 35.02,
+      "end": 35.04
+    },
+    {
+      "word": "r",
+      "start": 35.46,
+      "end": 35.46
+    },
+    {
+      "word": "anc",
+      "start": 35.46,
+      "end": 35.46
+    },
+    {
+      "word": "ang",
+      "start": 35.46,
+      "end": 35.54
+    },
+    {
+      "word": "ke",
+      "start": 35.54,
+      "end": 35.55
+    },
+    {
+      "word": "but",
+      "start": 35.55,
+      "end": 35.71
+    },
+    {
+      "word": "uhan",
+      "start": 35.71,
+      "end": 35.94
+    },
+    {
+      "word": "sekarang",
+      "start": 35.94,
+      "end": 36.41
+    },
+    {
+      "word": ",",
+      "start": 36.41,
+      "end": 36.58
+    },
+    {
+      "word": "seperti",
+      "start": 36.94,
+      "end": 37.03
+    },
+    {
+      "word": "per",
+      "start": 37.03,
+      "end": 37.11
+    },
+    {
+      "word": "ges",
+      "start": 37.11,
+      "end": 37.26
+    },
+    {
+      "word": "er",
+      "start": 37.26,
+      "end": 37.36
+    },
+    {
+      "word": "an",
+      "start": 37.36,
+      "end": 37.48
+    },
+    {
+      "word": "ke",
+      "start": 37.48,
+      "end": 37.56
+    },
+    {
+      "word": "sal",
+      "start": 37.56,
+      "end": 37.72
+    },
+    {
+      "word": "uran",
+      "start": 37.72,
+      "end": 37.93
+    },
+    {
+      "word": "digital",
+      "start": 37.93,
+      "end": 38.3
+    },
+    {
+      "word": ".",
+      "start": 38.3,
+      "end": 38.5
+    },
+    {
+      "word": "D",
+      "start": 39.24,
+      "end": 39.24
+    },
+    {
+      "word": "amp",
+      "start": 39.24,
+      "end": 39.24
+    },
+    {
+      "word": "ak",
+      "start": 39.24,
+      "end": 39.24
+    },
+    {
+      "word": "ting",
+      "start": 39.24,
+      "end": 39.33
+    },
+    {
+      "word": "gi",
+      "start": 39.33,
+      "end": 39.34
+    },
+    {
+      "word": "tet",
+      "start": 39.34,
+      "end": 39.55
+    },
+    {
+      "word": "api",
+      "start": 39.55,
+      "end": 39.78
+    },
+    {
+      "word": "ke",
+      "start": 39.78,
+      "end": 39.9
+    },
+    {
+      "word": "m",
+      "start": 39.9,
+      "end": 39.97
+    },
+    {
+      "word": "ungkin",
+      "start": 39.97,
+      "end": 40.53
+    },
+    {
+      "word": "an",
+      "start": 40.53,
+      "end": 40.57
+    },
+    {
+      "word": "rend",
+      "start": 40.57,
+      "end": 40.81
+    },
+    {
+      "word": "ah",
+      "start": 40.81,
+      "end": 40.95
+    },
+    {
+      "word": ",",
+      "start": 40.95,
+      "end": 41.14
+    },
+    {
+      "word": "si",
+      "start": 41.5,
+      "end": 41.5
+    },
+    {
+      "word": "ap",
+      "start": 41.5,
+      "end": 41.56
+    },
+    {
+      "word": "kan",
+      "start": 41.56,
+      "end": 41.59
+    },
+    {
+      "word": "ren",
+      "start": 41.59,
+      "end": 41.74
+    },
+    {
+      "word": "c",
+      "start": 41.74,
+      "end": 41.8
+    },
+    {
+      "word": "ana",
+      "start": 41.8,
+      "end": 41.98
+    },
+    {
+      "word": "cad",
+      "start": 41.98,
+      "end": 42.16
+    },
+    {
+      "word": "angan",
+      "start": 42.16,
+      "end": 42.47
+    },
+    {
+      "word": "dan",
+      "start": 42.47,
+      "end": 42.83
+    },
+    {
+      "word": "pant",
+      "start": 42.83,
+      "end": 42.9
+    },
+    {
+      "word": "au",
+      "start": 42.9,
+      "end": 43.02
+    },
+    {
+      "word": ".",
+      "start": 43.02,
+      "end": 43.28
+    },
+    {
+      "word": "D",
+      "start": 43.96,
+      "end": 43.96
+    },
+    {
+      "word": "amp",
+      "start": 43.96,
+      "end": 43.96
+    },
+    {
+      "word": "ak",
+      "start": 43.96,
+      "end": 43.96
+    },
+    {
+      "word": "rend",
+      "start": 43.96,
+      "end": 44.05
+    },
+    {
+      "word": "ah",
+      "start": 44.05,
+      "end": 44.06
+    },
+    {
+      "word": "tet",
+      "start": 44.06,
+      "end": 44.26
+    },
+    {
+      "word": "api",
+      "start": 44.26,
+      "end": 44.5
+    },
+    {
+      "word": "ke",
+      "start": 44.5,
+      "end": 44.59
+    },
+    {
+      "word": "m",
+      "start": 44.59,
+      "end": 44.65
+    },
+    {
+      "word": "ungkin",
+      "start": 44.65,
+      "end": 45.18
+    },
+    {
+      "word": "an",
+      "start": 45.18,
+      "end": 45.29
+    },
+    {
+      "word": "ting",
+      "start": 45.29,
+      "end": 45.44
+    },
+    {
+      "word": "gi",
+      "start": 45.44,
+      "end": 45.57
+    },
+    {
+      "word": ",",
+      "start": 45.57,
+      "end": 45.76
+    },
+    {
+      "word": "tang",
+      "start": 46.1,
+      "end": 46.14
+    },
+    {
+      "word": "ani",
+      "start": 46.14,
+      "end": 46.19
+    },
+    {
+      "word": "sebagai",
+      "start": 46.19,
+      "end": 46.53
+    },
+    {
+      "word": "pe",
+      "start": 46.53,
+      "end": 46.64
+    },
+    {
+      "word": "ker",
+      "start": 46.64,
+      "end": 46.8
+    },
+    {
+      "word": "ja",
+      "start": 46.8,
+      "end": 46.91
+    },
+    {
+      "word": "an",
+      "start": 46.91,
+      "end": 47.02
+    },
+    {
+      "word": "rut",
+      "start": 47.02,
+      "end": 47.29
+    },
+    {
+      "word": "in",
+      "start": 47.29,
+      "end": 47.43
+    },
+    {
+      "word": ".",
+      "start": 47.43,
+      "end": 47.5
+    },
+    {
+      "word": "K",
+      "start": 47.62,
+      "end": 47.71
+    },
+    {
+      "word": "edu",
+      "start": 47.71,
+      "end": 47.82
+    },
+    {
+      "word": "anya",
+      "start": 47.82,
+      "end": 48.16
+    },
+    {
+      "word": "rend",
+      "start": 48.16,
+      "end": 48.47
+    },
+    {
+      "word": "ah",
+      "start": 48.47,
+      "end": 48.82
+    },
+    {
+      "word": ",",
+      "start": 48.82,
+      "end": 48.95
+    },
+    {
+      "word": "cat",
+      "start": 48.95,
+      "end": 49.02
+    },
+    {
+      "word": "at",
+      "start": 49.02,
+      "end": 49.15
+    },
+    {
+      "word": "dan",
+      "start": 49.15,
+      "end": 49.35
+    },
+    {
+      "word": "tin",
+      "start": 49.35,
+      "end": 49.55
+    },
+    {
+      "word": "j",
+      "start": 49.55,
+      "end": 49.61
+    },
+    {
+      "word": "au",
+      "start": 49.61,
+      "end": 49.74
+    },
+    {
+      "word": "ber",
+      "start": 49.74,
+      "end": 49.94
+    },
+    {
+      "word": "k",
+      "start": 49.94,
+      "end": 50.0
+    },
+    {
+      "word": "ala",
+      "start": 50.0,
+      "end": 50.19
+    },
+    {
+      "word": ".",
+      "start": 50.19,
+      "end": 50.42
+    },
+    {
+      "word": "Tul",
+      "start": 51.02,
+      "end": 51.02
+    },
+    {
+      "word": "is",
+      "start": 51.02,
+      "end": 51.02
+    },
+    {
+      "word": "al",
+      "start": 51.02,
+      "end": 51.11
+    },
+    {
+      "word": "asan",
+      "start": 51.11,
+      "end": 51.26
+    },
+    {
+      "word": "pen",
+      "start": 51.26,
+      "end": 51.49
+    },
+    {
+      "word": "em",
+      "start": 51.49,
+      "end": 51.64
+    },
+    {
+      "word": "pat",
+      "start": 51.64,
+      "end": 51.87
+    },
+    {
+      "word": "an",
+      "start": 51.87,
+      "end": 52.01
+    },
+    {
+      "word": "dan",
+      "start": 52.01,
+      "end": 52.35
+    },
+    {
+      "word": "tin",
+      "start": 52.35,
+      "end": 52.48
+    },
+    {
+      "word": "j",
+      "start": 52.48,
+      "end": 52.55
+    },
+    {
+      "word": "au",
+      "start": 52.55,
+      "end": 52.7
+    },
+    {
+      "word": "set",
+      "start": 52.7,
+      "end": 52.93
+    },
+    {
+      "word": "i",
+      "start": 52.93,
+      "end": 53.0
+    },
+    {
+      "word": "ap",
+      "start": 53.0,
+      "end": 53.15
+    },
+    {
+      "word": "ku",
+      "start": 53.15,
+      "end": 53.3
+    },
+    {
+      "word": "art",
+      "start": 53.3,
+      "end": 53.58
+    },
+    {
+      "word": "al",
+      "start": 53.58,
+      "end": 53.68
+    },
+    {
+      "word": ".",
+      "start": 53.68,
+      "end": 54.0
+    },
+    {
+      "word": "Per",
+      "start": 54.6,
+      "end": 54.6
+    },
+    {
+      "word": "ik",
+      "start": 54.6,
+      "end": 54.6
+    },
+    {
+      "word": "sa",
+      "start": 54.6,
+      "end": 54.69
+    },
+    {
+      "word": "juga",
+      "start": 54.69,
+      "end": 54.77
+    },
+    {
+      "word": "mas",
+      "start": 54.77,
+      "end": 54.99
+    },
+    {
+      "word": "alah",
+      "start": 54.99,
+      "end": 55.26
+    },
+    {
+      "word": "um",
+      "start": 55.26,
+      "end": 55.4
+    },
+    {
+      "word": "um",
+      "start": 55.4,
+      "end": 55.54
+    },
+    {
+      "word": "sebel",
+      "start": 55.54,
+      "end": 55.93
+    },
+    {
+      "word": "um",
+      "start": 55.93,
+      "end": 56.04
+    },
+    {
+      "word": "men",
+      "start": 56.04,
+      "end": 56.25
+    },
+    {
+      "word": "yer",
+      "start": 56.25,
+      "end": 56.46
+    },
+    {
+      "word": "ah",
+      "start": 56.46,
+      "end": 56.6
+    },
+    {
+      "word": "kan",
+      "start": 56.6,
+      "end": 56.81
+    },
+    {
+      "word": "has",
+      "start": 56.81,
+      "end": 57.02
+    },
+    {
+      "word": "il",
+      "start": 57.02,
+      "end": 57.16
+    },
+    {
+      "word": ".",
+      "start": 57.16,
+      "end": 57.46
+    },
+    {
+      "word": "B",
+      "start": 58.11,
+      "end": 58.13
+    },
+    {
+      "word": "ila",
+      "start": 58.13,
+      "end": 58.33
+    },
+    {
+      "word": "semua",
+      "start": 58.33,
+      "end": 58.71
+    },
+    {
+      "word": "sum",
+      "start": 58.71,
+      "end": 58.94
+    },
+    {
+      "word": "ber",
+      "start": 58.94,
+      "end": 59.36
+    },
+    {
+      "word": "day",
+      "start": 59.36,
+      "end": 59.39
+    },
+    {
+      "word": "a",
+      "start": 59.39,
+      "end": 59.46
+    },
+    {
+      "word": "l",
+      "start": 59.46,
+      "end": 59.53
+    },
+    {
+      "word": "ulus",
+      "start": 59.53,
+      "end": 59.83
+    },
+    {
+      "word": "V",
+      "start": 59.83,
+      "end": 59.9
+    },
+    {
+      "word": "RI",
+      "start": 59.9,
+      "end": 60.05
+    },
+    {
+      "word": "O",
+      "start": 60.05,
+      "end": 60.12
+    },
+    {
+      "word": ",",
+      "start": 60.12,
+      "end": 60.34
+    },
+    {
+      "word": "band",
+      "start": 60.74,
+      "end": 60.74
+    },
+    {
+      "word": "ing",
+      "start": 60.74,
+      "end": 60.83
+    },
+    {
+      "word": "kan",
+      "start": 60.83,
+      "end": 60.91
+    },
+    {
+      "word": "dengan",
+      "start": 60.91,
+      "end": 61.28
+    },
+    {
+      "word": "pes",
+      "start": 61.28,
+      "end": 61.43
+    },
+    {
+      "word": "a",
+      "start": 61.43,
+      "end": 61.48
+    },
+    {
+      "word": "ing",
+      "start": 61.48,
+      "end": 61.65
+    },
+    {
+      "word": "ny",
+      "start": 61.65,
+      "end": 61.93
+    },
+    {
+      "word": "ata",
+      "start": 61.93,
+      "end": 62.07
+    },
+    {
+      "word": ".",
+      "start": 62.07,
+      "end": 62.18
+    },
+    {
+      "word": "B",
+      "start": 62.88,
+      "end": 62.88
+    },
+    {
+      "word": "ila",
+      "start": 62.88,
+      "end": 62.88
+    },
+    {
+      "word": "SW",
+      "start": 62.88,
+      "end": 62.88
+    },
+    {
+      "word": "OT",
+      "start": 62.88,
+      "end": 62.97
+    },
+    {
+      "word": "ber",
+      "start": 62.97,
+      "end": 63.12
+    },
+    {
+      "word": "isi",
+      "start": 63.12,
+      "end": 63.42
+    },
+    {
+      "word": "per",
+      "start": 63.42,
+      "end": 63.64
+    },
+    {
+      "word": "ny",
+      "start": 63.64,
+      "end": 63.81
+    },
+    {
+      "word": "ata",
+      "start": 63.81,
+      "end": 64.2
+    },
+    {
+      "word": "an",
+      "start": 64.2,
+      "end": 64.24
+    },
+    {
+      "word": "um",
+      "start": 64.24,
+      "end": 64.41
+    },
+    {
+      "word": "um",
+      "start": 64.41,
+      "end": 64.58
+    },
+    {
+      "word": ",",
+      "start": 64.58,
+      "end": 64.8
+    },
+    {
+      "word": "r",
+      "start": 65.24,
+      "end": 65.24
+    },
+    {
+      "word": "uj",
+      "start": 65.24,
+      "end": 65.24
+    },
+    {
+      "word": "uk",
+      "start": 65.24,
+      "end": 65.32
+    },
+    {
+      "word": "ti",
+      "start": 65.32,
+      "end": 65.33
+    },
+    {
+      "word": "ap",
+      "start": 65.33,
+      "end": 65.47
+    },
+    {
+      "word": "but",
+      "start": 65.47,
+      "end": 65.69
+    },
+    {
+      "word": "ir",
+      "start": 65.69,
+      "end": 65.84
+    },
+    {
+      "word": "ket",
+      "start": 65.84,
+      "end": 66.06
+    },
+    {
+      "word": "em",
+      "start": 66.06,
+      "end": 66.21
+    },
+    {
+      "word": "uan",
+      "start": 66.21,
+      "end": 66.57
+    },
+    {
+      "word": "sebel",
+      "start": 66.57,
+      "end": 66.8
+    },
+    {
+      "word": "um",
+      "start": 66.8,
+      "end": 66.95
+    },
+    {
+      "word": "nya",
+      "start": 66.95,
+      "end": 67.17
+    },
+    {
+      "word": ".",
+      "start": 67.17,
+      "end": 67.44
+    },
+    {
+      "word": "B",
+      "start": 68.08,
+      "end": 68.08
+    },
+    {
+      "word": "ila",
+      "start": 68.08,
+      "end": 68.08
+    },
+    {
+      "word": "sin",
+      "start": 68.08,
+      "end": 68.17
+    },
+    {
+      "word": "yal",
+      "start": 68.17,
+      "end": 68.2
+    },
+    {
+      "word": "ter",
+      "start": 68.2,
+      "end": 68.43
+    },
+    {
+      "word": "l",
+      "start": 68.43,
+      "end": 68.5
+    },
+    {
+      "word": "alu",
+      "start": 68.5,
+      "end": 68.73
+    },
+    {
+      "word": "sed",
+      "start": 68.73,
+      "end": 68.96
+    },
+    {
+      "word": "ikit",
+      "start": 68.96,
+      "end": 69.41
+    },
+    {
+      "word": ",",
+      "start": 69.41,
+      "end": 69.5
+    },
+    {
+      "word": "car",
+      "start": 69.86,
+      "end": 69.86
+    },
+    {
+      "word": "i",
+      "start": 69.86,
+      "end": 69.95
+    },
+    {
+      "word": "sum",
+      "start": 69.95,
+      "end": 69.99
+    },
+    {
+      "word": "ber",
+      "start": 69.99,
+      "end": 70.2
+    },
+    {
+      "word": "lain",
+      "start": 70.2,
+      "end": 70.48
+    },
+    {
+      "word": "atau",
+      "start": 70.48,
+      "end": 70.76
+    },
+    {
+      "word": "cat",
+      "start": 70.76,
+      "end": 71.11
+    },
+    {
+      "word": "at",
+      "start": 71.11,
+      "end": 71.19
+    },
+    {
+      "word": "sebagai",
+      "start": 71.19,
+      "end": 71.62
+    },
+    {
+      "word": "sin",
+      "start": 71.62,
+      "end": 71.82
+    },
+    {
+      "word": "yal",
+      "start": 71.82,
+      "end": 72.03
+    },
+    {
+      "word": "lem",
+      "start": 72.03,
+      "end": 72.24
+    },
+    {
+      "word": "ah",
+      "start": 72.24,
+      "end": 72.42
+    },
+    {
+      "word": ".",
+      "start": 72.42,
+      "end": 72.66
+    },
+    {
+      "word": "B",
+      "start": 73.32,
+      "end": 73.32
+    },
+    {
+      "word": "ila",
+      "start": 73.32,
+      "end": 73.34
+    },
+    {
+      "word": "tren",
+      "start": 73.34,
+      "end": 73.41
+    },
+    {
+      "word": "global",
+      "start": 73.41,
+      "end": 73.86
+    },
+    {
+      "word": "tidak",
+      "start": 73.86,
+      "end": 74.29
+    },
+    {
+      "word": "coc",
+      "start": 74.29,
+      "end": 74.65
+    },
+    {
+      "word": "ok",
+      "start": 74.65,
+      "end": 74.72
+    },
+    {
+      "word": ",",
+      "start": 74.72,
+      "end": 74.92
+    },
+    {
+      "word": "ub",
+      "start": 75.26,
+      "end": 75.26
+    },
+    {
+      "word": "ah",
+      "start": 75.26,
+      "end": 75.35
+    },
+    {
+      "word": "menjadi",
+      "start": 75.35,
+      "end": 75.71
+    },
+    {
+      "word": "pert",
+      "start": 75.71,
+      "end": 76.0
+    },
+    {
+      "word": "anya",
+      "start": 76.0,
+      "end": 76.43
+    },
+    {
+      "word": "an",
+      "start": 76.43,
+      "end": 76.59
+    },
+    {
+      "word": "bag",
+      "start": 76.59,
+      "end": 76.65
+    },
+    {
+      "word": "i",
+      "start": 76.65,
+      "end": 76.72
+    },
+    {
+      "word": "fun",
+      "start": 76.72,
+      "end": 76.94
+    },
+    {
+      "word": "g",
+      "start": 76.94,
+      "end": 77.02
+    },
+    {
+      "word": "si",
+      "start": 77.02,
+      "end": 77.2
+    },
+    {
+      "word": "atau",
+      "start": 77.2,
+      "end": 77.45
+    },
+    {
+      "word": "sing",
+      "start": 77.45,
+      "end": 77.7
+    },
+    {
+      "word": "k",
+      "start": 77.7,
+      "end": 77.82
+    },
+    {
+      "word": "ir",
+      "start": 77.82,
+      "end": 77.88
+    },
+    {
+      "word": "kan",
+      "start": 77.88,
+      "end": 78.07
+    },
+    {
+      "word": ".",
+      "start": 78.07,
+      "end": 78.28
+    },
+    {
+      "word": "B",
+      "start": 78.36,
+      "end": 78.37
+    },
+    {
+      "word": "ila",
+      "start": 78.37,
+      "end": 78.59
+    },
+    {
+      "word": "semua",
+      "start": 78.59,
+      "end": 78.99
+    },
+    {
+      "word": "tren",
+      "start": 78.99,
+      "end": 79.55
+    },
+    {
+      "word": "ber",
+      "start": 79.55,
+      "end": 79.61
+    },
+    {
+      "word": "d",
+      "start": 79.61,
+      "end": 79.62
+    },
+    {
+      "word": "amp",
+      "start": 79.62,
+      "end": 79.85
+    },
+    {
+      "word": "ak",
+      "start": 79.85,
+      "end": 80.0
+    },
+    {
+      "word": "ting",
+      "start": 80.0,
+      "end": 80.32
+    },
+    {
+      "word": "gi",
+      "start": 80.32,
+      "end": 80.47
+    },
+    {
+      "word": ",",
+      "start": 80.47,
+      "end": 80.68
+    },
+    {
+      "word": "ur",
+      "start": 81.04,
+      "end": 81.04
+    },
+    {
+      "word": "ut",
+      "start": 81.04,
+      "end": 81.13
+    },
+    {
+      "word": "kan",
+      "start": 81.13,
+      "end": 81.28
+    },
+    {
+      "word": "dan",
+      "start": 81.28,
+      "end": 81.58
+    },
+    {
+      "word": "bat",
+      "start": 81.58,
+      "end": 81.8
+    },
+    {
+      "word": "asi",
+      "start": 81.8,
+      "end": 82.14
+    },
+    {
+      "word": "t",
+      "start": 82.14,
+      "end": 82.36
+    },
+    {
+      "word": "iga",
+      "start": 82.36,
+      "end": 82.4
+    },
+    {
+      "word": "prior",
+      "start": 82.4,
+      "end": 82.83
+    },
+    {
+      "word": "itas",
+      "start": 82.83,
+      "end": 83.17
+    },
+    {
+      "word": ".",
+      "start": 83.17,
+      "end": 83.46
+    },
+    {
+      "word": "R",
+      "start": 84.06,
+      "end": 84.06
+    },
+    {
+      "word": "ang",
+      "start": 84.06,
+      "end": 84.06
+    },
+    {
+      "word": "kum",
+      "start": 84.06,
+      "end": 84.15
+    },
+    {
+      "word": "sem",
+      "start": 84.15,
+      "end": 84.19
+    },
+    {
+      "word": "u",
+      "start": 84.19,
+      "end": 84.26
+    },
+    {
+      "word": "anya",
+      "start": 84.26,
+      "end": 84.6
+    },
+    {
+      "word": "dalam",
+      "start": 84.6,
+      "end": 84.93
+    },
+    {
+      "word": "template",
+      "start": 84.93,
+      "end": 85.53
+    },
+    {
+      "word": "satu",
+      "start": 85.53,
+      "end": 85.85
+    },
+    {
+      "word": "lem",
+      "start": 85.85,
+      "end": 86.05
+    },
+    {
+      "word": "bar",
+      "start": 86.05,
+      "end": 86.27
+    },
+    {
+      "word": ".",
+      "start": 86.27,
+      "end": 86.54
+    },
+    {
+      "word": "U",
+      "start": 87.08,
+      "end": 87.08
+    },
+    {
+      "word": "ji",
+      "start": 87.08,
+      "end": 87.08
+    },
+    {
+      "word": "V",
+      "start": 87.08,
+      "end": 87.16
+    },
+    {
+      "word": "RI",
+      "start": 87.16,
+      "end": 87.17
+    },
+    {
+      "word": "O",
+      "start": 87.17,
+      "end": 87.26
+    },
+    {
+      "word": "untuk",
+      "start": 87.26,
+      "end": 87.79
+    },
+    {
+      "word": "lim",
+      "start": 87.79,
+      "end": 88.2
+    },
+    {
+      "word": "a",
+      "start": 88.2,
+      "end": 88.41
+    },
+    {
+      "word": "sum",
+      "start": 88.41,
+      "end": 88.51
+    },
+    {
+      "word": "ber",
+      "start": 88.51,
+      "end": 88.87
+    },
+    {
+      "word": "day",
+      "start": 88.87,
+      "end": 89.13
+    },
+    {
+      "word": "a",
+      "start": 89.13,
+      "end": 89.23
+    },
+    {
+      "word": ",",
+      "start": 89.23,
+      "end": 89.52
+    },
+    {
+      "word": "hamb",
+      "start": 89.88,
+      "end": 89.97
+    },
+    {
+      "word": "atan",
+      "start": 89.97,
+      "end": 90.12
+    },
+    {
+      "word": "rant",
+      "start": 90.12,
+      "end": 90.42
+    },
+    {
+      "word": "ai",
+      "start": 90.42,
+      "end": 90.57
+    },
+    {
+      "word": "n",
+      "start": 90.57,
+      "end": 90.64
+    },
+    {
+      "word": "il",
+      "start": 90.64,
+      "end": 90.79
+    },
+    {
+      "word": "ai",
+      "start": 90.79,
+      "end": 91.14
+    },
+    {
+      "word": ",",
+      "start": 91.14,
+      "end": 91.14
+    },
+    {
+      "word": "SW",
+      "start": 91.5,
+      "end": 91.5
+    },
+    {
+      "word": "OT",
+      "start": 91.5,
+      "end": 91.59
+    },
+    {
+      "word": "ring",
+      "start": 91.59,
+      "end": 91.7
+    },
+    {
+      "word": "kas",
+      "start": 91.7,
+      "end": 91.91
+    },
+    {
+      "word": "satu",
+      "start": 91.91,
+      "end": 92.19
+    },
+    {
+      "word": "sampai",
+      "start": 92.19,
+      "end": 92.82
+    },
+    {
+      "word": "dua",
+      "start": 92.82,
+      "end": 92.83
+    },
+    {
+      "word": "but",
+      "start": 92.83,
+      "end": 93.03
+    },
+    {
+      "word": "ir",
+      "start": 93.03,
+      "end": 93.17
+    },
+    {
+      "word": "per",
+      "start": 93.17,
+      "end": 93.38
+    },
+    {
+      "word": "ku",
+      "start": 93.38,
+      "end": 93.52
+    },
+    {
+      "word": "ad",
+      "start": 93.52,
+      "end": 93.66
+    },
+    {
+      "word": "ran",
+      "start": 93.66,
+      "end": 93.87
+    },
+    {
+      "word": ",",
+      "start": 93.87,
+      "end": 94.02
+    },
+    {
+      "word": "mak",
+      "start": 94.61,
+      "end": 94.71
+    },
+    {
+      "word": "s",
+      "start": 94.71,
+      "end": 94.77
+    },
+    {
+      "word": "imal",
+      "start": 94.77,
+      "end": 95.06
+    },
+    {
+      "word": "t",
+      "start": 95.06,
+      "end": 95.09
+    },
+    {
+      "word": "iga",
+      "start": 95.09,
+      "end": 95.28
+    },
+    {
+      "word": "tren",
+      "start": 95.28,
+      "end": 95.84
+    },
+    {
+      "word": "prior",
+      "start": 95.84,
+      "end": 95.86
+    },
+    {
+      "word": "itas",
+      "start": 95.86,
+      "end": 96.16
+    },
+    {
+      "word": "bes",
+      "start": 96.16,
+      "end": 96.34
+    },
+    {
+      "word": "erta",
+      "start": 96.34,
+      "end": 96.57
+    },
+    {
+      "word": "al",
+      "start": 96.57,
+      "end": 96.69
+    },
+    {
+      "word": "as",
+      "start": 96.69,
+      "end": 96.8
+    },
+    {
+      "word": "annya",
+      "start": 96.8,
+      "end": 97.12
+    },
+    {
+      "word": ",",
+      "start": 97.12,
+      "end": 97.12
+    },
+    {
+      "word": "dan",
+      "start": 97.56,
+      "end": 97.56
+    },
+    {
+      "word": "ke",
+      "start": 97.56,
+      "end": 97.65
+    },
+    {
+      "word": "lem",
+      "start": 97.65,
+      "end": 97.78
+    },
+    {
+      "word": "ahan",
+      "start": 97.78,
+      "end": 98.1
+    },
+    {
+      "word": "ser",
+      "start": 98.1,
+      "end": 98.36
+    },
+    {
+      "word": "ta",
+      "start": 98.36,
+      "end": 98.52
+    },
+    {
+      "word": "anc",
+      "start": 98.52,
+      "end": 98.89
+    },
+    {
+      "word": "aman",
+      "start": 98.89,
+      "end": 99.14
+    },
+    {
+      "word": "yang",
+      "start": 99.14,
+      "end": 99.41
+    },
+    {
+      "word": "paling",
+      "start": 99.41,
+      "end": 99.8
+    },
+    {
+      "word": "men",
+      "start": 99.8,
+      "end": 100.01
+    },
+    {
+      "word": "ek",
+      "start": 100.01,
+      "end": 100.15
+    },
+    {
+      "word": "an",
+      "start": 100.15,
+      "end": 100.3
+    },
+    {
+      "word": "untuk",
+      "start": 100.3,
+      "end": 100.58
+    },
+    {
+      "word": "dib",
+      "start": 100.58,
+      "end": 100.75
+    },
+    {
+      "word": "awa",
+      "start": 100.75,
+      "end": 100.91
+    },
+    {
+      "word": "ke",
+      "start": 100.91,
+      "end": 101.02
+    },
+    {
+      "word": "r",
+      "start": 101.02,
+      "end": 101.07
+    },
+    {
+      "word": "anc",
+      "start": 101.07,
+      "end": 101.23
+    },
+    {
+      "word": "angan",
+      "start": 101.23,
+      "end": 101.62
+    },
+    {
+      "word": ",",
+      "start": 101.62,
+      "end": 101.66
+    },
+    {
+      "word": "mis",
+      "start": 102.1,
+      "end": 102.18
+    },
+    {
+      "word": "alnya",
+      "start": 102.18,
+      "end": 102.19
+    },
+    {
+      "word": "k",
+      "start": 102.19,
+      "end": 102.24
+    },
+    {
+      "word": "eter",
+      "start": 102.24,
+      "end": 102.5
+    },
+    {
+      "word": "amp",
+      "start": 102.5,
+      "end": 102.69
+    },
+    {
+      "word": "ilan",
+      "start": 102.69,
+      "end": 102.95
+    },
+    {
+      "word": "per",
+      "start": 102.95,
+      "end": 103.33
+    },
+    {
+      "word": "cak",
+      "start": 103.33,
+      "end": 103.43
+    },
+    {
+      "word": "apan",
+      "start": 103.43,
+      "end": 103.59
+    },
+    {
+      "word": "daring",
+      "start": 103.59,
+      "end": 104.04
+    },
+    {
+      "word": "dan",
+      "start": 104.04,
+      "end": 104.26
+    },
+    {
+      "word": "al",
+      "start": 104.26,
+      "end": 104.4
+    },
+    {
+      "word": "ur",
+      "start": 104.4,
+      "end": 104.54
+    },
+    {
+      "word": "tik",
+      "start": 104.54,
+      "end": 104.76
+    },
+    {
+      "word": "et",
+      "start": 104.76,
+      "end": 104.91
+    },
+    {
+      "word": ".",
+      "start": 104.91,
+      "end": 105.14
+    },
+    {
+      "word": "D",
+      "start": 105.9,
+      "end": 105.9
+    },
+    {
+      "word": "aya",
+      "start": 105.9,
+      "end": 105.9
+    },
+    {
+      "word": "sa",
+      "start": 105.9,
+      "end": 105.95
+    },
+    {
+      "word": "ing",
+      "start": 105.95,
+      "end": 105.99
+    },
+    {
+      "word": "din",
+      "start": 105.99,
+      "end": 106.22
+    },
+    {
+      "word": "il",
+      "start": 106.22,
+      "end": 106.44
+    },
+    {
+      "word": "ai",
+      "start": 106.44,
+      "end": 106.58
+    },
+    {
+      "word": "dari",
+      "start": 106.58,
+      "end": 107.23
+    },
+    {
+      "word": "anal",
+      "start": 107.23,
+      "end": 107.3
+    },
+    {
+      "word": "isis",
+      "start": 107.3,
+      "end": 107.69
+    },
+    {
+      "word": ",",
+      "start": 107.69,
+      "end": 107.9
+    },
+    {
+      "word": "bukan",
+      "start": 108.18,
+      "end": 108.27
+    },
+    {
+      "word": "kes",
+      "start": 108.27,
+      "end": 108.49
+    },
+    {
+      "word": "an",
+      "start": 108.49,
+      "end": 108.63
+    },
+    {
+      "word": ",",
+      "start": 108.63,
+      "end": 108.8
+    },
+    {
+      "word": "dan",
+      "start": 109.2,
+      "end": 109.29
+    },
+    {
+      "word": "tren",
+      "start": 109.29,
+      "end": 109.41
+    },
+    {
+      "word": "dip",
+      "start": 109.41,
+      "end": 109.67
+    },
+    {
+      "word": "ri",
+      "start": 109.67,
+      "end": 109.84
+    },
+    {
+      "word": "orit",
+      "start": 109.84,
+      "end": 110.19
+    },
+    {
+      "word": "ask",
+      "start": 110.19,
+      "end": 110.53
+    },
+    {
+      "word": "an",
+      "start": 110.53,
+      "end": 110.66
+    },
+    {
+      "word": "men",
+      "start": 110.66,
+      "end": 110.83
+    },
+    {
+      "word": "ur",
+      "start": 110.83,
+      "end": 110.96
+    },
+    {
+      "word": "ut",
+      "start": 110.96,
+      "end": 111.05
+    },
+    {
+      "word": "damp",
+      "start": 111.05,
+      "end": 111.27
+    },
+    {
+      "word": "ak",
+      "start": 111.27,
+      "end": 111.38
+    },
+    {
+      "word": "dan",
+      "start": 111.38,
+      "end": 111.55
+    },
+    {
+      "word": "ke",
+      "start": 111.55,
+      "end": 111.71
+    },
+    {
+      "word": "m",
+      "start": 111.71,
+      "end": 111.76
+    },
+    {
+      "word": "ungkin",
+      "start": 111.76,
+      "end": 112.05
+    },
+    {
+      "word": "an",
+      "start": 112.05,
+      "end": 112.16
+    },
+    {
+      "word": ".",
+      "start": 112.16,
+      "end": 112.38
+    },
+    {
+      "word": "Ke",
+      "start": 113.02,
+      "end": 113.02
+    },
+    {
+      "word": "lem",
+      "start": 113.02,
+      "end": 113.1
+    },
+    {
+      "word": "ahan",
+      "start": 113.1,
+      "end": 113.11
+    },
+    {
+      "word": "ser",
+      "start": 113.11,
+      "end": 113.34
+    },
+    {
+      "word": "ta",
+      "start": 113.34,
+      "end": 113.5
+    },
+    {
+      "word": "anc",
+      "start": 113.5,
+      "end": 113.74
+    },
+    {
+      "word": "aman",
+      "start": 113.74,
+      "end": 114.34
+    },
+    {
+      "word": "yang",
+      "start": 114.34,
+      "end": 114.38
+    },
+    {
+      "word": "paling",
+      "start": 114.38,
+      "end": 114.86
+    },
+    {
+      "word": "men",
+      "start": 114.86,
+      "end": 115.1
+    },
+    {
+      "word": "ek",
+      "start": 115.1,
+      "end": 115.25
+    },
+    {
+      "word": "an",
+      "start": 115.25,
+      "end": 115.44
+    },
+    {
+      "word": "menjadi",
+      "start": 115.44,
+      "end": 115.83
+    },
+    {
+      "word": "bah",
+      "start": 115.83,
+      "end": 115.98
+    },
+    {
+      "word": "an",
+      "start": 115.98,
+      "end": 116.09
+    },
+    {
+      "word": "untuk",
+      "start": 116.09,
+      "end": 116.36
+    },
+    {
+      "word": "men",
+      "start": 116.36,
+      "end": 116.63
+    },
+    {
+      "word": "em",
+      "start": 116.63,
+      "end": 116.77
+    },
+    {
+      "word": "ukan",
+      "start": 116.77,
+      "end": 116.85
+    },
+    {
+      "word": "kes",
+      "start": 116.85,
+      "end": 117.01
+    },
+    {
+      "word": "en",
+      "start": 117.01,
+      "end": 117.12
+    },
+    {
+      "word": "j",
+      "start": 117.12,
+      "end": 117.17
+    },
+    {
+      "word": "angan",
+      "start": 117.17,
+      "end": 117.44
+    },
+    {
+      "word": ".",
+      "start": 117.44,
+      "end": 117.66
+    },
+    {
+      "word": "S",
+      "start": 118.33,
+      "end": 118.37
+    },
+    {
+      "word": "amp",
+      "start": 118.37,
+      "end": 118.48
+    },
+    {
+      "word": "ai",
+      "start": 118.48,
+      "end": 118.58
+    },
+    {
+      "word": "jump",
+      "start": 118.58,
+      "end": 118.82
+    },
+    {
+      "word": "a",
+      "start": 118.82,
+      "end": 118.84
+    },
+    {
+      "word": "di",
+      "start": 118.84,
+      "end": 118.94
+    },
+    {
+      "word": "video",
+      "start": 118.94,
+      "end": 119.2
+    },
+    {
+      "word": "sel",
+      "start": 119.2,
+      "end": 119.45
+    },
+    {
+      "word": "an",
+      "start": 119.45,
+      "end": 119.6
+    },
+    {
+      "word": "jut",
+      "start": 119.6,
+      "end": 119.61
+    },
+    {
+      "word": "nya",
+      "start": 119.61,
+      "end": 119.75
+    },
+    {
+      "word": ".",
+      "start": 119.75,
+      "end": 119.96
+    }
+  ],
+  "valleys": [
+    {
+      "start": 1.04,
+      "end": 1.32,
+      "dur": 0.28,
+      "mid": 1.18,
+      "min_t": 1.29,
+      "min_db": -70.3
+    },
+    {
+      "start": 2.48,
+      "end": 2.56,
+      "dur": 0.08,
+      "mid": 2.52,
+      "min_t": 2.53,
+      "min_db": -53.4
+    },
+    {
+      "start": 3.42,
+      "end": 3.5,
+      "dur": 0.08,
+      "mid": 3.46,
+      "min_t": 3.47,
+      "min_db": -62.4
+    },
+    {
+      "start": 3.88,
+      "end": 4.1,
+      "dur": 0.22,
+      "mid": 3.99,
+      "min_t": 3.93,
+      "min_db": -66.9
+    },
+    {
+      "start": 6.7,
+      "end": 6.9,
+      "dur": 0.2,
+      "mid": 6.8,
+      "min_t": 6.77,
+      "min_db": -66.5
+    },
+    {
+      "start": 8.3,
+      "end": 8.38,
+      "dur": 0.08,
+      "mid": 8.34,
+      "min_t": 8.35,
+      "min_db": -72.1
+    },
+    {
+      "start": 10.32,
+      "end": 10.62,
+      "dur": 0.3,
+      "mid": 10.47,
+      "min_t": 10.39,
+      "min_db": -73.8
+    },
+    {
+      "start": 10.72,
+      "end": 10.82,
+      "dur": 0.1,
+      "mid": 10.77,
+      "min_t": 10.81,
+      "min_db": -65.9
+    },
+    {
+      "start": 11.66,
+      "end": 11.76,
+      "dur": 0.1,
+      "mid": 11.71,
+      "min_t": 11.75,
+      "min_db": -66.6
+    },
+    {
+      "start": 12.74,
+      "end": 12.82,
+      "dur": 0.08,
+      "mid": 12.78,
+      "min_t": 12.81,
+      "min_db": -69.1
+    },
+    {
+      "start": 12.84,
+      "end": 13.18,
+      "dur": 0.34,
+      "mid": 13.01,
+      "min_t": 13.15,
+      "min_db": -73.9
+    },
+    {
+      "start": 14.26,
+      "end": 14.46,
+      "dur": 0.2,
+      "mid": 14.36,
+      "min_t": 14.43,
+      "min_db": -71.9
+    },
+    {
+      "start": 16.78,
+      "end": 17.16,
+      "dur": 0.38,
+      "mid": 16.97,
+      "min_t": 16.99,
+      "min_db": -70.7
+    },
+    {
+      "start": 17.36,
+      "end": 17.44,
+      "dur": 0.08,
+      "mid": 17.4,
+      "min_t": 17.41,
+      "min_db": -70.3
+    },
+    {
+      "start": 19.26,
+      "end": 19.34,
+      "dur": 0.08,
+      "mid": 19.3,
+      "min_t": 19.31,
+      "min_db": -61.3
+    },
+    {
+      "start": 20.5,
+      "end": 20.7,
+      "dur": 0.2,
+      "mid": 20.6,
+      "min_t": 20.55,
+      "min_db": -71.6
+    },
+    {
+      "start": 22.72,
+      "end": 22.8,
+      "dur": 0.08,
+      "mid": 22.76,
+      "min_t": 22.79,
+      "min_db": -63.5
+    },
+    {
+      "start": 24.1,
+      "end": 24.46,
+      "dur": 0.36,
+      "mid": 24.28,
+      "min_t": 24.33,
+      "min_db": -72.5
+    },
+    {
+      "start": 24.6,
+      "end": 24.74,
+      "dur": 0.14,
+      "mid": 24.67,
+      "min_t": 24.71,
+      "min_db": -72.8
+    },
+    {
+      "start": 26.26,
+      "end": 26.56,
+      "dur": 0.3,
+      "mid": 26.41,
+      "min_t": 26.53,
+      "min_db": -73.2
+    },
+    {
+      "start": 28.4,
+      "end": 28.96,
+      "dur": 0.56,
+      "mid": 28.68,
+      "min_t": 28.69,
+      "min_db": -78.7
+    },
+    {
+      "start": 29.1,
+      "end": 29.22,
+      "dur": 0.12,
+      "mid": 29.16,
+      "min_t": 29.17,
+      "min_db": -59.5
+    },
+    {
+      "start": 29.96,
+      "end": 30.28,
+      "dur": 0.32,
+      "mid": 30.12,
+      "min_t": 30.25,
+      "min_db": -71.7
+    },
+    {
+      "start": 33.06,
+      "end": 33.42,
+      "dur": 0.36,
+      "mid": 33.24,
+      "min_t": 33.27,
+      "min_db": -71.4
+    },
+    {
+      "start": 33.54,
+      "end": 33.62,
+      "dur": 0.08,
+      "mid": 33.58,
+      "min_t": 33.61,
+      "min_db": -66.7
+    },
+    {
+      "start": 35.14,
+      "end": 35.22,
+      "dur": 0.08,
+      "mid": 35.18,
+      "min_t": 35.17,
+      "min_db": -57.6
+    },
+    {
+      "start": 35.26,
+      "end": 35.36,
+      "dur": 0.1,
+      "mid": 35.31,
+      "min_t": 35.33,
+      "min_db": -60.8
+    },
+    {
+      "start": 36.64,
+      "end": 36.84,
+      "dur": 0.2,
+      "mid": 36.74,
+      "min_t": 36.73,
+      "min_db": -72.8
+    },
+    {
+      "start": 38.64,
+      "end": 38.94,
+      "dur": 0.3,
+      "mid": 38.79,
+      "min_t": 38.85,
+      "min_db": -74.0
+    },
+    {
+      "start": 41.18,
+      "end": 41.4,
+      "dur": 0.22,
+      "mid": 41.29,
+      "min_t": 41.37,
+      "min_db": -72.7
+    },
+    {
+      "start": 43.3,
+      "end": 43.66,
+      "dur": 0.36,
+      "mid": 43.48,
+      "min_t": 43.49,
+      "min_db": -80.2
+    },
+    {
+      "start": 43.8,
+      "end": 43.9,
+      "dur": 0.1,
+      "mid": 43.85,
+      "min_t": 43.89,
+      "min_db": -65.5
+    },
+    {
+      "start": 45.82,
+      "end": 46.08,
+      "dur": 0.26,
+      "mid": 45.95,
+      "min_t": 46.07,
+      "min_db": -74.5
+    },
+    {
+      "start": 47.5,
+      "end": 47.8,
+      "dur": 0.3,
+      "mid": 47.65,
+      "min_t": 47.55,
+      "min_db": -67.9
+    },
+    {
+      "start": 47.9,
+      "end": 48.02,
+      "dur": 0.12,
+      "mid": 47.96,
+      "min_t": 48.01,
+      "min_db": -71.4
+    },
+    {
+      "start": 48.84,
+      "end": 49.1,
+      "dur": 0.26,
+      "mid": 48.97,
+      "min_t": 48.97,
+      "min_db": -71.6
+    },
+    {
+      "start": 50.46,
+      "end": 50.82,
+      "dur": 0.36,
+      "mid": 50.64,
+      "min_t": 50.67,
+      "min_db": -78.0
+    },
+    {
+      "start": 50.9,
+      "end": 51.08,
+      "dur": 0.18,
+      "mid": 50.99,
+      "min_t": 51.07,
+      "min_db": -72.2
+    },
+    {
+      "start": 52.36,
+      "end": 52.44,
+      "dur": 0.08,
+      "mid": 52.4,
+      "min_t": 52.41,
+      "min_db": -65.0
+    },
+    {
+      "start": 53.2,
+      "end": 53.3,
+      "dur": 0.1,
+      "mid": 53.25,
+      "min_t": 53.27,
+      "min_db": -68.2
+    },
+    {
+      "start": 54.0,
+      "end": 54.62,
+      "dur": 0.62,
+      "mid": 54.31,
+      "min_t": 54.07,
+      "min_db": -140.0
+    },
+    {
+      "start": 57.52,
+      "end": 57.82,
+      "dur": 0.3,
+      "mid": 57.67,
+      "min_t": 57.59,
+      "min_db": -81.7
+    },
+    {
+      "start": 62.26,
+      "end": 62.68,
+      "dur": 0.42,
+      "mid": 62.47,
+      "min_t": 62.35,
+      "min_db": -76.8
+    },
+    {
+      "start": 65.06,
+      "end": 65.14,
+      "dur": 0.08,
+      "mid": 65.1,
+      "min_t": 65.11,
+      "min_db": -53.5
+    },
+    {
+      "start": 66.08,
+      "end": 66.16,
+      "dur": 0.08,
+      "mid": 66.12,
+      "min_t": 66.15,
+      "min_db": -66.7
+    },
+    {
+      "start": 66.3,
+      "end": 66.38,
+      "dur": 0.08,
+      "mid": 66.34,
+      "min_t": 66.35,
+      "min_db": -68.1
+    },
+    {
+      "start": 67.48,
+      "end": 67.94,
+      "dur": 0.46,
+      "mid": 67.71,
+      "min_t": 67.57,
+      "min_db": -81.0
+    },
+    {
+      "start": 69.56,
+      "end": 69.64,
+      "dur": 0.08,
+      "mid": 69.6,
+      "min_t": 69.57,
+      "min_db": -59.0
+    },
+    {
+      "start": 69.7,
+      "end": 69.84,
+      "dur": 0.14,
+      "mid": 69.77,
+      "min_t": 69.81,
+      "min_db": -65.2
+    },
+    {
+      "start": 70.82,
+      "end": 70.92,
+      "dur": 0.1,
+      "mid": 70.87,
+      "min_t": 70.89,
+      "min_db": -72.3
+    },
+    {
+      "start": 71.22,
+      "end": 71.32,
+      "dur": 0.1,
+      "mid": 71.27,
+      "min_t": 71.29,
+      "min_db": -70.0
+    },
+    {
+      "start": 72.7,
+      "end": 73.1,
+      "dur": 0.4,
+      "mid": 72.9,
+      "min_t": 72.87,
+      "min_db": -82.2
+    },
+    {
+      "start": 75.12,
+      "end": 75.24,
+      "dur": 0.12,
+      "mid": 75.18,
+      "min_t": 75.21,
+      "min_db": -75.3
+    },
+    {
+      "start": 77.24,
+      "end": 77.36,
+      "dur": 0.12,
+      "mid": 77.3,
+      "min_t": 77.31,
+      "min_db": -66.9
+    },
+    {
+      "start": 78.32,
+      "end": 78.64,
+      "dur": 0.32,
+      "mid": 78.48,
+      "min_t": 78.37,
+      "min_db": -82.1
+    },
+    {
+      "start": 80.92,
+      "end": 81.04,
+      "dur": 0.12,
+      "mid": 80.98,
+      "min_t": 81.01,
+      "min_db": -81.6
+    },
+    {
+      "start": 81.3,
+      "end": 81.38,
+      "dur": 0.08,
+      "mid": 81.34,
+      "min_t": 81.35,
+      "min_db": -71.7
+    },
+    {
+      "start": 82.38,
+      "end": 82.5,
+      "dur": 0.12,
+      "mid": 82.44,
+      "min_t": 82.49,
+      "min_db": -76.3
+    },
+    {
+      "start": 83.56,
+      "end": 84.02,
+      "dur": 0.46,
+      "mid": 83.79,
+      "min_t": 83.81,
+      "min_db": -85.5
+    },
+    {
+      "start": 86.6,
+      "end": 86.86,
+      "dur": 0.26,
+      "mid": 86.73,
+      "min_t": 86.75,
+      "min_db": -76.7
+    },
+    {
+      "start": 87.0,
+      "end": 87.1,
+      "dur": 0.1,
+      "mid": 87.05,
+      "min_t": 87.09,
+      "min_db": -73.5
+    },
+    {
+      "start": 89.52,
+      "end": 89.72,
+      "dur": 0.2,
+      "mid": 89.62,
+      "min_t": 89.55,
+      "min_db": -69.4
+    },
+    {
+      "start": 89.78,
+      "end": 89.86,
+      "dur": 0.08,
+      "mid": 89.82,
+      "min_t": 89.85,
+      "min_db": -57.3
+    },
+    {
+      "start": 91.32,
+      "end": 91.4,
+      "dur": 0.08,
+      "mid": 91.36,
+      "min_t": 91.39,
+      "min_db": -65.2
+    },
+    {
+      "start": 92.42,
+      "end": 92.52,
+      "dur": 0.1,
+      "mid": 92.47,
+      "min_t": 92.51,
+      "min_db": -74.1
+    },
+    {
+      "start": 94.08,
+      "end": 94.24,
+      "dur": 0.16,
+      "mid": 94.16,
+      "min_t": 94.13,
+      "min_db": -67.5
+    },
+    {
+      "start": 94.96,
+      "end": 95.06,
+      "dur": 0.1,
+      "mid": 95.01,
+      "min_t": 95.03,
+      "min_db": -73.8
+    },
+    {
+      "start": 97.2,
+      "end": 97.32,
+      "dur": 0.12,
+      "mid": 97.26,
+      "min_t": 97.23,
+      "min_db": -67.4
+    },
+    {
+      "start": 99.4,
+      "end": 99.48,
+      "dur": 0.08,
+      "mid": 99.44,
+      "min_t": 99.47,
+      "min_db": -77.0
+    },
+    {
+      "start": 100.32,
+      "end": 100.46,
+      "dur": 0.14,
+      "mid": 100.39,
+      "min_t": 100.39,
+      "min_db": -77.5
+    },
+    {
+      "start": 101.78,
+      "end": 101.86,
+      "dur": 0.08,
+      "mid": 101.82,
+      "min_t": 101.79,
+      "min_db": -59.0
+    },
+    {
+      "start": 102.6,
+      "end": 102.68,
+      "dur": 0.08,
+      "mid": 102.64,
+      "min_t": 102.67,
+      "min_db": -72.3
+    },
+    {
+      "start": 104.1,
+      "end": 104.22,
+      "dur": 0.12,
+      "mid": 104.16,
+      "min_t": 104.19,
+      "min_db": -78.9
+    },
+    {
+      "start": 105.06,
+      "end": 105.58,
+      "dur": 0.52,
+      "mid": 105.32,
+      "min_t": 105.35,
+      "min_db": -89.4
+    },
+    {
+      "start": 108.0,
+      "end": 108.12,
+      "dur": 0.12,
+      "mid": 108.06,
+      "min_t": 108.09,
+      "min_db": -70.2
+    },
+    {
+      "start": 108.8,
+      "end": 108.96,
+      "dur": 0.16,
+      "mid": 108.88,
+      "min_t": 108.87,
+      "min_db": -66.8
+    },
+    {
+      "start": 111.46,
+      "end": 111.56,
+      "dur": 0.1,
+      "mid": 111.51,
+      "min_t": 111.53,
+      "min_db": -74.8
+    },
+    {
+      "start": 112.36,
+      "end": 112.74,
+      "dur": 0.38,
+      "mid": 112.55,
+      "min_t": 112.49,
+      "min_db": -82.9
+    },
+    {
+      "start": 112.94,
+      "end": 113.02,
+      "dur": 0.08,
+      "mid": 112.98,
+      "min_t": 113.01,
+      "min_db": -74.7
+    },
+    {
+      "start": 114.56,
+      "end": 114.64,
+      "dur": 0.08,
+      "mid": 114.6,
+      "min_t": 114.61,
+      "min_db": -72.2
+    },
+    {
+      "start": 115.46,
+      "end": 115.54,
+      "dur": 0.08,
+      "mid": 115.5,
+      "min_t": 115.51,
+      "min_db": -69.3
+    },
+    {
+      "start": 116.32,
+      "end": 116.42,
+      "dur": 0.1,
+      "mid": 116.37,
+      "min_t": 116.39,
+      "min_db": -67.1
+    },
+    {
+      "start": 117.72,
+      "end": 118.04,
+      "dur": 0.32,
+      "mid": 117.88,
+      "min_t": 117.85,
+      "min_db": -75.1
+    }
+  ]
+}

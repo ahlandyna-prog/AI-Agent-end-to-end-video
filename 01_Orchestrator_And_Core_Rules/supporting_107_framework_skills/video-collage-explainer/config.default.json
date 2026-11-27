@@ -1,0 +1,11 @@
+{
+  "elevenlabs": {
+    "voice_id": "lgcF0hEatDZWalrkvf1s",
+    "voice_name": "Dony (cloned)",
+    "model_id": "eleven_v4",
+    "voice_settings": { "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true }
+  },
+  "pauses": { "sentence": 0.4, "paragraph": 1.0, "lead_in": 0.3, "tail": 0.6 },
+  "subtitle": { "max_chars": 56 },
+  "vo_loudnorm": { "I": -16, "TP": -2, "LRA": 11 }
+}

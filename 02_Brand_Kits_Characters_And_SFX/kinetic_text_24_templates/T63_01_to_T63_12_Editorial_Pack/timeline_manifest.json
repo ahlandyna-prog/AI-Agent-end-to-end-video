@@ -1,0 +1,19 @@
+{
+  "project": "SOGTM_Template_63163854",
+  "fps": 60,
+  "duration": 28.8,
+  "blocks": [
+    { "id": "T63_01", "type": "BROLL", "start": 0.0, "end": 2.4, "duration": 2.4, "label": "T63_01 • Macro Pull + Push (Judul 2 Kata)" },
+    { "id": "T63_02", "type": "BROLL", "start": 2.4, "end": 4.8, "duration": 2.4, "label": "T63_02 • Baseline Step-Rise (LO)" },
+    { "id": "T63_03", "type": "BROLL", "start": 4.8, "end": 7.2, "duration": 2.4, "label": "T63_03 • Tonal + Top-Slit Curtain" },
+    { "id": "T63_04", "type": "BROLL", "start": 7.2, "end": 9.6, "duration": 2.4, "label": "T63_04 • Feathered Top-Mask Drop" },
+    { "id": "T63_05", "type": "BROLL", "start": 9.6, "end": 12.0, "duration": 2.4, "label": "T63_05 • Dual-Beat Pair (Evaluasi -> Terapkan)" },
+    { "id": "T63_06", "type": "BROLL", "start": 12.0, "end": 14.4, "duration": 2.4, "label": "T63_06 • 2-Line Editorial Stack" },
+    { "id": "T63_07", "type": "BROLL", "start": 14.4, "end": 16.8, "duration": 2.4, "label": "T63_07 • Comma-Paced Triplet" },
+    { "id": "T63_08", "type": "BROLL", "start": 16.8, "end": 19.2, "duration": 2.4, "label": "T63_08 • Smooth Flow + Bokeh Defocus" },
+    { "id": "T63_09", "type": "BROLL", "start": 19.2, "end": 21.6, "duration": 2.4, "label": "T63_09 • Guided Reading Color Wave" },
+    { "id": "T63_10", "type": "BROLL", "start": 21.6, "end": 24.0, "duration": 2.4, "label": "T63_10 • Hero Horizontal Streak" },
+    { "id": "T63_11", "type": "BROLL", "start": 24.0, "end": 26.4, "duration": 2.4, "label": "T63_11 • Center Bloom + Mid Accent" },
+    { "id": "T63_12", "type": "BROLL", "start": 26.4, "end": 28.8, "duration": 2.4, "label": "T63_12 • Portal Caret || Typewriter" }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "part": "VO_2",
+  "engine": "gemini:Sadaltager:AcousticLockedUniform",
+  "duration": 74.14,
+  "word_count": 152,
+  "text": "Langkah kedua, tetapkan target bersama. Siapkan usulan dari garis dasar dan tren, bahas dengan pelaksana, selaraskan dengan fungsi lain, lalu tinjau bersama atasan. Catat pula alasan dibalik tiap target. Langkah ketiga, timbang lima hal, yaitu manfaat, biaya dan sumber daya, risiko, dampak jangka panjang dan etika, serta batas wawonang. Tulis manfaat dengan angka yang dapat diuji dan jangan melampaui bukti. Sebagai gambaran, hanya 39 persen responden survei global yang melihat dampak AI pada laba operasional. Catat juga biaya tersembunyi seperti waktu pimpinan petugas. Langkah keempat, rencanakan uji coba dengan cakupan, pembanding, ukuran, dan syarat lanjut. Pada kasus ini, dua kota selama enam minggu dibanding enam minggu sebelumnya diukur dengan waktu aktifasi dan kepuasan, serta diperluas bila aktifasi paling lama empat hari kerja. Tulis ambangnya sebelum uji coba dimulai. Libatkan pihak terkait menurut pengaruh dan minatnya, atasan sejak awal, pengadaan dan operasi secara berkala, petugas lapangan didengar masukannya, dan keuangan cukup diberi ringkasan.",
+  "words": [
+    {
+      "w": "Langkah",
+      "s": 0.23,
+      "e": 0.57
+    },
+    {
+      "w": "kedua,",
+      "s": 0.57,
+      "e": 1.31
+    },
+    {
+      "w": "tetapkan",
+      "s": 1.31,
+      "e": 1.71
+    },
+    {
+      "w": "target",
+      "s": 1.71,
+      "e": 2.21
+    },
+    {
+      "w": "bersama.",
+      "s": 2.21,
+      "e": 2.8
+    },
+    {
+      "w": "Siapkan",
+      "s": 3.42,
+      "e": 3.52
+    },
+    {
+      "w": "usulan",
+      "s": 3.52,
+      "e": 3.85
+    },
+    {
+      "w": "dari",
+      "s": 3.85,
+      "e": 4.18
+    },
+    {
+      "w": "garis",
+      "s": 4.18,
+      "e": 4.73
+    },
+    {
+      "w": "dasar",
+      "s": 4.73,
+      "e": 5.06
+    },
+    {
+      "w": "dan",
+      "s": 5.06,
+      "e": 5.25
+    },
+    {
+      "w": "tren,",
+      "s": 5.25,
+      "e": 5.8
+    },
+    {
+      "w": "bahas",
+      "s": 6.38,
+      "e": 6.61
+    },
+    {
+      "w": "dengan",
+      "s": 6.61,
+      "e": 6.69
+    },
+    {
+      "w": "pelaksana,",
+      "s": 6.69,
+      "e": 7.69
+    },
+    {
+      "w": "selaraskan",
+      "s": 7.69,
+      "e": 8.22
+    },
+    {
+      "w": "dengan",
+      "s": 8.22,
+      "e": 8.6
+    },
+    {
+      "w": "fungsi",
+      "s": 8.6,
+      "e": 8.97
+    },
+    {
+      "w": "lain,",
+      "s": 8.97,
+      "e": 9.4
+    },
+    {
+      "w": "lalu",
+      "s": 10.0,
+      "e": 10.0
+    },
+    {
+      "w": "tinjau",
+      "s": 10.0,
+      "e": 10.23
+    },
+    {
+      "w": "bersama",
+      "s": 10.23,
+      "e": 10.77
+    },
+    {
+      "w": "atasan.",
+      "s": 10.77,
+      "e": 11.56
+    },
+    {
+      "w": "Catat",
+      "s": 11.98,
+      "e": 11.98
+    },
+    {
+      "w": "pula",
+      "s": 11.98,
+      "e": 12.21
+    },
+    {
+      "w": "alasan",
+      "s": 12.21,
+      "e": 12.61
+    },
+    {
+      "w": "dibalik",
+      "s": 12.61,
+      "e": 13.24
+    },
+    {
+      "w": "tiap",
+      "s": 13.24,
+      "e": 13.42
+    },
+    {
+      "w": "target.",
+      "s": 13.42,
+      "e": 14.08
+    },
+    {
+      "w": "Langkah",
+      "s": 14.66,
+      "e": 14.89
+    },
+    {
+      "w": "ketiga,",
+      "s": 14.89,
+      "e": 15.34
+    },
+    {
+      "w": "timbang",
+      "s": 15.34,
+      "e": 15.97
+    },
+    {
+      "w": "lima",
+      "s": 15.97,
+      "e": 16.3
+    },
+    {
+      "w": "hal,",
+      "s": 16.3,
+      "e": 16.56
+    },
+    {
+      "w": "yaitu",
+      "s": 16.96,
+      "e": 17.19
+    },
+    {
+      "w": "manfaat,",
+      "s": 17.19,
+      "e": 17.89
+    },
+    {
+      "w": "biaya",
+      "s": 17.89,
+      "e": 18.4
+    },
+    {
+      "w": "dan",
+      "s": 18.4,
+      "e": 18.66
+    },
+    {
+      "w": "sumber",
+      "s": 18.66,
+      "e": 19.24
+    },
+    {
+      "w": "daya,",
+      "s": 19.24,
+      "e": 19.86
+    },
+    {
+      "w": "risiko,",
+      "s": 20.32,
+      "e": 20.55
+    },
+    {
+      "w": "dampak",
+      "s": 20.55,
+      "e": 20.93
+    },
+    {
+      "w": "jangka",
+      "s": 20.93,
+      "e": 21.62
+    },
+    {
+      "w": "panjang",
+      "s": 21.62,
+      "e": 21.96
+    },
+    {
+      "w": "dan",
+      "s": 21.96,
+      "e": 22.16
+    },
+    {
+      "w": "etika,",
+      "s": 22.16,
+      "e": 22.8
+    },
+    {
+      "w": "serta",
+      "s": 23.22,
+      "e": 23.39
+    },
+    {
+      "w": "batas",
+      "s": 23.39,
+      "e": 23.54
+    },
+    {
+      "w": "wawonang.",
+      "s": 23.54,
+      "e": 24.4
+    },
+    {
+      "w": "Tulis",
+      "s": 25.06,
+      "e": 25.09
+    },
+    {
+      "w": "manfaat",
+      "s": 25.09,
+      "e": 25.43
+    },
+    {
+      "w": "dengan",
+      "s": 25.43,
+      "e": 25.95
+    },
+    {
+      "w": "angka",
+      "s": 25.95,
+      "e": 26.39
+    },
+    {
+      "w": "yang",
+      "s": 26.39,
+      "e": 26.74
+    },
+    {
+      "w": "dapat",
+      "s": 26.74,
+      "e": 27.18
+    },
+    {
+      "w": "diuji",
+      "s": 27.18,
+      "e": 27.7
+    },
+    {
+      "w": "dan",
+      "s": 27.7,
+      "e": 27.93
+    },
+    {
+      "w": "jangan",
+      "s": 27.93,
+      "e": 28.3
+    },
+    {
+      "w": "melampaui",
+      "s": 28.3,
+      "e": 29.01
+    },
+    {
+      "w": "bukti.",
+      "s": 29.01,
+      "e": 29.44
+    },
+    {
+      "w": "Sebagai",
+      "s": 29.57,
+      "e": 29.91
+    },
+    {
+      "w": "gambaran,",
+      "s": 29.91,
+      "e": 30.77
+    },
+    {
+      "w": "hanya",
+      "s": 30.77,
+      "e": 31.19
+    },
+    {
+      "w": "39",
+      "s": 31.19,
+      "e": 31.88
+    },
+    {
+      "w": "persen",
+      "s": 31.88,
+      "e": 32.84
+    },
+    {
+      "w": "responden",
+      "s": 32.84,
+      "e": 33.12
+    },
+    {
+      "w": "survei",
+      "s": 33.12,
+      "e": 33.48
+    },
+    {
+      "w": "global",
+      "s": 33.48,
+      "e": 33.86
+    },
+    {
+      "w": "yang",
+      "s": 33.86,
+      "e": 34.14
+    },
+    {
+      "w": "melihat",
+      "s": 34.14,
+      "e": 34.63
+    },
+    {
+      "w": "dampak",
+      "s": 34.63,
+      "e": 35.17
+    },
+    {
+      "w": "AI",
+      "s": 35.17,
+      "e": 35.19
+    },
+    {
+      "w": "pada",
+      "s": 35.19,
+      "e": 35.5
+    },
+    {
+      "w": "laba",
+      "s": 35.5,
+      "e": 35.75
+    },
+    {
+      "w": "operasional.",
+      "s": 35.75,
+      "e": 36.74
+    },
+    {
+      "w": "Catat",
+      "s": 37.36,
+      "e": 37.48
+    },
+    {
+      "w": "juga",
+      "s": 37.48,
+      "e": 37.59
+    },
+    {
+      "w": "biaya",
+      "s": 37.59,
+      "e": 37.93
+    },
+    {
+      "w": "tersembunyi",
+      "s": 37.93,
+      "e": 38.86
+    },
+    {
+      "w": "seperti",
+      "s": 38.86,
+      "e": 39.38
+    },
+    {
+      "w": "waktu",
+      "s": 39.38,
+      "e": 39.58
+    },
+    {
+      "w": "pimpinan",
+      "s": 39.58,
+      "e": 39.99
+    },
+    {
+      "w": "petugas.",
+      "s": 39.99,
+      "e": 40.6
+    },
+    {
+      "w": "Langkah",
+      "s": 41.34,
+      "e": 41.35
+    },
+    {
+      "w": "keempat,",
+      "s": 41.35,
+      "e": 41.92
+    },
+    {
+      "w": "rencanakan",
+      "s": 41.92,
+      "e": 42.78
+    },
+    {
+      "w": "uji",
+      "s": 42.78,
+      "e": 42.99
+    },
+    {
+      "w": "coba",
+      "s": 42.99,
+      "e": 43.4
+    },
+    {
+      "w": "dengan",
+      "s": 43.4,
+      "e": 43.85
+    },
+    {
+      "w": "cakupan,",
+      "s": 43.85,
+      "e": 44.71
+    },
+    {
+      "w": "pembanding,",
+      "s": 44.71,
+      "e": 45.42
+    },
+    {
+      "w": "ukuran,",
+      "s": 45.42,
+      "e": 46.01
+    },
+    {
+      "w": "dan",
+      "s": 46.01,
+      "e": 46.23
+    },
+    {
+      "w": "syarat",
+      "s": 46.23,
+      "e": 46.81
+    },
+    {
+      "w": "lanjut.",
+      "s": 46.81,
+      "e": 47.4
+    },
+    {
+      "w": "Pada",
+      "s": 47.88,
+      "e": 47.96
+    },
+    {
+      "w": "kasus",
+      "s": 47.96,
+      "e": 48.12
+    },
+    {
+      "w": "ini,",
+      "s": 48.12,
+      "e": 48.52
+    },
+    {
+      "w": "dua",
+      "s": 48.52,
+      "e": 48.76
+    },
+    {
+      "w": "kota",
+      "s": 48.76,
+      "e": 49.19
+    },
+    {
+      "w": "selama",
+      "s": 49.19,
+      "e": 49.56
+    },
+    {
+      "w": "enam",
+      "s": 49.56,
+      "e": 49.9
+    },
+    {
+      "w": "minggu",
+      "s": 49.9,
+      "e": 50.46
+    },
+    {
+      "w": "dibanding",
+      "s": 50.46,
+      "e": 51.03
+    },
+    {
+      "w": "enam",
+      "s": 51.03,
+      "e": 51.25
+    },
+    {
+      "w": "minggu",
+      "s": 51.25,
+      "e": 51.77
+    },
+    {
+      "w": "sebelumnya",
+      "s": 51.77,
+      "e": 52.26
+    },
+    {
+      "w": "diukur",
+      "s": 52.26,
+      "e": 52.71
+    },
+    {
+      "w": "dengan",
+      "s": 52.71,
+      "e": 53.18
+    },
+    {
+      "w": "waktu",
+      "s": 53.18,
+      "e": 53.57
+    },
+    {
+      "w": "aktifasi",
+      "s": 53.57,
+      "e": 54.28
+    },
+    {
+      "w": "dan",
+      "s": 54.28,
+      "e": 54.41
+    },
+    {
+      "w": "kepuasan,",
+      "s": 54.41,
+      "e": 55.08
+    },
+    {
+      "w": "serta",
+      "s": 55.62,
+      "e": 55.7
+    },
+    {
+      "w": "diperluas",
+      "s": 55.7,
+      "e": 56.3
+    },
+    {
+      "w": "bila",
+      "s": 56.3,
+      "e": 56.92
+    },
+    {
+      "w": "aktifasi",
+      "s": 56.92,
+      "e": 57.42
+    },
+    {
+      "w": "paling",
+      "s": 57.42,
+      "e": 57.77
+    },
+    {
+      "w": "lama",
+      "s": 57.77,
+      "e": 58.05
+    },
+    {
+      "w": "empat",
+      "s": 58.05,
+      "e": 58.26
+    },
+    {
+      "w": "hari",
+      "s": 58.26,
+      "e": 58.65
+    },
+    {
+      "w": "kerja.",
+      "s": 58.65,
+      "e": 58.96
+    },
+    {
+      "w": "Tulis",
+      "s": 59.18,
+      "e": 59.32
+    },
+    {
+      "w": "ambangnya",
+      "s": 59.32,
+      "e": 60.27
+    },
+    {
+      "w": "sebelum",
+      "s": 60.27,
+      "e": 60.56
+    },
+    {
+      "w": "uji",
+      "s": 60.56,
+      "e": 60.7
+    },
+    {
+      "w": "coba",
+      "s": 60.7,
+      "e": 60.98
+    },
+    {
+      "w": "dimulai.",
+      "s": 60.98,
+      "e": 61.78
+    },
+    {
+      "w": "Libatkan",
+      "s": 62.42,
+      "e": 62.65
+    },
+    {
+      "w": "pihak",
+      "s": 62.65,
+      "e": 62.99
+    },
+    {
+      "w": "terkait",
+      "s": 62.99,
+      "e": 63.73
+    },
+    {
+      "w": "menurut",
+      "s": 63.73,
+      "e": 64.06
+    },
+    {
+      "w": "pengaruh",
+      "s": 64.06,
+      "e": 64.58
+    },
+    {
+      "w": "dan",
+      "s": 64.58,
+      "e": 64.76
+    },
+    {
+      "w": "minatnya,",
+      "s": 64.76,
+      "e": 65.28
+    },
+    {
+      "w": "atasan",
+      "s": 65.78,
+      "e": 66.01
+    },
+    {
+      "w": "sejak",
+      "s": 66.01,
+      "e": 66.35
+    },
+    {
+      "w": "awal,",
+      "s": 66.35,
+      "e": 66.88
+    },
+    {
+      "w": "pengadaan",
+      "s": 67.32,
+      "e": 67.55
+    },
+    {
+      "w": "dan",
+      "s": 67.55,
+      "e": 67.74
+    },
+    {
+      "w": "operasi",
+      "s": 67.74,
+      "e": 68.23
+    },
+    {
+      "w": "secara",
+      "s": 68.23,
+      "e": 68.65
+    },
+    {
+      "w": "berkala,",
+      "s": 68.65,
+      "e": 69.36
+    },
+    {
+      "w": "petugas",
+      "s": 69.76,
+      "e": 69.96
+    },
+    {
+      "w": "lapangan",
+      "s": 69.96,
+      "e": 70.33
+    },
+    {
+      "w": "didengar",
+      "s": 70.33,
+      "e": 70.74
+    },
+    {
+      "w": "masukannya,",
+      "s": 70.74,
+      "e": 71.5
+    },
+    {
+      "w": "dan",
+      "s": 72.08,
+      "e": 72.08
+    },
+    {
+      "w": "keuangan",
+      "s": 72.08,
+      "e": 72.31
+    },
+    {
+      "w": "cukup",
+      "s": 72.31,
+      "e": 72.68
+    },
+    {
+      "w": "diberi",
+      "s": 72.68,
+      "e": 73.39
+    },
+    {
+      "w": "ringkasan.",
+      "s": 73.39,
+      "e": 74.06
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "project": "SOGTM_Kinetic_Text_Pack",
+  "fps": 60,
+  "duration": 33.6,
+  "blocks": [
+    { "id": "KT01", "type": "BROLL", "start": 0.0, "end": 2.8, "duration": 2.8, "label": "KT01 • Per-Char Optical Focus (Hook/LO)" },
+    { "id": "KT02", "type": "BROLL", "start": 2.8, "end": 5.6, "duration": 2.8, "label": "KT02 • Stepped Cascade + Rail (SOP)" },
+    { "id": "KT03", "type": "BROLL", "start": 5.6, "end": 8.4, "duration": 2.8, "label": "KT03 • C2 Quintic Spotlight Push" },
+    { "id": "KT04", "type": "BROLL", "start": 8.4, "end": 11.2, "duration": 2.8, "label": "KT04 • Optical Sans -> Serif Morph" },
+    { "id": "KT05", "type": "BROLL", "start": 11.2, "end": 14.0, "duration": 2.8, "label": "KT05 • Rolling Drum Odometer (KPI)" },
+    { "id": "KT06", "type": "BROLL", "start": 14.0, "end": 16.8, "duration": 2.8, "label": "KT06 • Feathered Volumetric Slash" },
+    { "id": "KT07", "type": "BROLL", "start": 16.8, "end": 19.6, "duration": 2.8, "label": "KT07 • Silk Tracking Convergence" },
+    { "id": "KT08", "type": "BROLL", "start": 19.6, "end": 22.4, "duration": 2.8, "label": "KT08 • Gliding IDE Prompt Caret" },
+    { "id": "KT09", "type": "BROLL", "start": 22.4, "end": 25.2, "duration": 2.8, "label": "KT09 • Elevator Slot-Wheel Lock" },
+    { "id": "KT10", "type": "BROLL", "start": 25.2, "end": 28.0, "duration": 2.8, "label": "KT10 • Curved Bezier Team Cursors" },
+    { "id": "KT11", "type": "BROLL", "start": 28.0, "end": 30.8, "duration": 2.8, "label": "KT11 • Analytical Spring Bounce" },
+    { "id": "KT12", "type": "BROLL", "start": 30.8, "end": 33.6, "duration": 2.8, "label": "KT12 • Soft Baseline Mask + Sync Ring" }
+  ]
+}

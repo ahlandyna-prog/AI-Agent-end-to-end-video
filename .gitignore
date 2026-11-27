@@ -1,0 +1,31 @@
+# OS & Editor
+.DS_Store
+._*
+Thumbs.db
+
+# Dependencies & Virtualenvs
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets & Local Env (NEVER commit API keys)
+.env
+.env.*
+!**/.env.example
+
+# Conversation History & Runtime Databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+recall_fts5*
+office_memories*
+learning_log.jsonl
+USER_PROFILE.md
+
+# Rendered Project Video Outputs & Frame Caches
+Video_Final_*.mp4
+_frames*/
+frames_*/

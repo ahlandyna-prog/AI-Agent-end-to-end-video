@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-Regular.ttf');font-weight:400}
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-Medium.ttf');font-weight:500}
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-SemiBold.ttf');font-weight:600}
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-Bold.ttf');font-weight:700}
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-ExtraBold.ttf');font-weight:800}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1920px;height:1080px;overflow:hidden;background:#0E1329;font-family:'Poppins',sans-serif}
+#frame{position:relative;width:1920px;height:1080px;overflow:hidden}
+
+/* Base Talking Head Video */
+.vid-sharp{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;transform-origin:50% 42%}
+.vid-sharp.phase-a{transform:scale(1.00)}
+.vid-sharp.phase-b{transform:scale(1.035)}
+
+/* Mode 1: Center-Stabilo Natural Shallow DoF over Subject */
+.vid-center-dof{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;transform-origin:50% 42%}
+.vid-center-dof.phase-a{filter:blur(3.2px) brightness(0.88) contrast(1.02);transform:scale(1.01)}
+.vid-center-dof.phase-b{filter:blur(4.8px) brightness(0.84) contrast(1.04);transform:scale(1.038)}
+.center-vignette{position:absolute;inset:0;background:radial-gradient(ellipse 52% 26% at 50% 50%, rgba(20,27,61,0.22) 0%, rgba(20,27,61,0) 100%);pointer-events:none}
+
+.center-stage{position:absolute;left:50%;top:50%;transform:translate(-50%, -50%);width:1560px;text-align:center;z-index:10}
+.headline-stack{display:inline-flex;flex-direction:column;align-items:center;gap:14px}
+.line1-pill{display:inline-block;padding:6px 26px;border-radius:10px;background:rgba(31,40,85,0.82);box-shadow:0 10px 28px rgba(14,19,41,0.32);font-size:52px;font-weight:700;line-height:1.18;letter-spacing:-0.018em;color:#FDFEFE}
+.stabilo-box{display:inline-block;padding:6px 28px;border-radius:10px;background:linear-gradient(90deg, rgba(39,150,163,0.94) 0%, rgba(52,175,188,0.92) 100%);box-shadow:0 12px 30px rgba(20,27,61,0.36);font-size:56px;font-weight:800;line-height:1.18;letter-spacing:-0.02em;color:#FDFEFE}
+
+/* Mode 2: Right-Side Natural Typewriter + Color & Shadow/Glow Contrast (No dark wall, no extra texts/bars) */
+.vid-right-dof{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;transform-origin:50% 42%;-webkit-mask-image:linear-gradient(270deg, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.75) 28%, rgba(0,0,0,0) 46%)}
+.vid-right-dof.phase-a{filter:blur(4.5px) brightness(0.86);transform:scale(1.01)}
+.vid-right-dof.phase-b{filter:blur(7.0px) brightness(0.82);transform:scale(1.04)}
+
+.right-stage{position:absolute;left:1185px;top:50%;transform:translateY(-50%);width:650px;text-align:left;z-index:10}
+.right-stack{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.rg-line1{font-size:54px;font-weight:800;line-height:1.08;letter-spacing:-0.02em;color:#FDFEFE;text-shadow:0 4px 18px rgba(20,27,61,0.92), 0 2px 6px rgba(20,27,61,0.85), 0 0 28px rgba(31,40,85,0.75)}
+.rg-line2{display:inline-block;padding:4px 20px;border-radius:9px;background:rgba(31,40,85,0.84);border-left:5px solid #5CE1E6;box-shadow:0 10px 26px rgba(20,27,61,0.52), 0 0 24px rgba(92,225,230,0.28);font-size:52px;font-style:italic;font-weight:700;line-height:1.14;letter-spacing:-0.015em;color:#5CE1E6}
+.rg-line3{font-size:54px;font-weight:800;line-height:1.08;letter-spacing:-0.02em;color:#FDFEFE;text-shadow:0 4px 18px rgba(20,27,61,0.92), 0 2px 6px rgba(20,27,61,0.85), 0 0 28px rgba(31,40,85,0.75)}
+.rg-line3.phase-a{filter:blur(6.5px);opacity:0.32;transform:translateY(6px)}
+.rg-line3.phase-b{filter:blur(0px);opacity:1;transform:translateY(0)}
+
+/* Typewriter + Gaussian Blur Character States */
+.ch-sharp{display:inline-block;filter:blur(0px);opacity:1}
+.ch-blur1{display:inline-block;filter:blur(2.2px);opacity:0.92;transform:translateY(2px)}
+.ch-blur2{display:inline-block;filter:blur(5.0px);opacity:0.68;transform:translateY(4px) scale(1.04)}
+.ch-blur3{display:inline-block;filter:blur(8.5px);opacity:0.42;transform:translateY(7px) scale(1.08)}
+.tw-caret{display:inline-block;font-style:normal;font-weight:400;color:#FDFEFE;margin-left:3px;text-shadow:0 0 12px #5CE1E6}
+.tw-done{filter:blur(0px)}
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script>
+window.renderTH = function(cfg, phase) {
+  const phCls = phase === 'A' ? 'phase-a' : 'phase-b';
+  const imgSrc = 'snapshots_tahap2/raw_th/' + cfg.code + '_' + phase.toLowerCase() + '.jpg';
+  let html = '';
+
+  if (cfg.mode === 'clean') {
+    html = `
+      <img class="vid-sharp ${phCls}" src="${imgSrc}">
+    `;
+  } else if (cfg.mode === 'right-glow') {
+    html = `
+      <img class="vid-sharp ${phCls}" src="${imgSrc}">
+      <img class="vid-right-dof ${phCls}" src="${imgSrc}">
+      <div class="right-stage">
+        <div class="right-stack">
+          <div class="rg-line1">${cfg.line1}</div>
+          <div class="rg-line2">${cfg.line2Html}</div>
+          <div class="rg-line3 ${phCls}">${cfg.line3}</div>
+        </div>
+      </div>
+    `;
+  } else {
+    html = `
+      <img class="vid-center-dof ${phCls}" src="${imgSrc}">
+      <div class="center-vignette"></div>
+      <div class="center-stage">
+        <div class="headline-stack">
+          <div class="line1-pill ${phCls}">${cfg.line1}</div>
+          <div class="stabilo-box">${cfg.line2Html}</div>
+        </div>
+      </div>
+    `;
+  }
+  document.getElementById('frame').innerHTML = html;
+  const imgs = [...document.querySelectorAll('img')];
+  return Promise.all(imgs.map(im => im.complete ? Promise.resolve() : new Promise(r => { im.onload = r; im.onerror = r; })));
+};
+</script>
+</body>
+</html>

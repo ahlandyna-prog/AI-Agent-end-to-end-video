@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>TC-032 Level 3 — Kebun Hubungan Lookbook & Scene Renderer</title>
+<style>
+  @font-face { font-family: 'Poppins'; font-weight: 400; src: url('./fonts/Poppins-Regular.ttf') format('truetype'); }
+  @font-face { font-family: 'Poppins'; font-weight: 500; src: url('./fonts/Poppins-Medium.ttf') format('truetype'); }
+  @font-face { font-family: 'Poppins'; font-weight: 600; src: url('./fonts/Poppins-SemiBold.ttf') format('truetype'); }
+  @font-face { font-family: 'Poppins'; font-weight: 700; src: url('./fonts/Poppins-Bold.ttf') format('truetype'); }
+  @font-face { font-family: 'Plus Jakarta Sans'; font-weight: 700; src: url('./fonts/PlusJakartaSans-Bold.ttf') format('truetype'); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px; height: 1080px;
+    overflow: hidden;
+    background: #0E1329;
+    font-family: 'Poppins', sans-serif;
+  }
+  #stage {
+    position: relative;
+    width: 1920px; height: 1080px;
+    overflow: hidden;
+  }
+  svg {
+    width: 1920px; height: 1080px;
+    display: block;
+    overflow: hidden;
+  }
+  svg text {
+    font-family: 'Poppins', sans-serif;
+    -webkit-font-smoothing: subpixel-antialiased;
+    text-rendering: optimizeLegibility;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <svg id="scene" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+<script>
+  window.__errs = [];
+  window.addEventListener('error', (e) => window.__errs.push(String(e.message || e)));
+</script>
+<script src="./tc032_kit.js"></script>
+<script src="./lookbook_scenes.js"></script>
+<script>
+  window.renderPlate = async function(plateId) {
+    await document.fonts.ready;
+    await Promise.all([
+      document.fonts.load('400 14px "Poppins"'),
+      document.fonts.load('500 14px "Poppins"'),
+      document.fonts.load('600 16px "Poppins"')
+    ]);
+    const fn = window.TC032_LOOKBOOK && window.TC032_LOOKBOOK[plateId];
+    if (!fn) throw new Error('Unknown plateId: ' + plateId);
+    fn();
+
+    // Run automated DOM audits on characters, text overlaps, brackets, and safe margins
+    const svg = document.getElementById('scene');
+    const charStrokes = [];
+    svg.querySelectorAll('[data-is-char="1"] [stroke]').forEach((el) => {
+      const sw = el.getAttribute('stroke');
+      if (sw && sw !== 'none') charStrokes.push(el.tagName + ':' + sw);
+    });
+
+    const texts = Array.from(svg.querySelectorAll('text')).map((t) => {
+      const r = t.getBoundingClientRect();
+      return {
+        text: t.textContent || '',
+        x: Math.round(r.left), y: Math.round(r.top),
+        x2: Math.round(r.right), y2: Math.round(r.bottom),
+        w: Math.round(r.width), h: Math.round(r.height)
+      };
+    });
+
+    const brackets = texts.filter((t) => /[\[\]]/.test(t.text)).map((t) => t.text);
+    const overlaps = [];
+    for (let i = 0; i < texts.length; i++) {
+      for (let j = i + 1; j < texts.length; j++) {
+        const a = texts[i], b = texts[j];
+        if (a.w === 0 || b.w === 0) continue;
+        const ox = Math.min(a.x2, b.x2) - Math.max(a.x, b.x);
+        const oy = Math.min(a.y2, b.y2) - Math.max(a.y, b.y);
+        if (ox > 0 && oy > 0) {
+          overlaps.push(`${a.text} <-> ${b.text}`);
+        }
+      }
+    }
+
+    const charBoxes = Array.from(svg.querySelectorAll('[data-is-char="1"]')).map((el) => {
+      const r = el.getBoundingClientRect();
+      return { el, x: Math.round(r.left), y: Math.round(r.top), x2: Math.round(r.right), y2: Math.round(r.bottom), w: Math.round(r.width), h: Math.round(r.height) };
+    }).filter((c) => c.w > 10 && c.h > 10 && c.w < 900);
+
+    Array.from(svg.querySelectorAll('text')).forEach((tEl) => {
+      const txt = (tEl.textContent || '').trim();
+      if (!txt) return;
+      const tr = tEl.getBoundingClientRect();
+      if (tr.width < 2 || tr.height < 2) return;
+      for (const ch of charBoxes) {
+        if (ch.el.contains(tEl)) continue;
+        const ox = Math.min(Math.round(tr.right), ch.x2 - 6) - Math.max(Math.round(tr.left), ch.x + 6);
+        const oy = Math.min(Math.round(tr.bottom), ch.y2 - 6) - Math.max(Math.round(tr.top), ch.y + 6);
+        if (ox > 2 && oy > 2) {
+          overlaps.push(`char_text_overlap:${txt}`);
+        }
+      }
+    });
+
+    const clipped = texts.filter((t) => t.x < 0 || t.y < 0 || t.x2 > 1920 || t.y2 > 1080).map((t) => t.text);
+
+    return {
+      plateId,
+      charStrokeCount: charStrokes.length,
+      charStrokes: charStrokes.slice(0, 5),
+      bracketCount: brackets.length,
+      overlapCount: overlaps.length,
+      overlaps: overlaps.slice(0, 8),
+      clipped,
+      errs: window.__errs
+    };
+  };
+</script>
+</body>
+</html>

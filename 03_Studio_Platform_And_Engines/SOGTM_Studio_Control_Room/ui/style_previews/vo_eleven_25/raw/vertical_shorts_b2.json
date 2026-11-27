@@ -1,0 +1,37 @@
+{
+  "text": "Tunggu dulu! Cek tiga sisi kinerja, saring dengan empat pertanyaan bukti, lalu kunci garis dasarmu!",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 6.084,
+  "char_count": 99,
+  "starts": [
+    0.0,
+    0.104,
+    0.151,
+    0.174,
+    0.209,
+    0.244,
+    0.29,
+    0.325,
+    0.36,
+    0.43,
+    0.476,
+    0.627,
+    0.697,
+    0.836,
+    0.894,
+    0.964,
+    0.998,
+    1.045,
+    1.068,
+    1.126
+  ],
+  "ends": [
+    5.573,
+    5.631,
+    5.689,
+    5.84,
+    6.084
+  ]
+}

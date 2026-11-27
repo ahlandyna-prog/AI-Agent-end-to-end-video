@@ -1,0 +1,61 @@
+{
+  "unit_kerja": "School of Go-To-Market",
+  "nomor_akun": "T752E25/51505001/58192F",
+  "nama_kegiatan": "Pelatihan dan Sertifikasi The Open Group Architecture Framework (TOGAF) V10 batch 2",
+  "total_anggaran": "Rp14,750,000,- (Empat Belas Juta Tujuh Ratus Lima Puluh Ribu Rupiah)",
+  "saat_penggunaan": "Triwulan 2 2026",
+  "dasar_penggunaan": "1. Menunjuk Nota Dinas SM HC STRATEGIC PARTNER II tanggal 27 Februari 2026 nomor C.Tel.29/PS 000/HCSP-A1020000/2026 tentang Permohonan Dukungan untuk Pemenuhan Program Development Karyawan.\n2. Terminal Learning Objective (TLO) yaitu Mampu merancang dan mengimplementasikan arsitektur perusahaan yang efektif, menggunakan kerangka kerja dan metodologi standar industri terkini, sehingga dapat menghasilkan arsitektur yang mendukung keselarasan TOGAF, efisiensi operasional, dan integrasi teknologi yang optimal.\n3. Pelatihan dan sertifikasi dilakukan secara offline",
+  "items": [
+    {
+      "no": "1",
+      "nama": "Biaya SPPD peserta (Bandung -> Jakarta)",
+      "qty": "",
+      "satuan_qty": "",
+      "freq": "",
+      "satuan_freq": "",
+      "harga_satuan": "",
+      "total_harga": ""
+    },
+    {
+      "no": "",
+      "nama": "Tarif Transport",
+      "qty": "5",
+      "satuan_qty": "orang",
+      "freq": "1",
+      "satuan_freq": "event",
+      "harga_satuan": "500,000",
+      "total_harga": "2,500,000"
+    },
+    {
+      "no": "",
+      "nama": "Biaya Harian",
+      "qty": "5",
+      "satuan_qty": "peserta",
+      "freq": "4,5",
+      "satuan_freq": "hari",
+      "harga_satuan": "500,000",
+      "total_harga": "11,250,000"
+    },
+    {
+      "no": "",
+      "nama": "Tarif Taxi",
+      "qty": "5",
+      "satuan_qty": "peserta",
+      "freq": "1",
+      "satuan_freq": "event",
+      "harga_satuan": "200,000",
+      "total_harga": "1,000,000"
+    }
+  ],
+  "total_angka": "14,750,000",
+  "kota_tanggal": "Bandung, 4 Maret 2026",
+  "jabatan_pengaju": "OFFICER 2 PLANNING & SUPPORT",
+  "nama_pengaju": "CORAIMA AJENG HAPSARI",
+  "nik_pengaju": "950351",
+  "jabatan_pemroses": "PGS MANAGER PLANNING AND SUPPORT GO-TO-MARKET",
+  "nama_pemroses": "KARTIKA DWI AYUNINGTIAS",
+  "nik_pemroses": "870037",
+  "jabatan_penyetuju": "SENIOR MANAGER SCHOOL OF GO-TO-MARKET",
+  "nama_penyetuju": "RONNY RAHMAT HIDAYAT",
+  "nik_penyetuju": "720284"
+}

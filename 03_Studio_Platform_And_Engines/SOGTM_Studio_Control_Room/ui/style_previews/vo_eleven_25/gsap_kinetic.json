@@ -1,0 +1,30 @@
+{
+  "style_id": "gsap_kinetic",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "voice_name": "Agus (ElevenLabs ID Story)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Keputusan Saringan Tren pada Kasus NusaNet",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/gsap_kinetic.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Aktivasi Diteruskan",
+      "tts": "Pada kasus NusaNet, tren aktivasi cepat diteruskan sambil mencari bukti tambahan.",
+      "sub": "aktivasi cepat diteruskan sambil mencari bukti",
+      "slot_dur": 5.0,
+      "spoken_dur": 3.533,
+      "raw_eleven_dur": 3.715
+    },
+    {
+      "babak": 2,
+      "label": "Pantau & Catat",
+      "tts": "Asisten virtual hanya dipantau, kenaikan biaya hidup dicatat, dan tulis alasan setiap keputusan.",
+      "sub": "asisten virtual dipantau dan tulis alasan keputusan",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.593,
+      "raw_eleven_dur": 4.876
+    }
+  ]
+}

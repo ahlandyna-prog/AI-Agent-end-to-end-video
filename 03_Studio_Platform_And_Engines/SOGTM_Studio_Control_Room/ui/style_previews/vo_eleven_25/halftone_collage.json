@@ -1,0 +1,30 @@
+{
+  "style_id": "halftone_collage",
+  "voice_id": "WwYTGZjDYP0WzvTp4vRz",
+  "voice_name": "Lani (ElevenLabs ID Warm)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Langkah 3B: Kondisi Karyawan Global (20% Engagement & 40% Stres)",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/halftone_collage.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Kondisi Karyawan",
+      "tts": "Keterlibatan karyawan global hanya dua puluh persen, dan empat puluh persen mengalami banyak stres.",
+      "sub": "keterlibatan 20 persen dan 40 persen mengalami stres",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.494,
+      "raw_eleven_dur": 4.923
+    },
+    {
+      "babak": 2,
+      "label": "Pertanyaan Awal",
+      "tts": "Karena itu, alat baru saja tidak cukup; perlakukan angka global sebagai pertanyaan awal.",
+      "sub": "perlakukan angka global sebagai pertanyaan awal",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.486,
+      "raw_eleven_dur": 4.969
+    }
+  ]
+}

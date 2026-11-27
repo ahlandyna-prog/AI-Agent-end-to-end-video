@@ -1,0 +1,37 @@
+{
+  "text": "Langkah pertama, kenali tiga sisi kinerja: sisi organisasi, operasional, dan karyawan.",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.83,
+  "char_count": 86,
+  "starts": [
+    0.0,
+    0.104,
+    0.151,
+    0.186,
+    0.221,
+    0.267,
+    0.313,
+    0.337,
+    0.372,
+    0.406,
+    0.441,
+    0.488,
+    0.557,
+    0.662,
+    0.743,
+    0.894,
+    0.929,
+    0.952,
+    0.987,
+    1.033
+  ],
+  "ends": [
+    4.54,
+    4.586,
+    4.656,
+    4.737,
+    4.83
+  ]
+}

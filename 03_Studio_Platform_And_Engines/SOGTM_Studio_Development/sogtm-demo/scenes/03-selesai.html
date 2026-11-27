@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8"><title>03 sogtm-outro</title></head><body style="margin:0"><canvas id="c"></canvas>
+<script src="lib.js"></script>
+<script>
+// Scene 3: Clean SOGTM Studio Outro on Deep Navy (#15254E) with Cyan/Teal Checkmark & Solid "Sampai Jumpa!" Capsule.
+window.EVENTS = [{ name: 'check.complete', t: 0.90 }, { name: 'pill.outro', t: 1.08 }];
+
+scene(2.5, t => {
+  const bg = ctx.createLinearGradient(0, 0, W, H);
+  bg.addColorStop(0, NAVY);
+  bg.addColorStop(1, NAVY_MID);
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, W, H);
+
+  drawDotGrid(0.08, '#5CE1E6', 36 + (t / 2.5) * 14);
+  drawStepper(3, ease(prog(t, 0.05, 0.45)), false);
+
+  const push = 1 + 0.03 * easeIO(t / 2.5);
+  ctx.save();
+  ctx.translate(W / 2, H * 0.46);
+  ctx.scale(push, push);
+  ctx.translate(-W / 2, -H * 0.46);
+
+  // Cyan-Teal Progress Ring
+  const ring = ease(prog(t, 0.14, 0.98));
+  ctx.lineWidth = 16;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.strokeStyle = CYAN;
+  ctx.beginPath();
+  ctx.arc(W / 2, 410, 112, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * ring);
+  ctx.stroke();
+
+  // Crisp White Self-Drawing Checkmark
+  const tick = ease(prog(t, 0.78, 1.32));
+  const pts = [[W / 2 - 48, 414], [W / 2 - 10, 452], [W / 2 + 54, 372]];
+  if (tick > 0) {
+    const a = Math.min(1, tick * 2), b = Math.max(0, tick * 2 - 1);
+    ctx.strokeStyle = WHITE;
+    ctx.beginPath();
+    ctx.moveTo(...pts[0]);
+    ctx.lineTo(pts[0][0] + (pts[1][0] - pts[0][0]) * a, pts[0][1] + (pts[1][1] - pts[0][1]) * a);
+    if (b > 0) ctx.lineTo(pts[1][0] + (pts[2][0] - pts[1][0]) * b, pts[1][1] + (pts[2][1] - pts[1][1]) * b);
+    ctx.stroke();
+  }
+
+  // Official SOGTM Outro Capsule: Solid #FFFFFF fill, stroke: none, "Sampai Jumpa!"
+  const pp = backOut(prog(t, 1.05, 1.55), 1.24);
+  const ap = clamp(prog(t, 1.05, 1.32));
+  if (ap > 0) {
+    ctx.save();
+    ctx.globalAlpha = ap;
+    ctx.translate(W / 2, 650);
+    ctx.scale(pp, pp);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath();
+    ctx.roundRect(-255, -46, 510, 92, 46);
+    ctx.fill();
+    ctx.fillStyle = NAVY;
+    ctx.font = `700 48px ${FONT}`;
+    ctx.letterSpacing = '1.5px';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('Sampai Jumpa!', 0, 2);
+    ctx.restore();
+  }
+
+  const subA = ease(prog(t, 1.35, 1.85));
+  ctx.globalAlpha = subA;
+  ctx.fillStyle = SLATE;
+  ctx.font = `500 26px ${FONT}`;
+  ctx.textAlign = 'center';
+  ctx.fillText('SOGTM Studio Development · Siap LMS 1080p & 4K', W / 2, 756 + (1 - subA) * 16);
+  ctx.restore();
+  drawCapCutSubtitle('siap unggah ke LMS resolusi 1080p dan 4K', ease(prog(t, 0.90, 1.35)));
+});
+</script></body></html>

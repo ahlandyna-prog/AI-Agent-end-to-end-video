@@ -1,0 +1,9 @@
+{
+  "name": "lumenstick-animation-studio",
+  "version": "1.0.0",
+  "description": "Lumenstick Studio Unified Animation Suite (2D Vintage Three.js Toon, Vox-Style Remotion Paper Collage, 2D Modern Rim-Lit Stickman, and Animation Studio Setup + Audio/Caption/Thumbnail Toolkit).",
+  "author": {
+    "name": "Lumenstick Studio"
+  },
+  "license": "MIT"
+}

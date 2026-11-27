@@ -1,0 +1,142 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/macbookpro/.nurropro/cache/whisper/ggml-large-v3-turbo.bin",
+		"language": "id",
+		"translate": false
+	},
+	"result": {
+		"language": "id"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:07,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 7060
+			},
+			"text": " Seluruh proses ini, mulai dari identifikasi jenis kesenjangan, analisis lintas instrumen komunikasi dan tetap muka,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,420",
+				"to": "00:00:12,320"
+			},
+			"offsets": {
+				"from": 7420,
+				"to": 12320
+			},
+			"text": " hingga penilaian kelayakan opsi, pada akhirnya dituangkan dalam satu laporan rekomendasi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,320",
+				"to": "00:00:17,200"
+			},
+			"offsets": {
+				"from": 12320,
+				"to": 17200
+			},
+			"text": " yang merangkum kesenjangan yang ditemukan, prioritasnya, opsi penutupan yang diajukan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,560",
+				"to": "00:00:19,680"
+			},
+			"offsets": {
+				"from": 17560,
+				"to": 19680
+			},
+			"text": " serta penilaian kelayakan dan dampaknya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,180",
+				"to": "00:00:24,500"
+			},
+			"offsets": {
+				"from": 20180,
+				"to": 24500
+			},
+			"text": " Laporan ini disusun dengan tanggung jawab penuh atas simpulan dan rekomendasi yang diajukan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,500",
+				"to": "00:00:31,360"
+			},
+			"offsets": {
+				"from": 24500,
+				"to": 31360
+			},
+			"text": " siap disampaikan langsung kepada pelanggan atau organisasi sebagai keluaran akhir dari keseluruhan proses analisis."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,000",
+				"to": "00:00:36,120"
+			},
+			"offsets": {
+				"from": 32000,
+				"to": 36120
+			},
+			"text": " Rekomendasi penutupan kesenjangan yang baik menerjemahkan temuan menjadi opsi konkret,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,420",
+				"to": "00:00:40,620"
+			},
+			"offsets": {
+				"from": 36420,
+				"to": 40620
+			},
+			"text": " dinilai kelayakannya dari sisi biaya, kesiapan, dan dampak terhadap pelanggan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,940",
+				"to": "00:00:43,580"
+			},
+			"offsets": {
+				"from": 40940,
+				"to": 43580
+			},
+			"text": " lalu dirangkum dalam laporan yang siap ditindak lanjuti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,100",
+				"to": "00:00:45,400"
+			},
+			"offsets": {
+				"from": 44100,
+				"to": 45400
+			},
+			"text": " Sampai jumpa di video lainnya."
+		}
+	]
+}

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-Regular.ttf');font-weight:400;font-style:normal}
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-Medium.ttf');font-weight:500;font-style:normal}
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-SemiBold.ttf');font-weight:600;font-style:normal}
+@font-face{font-family:'Poppins';src:url('assets/fonts/Poppins-Bold.ttf');font-weight:700;font-style:normal}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;font-family:'Poppins',sans-serif;font-kerning:normal;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+#frame{position:relative;width:1920px;height:1080px;overflow:hidden;background:transparent;perspective:1100px}
+.center-stage{position:absolute;left:50%;top:57%;width:1620px;text-align:center;will-change:transform,filter,opacity}
+.headline-stack{display:inline-flex;flex-direction:column;align-items:center;gap:14px}
+.line1-pill{display:inline-block;padding:8px 30px;border-radius:12px;background:rgba(31,40,85,0.86);border:1.5px solid rgba(92,225,230,0.30);box-shadow:0 4px 12px rgba(14,19,41,0.16);text-shadow:none;font-size:44px;font-weight:400;line-height:1.22;letter-spacing:0.034em;font-kerning:normal;color:#FDFEFE;will-change:transform}
+.stabilo-box{display:inline-block;padding:8px 32px;border-radius:12px;background:linear-gradient(90deg, rgba(39,150,163,0.95) 0%, rgba(52,175,188,0.93) 100%);box-shadow:0 4px 12px rgba(14,19,41,0.16);text-shadow:none;font-size:47px;font-weight:400;line-height:1.22;letter-spacing:0.034em;font-kerning:normal;color:#FDFEFE;will-change:transform}
+.right-stage{position:absolute;left:1135px;top:49%;width:710px;text-align:left;will-change:transform,filter,opacity}
+.right-stack{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.rg-line1{font-size:47px;font-weight:400;line-height:1.18;letter-spacing:0.034em;font-kerning:normal;color:#FDFEFE;text-shadow:0 2px 6px rgba(14,19,41,0.34);will-change:transform}
+.rg-line2{display:inline-block;padding:6px 24px;border-radius:10px;background:rgba(31,40,85,0.88);border-left:5px solid #5CE1E6;box-shadow:0 4px 12px rgba(14,19,41,0.18);text-shadow:none;font-size:45px;font-weight:400;line-height:1.20;letter-spacing:0.034em;font-kerning:normal;color:#5CE1E6;will-change:transform}
+.rg-line3{font-size:47px;font-weight:400;line-height:1.18;letter-spacing:0.034em;font-kerning:normal;color:#FDFEFE;text-shadow:0 2px 6px rgba(14,19,41,0.34);will-change:transform}
+.ch{display:inline-block;margin-right:0.018em}
+.ch-space{display:inline-block;width:0.34em}
+.fw-reg{font-weight:400;font-style:normal}
+.fw-sb{font-weight:600;font-style:normal}
+.fw-reg-it{font-weight:400;font-style:italic;padding-right:0.022em}
+.fw-sb-it{font-weight:600;font-style:italic;padding-right:0.024em}
+.tw-caret{display:inline-block;font-style:normal;font-weight:400;color:#FDFEFE;margin-left:4px;text-shadow:none}
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script>
+function clamp01(v){return Math.max(0,Math.min(1,v))}
+function smoothstep(a,b,x){const t=clamp01((x-a)/(b-a));return t*t*(3-2*t);}
+
+// Renders an array of styled segments [{ text, cls: 'fw-reg' | 'fw-sb' | 'fw-reg-it' | 'fw-sb-it' }]
+// character by character with per-character Gaussian blur + typewriter reveal + clean tracking (zero touching/overlapping)!
+function renderTypedSpans(segments, prog) {
+  const flatChars = [];
+  for (let s = 0; s < segments.length; s++) {
+    const seg = segments[s];
+    const arr = [...seg.text];
+    for (let k = 0; k < arr.length; k++) {
+      flatChars.push({ ch: arr[k], cls: seg.cls || 'fw-reg' });
+    }
+  }
+  const total = flatChars.length;
+  const exactIdx = prog * (total + 3.2);
+  const limit = Math.min(total, Math.ceil(exactIdx));
+  let out = '';
+  for (let i = 0; i < limit; i++) {
+    const item = flatChars[i];
+    if (item.ch === ' ') {
+      out += '<span class="ch-space">&nbsp;</span>';
+      continue;
+    }
+    const age = exactIdx - i; // 0 = newly typed (gaussian blur), >= 3.2 = sharp
+    const blurPx = Math.max(0, (1 - clamp01(age / 3.2)) * 9.5).toFixed(2);
+    const op = clamp01(0.22 + (age / 2.6) * 0.78).toFixed(3);
+    const ty = Math.max(0, (1 - clamp01(age / 3.0)) * 7.5).toFixed(1);
+    out += '<span class="ch ' + item.cls + '" style="filter:blur(' + blurPx + 'px);opacity:' + op + ';transform:translateY(' + ty + 'px)">' + item.ch + '</span>';
+  }
+  if (prog > 0.02 && prog < 0.98) {
+    out += '<span class="tw-caret">|</span>';
+  }
+  return out;
+}
+
+window.seekTHOverlay = function(cfg, t, dur) {
+  const tStart1 = cfg.tStartL1 !== undefined ? cfg.tStartL1 : 0.28;
+  const tStart2 = cfg.tStartL2 !== undefined ? cfg.tStartL2 : 1.45;
+  const tStart3 = cfg.tStartL3 !== undefined ? cfg.tStartL3 : 2.65;
+  const activeEnd = cfg.tExit !== undefined ? cfg.tExit : Math.min(dur - 0.18, Math.max(3.45, dur * 0.78));
+
+  const enterP = smoothstep(Math.max(0.05, tStart1 - 0.12), tStart1 + 0.42, t);
+  const exitP = 1 - smoothstep(activeEnd - 0.65, activeEnd, t);
+  const masterAlpha = Math.min(enterP, exitP);
+
+  if (masterAlpha <= 0.01) {
+    document.getElementById('frame').innerHTML = '';
+    return Promise.resolve();
+  }
+
+  // Rack-Focus Blur on Foreground Text:
+  const entryFocusBlur = (1 - smoothstep(Math.max(0.05, tStart1 - 0.12), tStart1 + 0.48, t)) * 8.0;
+  const pullBackToSubjBlur = smoothstep(activeEnd - 0.90, activeEnd, t) * 7.5;
+  const stageBlurPx = (entryFocusBlur + pullBackToSubjBlur).toFixed(2);
+
+  // 2.5D Parallax Counter-Movement (Pure Linear Horizontal Track with locked Y = 0, ZERO sinusoidal wobble!)
+  const normT = t / Math.max(1, dur);
+  const parX = (14 - 28 * normT).toFixed(2);
+  const parY = '0.00';
+  const parScale = (1.04 - 0.04 * smoothstep(tStart1 - 0.10, tStart1 + 0.55, t) + 0.03 * smoothstep(activeEnd - 0.80, activeEnd, t)).toFixed(4);
+
+  const l1ShiftX = ( (0.5 - normT) * 8 ).toFixed(2);
+  const l2ShiftX = ( (normT - 0.5) * 12 ).toFixed(2);
+  const l3ShiftX = ( (0.5 - normT) * 6 ).toFixed(2);
+
+  const d1 = cfg.durL1 || 1.15;
+  const d2 = cfg.durL2 || 1.35;
+  const d3 = cfg.durL3 || 1.05;
+
+  const typeL1 = clamp01((t - tStart1) / d1);
+  const typeL2 = clamp01((t - tStart2) / d2);
+  const typeL3 = clamp01((t - tStart3) / d3);
+
+  if (cfg.mode === 'center-stabilo') {
+    const l1Html = renderTypedSpans(cfg.line1Spans, typeL1);
+    const l2Html = typeL2 > 0.01 ? renderTypedSpans(cfg.line2Spans, typeL2) : '';
+    const l2Op = typeL2 > 0.01 ? clamp01(typeL2 * 4).toFixed(3) : '0';
+    document.getElementById('frame').innerHTML = `
+      <div class="center-stage" style="opacity:${masterAlpha.toFixed(3)};filter:blur(${stageBlurPx}px);transform:translate3d(calc(-50% + ${parX}px), calc(-50% + ${parY}px), 0) scale(${parScale})">
+        <div class="headline-stack">
+          <div class="line1-pill" style="transform:translateX(${l1ShiftX}px)">${l1Html}</div>
+          <div class="stabilo-box" style="opacity:${l2Op};transform:translateX(${l2ShiftX}px)">${l2Html}</div>
+        </div>
+      </div>
+    `;
+  } else if (cfg.mode === 'right-glow') {
+    const l1Html = renderTypedSpans(cfg.line1Spans, typeL1);
+    const l2Html = typeL2 > 0.01 ? renderTypedSpans(cfg.line2Spans, typeL2) : '';
+    const l3Html = typeL3 > 0.01 ? renderTypedSpans(cfg.line3Spans, typeL3) : '';
+    const l2Op = typeL2 > 0.01 ? clamp01(typeL2 * 4).toFixed(3) : '0';
+    const l3Op = typeL3 > 0.01 ? clamp01(typeL3 * 4).toFixed(3) : '0';
+    document.getElementById('frame').innerHTML = `
+      <div class="right-stage" style="opacity:${masterAlpha.toFixed(3)};filter:blur(${stageBlurPx}px);transform:translate3d(${parX}px, calc(-50% + ${parY}px), 0) scale(${parScale})">
+        <div class="right-stack">
+          <div class="rg-line1" style="transform:translateX(${l1ShiftX}px)">${l1Html}</div>
+          <div class="rg-line2" style="opacity:${l2Op};transform:translateX(${l2ShiftX}px)">${l2Html}</div>
+          <div class="rg-line3" style="opacity:${l3Op};transform:translateX(${l3ShiftX}px)">${l3Html}</div>
+        </div>
+      </div>
+    `;
+  }
+  return Promise.resolve();
+};
+</script>
+</body>
+</html>

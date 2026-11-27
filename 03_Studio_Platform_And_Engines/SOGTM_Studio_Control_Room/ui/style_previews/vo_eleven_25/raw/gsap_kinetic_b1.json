@@ -1,0 +1,37 @@
+{
+  "text": "Pada kasus NusaNet, tren aktivasi cepat diteruskan sambil mencari bukti tambahan.",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 3.715,
+  "char_count": 81,
+  "starts": [
+    0.0,
+    0.058,
+    0.128,
+    0.174,
+    0.221,
+    0.255,
+    0.29,
+    0.348,
+    0.395,
+    0.453,
+    0.476,
+    0.522,
+    0.546,
+    0.592,
+    0.639,
+    0.708,
+    0.778,
+    0.917,
+    0.975,
+    0.998
+  ],
+  "ends": [
+    3.402,
+    3.448,
+    3.529,
+    3.634,
+    3.715
+  ]
+}

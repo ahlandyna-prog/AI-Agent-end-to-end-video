@@ -1,0 +1,431 @@
+{
+  "_catatan": "Katalog preset kebutuhan. Harga sengaja dikosongkan (harga_satuan null) sampai dokumen norma biaya tersedia; harga_terakhir hanya rekaman angka yang pernah dipakai, lengkap dengan sumbernya, untuk bahan pembanding — bukan tarif yang berlaku. Lihat references/preset.md.",
+  "_versi": "2026-10-02 (norma biaya v3.0 dimasukkan)",
+  "penandatangan": {
+    "learning-devt": {
+      "nama_unit": "Learning Development Product & Service",
+      "pengaju": {
+        "nama": "HERJUNA DONY AP.",
+        "nik": "930224",
+        "jabatan": "OFFICER 1 LEARNING DEVELOPMENT PRODUCT & SERVICE"
+      },
+      "pemroses": {
+        "nama": "IRMA RACHMAWATI HARIRI",
+        "nik": "850170",
+        "jabatan": "MANAGER LEARNING DEVELOPMENT PRODUCT & SERVICE"
+      },
+      "penyetuju": {
+        "nama": "RONNY RAHMAT HIDAYAT",
+        "nik": "720284",
+        "jabatan": "SM SCHOOL OF GO-TO-MARKET (GTM)"
+      },
+      "jk_jabatan_singkat": {
+        "pengaju": "OFF 1 LEARNING DEVT PRODUCT & SERVICE",
+        "pemroses": "MANAGER LEARNING DEVT PRODUCT & SERVICE",
+        "penyetuju": "SENIOR MANAGER SCHOOL OF GO-TO-MARKET (GTM)"
+      },
+      "nama_di_jk": {
+        "pemroses": "IRMA R. HARRIRI"
+      },
+      "sumber": "FK B2B ICTCo 29 Sep 2026; JK Video HPL Part 2 12 Jun 2026"
+    },
+    "planning-support": {
+      "nama_unit": "Planning & Support Go-To-Market",
+      "pengaju": {
+        "nama": "CORAIMA AJENG HAPSARI",
+        "nik": "950351",
+        "jabatan": "OFFICER 1 PLANNING & SUPPORT"
+      },
+      "pemroses": {
+        "nama": "KARTIKA DWI AYUNINGTIAS",
+        "nik": "870037",
+        "jabatan": "PGS MANAGER PLANNING AND SUPPORT GO-TO-MARKET",
+        "catatan": "Dikonfirmasi pengguna 2 Okt 2026: masih Kartika"
+      },
+      "penyetuju": {
+        "nama": "RONNY RAHMAT HIDAYAT",
+        "nik": "720284",
+        "jabatan": "SENIOR MANAGER SCHOOL OF GO-TO-MARKET",
+        "catatan": "Dikonfirmasi pengguna 2 Okt 2026: masih Ronny"
+      },
+      "pemroses_alternatif": {
+        "nama": "DENNY KUSTONO",
+        "nik": "720396",
+        "jabatan": "MGR PLANNING AND SUPPORT GO-TO-MARKET",
+        "catatan": "muncul pada JK SAM Feb 2026; per Okt 2026 posisinya dipegang Kartika"
+      },
+      "sumber": "FK TOGAF batch 2 4 Mar 2026; JK SAM Development Feb 2026; dikonfirmasi pengguna 2 Okt 2026"
+    }
+  },
+  "preset": {
+    "konsumsi-event": {
+      "nama": "Konsumsi kegiatan (bangmat, workshop, diskusi, FGD)",
+      "pemicu": [
+        "bangmat",
+        "pengembangan materi",
+        "workshop",
+        "diskusi",
+        "fgd",
+        "focus group",
+        "coaching clinic",
+        "konsumsi"
+      ],
+      "dokumen": "FK",
+      "template": "template-fk.docx",
+      "unit": "learning-devt",
+      "parameter": [
+        {
+          "nama": "jumlah_hari",
+          "tanya": "Kegiatannya berapa hari?"
+        },
+        {
+          "nama": "jumlah_peserta",
+          "tanya": "Berapa orang peserta (termasuk panitia yang ikut makan)?"
+        },
+        {
+          "nama": "band_peserta",
+          "tanya": "Peserta band posisi berapa, dan ini program reguler atau Leadership? (Reguler BP VI-III = R1, Reguler BP II & I = R2, Leadership BP VI-III = L1, Leadership BP II & I = L2)",
+          "catatan": "Menentukan rentang norma — tidak ada defaultnya"
+        },
+        {
+          "nama": "lokasi",
+          "tanya": "Kegiatannya di kota apa?",
+          "bawaan": "Bandung",
+          "catatan": "Menentukan indeks lokasi untuk komponen konsumsi"
+        },
+        {
+          "nama": "pakai_goodie_bag",
+          "tanya": "Pakai goodie bag?",
+          "bawaan": true,
+          "catatan": "Ikut secara bawaan — dua dokumen terakhir (FK B2B ICTCo Sep 2026, JK SAM Feb 2026) sama-sama memakainya. Porsinya besar (Rp3.000.000 dari Rp7.500.000 pada contoh nyata), jadi selalu sebutkan di ringkasan supaya mudah dicoret kalau tidak dipakai."
+        }
+      ],
+      "items": [
+        {
+          "nama": "Snack Pagi",
+          "satuan": "Porsi",
+          "frekuensi": "{jumlah_hari}",
+          "kuantitas": "{jumlah_peserta}",
+          "harga_satuan": null,
+          "harga_terakhir": 75000,
+          "sumber": "FK B2B ICTCo, 29 Sep 2026",
+          "norma": "peserta.konsumsi",
+          "porsi_norma": 0.25,
+          "catatan": "Bagian dari satu komponen norma 'Konsumsi (Makan 1x, Snack 2x)' per orang/hari. Rentang normanya berlaku untuk JUMLAH ketiga baris, bukan per baris. porsi_norma membagi tarif gabungan; rasio 1:2:1 diambil dari FK B2B ICTCo, tidak diatur norma — boleh disesuaikan asal jumlahnya tetap di dalam rentang."
+        },
+        {
+          "nama": "Makan Siang",
+          "satuan": "Porsi",
+          "frekuensi": "{jumlah_hari}",
+          "kuantitas": "{jumlah_peserta}",
+          "harga_satuan": null,
+          "harga_terakhir": 150000,
+          "sumber": "FK B2B ICTCo, 29 Sep 2026",
+          "catatan": "Bagian dari satu komponen norma 'Konsumsi (Makan 1x, Snack 2x)' per orang/hari. Rentang normanya berlaku untuk JUMLAH ketiga baris, bukan per baris. porsi_norma membagi tarif gabungan; rasio 1:2:1 diambil dari FK B2B ICTCo, tidak diatur norma — boleh disesuaikan asal jumlahnya tetap di dalam rentang.",
+          "norma": "peserta.konsumsi",
+          "porsi_norma": 0.5
+        },
+        {
+          "nama": "Snack Sore",
+          "satuan": "Porsi",
+          "frekuensi": "{jumlah_hari}",
+          "kuantitas": "{jumlah_peserta}",
+          "harga_satuan": null,
+          "harga_terakhir": 75000,
+          "sumber": "FK B2B ICTCo, 29 Sep 2026",
+          "norma": "peserta.konsumsi",
+          "porsi_norma": 0.25,
+          "catatan": "Bagian dari satu komponen norma 'Konsumsi (Makan 1x, Snack 2x)' per orang/hari. Rentang normanya berlaku untuk JUMLAH ketiga baris, bukan per baris. porsi_norma membagi tarif gabungan; rasio 1:2:1 diambil dari FK B2B ICTCo, tidak diatur norma — boleh disesuaikan asal jumlahnya tetap di dalam rentang."
+        },
+        {
+          "nama": "Goodie Bag",
+          "satuan": "Paket",
+          "frekuensi": "1",
+          "kuantitas": "{jumlah_peserta}",
+          "harga_satuan": null,
+          "harga_terakhir": 200000,
+          "sumber": "FK B2B ICTCo, 29 Sep 2026; JK SAM Feb 2026",
+          "opsional": true,
+          "catatan": "Frekuensi selalu 1 walau kegiatan beberapa hari (satuan norma Orang/Event). TIDAK dikalikan indeks lokasi. Perhatikan: harga_terakhir Rp200.000 adalah batas atas R2 — untuk peserta R1 plafonnya Rp150.000.",
+          "norma": "peserta.goody_bag"
+        }
+      ],
+      "contoh_nyata": "FK Pengembangan Materi Program E-Learning B2B ICTCo — 1 hari, 15 orang, Rp7.500.000 (29 Sep 2026)",
+      "catatan_norma": "Norma menyatukan snack pagi + makan siang + snack sore sebagai SATU komponen 'Konsumsi (Makan 1x, Snack 2x)' per orang per hari. Hitung tarif gabungannya dulu dari rentang norma x indeks lokasi, baru dibagi ke tiga baris memakai porsi_norma. Membaca field `norma` per baris secara terpisah akan menghasilkan 3x plafon.",
+      "catatan_cakupan": "BELUM PASTI apakah bangmat tunduk pada norma peserta. Juklak mengatur penyelenggaraan learning event, sedangkan bangmat adalah sesi kerja penyusunan materi — pesertanya penyusun, bukan pembelajar. Ini mungkin justru kasus 'event yang karakteristiknya tidak tertampung paket biaya' (Pasal 9 ayat 4) yang boleh di-adjustment. Dugaan ini didukung fakta bahwa FK bangmat yang sudah ditandatangani konsisten di atas norma peserta. Hitung dari norma sebagai dasar, TAPI sebutkan keraguan ini ke pengguna — kalau ternyata Pasal 9(4) yang berlaku, angka hasil norma bisa di bawah kebutuhan riil katering."
+    },
+    "video-learning-jk": {
+      "nama": "Pengembangan video learning (HPL) — jalur normal",
+      "pemicu": [
+        "video hpl",
+        "video learning",
+        "hyper personalized learning",
+        "learning unit",
+        "konten video"
+      ],
+      "dokumen": "JK",
+      "template": "template-jk.docx",
+      "unit": "learning-devt",
+      "parameter": [
+        {
+          "nama": "jumlah_video",
+          "tanya": "Berapa judul video?"
+        },
+        {
+          "nama": "kompetensi",
+          "tanya": "Kompetensi apa saja, dan level berapa? (mis. TC-161 Solution Architect level 1-3)"
+        },
+        {
+          "nama": "durasi_menit",
+          "tanya": "Durasi per video berapa menit?",
+          "bawaan": 5
+        }
+      ],
+      "kolom_tabel": {
+        "kolom_2": "Kompetensi",
+        "kolom_3": "Level",
+        "kolom_4": "Modul / Judul Video",
+        "kolom_5": "Estimasi Durasi (menit)",
+        "kolom_6": "Harga Satuan (Rp)",
+        "kolom_7": "Total (Rp)"
+      },
+      "items": [
+        {
+          "nama": "{judul_video}",
+          "satuan": "video",
+          "harga_satuan": null,
+          "harga_terakhir": 1500000,
+          "sumber": "JK Video HPL Part 2, 12 Jun 2026",
+          "catatan": "per video durasi 5 menit"
+        }
+      ],
+      "spesifikasi_teknik": "sudah tersedia utuh di template (11 baris ketentuan baku + tautan aset + gambar contoh) — biarkan apa adanya",
+      "contoh_nyata": "JK Learning Unit HPL Demand Management — 35 video, Rp262.500.000 (12 Jun 2026)"
+    },
+    "video-learning-fk-freelance": {
+      "nama": "Pembuatan video learning lewat freelancer (kasus khusus)",
+      "pemicu": [
+        "video freelance",
+        "video lepas",
+        "fk video"
+      ],
+      "dokumen": "FK",
+      "template": "template-fk.docx",
+      "unit": "learning-devt",
+      "peringatan": "JALUR KHUSUS. Normalnya pengembangan video memakai JK dengan tarif per video, bukan FK per paket. FK dipakai hanya untuk membayar freelancer. Pastikan dulu ke pengguna bahwa memang ini yang dimaksud sebelum memakai preset ini.",
+      "parameter": [
+        {
+          "nama": "jumlah_paket",
+          "tanya": "Berapa paket?"
+        },
+        {
+          "nama": "video_per_paket",
+          "tanya": "Satu paket berisi berapa video?"
+        }
+      ],
+      "items": [
+        {
+          "nama": "Pembuatan Video Learning {topik} (1 Paket terdiri dari {video_per_paket} Video Learning)",
+          "satuan": "Paket",
+          "frekuensi": "1",
+          "kuantitas": "{jumlah_paket}",
+          "harga_satuan": null,
+          "harga_terakhir": 6000000,
+          "sumber": "FK Sugus Phase 2 (3 paket @12 video); FK Data Management & Analytic (1 paket @36 video, Rp18.000.000)",
+          "catatan": "setara Rp500.000/video pada kedua dokumen, tapi harga paket berbeda-beda menurut jumlah video"
+        }
+      ],
+      "contoh_nyata": "FK Pembuatan Video Kompetensi Data Protection Advisory dkk — 3 paket, Rp18.000.000"
+    },
+    "pelatihan-sppd-fk": {
+      "nama": "Pengiriman peserta pelatihan / sertifikasi (SPPD)",
+      "pemicu": [
+        "sppd",
+        "pelatihan",
+        "sertifikasi",
+        "training eksternal",
+        "kirim peserta",
+        "batch"
+      ],
+      "dokumen": "FK",
+      "template": "template-fk-sppd.docx",
+      "unit": "planning-support",
+      "parameter": [
+        {
+          "nama": "jumlah_peserta",
+          "tanya": "Berapa peserta yang dikirim?"
+        },
+        {
+          "nama": "jumlah_hari",
+          "tanya": "Berapa hari (boleh pecahan, mis. 4,5)?"
+        },
+        {
+          "nama": "rute",
+          "tanya": "Rute perjalanannya apa? (mis. Bandung -> Jakarta)"
+        }
+      ],
+      "dasar_penggunaan_pola": "Daftar bernomor, bukan satu kalimat. Butir baku:\n1. Nota dinas yang mendasari (nomor + tanggal)\n2. Terminal Learning Objective (TLO) pelatihannya\n3. Cara pelaksanaan (offline/online)",
+      "items": [
+        {
+          "nama": "Biaya SPPD peserta ({rute})",
+          "baris_kelompok": true
+        },
+        {
+          "nama": "Tarif Transport",
+          "qty": "{jumlah_peserta}",
+          "satuan_qty": "orang",
+          "freq": "1",
+          "satuan_freq": "event",
+          "harga_satuan": null,
+          "harga_terakhir": 500000,
+          "sumber": "FK TOGAF batch 2, 4 Mar 2026",
+          "norma": "pedoman_terpisah",
+          "catatan": "Tarif perjalanan dinas diatur Aturan Perjalanan Dinas — dokumen terpisah yang belum ada di skill ini. Tetap pakai penanda [harga — lihat Aturan Perjalanan Dinas]."
+        },
+        {
+          "nama": "Biaya Harian",
+          "qty": "{jumlah_peserta}",
+          "satuan_qty": "peserta",
+          "freq": "{jumlah_hari}",
+          "satuan_freq": "hari",
+          "harga_satuan": null,
+          "harga_terakhir": 500000,
+          "sumber": "FK TOGAF batch 2, 4 Mar 2026",
+          "catatan": "Tarif perjalanan dinas diatur Aturan Perjalanan Dinas — dokumen terpisah yang belum ada di skill ini. Tetap pakai penanda [harga — lihat Aturan Perjalanan Dinas].",
+          "norma": "pedoman_terpisah"
+        },
+        {
+          "nama": "Tarif Taxi",
+          "qty": "{jumlah_peserta}",
+          "satuan_qty": "peserta",
+          "freq": "1",
+          "satuan_freq": "event",
+          "harga_satuan": null,
+          "harga_terakhir": 200000,
+          "sumber": "FK TOGAF batch 2, 4 Mar 2026",
+          "norma": "pedoman_terpisah",
+          "catatan": "Tarif perjalanan dinas diatur Aturan Perjalanan Dinas — dokumen terpisah yang belum ada di skill ini. Tetap pakai penanda [harga — lihat Aturan Perjalanan Dinas]."
+        }
+      ],
+      "contoh_nyata": "FK Pelatihan dan Sertifikasi TOGAF V10 batch 2 — 5 peserta, 4,5 hari, Rp14.750.000",
+      "lingkup": "HANYA biaya perjalanan peserta (transport, biaya harian, taksi). Biaya kursus/sertifikasinya TIDAK termasuk — pada dokumen pembanding biaya itu dibebankan di tempat lain. Kalau biaya kursus ternyata harus ikut, tanyakan nilainya: tambahannya sering membuat total melewati Rp100 juta sehingga jalurnya pindah ke JK."
+    },
+    "program-pengembangan-jk": {
+      "nama": "Program pengembangan / pelatihan berbiaya besar",
+      "pemicu": [
+        "development program",
+        "program pengembangan",
+        "pelatihan besar",
+        "assessment center"
+      ],
+      "dokumen": "JK",
+      "template": "template-jk.docx",
+      "unit": "planning-support",
+      "catatan_template": "Dokumen asalnya (JK SAM Development, Feb 2026) memakai Lampiran - 6 PR.301.08/2023 dengan bagian I-XII dan VI JUMLAH KEBUTUHAN terpisah. Sesuai keputusan, skill menyatukan semua JK ke Lampiran III PR.324.00/2025 (I-XI), sehingga rincian biaya masuk ke bagian V VOLUME KEBUTUHAN.",
+      "parameter": [
+        {
+          "nama": "jumlah_peserta",
+          "tanya": "Berapa peserta?"
+        },
+        {
+          "nama": "jumlah_hari",
+          "tanya": "Berapa hari pelaksanaannya?"
+        },
+        {
+          "nama": "jumlah_expert",
+          "tanya": "Berapa expert/juri/mentor?"
+        },
+        {
+          "nama": "jumlah_observer",
+          "tanya": "Berapa observer/opener?"
+        },
+        {
+          "nama": "jumlah_batch",
+          "tanya": "Berapa batch/event?"
+        }
+      ],
+      "struktur_biaya": [
+        {
+          "kelompok": "Biaya SPPD Expert, Juri dan mentor",
+          "item": [
+            "Tarif Transport",
+            "Biaya Harian",
+            "Tarif Taxi"
+          ]
+        },
+        {
+          "kelompok": "Biaya SPPD Observer dan Opener",
+          "item": [
+            "Tarif Transport",
+            "Biaya Harian",
+            "Tarif Taxi"
+          ]
+        },
+        {
+          "kelompok": "Biaya SPPD peserta",
+          "item": [
+            "Tarif Transport",
+            "Biaya Harian",
+            "Tarif Taxi"
+          ]
+        },
+        {
+          "kelompok": "Biaya Penyelenggaraan",
+          "item": [
+            "Konsumsi Pemateri dan mentor",
+            "Konsumsi Peserta",
+            "Training kit",
+            "Biaya Setting Kelas & TS",
+            "Biaya Perlengkapan Kelas (Flipchart, spidol, dsb)",
+            "Biaya Dokumentasi",
+            "Goody Bag",
+            "Makan Malam",
+            "Best Participant"
+          ]
+        }
+      ],
+      "harga_terakhir": {
+        "_sumber": "JK SAM Development, Feb 2026 — seluruh angka di bawah ini perlu dicek ke norma biaya",
+        "transport_expert": 700000,
+        "transport_observer": 700000,
+        "transport_peserta": 500000,
+        "harian_expert": 750000,
+        "harian_observer": 600000,
+        "harian_peserta": 450000,
+        "taxi": 200000,
+        "konsumsi_pemateri_per_hari": 456000,
+        "konsumsi_peserta_per_hari": 273600,
+        "training_kit": 75000,
+        "setting_kelas": 300000,
+        "perlengkapan_kelas": 500000,
+        "dokumentasi_per_batch": 1500000,
+        "goody_bag": 200000,
+        "makan_malam": 439250,
+        "best_participant_per_batch": 1500000
+      },
+      "latar_belakang_pola": "1. Menunjuk (peraturan + konteks bisnis), 2. Menimbang (kebutuhan talenta), 3. Terminal Learning Objective",
+      "contoh_nyata": "JK Account Manager (AM) to Senior Account Manager (SAM) Development Program — 10 peserta, 12 expert, 8 observer, Rp163.788.000 (Feb 2026)",
+      "catatan_norma": "Biaya penyelenggaraan (konsumsi, training kit, goody bag, dokumentasi, setting kelas, best participant) dihitung dari norma. Biaya SPPD (transport, harian, taksi) dan honor TIDAK — keduanya pedoman terpisah, tetap pakai penanda."
+    }
+  },
+  "_penanda_harga_kosong": {
+    "harga_satuan": "[harga — lihat norma biaya]",
+    "total_harga_per_baris": "",
+    "total_angka": "[belum dapat dihitung]",
+    "total_anggaran": "[Total Nilai Anggaran — belum dapat dihitung, lengkapi harga satuan dari norma biaya]",
+    "catatan": "Bentuk baku penanda saat harga belum tersedia. Pakai persis seperti ini supaya mudah dicari dan diganti sekaligus setelah norma biaya masuk. Jangan mengosongkan sel begitu saja — dokumen jadi terlihat lupa diisi, bukan sengaja ditahan."
+  },
+  "_norma": {
+    "berkas": "assets/norma-biaya.json",
+    "panduan": "references/norma-biaya.md",
+    "catatan": "Item yang punya field `norma` dihitung dari tabel norma: pilih angka dalam rentang kelompok program (R1/R2/L1/L2 menurut band peserta), kalikan indeks lokasi untuk akomodasi dan konsumsi saja, lalu TAMPILKAN hitungannya ke pengguna. Item yang punya `norma: \"pedoman_terpisah\"` tetap memakai penanda karena aturannya belum ada di skill ini."
+  },
+  "_aturan_pilih_tarif": {
+    "urutan": [
+      "1. Ada harga riil dari vendor/katering → pakai itu (Pasal 6 ayat 6 mewajibkan yang lebih rendah)",
+      "2. Pengguna menyebut angka → pakai, dan sebutkan posisinya terhadap rentang norma",
+      "3. Tidak ada keduanya → pakai BATAS ATAS rentang sebagai plafon anggaran, tandai di ringkasan bahwa itu plafon dan sebutkan berapa nilai dokumen bila memakai batas bawah"
+    ],
+    "alasan": "FK/JK adalah dokumen pengajuan anggaran, jadi batas atas wajar sebagai plafon selama ditandai terbuka. Yang dilarang adalah memakai batas atas diam-diam seolah itu tarif tetap. Selalu sebutkan juga nilai alternatif memakai batas bawah, supaya pengguna bisa memilih."
+  }
+}

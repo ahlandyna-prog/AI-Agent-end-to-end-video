@@ -1,0 +1,37 @@
+{
+  "text": "Lengkapi pula dengan ukuran per sisi, garis dasar dan pembanding, serta data yang diperiksa.",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.969,
+  "char_count": 92,
+  "starts": [
+    0.0,
+    0.093,
+    0.128,
+    0.151,
+    0.174,
+    0.221,
+    0.279,
+    0.325,
+    0.372,
+    0.418,
+    0.453,
+    0.511,
+    0.557,
+    0.592,
+    0.639,
+    0.662,
+    0.708,
+    0.731,
+    0.766,
+    0.813
+  ],
+  "ends": [
+    4.435,
+    4.481,
+    4.54,
+    4.679,
+    4.969
+  ]
+}

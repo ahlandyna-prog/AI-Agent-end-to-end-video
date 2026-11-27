@@ -1,0 +1,12 @@
+{
+  "name": "sogtm-agent-office",
+  "displayName": "SOGTM 3D Agent Office & Cost Monitor",
+  "description": "Dashboard 3D Isometric AI Agent Office beridentitas SOGTM: memantau aktivitas agent real-time, model aktif & saklar @routellm, struk kasaran biaya Rupiah (Rp) per video/revisi, serta Second Brain Graph (0 Token AI).",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Buka panel SOGTM 3D Agent Office di samping kanan",
+    "Berapa estimasi biaya Rupiah sesi ini?",
+    "Tampilkan peta Second Brain dan memori terbaru"
+  ]
+}

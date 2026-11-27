@@ -1,0 +1,407 @@
+{
+  "totalDuration": 180.12,
+  "timeline": [
+    {
+      "id": "seg01_shot01",
+      "type": "talking_head",
+      "shotLabel": "Shot 1 (Opening - Duduk di Sofa Kantor)",
+      "file": "OPENING_Shot_1_20261027162710.mp4",
+      "voPart": "VO 1",
+      "voStart": 0,
+      "voEnd": 6.15,
+      "script": "Data segmentasi, persona, dan riwayat interaksi pelanggan sudah ada di tangan.",
+      "anchors": [
+        [
+          1.824,
+          0
+        ],
+        [
+          2.15,
+          0.326
+        ],
+        [
+          6.758,
+          5.778
+        ],
+        [
+          7.13,
+          6.15
+        ]
+      ]
+    },
+    {
+      "id": "seg02_shot02",
+      "type": "talking_head",
+      "shotLabel": "Shot 2 (Meja Berdiri)",
+      "file": "Shot_2_(Meja_Berdiri_-_20261027162710.mp4",
+      "voPart": "VO 1",
+      "voStart": 6.15,
+      "voEnd": 15.28,
+      "script": "Tapi bagaimana caranya semua itu diterjemahkan menjadi solusi CRM yang benar-benar dirancang untuk kebutuhan spesifik organisasi,",
+      "anchors": [
+        [
+          0.527,
+          0
+        ],
+        [
+          0.894,
+          0.367
+        ],
+        [
+          9.521,
+          8.87
+        ],
+        [
+          9.781,
+          9.13
+        ]
+      ]
+    },
+    {
+      "id": "seg03_shot03",
+      "type": "talking_head",
+      "shotLabel": "Shot 3 (Rak Buku Kantor)",
+      "file": "Shot_3_(Rak_Buku_Kantor_20261027162710.mp4",
+      "voPart": "VO 1",
+      "voStart": 15.28,
+      "voEnd": 22.65,
+      "script": "bukan sekedar mengikuti fitur yang sedang populer di pasar? Di video ini, kita akan bahas caranya.",
+      "anchors": [
+        [
+          1.849,
+          0
+        ],
+        [
+          2.119,
+          0.27
+        ],
+        [
+          5.026,
+          3.264
+        ],
+        [
+          5.887,
+          4.08
+        ],
+        [
+          8.516,
+          6.597
+        ],
+        [
+          9.289,
+          7.37
+        ]
+      ]
+    },
+    {
+      "id": "seg04_shot04",
+      "type": "talking_head",
+      "shotLabel": "Shot 4 (Lorong Kaca)",
+      "file": "Shot_4_(Lorong_Kaca_-_20261027162710.mp4",
+      "voPart": "VO 1",
+      "voStart": 22.65,
+      "voEnd": 30.52,
+      "script": "Solusi CRM yang efektif selalu berangkat dari pemahaman kebutuhan pelanggan yang telah tervalidasi secara data,",
+      "anchors": [
+        [
+          0.537,
+          0
+        ],
+        [
+          1.354,
+          0.817
+        ],
+        [
+          9.282,
+          7.656
+        ],
+        [
+          9.496,
+          7.87
+        ]
+      ]
+    },
+    {
+      "id": "seg05_shot05",
+      "type": "talking_head",
+      "shotLabel": "Shot 5 (Area Pantry)",
+      "file": "Shot_5_(Area_Pantry.mp4",
+      "voPart": "VO 1",
+      "voStart": 30.52,
+      "voEnd": 39.95,
+      "script": "bukan dari asumsi tim perancang. Hasil segmentasi dan persona pelanggan menjadi bukti empiris tentang siapa yang akan dilayani oleh solusi ini.",
+      "anchors": [
+        [
+          0,
+          0
+        ],
+        [
+          1.77,
+          1.79
+        ],
+        [
+          2.678,
+          2.583
+        ],
+        [
+          9.586,
+          9.082
+        ],
+        [
+          9.934,
+          9.43
+        ]
+      ]
+    },
+    {
+      "id": "seg06_broll01",
+      "type": "broll_slot",
+      "shotLabel": "B-ROLL SLOT 1 (Shot 6)",
+      "voPart": "VO 1",
+      "voStart": 39.95,
+      "voEnd": 48.65,
+      "script": "Sementara hasil customer journey dan voice of customer menunjukkan titik-titik di mana solusi perlu memberikan dukungan paling besar.",
+      "brollPlan": "Tahap 2: Animasi Customer Journey & Voice of Customer Touchpoints + Stock Video"
+    },
+    {
+      "id": "seg07_shot07",
+      "type": "talking_head",
+      "shotLabel": "Shot 7 (Partisi Kaca Buram)",
+      "file": "Shot_7_(Partisi_Kaca_Buram_20261027162710.mp4",
+      "voPart": "VO 1",
+      "voStart": 48.65,
+      "voEnd": 57.12,
+      "script": "Tugas kita adalah menerjemahkan bukti-bukti tersebut menjadi kebutuhan yang jelas dan dapat ditindaklanjuti dalam perancangan solusi.",
+      "anchors": [
+        [
+          0.899,
+          0
+        ],
+        [
+          1.325,
+          0.426
+        ],
+        [
+          9.151,
+          8.014
+        ],
+        [
+          9.607,
+          8.47
+        ]
+      ]
+    },
+    {
+      "id": "seg08_shot08",
+      "type": "talking_head",
+      "shotLabel": "Shot 8 (Ruang Rapat - Orbit Camera)",
+      "file": "Shot_8_(Ruang_Rapat_-_20261027162710.mp4",
+      "voPart": "VO 2",
+      "voStart": 57.12,
+      "voEnd": 63.64,
+      "script": "Untuk menerjemahkan data pelanggan menjadi kebutuhan yang solid, dibutuhkan teknik penggalian yang sistematis,",
+      "anchors": [
+        [
+          0.749,
+          0
+        ],
+        [
+          1.01,
+          0.261
+        ],
+        [
+          4.816,
+          3.504
+        ],
+        [
+          5.701,
+          3.931
+        ],
+        [
+          9.403,
+          6.328
+        ],
+        [
+          9.595,
+          6.52
+        ]
+      ]
+    },
+    {
+      "id": "seg09_broll02",
+      "type": "broll_slot",
+      "shotLabel": "B-ROLL SLOT 2 (Shots 9 - 12)",
+      "voPart": "VO 2",
+      "voStart": 63.64,
+      "voEnd": 94.72,
+      "script": "tidak sekedar mengandalkan data historis semata. Ada tiga teknik yang umum digunakan. Pertama, wawancara stakeholder... Kedua, pemetaan proses bisnis... Misalnya, bagaimana sebenarnya alur penanganan tiket berjalan dari kontak awal hingga penutupan.",
+      "brollPlan": "Tahap 2: Motion Infografis 3 Teknik Penggalian (1. Wawancara Stakeholder, 2. Pemetaan Proses Bisnis & Alur Tiket) + Stock Video"
+    },
+    {
+      "id": "seg10_shot13",
+      "type": "talking_head",
+      "shotLabel": "Shot 13 (Area Kolaborasi)",
+      "file": "Shot_13_(Area_Kolaborasi_-_20261027162710.mp4",
+      "voPart": "VO 2",
+      "voStart": 94.72,
+      "voEnd": 102.9,
+      "script": "Ketiga, gap analisis, yaitu mengidentifikasi kesenjangan antara proses kerja saat ini dengan kebutuhan yang diharapkan.",
+      "anchors": [
+        [
+          0.221,
+          0
+        ],
+        [
+          0.6,
+          0.379
+        ],
+        [
+          9.099,
+          7.862
+        ],
+        [
+          9.417,
+          8.18
+        ]
+      ]
+    },
+    {
+      "id": "seg11_broll03",
+      "type": "broll_slot",
+      "shotLabel": "B-ROLL SLOT 3 (Shots 14 - 16)",
+      "voPart": "VO 2",
+      "voStart": 102.9,
+      "voEnd": 119.52,
+      "script": "Misalnya, menemukan bahwa sistem lama ternyata tidak mendukung integrasi WhatsApp. Lemahnya penggalian kebutuhan di tahap awal ini adalah salah satu penyebab utama sebuah solusi CRM tidak memberikan nilai bisnis yang diharapkan, meskipun secara teknis implementasinya berhasil.",
+      "brollPlan": "Tahap 2: Animasi Gap Analysis (Sistem Lama vs Integrasi WhatsApp) & Dampak Nilai Bisnis CRM + Stock Video"
+    },
+    {
+      "id": "seg12_shot17",
+      "type": "talking_head",
+      "shotLabel": "Shot 17 (Tengah Ruang Kerja)",
+      "file": "Shot_17_(Tengah_Ruang_Kerja_20261027162710.mp4",
+      "voPart": "VO 3",
+      "voStart": 119.52,
+      "voEnd": 125.69999999999999,
+      "script": "Setelah kebutuhan tergali, langkah berikutnya adalah menyusunnya ke dalam dua kategori kriteria.",
+      "anchors": [
+        [
+          1.683,
+          0
+        ],
+        [
+          1.943,
+          0.26
+        ],
+        [
+          7.453,
+          5.844
+        ],
+        [
+          7.789,
+          6.18
+        ]
+      ]
+    },
+    {
+      "id": "seg13_broll04",
+      "type": "broll_slot",
+      "shotLabel": "B-ROLL SLOT 4 (Shots 18 - 21)",
+      "voPart": "VO 3",
+      "voStart": 125.69999999999999,
+      "voEnd": 150.82,
+      "script": "Kebutuhan fungsional menjelaskan fitur atau kemampuan yang harus dimiliki solusi, seperti pencatatan interaksi lintas kanal, otomatisasi tindak lanjut, dan pelaporan performa layanan. Kebutuhan non-fungsional menjelaskan kualitas dan batasan operasional solusi, seperti kecepatan respon sistem, keamanan data pelanggan, kemudahan penggunaan oleh tim, serta kemampuan integrasi dengan sistem yang sudah ada.",
+      "brollPlan": "Tahap 2: Motion Infografis Kebutuhan Fungsional vs Non-Fungsional + Ilustrasi Karakter & Stock Video"
+    },
+    {
+      "id": "seg14_shot22",
+      "type": "talking_head",
+      "shotLabel": "Shot 22 (Balkon - Cinematic)",
+      "file": "Shot_22_(balkon_-_cinematic_20261027162710.mp4",
+      "voPart": "VO 3",
+      "voStart": 150.82,
+      "voEnd": 155.87,
+      "script": "Kedua kategori ini sama pentingnya. Kualitas sistem dan kualitas informasi",
+      "anchors": [
+        [
+          0.776,
+          0
+        ],
+        [
+          1.205,
+          0.429
+        ],
+        [
+          3.224,
+          2.381
+        ],
+        [
+          4.006,
+          2.893
+        ],
+        [
+          6.35,
+          4.86
+        ],
+        [
+          6.54,
+          5.05
+        ]
+      ]
+    },
+    {
+      "id": "seg15_broll05",
+      "type": "broll_slot",
+      "shotLabel": "B-ROLL SLOT 5 (Shots 23 - 25)",
+      "voPart": "VO 3",
+      "voStart": 155.87,
+      "voEnd": 171.47,
+      "script": "memberikan pengaruh yang setara terhadap kepuasan pengguna dibandingkan kelengkapan fitur semata, sehingga tidak boleh diabaikan dalam perumusan kebutuhan. Requirement solusi CRM yang solid lahir dari penerjemahan data pelanggan yang tervalidasi",
+      "brollPlan": "Tahap 2: Animasi Kesetaraan Kualitas Sistem & Informasi -> Kepuasan Pengguna + Summary Diagram"
+    },
+    {
+      "id": "seg16_shot26",
+      "type": "talking_head",
+      "shotLabel": "Shot 26 (Closing - Jendela Besar Kota)",
+      "file": "Shot_26_(Jendela_Besar_Kota_20261027162710.mp4",
+      "voPart": "VO 3",
+      "voStart": 171.47,
+      "voEnd": 180.12,
+      "script": "melalui teknik penggalian yang sistematis, mencakup baik kebutuhan fungsional maupun non-fungsional. Sampai jumpa di video berikutnya.",
+      "anchors": [
+        [
+          0.814,
+          0
+        ],
+        [
+          1.032,
+          0.218
+        ],
+        [
+          3.104,
+          2.528
+        ],
+        [
+          3.475,
+          2.857
+        ],
+        [
+          7.032,
+          6.084
+        ],
+        [
+          7.71,
+          6.796
+        ],
+        [
+          9.261,
+          8.271
+        ],
+        [
+          9.64,
+          8.65
+        ]
+      ]
+    }
+  ]
+}

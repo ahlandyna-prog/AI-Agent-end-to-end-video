@@ -1,0 +1,19 @@
+{
+  "sogtm-adaptive-learning-loop": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./memory/sogtm_brain.py hook session-start",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./memory/sogtm_brain.py hook stop",
+        "timeout": 10
+      }
+    ]
+  }
+}

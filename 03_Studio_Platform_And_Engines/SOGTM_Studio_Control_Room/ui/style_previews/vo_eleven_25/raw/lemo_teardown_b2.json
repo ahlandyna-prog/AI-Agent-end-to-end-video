@@ -1,0 +1,37 @@
+{
+  "text": "Samakan definisi dan periode ukurannya, serta pastikan tiap sisi memiliki satu ukuran penggerak.",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.644,
+  "char_count": 96,
+  "starts": [
+    0.0,
+    0.093,
+    0.163,
+    0.209,
+    0.267,
+    0.313,
+    0.36,
+    0.383,
+    0.418,
+    0.441,
+    0.499,
+    0.546,
+    0.592,
+    0.639,
+    0.708,
+    0.766,
+    0.871,
+    0.917,
+    0.94,
+    0.975
+  ],
+  "ends": [
+    4.214,
+    4.261,
+    4.307,
+    4.377,
+    4.644
+  ]
+}

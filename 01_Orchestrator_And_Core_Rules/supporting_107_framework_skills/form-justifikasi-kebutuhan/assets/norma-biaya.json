@@ -1,0 +1,74 @@
+{
+  "_sumber": "Petunjuk Pelaksanaan Tata Kelola Pembiayaan Learning Berbasis Norma Biaya versi 3.0, Telkom Corporate University Center, ditetapkan di Bandung 14 Maret 2025 oleh SGM TCUC (Muhammad Subhan Iswahyudi, NIK 730424). Merevisi versi 2.0 tanggal 14 Desember 2022.",
+  "_cara_baca": "Angka di sini adalah RENTANG (min-max), bukan tarif tetap. Lihat references/norma-biaya.md sebelum memakainya — salah membaca tabel ini menghasilkan angka yang terlihat sah tapi melanggar norma.",
+
+  "kelompok_program": {
+    "R1": "Reguler, peserta Parent band posisi VI-III / Subsidiaries non-manajerial",
+    "R2": "Reguler, peserta Parent band posisi II & I / Subsidiaries manajerial (setara BP II & I di Parent)",
+    "L1": "Leadership, peserta Parent BP VI-III / Subsidiaries non-manajerial — maksimal 80% dari R2, di luar Perjalanan Dinas & Honor",
+    "L2": "Leadership, peserta Parent BP II & I / Subsidiaries manajerial — maksimal 120% dari R2, di luar Perjalanan Dinas & Honor"
+  },
+
+  "indeks_learning_area": {
+    "_acuan": "Semarang (LA-3) = 100%, dasar seluruh angka di tabel norma",
+    "_berlaku_untuk": "HANYA paket biaya akomodasi dan konsumsi (Pasal 11 ayat 1)",
+    "Sumatera": 1.31,
+    "Jakarta": 1.51,
+    "Bandung": 1.28,
+    "Semarang": 1.00,
+    "Surabaya": 1.45,
+    "Bali dan Nusa Tenggara": 1.45,
+    "Kalimantan": 1.25,
+    "Sulawesi": 1.49,
+    "Maluku": 1.49,
+    "Papua": 1.49
+  },
+
+  "peserta": {
+    "perjalanan_dinas": {"satuan": "Orang/Event", "aturan": "pedoman_terpisah", "catatan": "Mengikuti Aturan Perjalanan Dinas — dokumen tersendiri, TIDAK ada di juklak ini"},
+    "training_kit": {"satuan": "Orang/Event", "uraian": "Note Book, Pena, Name Tag", "R1": {"min": 25000, "max": 50000}, "R2": {"min": 50000, "max": 70000}, "kena_indeks": false},
+    "konsumsi": {"satuan": "Orang/Hari", "uraian": "Makan 1x, Snack 2x", "R1": {"min_parent": 100000, "min_subsidiaries": 50000, "max": 120000}, "R2": {"min": 150000, "max": 180000}, "kena_indeks": true},
+    "akomodasi": {"satuan": "Orang/Hari", "uraian": "R1 & L1 = 2 org/kamar, R2 & L2 = 1 org/kamar", "R1": {"min_parent": 400000, "min_subsidiaries": 200000, "max": 500000}, "R2": {"min": 600000, "max": 700000}, "kena_indeks": true},
+    "makan_malam": {"satuan": "Orang/Hari", "kelompok": "pendukung", "R1": {"min_parent": 75000, "min_subsidiaries": 40000, "max": 100000}, "R2": {"min": 100000, "max": 150000}, "kena_indeks": true},
+    "goody_bag": {"satuan": "Orang/Event", "kelompok": "pendukung", "uraian": "Buku / Makanan Sehat / Oleh-oleh, diberikan non-cash", "R1": {"min_parent": 75000, "min_subsidiaries": 40000, "max": 150000}, "R2": {"min": 150000, "max": 200000}, "kena_indeks": false}
+  },
+
+  "fasilitator_coach": {
+    "perjalanan_dinas": {"satuan": "Orang/Event", "aturan": "pedoman_terpisah"},
+    "honor": {"satuan": "Orang/Event", "aturan": "pedoman_terpisah", "catatan": "Internal (Operasional & Magang) → Tarif Expert Operasional; Alumni → Tarif Expert Alumni; Eksternal/Vendor → hasil negosiasi penyelenggara"},
+    "konsumsi": {"satuan": "Orang/Hari", "kelompok": "pendukung", "R1": {"min": 120000, "max": 150000}, "R2": {"min": 180000, "max": 200000}, "kena_indeks": true},
+    "makan_malam": {"satuan": "Orang/Hari", "kelompok": "pendukung", "R1": {"min": 100000, "max": 125000}, "R2": {"min": 150000, "max": 175000}, "kena_indeks": true},
+    "akomodasi": {"satuan": "Orang/Hari", "kelompok": "pendukung", "uraian": "2 org/kamar sampai BP3, 1 org/kamar BP2 & 1", "R1": {"min_parent": 500000, "min_subsidiaries": 250000, "max": 600000}, "R2": {"min": 700000, "max": 800000}, "kena_indeks": true}
+  },
+
+  "kelengkapan_kelas_event": {
+    "_catatan_leadership": "Untuk L1 dan L2, kelompok ini mengikuti norma Reguler Program (R1/R2), bukan aturan 80%/120%",
+    "perlengkapan_kelas": {"satuan": "Event", "uraian": "Flipchart, spidol, baterai, kertas, dll", "R1": {"max": 500000}, "R2": {"max": 500000}, "kena_indeks": false},
+    "alat_bahan_praktikum": {"satuan": "Event", "uraian": "Alat dan bahan praktikum/game, bila diperlukan", "R1": {"max": 1500000}, "R2": {"max": 1500000}, "kena_indeks": false},
+    "learning_gift": {"satuan": "Event", "kelompok": "pendukung", "uraian": "untuk peserta teraktif", "R1": {"max": 250000}, "R2": {"max": 1000000}, "kena_indeks": false},
+    "apresiasi_best_participant": {"satuan": "Event", "kelompok": "pendukung", "uraian": "3 peserta berprestasi di akhir pelaksanaan", "R1": {"max": 1500000}, "R2": {"max": 2500000}, "kena_indeks": false},
+    "setting_kelas_mitra_non_ts": {"satuan": "Event", "kelompok": "pendukung", "R1": {"max": 300000}, "R2": {"max": 300000}, "kena_indeks": false},
+    "setting_kelas_ts": {"satuan": "Jam", "kelompok": "pendukung", "R1": {"max": 100000}, "R2": {"max": 100000}, "kena_indeks": false},
+    "mc": {"satuan": "Orang/Event", "kelompok": "pendukung", "aturan": "pedoman_terpisah", "catatan": "Perjalanan Dinas mengikuti Aturan Perjalanan Dinas; Honor mengikuti Ketentuan Tarif Expert"},
+    "recording_dokumentasi": {"satuan": "Event/kelas", "kelompok": "pendukung", "uraian": "video dan foto, softcopy", "R1": {"max": 1500000}, "R2": {"max": 1500000}, "kena_indeks": false},
+    "kendaraan_sewa_alp": {"satuan": "Event/hari", "kelompok": "pendukung", "uraian": "untuk ALP atau site visit", "R1": {"min": 1000000, "max": 3700000}, "R2": {"min": 1250000, "max": 3700000}, "kena_indeks": false}
+  },
+
+  "aturan_pokok": {
+    "rentang": "Angka adalah range yang disesuaikan dengan jumlah peserta dan band posisi peserta (Pasal 6 ayat 4)",
+    "harga_lebih_rendah_menang": "Bila realisasinya lebih rendah dari tabel, yang dipakai harga sebenarnya yang lebih rendah (Pasal 6 ayat 6)",
+    "vendor_eksternal": "Bila melebihi karena komponen vendor/expert eksternal, pemilik program dapat menambahkan sesuai kebutuhan (Pasal 6 ayat 5)",
+    "event_tidak_terakomodasi": "Event yang karakteristiknya tidak tertampung paket biaya yang ada boleh di-adjustment sesuai kebutuhan dan jenis event (Pasal 9 ayat 4)",
+    "indeks_batas_atas": "Hasil tarif dasar x indeks adalah BATAS MAKSIMAL, bukan angka yang harus dipakai (Pasal 11 ayat 4)",
+    "indeks_tidak_wajib": "Bila tanpa indeks tarif dasar masih bisa dipakai, pengalian tidak perlu dilakukan (Pasal 11 ayat 3a)",
+    "indeks_lebih_kecil": "Bila terpenuhi dengan indeks lebih kecil dari tabel, pakai yang sesuai kondisi riil (Pasal 11 ayat 3b)",
+    "adjustment_sgm": "Bila tidak terpenuhi dengan indeks karena kebutuhan khusus, unit dapat membuat adjustment dengan persetujuan SGM (Pasal 11 ayat 3c)",
+    "tidak_ada_lagi": "Penggandaan materi dan pencetakan sertifikat tidak lagi jadi komponen biaya — semuanya lewat LMS (Pasal 10 ayat 8 dan 9)"
+  },
+
+  "di_luar_juklak_ini": {
+    "perjalanan_dinas": "Tarif transport, biaya harian, dan taksi diatur pedoman Aturan Perjalanan Dinas yang terpisah. Angka SPPD pada FK/JK (mis. transport Rp500.000, biaya harian Rp450.000-500.000, taksi Rp200.000) TIDAK bersumber dari juklak ini dan belum terverifikasi.",
+    "honor_expert": "Tarif Expert Operasional, Tarif Expert Alumni, dan honor MC diatur pedoman terpisah.",
+    "produksi_video": "Juklak ini mengatur penyelenggaraan learning event, bukan pengembangan konten. Tarif video learning (Rp1.500.000/video) tidak ada di sini."
+  }
+}

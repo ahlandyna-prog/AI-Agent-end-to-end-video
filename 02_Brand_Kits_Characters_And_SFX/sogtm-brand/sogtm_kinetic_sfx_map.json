@@ -1,0 +1,168 @@
+{
+  "version": "3.1.0-woven-6family-editorial-sfx",
+  "mode": "WOVEN_6_FAMILY_EDITORIAL_SFX_ONLY (100% Real Recorded Click, Tick, Swoosh, Camera Shutter, Flash & Typewriting — 0% Pop/Thud, 0% BGM, 0% Robotic Synthesis)",
+  "families": ["click", "tick", "swoosh", "camera_shutter", "flash", "typewriting"],
+  "skill_source": "woven-video/skills --skill add-sfx (Woven_SFX)",
+  "catalog_root": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SFX_OneShots_Studio_SOGTM",
+  "vocal_pocket_eq": {
+    "carve_chest_hz": 620,
+    "carve_chest_db": -3.2,
+    "carve_articulation_hz": 2150,
+    "carve_articulation_db": -2.0,
+    "air_shelf_hz": 6500,
+    "air_shelf_db": 1.2,
+    "standalone_peak_dbfs": -3.2,
+    "under_vo_ducked_peak_dbfs": [-16.5, -12.1]
+  },
+  "templates": {
+    "KT01": [
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 0.03, "max_dur": 0.36, "hpf_hz": 110, "fade_out_ms": 60.0, "db": -6.8, "pan": -0.20, "rate": 1.04, "note": "Kilatan cahaya Sparkle pembuka" },
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.08, "max_dur": 0.48, "lpf_hz": 7800, "db": -5.6, "pan": -0.04, "rate": 0.98, "note": "Swoosh fokus optik kiri ke kanan" },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 0.46, "max_dur": 0.19, "lpf_hz": 8200, "db": -6.0, "pan": 0.14, "rate": 1.00, "note": "Camera shutter kuncian fokus kata Data." },
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 0.74, "max_dur": 0.15, "lpf_hz": 7400, "db": -8.2, "pan": 0.0, "rate": 0.96, "note": "Click kapsul Learning Objective" }
+    ],
+    "KT02": [
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.06, "max_dur": 0.24, "lpf_hz": 7000, "db": -7.2, "pan": -0.16, "rate": 0.94, "note": "Swoosh masuk 01 Identifikasi" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.15, "max_dur": 0.14, "db": -6.8, "pan": 0.22, "rate": 0.94, "note": "Tick indikator rel 01" },
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.34, "max_dur": 0.24, "lpf_hz": 7600, "db": -6.8, "pan": -0.02, "rate": 1.00, "note": "Swoosh masuk 02 Validasi" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.43, "max_dur": 0.14, "db": -6.4, "pan": 0.22, "rate": 1.00, "note": "Tick indikator rel 02" },
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.62, "max_dur": 0.24, "lpf_hz": 8200, "db": -6.4, "pan": 0.12, "rate": 1.06, "note": "Swoosh masuk 03 Eksekusi" },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 0.71, "max_dur": 0.19, "lpf_hz": 8200, "db": -5.6, "pan": 0.16, "rate": 1.00, "note": "Camera shutter kuncian akhir 03 Eksekusi" }
+    ],
+    "KT03": [
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 0.05, "max_dur": 0.15, "db": -6.4, "pan": -0.14, "rate": 0.98, "note": "Click pembuka Data Mentah" },
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.56, "max_dur": 0.26, "lpf_hz": 7400, "db": -6.2, "pan": -0.04, "rate": 0.98, "note": "Swoosh dorongan ke Analisis Pola" },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 0.74, "max_dur": 0.19, "lpf_hz": 7800, "db": -6.6, "pan": 0.04, "rate": 0.98, "note": "Camera shutter kuncian Chevron 1" },
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 1.18, "max_dur": 0.36, "lpf_hz": 8000, "db": -5.8, "pan": 0.10, "rate": 1.06, "note": "Swoosh dorongan ke Solusi Akurat" },
+      { "family": "camera_shutter", "id": "camera-shutter-release", "file": "Woven_SFX/camera-shutter-release.wav", "trim_ms": 38.0, "at": 1.36, "max_dur": 0.30, "lpf_hz": 8200, "db": -5.8, "pan": 0.16, "rate": 1.00, "note": "Camera shutter release kuncian Solusi Akurat" }
+    ],
+    "KT04": [
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.05, "max_dur": 0.44, "lpf_hz": 7200, "db": -6.8, "pan": -0.12, "rate": 1.04, "note": "Swoosh kalimat pengantar" },
+      { "family": "camera_shutter", "id": "camera-analog", "file": "Woven_SFX/camera-analog.wav", "trim_ms": 58.0, "at": 0.95, "max_dur": 0.28, "lpf_hz": 7800, "db": -5.6, "pan": 0.14, "rate": 1.00, "note": "Analog camera shutter flip Sans -> Italic Serif" },
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 0.98, "max_dur": 0.34, "hpf_hz": 120, "fade_out_ms": 60.0, "db": -7.8, "pan": 0.14, "rate": 1.06, "note": "Flash aksen perubahan Italic Serif" },
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 90.0, "at": 1.20, "max_dur": 0.24, "lpf_hz": 6800, "db": -8.2, "pan": 0.18, "rate": 1.10, "note": "Swoosh tarikan garis bawah editorial" }
+    ],
+    "KT05": [
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.06, "max_dur": 0.50, "lpf_hz": 6600, "db": -6.8, "pan": -0.16, "rate": 0.94, "note": "Swoosh putaran roda odometer dimulai" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.26, "max_dur": 0.14, "db": -7.6, "pan": -0.16, "rate": 1.10, "note": "Tick putaran angka 1" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.52, "max_dur": 0.14, "db": -7.2, "pan": -0.14, "rate": 1.04, "note": "Tick putaran angka 2" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.82, "max_dur": 0.14, "db": -6.8, "pan": -0.12, "rate": 0.98, "note": "Tick putaran melambat 3" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 1.12, "max_dur": 0.14, "db": -6.4, "pan": -0.10, "rate": 0.92, "note": "Tick presisi sebelum kunci" },
+      { "family": "camera_shutter", "id": "camera-shutter-release", "file": "Woven_SFX/camera-shutter-release.wav", "trim_ms": 38.0, "at": 1.38, "max_dur": 0.30, "lpf_hz": 8000, "db": -5.2, "pan": -0.08, "rate": 0.98, "note": "Camera shutter kuncian 98.4%" },
+      { "family": "click", "id": "mouse-click-1", "file": "Woven_SFX/mouse-click-1.wav", "trim_ms": 274.0, "at": 1.40, "max_dur": 0.20, "db": -6.8, "pan": 0.10, "rate": 1.00, "note": "Click pengunci knob slider target" }
+    ],
+    "KT06": [
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 0.05, "max_dur": 0.46, "hpf_hz": 95, "fade_out_ms": 65.0, "db": -5.2, "pan": -0.16, "rate": 1.00, "note": "Flash bilah cahaya volumetrik / menyala" },
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 50.0, "at": 0.08, "max_dur": 0.64, "lpf_hz": 8600, "db": -4.8, "pan": -0.08, "rate": 0.94, "note": "Swoosh sapuan bilah cahaya melintasi judul" },
+      { "family": "swoosh", "id": "deep-whoosh", "file": "Woven_SFX/deep-whoosh.wav", "trim_ms": 315.0, "at": 0.16, "max_dur": 0.60, "lpf_hz": 2600, "db": -7.8, "pan": 0.08, "rate": 1.08, "note": "Deep swoosh bobot sinematik bawah" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 1.08, "max_dur": 0.14, "db": -8.6, "pan": 0.16, "rate": 1.08, "note": "Tick kilau spekular akhir" }
+    ],
+    "KT07": [
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.04, "max_dur": 0.54, "lpf_hz": 7200, "db": -5.4, "pan": 0.0, "rate": 0.92, "note": "Swoosh tarikan tracking huruf merapat" },
+      { "family": "camera_shutter", "id": "camera-analog", "file": "Woven_SFX/camera-analog.wav", "trim_ms": 58.0, "at": 0.68, "max_dur": 0.26, "lpf_hz": 7800, "db": -5.6, "pan": 0.0, "rate": 1.00, "note": "Camera shutter kuncian padat KOLABORASI" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.72, "max_dur": 0.14, "db": -7.8, "pan": 0.0, "rate": 1.02, "note": "Tick subjudul budaya kerja" }
+    ],
+    "KT08": [
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.04, "max_dur": 0.26, "lpf_hz": 7400, "db": -6.8, "pan": -0.08, "rate": 0.98, "note": "Swoosh headline prompt muncul" },
+      { "family": "click", "id": "mouse-click-1", "file": "Woven_SFX/mouse-click-1.wav", "trim_ms": 274.0, "at": 0.36, "max_dur": 0.20, "db": -6.2, "pan": 0.0, "rate": 1.00, "note": "Click fokus Glass Prompt Bar" },
+      { "family": "typewriting", "id": "keyboard-typing-realistic", "file": "Woven_SFX/keyboard-typing-realistic.wav", "trim_ms": 74.0, "at": 0.53, "max_dur": 1.26, "fade_in_ms": 5.0, "fade_out_ms": 48.0, "db": -3.2, "pan": 0.02, "rate": 1.0, "note": "Typewriting jari manusia asli mengetik prompt" },
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 1.82, "max_dur": 0.15, "db": -5.0, "pan": 0.20, "rate": 1.00, "note": "Click tombol Kirim" }
+    ],
+    "KT09": [
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.05, "max_dur": 0.28, "lpf_hz": 7200, "db": -6.8, "pan": -0.10, "rate": 0.96, "note": "Swoosh pita elevator mulai bergulir" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.22, "max_dur": 0.14, "db": -6.8, "pan": -0.18, "rate": 1.06, "note": "Tick kunci slot S-O" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.38, "max_dur": 0.14, "db": -6.5, "pan": 0.0, "rate": 1.00, "note": "Tick kunci slot G" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.54, "max_dur": 0.14, "db": -6.2, "pan": 0.12, "rate": 0.95, "note": "Tick kunci slot T" },
+      { "family": "camera_shutter", "id": "camera-shutter-release", "file": "Woven_SFX/camera-shutter-release.wav", "trim_ms": 38.0, "at": 0.70, "max_dur": 0.30, "lpf_hz": 8000, "db": -5.4, "pan": 0.18, "rate": 1.00, "note": "Camera shutter kuncian akhir SOGTM" }
+    ],
+    "KT10": [
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.05, "max_dur": 0.46, "lpf_hz": 7400, "db": -6.2, "pan": 0.0, "rate": 1.00, "note": "Swoosh judul & luncuran 3 kursor tim" },
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 0.98, "max_dur": 0.15, "db": -5.4, "pan": -0.24, "rate": 1.02, "note": "Click kursor Rina" },
+      { "family": "click", "id": "mouse-click-1", "file": "Woven_SFX/mouse-click-1.wav", "trim_ms": 274.0, "at": 1.12, "max_dur": 0.22, "db": -5.4, "pan": 0.24, "rate": 0.98, "note": "Click 2-tahap kursor Budi" },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 1.26, "max_dur": 0.18, "lpf_hz": 7800, "db": -6.0, "pan": 0.14, "rate": 1.00, "note": "Shutter click kursor Sari" }
+    ],
+    "KT11": [
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 90.0, "at": 0.02, "max_dur": 0.20, "lpf_hz": 7800, "db": -6.8, "pan": 0.0, "rate": 1.14, "note": "Swoosh turun elastis dari atas" },
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 0.17, "max_dur": 0.34, "hpf_hz": 95, "fade_out_ms": 58.0, "db": -5.4, "pan": 0.0, "rate": 0.98, "note": "Flash energi pantulan pegas Bangkit" },
+      { "family": "camera_shutter", "id": "camera-analog", "file": "Woven_SFX/camera-analog.wav", "trim_ms": 58.0, "at": 0.18, "max_dur": 0.24, "lpf_hz": 7400, "db": -6.4, "pan": 0.0, "rate": 0.96, "note": "Shutter mekanik pegas" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.38, "max_dur": 0.14, "db": -7.4, "pan": 0.0, "rate": 1.02, "note": "Tick settle kata Bangkit" }
+    ],
+    "KT12": [
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.05, "max_dur": 0.25, "lpf_hz": 7000, "db": -6.6, "pan": -0.14, "rate": 0.96, "note": "Swoosh Baris 1 muncul dari baseline mask" },
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 54.0, "at": 0.22, "max_dur": 0.38, "lpf_hz": 7600, "db": -6.2, "pan": 0.0, "rate": 1.04, "note": "Swoosh Baris 2 & putaran cincin sinkronisasi" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.68, "max_dur": 0.14, "db": -7.6, "pan": -0.06, "rate": 1.02, "note": "Tick bar status sistem" },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 0.92, "max_dur": 0.19, "lpf_hz": 8000, "db": -6.0, "pan": 0.22, "rate": 1.00, "note": "Camera shutter cincin sinkronisasi mengunci" }
+    ],
+
+    "T63_01": [
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 0.04, "max_dur": 0.36, "hpf_hz": 105, "fade_out_ms": 58.0, "db": -6.0, "pan": 0.0, "rate": 1.00, "note": "Flash optik Macro Pull-Down Strategi" },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 0.36, "max_dur": 0.18, "lpf_hz": 7800, "db": -7.2, "pan": 0.0, "rate": 0.98, "note": "Shutter fokus tajam Strategi" },
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.68, "max_dur": 0.26, "lpf_hz": 7200, "db": -6.2, "pan": -0.14, "rate": 0.96, "note": "Swoosh geser Strategi ke kiri" },
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.83, "max_dur": 0.46, "lpf_hz": 7800, "db": -5.8, "pan": 0.14, "rate": 1.04, "note": "Swoosh sapuan gradien Komunikasi" },
+      { "family": "typewriting", "id": "keyboard-typing-realistic", "file": "Woven_SFX/keyboard-typing-realistic.wav", "trim_ms": 1348.0, "at": 0.86, "max_dur": 0.44, "fade_in_ms": 5.0, "fade_out_ms": 44.0, "db": -6.8, "pan": 0.14, "rate": 1.00, "note": "Typewriting artikulasi per huruf Komunikasi" },
+      { "family": "swoosh", "id": "deep-whoosh", "file": "Woven_SFX/deep-whoosh.wav", "trim_ms": 320.0, "at": 1.98, "max_dur": 0.36, "lpf_hz": 3600, "db": -9.0, "pan": 0.0, "rate": 1.12, "note": "Soft swoosh keluar" }
+    ],
+    "T63_02": [
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 90.0, "at": 0.06, "max_dur": 0.22, "lpf_hz": 6800, "db": -7.8, "pan": -0.16, "rate": 0.94, "note": "Swoosh tipis kata pembuka" },
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 0.10, "max_dur": 0.15, "lpf_hz": 7200, "db": -6.6, "pan": -0.16, "rate": 0.94, "note": "Click kata 1 Kenali" },
+      { "family": "click", "id": "mouse-click-1", "file": "Woven_SFX/mouse-click-1.wav", "trim_ms": 274.0, "at": 0.27, "max_dur": 0.20, "lpf_hz": 7600, "db": -6.2, "pan": 0.0, "rate": 1.00, "note": "Click 2-tahap kata 2 kebutuhan" },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 0.46, "max_dur": 0.19, "lpf_hz": 8000, "db": -5.6, "pan": 0.16, "rate": 1.00, "note": "Camera shutter kata 3 pelanggan beraksen Teal" }
+    ],
+    "T63_03": [
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.05, "max_dur": 0.46, "lpf_hz": 7400, "db": -6.0, "pan": 0.0, "rate": 1.00, "note": "Swoosh kaskade tonal Struktur" },
+      { "family": "typewriting", "id": "keyboard-typing", "file": "Woven_SFX/keyboard-typing.wav", "trim_ms": 985.0, "at": 0.09, "max_dur": 0.36, "fade_in_ms": 5.0, "fade_out_ms": 42.0, "db": -7.0, "pan": 0.0, "rate": 1.02, "note": "Typewriting ritme huruf Struktur" },
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 1.90, "max_dur": 0.28, "lpf_hz": 6800, "db": -7.2, "pan": 0.0, "rate": 1.06, "note": "Swoosh naik menembus tirai plafon" }
+    ],
+    "T63_04": [
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.05, "max_dur": 0.28, "lpf_hz": 7400, "db": -6.0, "pan": 0.0, "rate": 0.95, "note": "Swoosh turun dari feathered top-mask" },
+      { "family": "camera_shutter", "id": "camera-analog", "file": "Woven_SFX/camera-analog.wav", "trim_ms": 58.0, "at": 0.44, "max_dur": 0.26, "lpf_hz": 7800, "db": -5.8, "pan": 0.06, "rate": 1.00, "note": "Analog camera shutter kuncian Kalibrasi" },
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 90.0, "at": 1.92, "max_dur": 0.24, "lpf_hz": 6800, "db": -8.4, "pan": 0.0, "rate": 1.08, "note": "Swoosh keluar ke atas" }
+    ],
+    "T63_05": [
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 88.0, "at": 0.04, "max_dur": 0.25, "lpf_hz": 7200, "db": -6.2, "pan": -0.10, "rate": 0.98, "note": "Swoosh masuk Beat A Evaluasi" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.26, "max_dur": 0.14, "db": -7.4, "pan": -0.06, "rate": 1.00, "note": "Tick fokus Evaluasi" },
+      { "family": "camera_shutter", "id": "camera-shutter-release", "file": "Woven_SFX/camera-shutter-release.wav", "trim_ms": 38.0, "at": 1.06, "max_dur": 0.30, "lpf_hz": 8000, "db": -5.4, "pan": 0.08, "rate": 1.02, "note": "Camera shutter pergantian Evaluasi -> Terapkan" },
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 1.10, "max_dur": 0.34, "hpf_hz": 110, "fade_out_ms": 58.0, "db": -7.4, "pan": 0.12, "rate": 1.04, "note": "Flash kemunculan gradien Terapkan" }
+    ],
+    "T63_06": [
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 0.06, "max_dur": 0.15, "lpf_hz": 7200, "db": -6.6, "pan": -0.10, "rate": 0.96, "note": "Click pembuka Baris 1" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.20, "max_dur": 0.14, "db": -6.8, "pan": 0.08, "rate": 1.02, "note": "Tick aksen kata terstruktur" },
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.36, "max_dur": 0.44, "lpf_hz": 7000, "db": -6.6, "pan": 0.0, "rate": 1.06, "note": "Swoosh aliran Baris 2" },
+      { "family": "click", "id": "mouse-click-1", "file": "Woven_SFX/mouse-click-1.wav", "trim_ms": 274.0, "at": 0.62, "max_dur": 0.20, "db": -6.8, "pan": 0.12, "rate": 1.00, "note": "Click penutup baris definisi" }
+    ],
+    "T63_07": [
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.06, "max_dur": 0.14, "db": -6.4, "pan": -0.20, "rate": 0.94, "note": "Tick item koma 1 Untuk analisis," },
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 0.34, "max_dur": 0.15, "db": -6.0, "pan": 0.0, "rate": 1.00, "note": "Click item koma 2 mediasi," },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 0.62, "max_dur": 0.19, "lpf_hz": 8000, "db": -5.4, "pan": 0.20, "rate": 1.00, "note": "Camera shutter item koma 3 keputusan" }
+    ],
+    "T63_08": [
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 52.0, "at": 0.05, "max_dur": 0.46, "lpf_hz": 7200, "db": -5.8, "pan": -0.06, "rate": 1.00, "note": "Swoosh aliran Percepat alur validasi" },
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 0.38, "max_dur": 0.15, "db": -6.8, "pan": 0.14, "rate": 1.02, "note": "Click fokus kata validasi" },
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 1.82, "max_dur": 0.42, "hpf_hz": 95, "lpf_hz": 5200, "fade_out_ms": 65.0, "db": -6.6, "pan": 0.0, "rate": 0.96, "note": "Flash lembut bokeh lens defocus" },
+      { "family": "swoosh", "id": "deep-whoosh", "file": "Woven_SFX/deep-whoosh.wav", "trim_ms": 315.0, "at": 1.84, "max_dur": 0.44, "lpf_hz": 3200, "db": -8.2, "pan": 0.0, "rate": 1.04, "note": "Deep swoosh pelepasan bokeh" }
+    ],
+    "T63_09": [
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.06, "max_dur": 0.14, "db": -6.8, "pan": -0.18, "rate": 0.95, "note": "Tick pemandu baca kata 1 Fokus" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.22, "max_dur": 0.14, "db": -6.5, "pan": -0.06, "rate": 1.00, "note": "Tick pemandu baca kata 2 pada" },
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.38, "max_dur": 0.14, "db": -6.2, "pan": 0.06, "rate": 1.05, "note": "Tick pemandu baca kata 3 akar" },
+      { "family": "click", "id": "mouse-click-1", "file": "Woven_SFX/mouse-click-1.wav", "trim_ms": 274.0, "at": 0.54, "max_dur": 0.20, "db": -5.8, "pan": 0.18, "rate": 1.00, "note": "Click kata 4 masalah" },
+      { "family": "swoosh", "id": "fast-whoosh", "file": "Woven_SFX/fast-whoosh.wav", "trim_ms": 90.0, "at": 0.58, "max_dur": 0.26, "lpf_hz": 6800, "db": -8.0, "pan": 0.08, "rate": 1.02, "note": "Swoosh gelombang tinta mendingin ke Navy" }
+    ],
+    "T63_10": [
+      { "family": "swoosh", "id": "swish-whoosh-large", "file": "Woven_SFX/swish-whoosh-large.wav", "trim_ms": 50.0, "at": 0.04, "max_dur": 0.52, "lpf_hz": 8600, "db": -4.6, "pan": -0.12, "rate": 1.05, "note": "Swoosh cepat luncuran Hero Akselerasi" },
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 0.06, "max_dur": 0.34, "hpf_hz": 110, "fade_out_ms": 58.0, "db": -7.0, "pan": -0.04, "rate": 1.06, "note": "Flash streak horizontal" },
+      { "family": "camera_shutter", "id": "camera-analog", "file": "Woven_SFX/camera-analog.wav", "trim_ms": 58.0, "at": 0.44, "max_dur": 0.26, "lpf_hz": 7800, "db": -5.6, "pan": 0.10, "rate": 1.00, "note": "Camera shutter kuncian tajam Akselerasi" }
+    ],
+    "T63_11": [
+      { "family": "flash", "id": "camera-flash", "file": "Woven_SFX/camera-flash.wav", "trim_ms": 235.0, "at": 0.04, "max_dur": 0.42, "hpf_hz": 100, "fade_out_ms": 62.0, "db": -5.8, "pan": 0.0, "rate": 1.00, "note": "Flash mekar optik dari bokeh" },
+      { "family": "swoosh", "id": "deep-whoosh", "file": "Woven_SFX/deep-whoosh.wav", "trim_ms": 315.0, "at": 0.06, "max_dur": 0.44, "lpf_hz": 4600, "db": -7.8, "pan": 0.0, "rate": 1.08, "note": "Deep swoosh mekar halus" },
+      { "family": "camera_shutter", "id": "camera-shutter-1-shot", "file": "Woven_SFX/camera-shutter-1-shot.wav", "trim_ms": 38.0, "at": 0.38, "max_dur": 0.19, "lpf_hz": 8000, "db": -5.8, "pan": 0.0, "rate": 1.00, "note": "Camera shutter kuncian kata praktikkan" }
+    ],
+    "T63_12": [
+      { "family": "tick", "id": "tick-sound", "file": "Woven_SFX/tick-sound.wav", "trim_ms": 23.0, "at": 0.04, "max_dur": 0.14, "db": -6.8, "pan": 0.0, "rate": 1.04, "note": "Tick kemunculan kursor tunggal | di tengah" },
+      { "family": "typewriting", "id": "keyboard-typing", "file": "Woven_SFX/keyboard-typing.wav", "trim_ms": 735.0, "at": 0.21, "max_dur": 0.46, "fade_in_ms": 5.0, "fade_out_ms": 40.0, "db": -4.6, "pan": -0.04, "rate": 1.00, "note": "Typewriting hangat mengetik sogtm" },
+      { "family": "typewriting", "id": "keyboard-typing-realistic", "file": "Woven_SFX/keyboard-typing-realistic.wav", "trim_ms": 1166.0, "at": 0.56, "max_dur": 0.94, "fade_in_ms": 8.0, "fade_out_ms": 48.0, "db": -3.2, "pan": 0.04, "rate": 1.00, "note": "Typewriting jari manusia asli mengetik .corpu.id|" },
+      { "family": "click", "id": "mouse-click-2", "file": "Woven_SFX/mouse-click-2.wav", "trim_ms": 22.0, "at": 1.52, "max_dur": 0.15, "lpf_hz": 7400, "db": -6.8, "pan": 0.10, "rate": 0.96, "note": "Click penutup ketikan sebelum kedip kursor" }
+    ]
+  }
+}

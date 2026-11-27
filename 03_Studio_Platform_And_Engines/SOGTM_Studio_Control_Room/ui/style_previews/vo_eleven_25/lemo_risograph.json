@@ -1,0 +1,30 @@
+{
+  "style_id": "lemo_risograph",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "voice_name": "Arunika (ElevenLabs ID TV)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Prinsip Disiplin: Kebiasaan Lakukan vs Hindari",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/lemo_risograph.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Kebiasaan Lakukan",
+      "tts": "Pegang kebiasaan ini: lihat kinerja dari tiga sisi, dan saring setiap tren dengan bukti.",
+      "sub": "lihat tiga sisi kinerja dan saring dengan bukti",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.775,
+      "raw_eleven_dur": 5.433
+    },
+    {
+      "babak": 2,
+      "label": "Kebiasaan Hindari",
+      "tts": "Hindari menilai dari satu angka saja, atau mengikuti tren hanya karena pesaing memakainya.",
+      "sub": "hindari menilai satu angka atau ikut pesaing",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.743,
+      "raw_eleven_dur": 5.201
+    }
+  ]
+}

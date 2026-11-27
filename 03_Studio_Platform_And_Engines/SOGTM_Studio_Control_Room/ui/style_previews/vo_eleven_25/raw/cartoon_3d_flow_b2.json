@@ -1,0 +1,37 @@
+{
+  "text": "Ketiganya saling memengaruhi secara utuh, dan satu atau dua ukuran per sisi sudah cukup.",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.272,
+  "char_count": 88,
+  "starts": [
+    0.0,
+    0.116,
+    0.186,
+    0.232,
+    0.29,
+    0.337,
+    0.383,
+    0.43,
+    0.464,
+    0.488,
+    0.522,
+    0.557,
+    0.604,
+    0.639,
+    0.673,
+    0.697,
+    0.72,
+    0.766,
+    0.789,
+    0.813
+  ],
+  "ends": [
+    3.913,
+    3.959,
+    4.017,
+    4.075,
+    4.272
+  ]
+}

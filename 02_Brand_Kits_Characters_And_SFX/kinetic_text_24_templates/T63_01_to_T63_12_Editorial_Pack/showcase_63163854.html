@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>SOGTM Suite 12 Template 63163854 (MotionClone 60fps)</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700&display=swap" />
+</head>
+<body style="margin:0;overflow:hidden;background:#E8F3F5;">
+  <canvas id="c"></canvas>
+  <script src="sogtm_kinetic_text.js"></script>
+  <script>
+    const q = new URLSearchParams(location.search);
+    const S = parseFloat(q.get("scale") || "1");
+    const W = 1920, H = 1080;
+    const cv = document.getElementById("c");
+    cv.width = W * S;
+    cv.height = H * S;
+    const ctx = cv.getContext("2d");
+
+    const SLOT_DUR = 2.4;
+    const T_OFFSET = parseFloat(q.get("offset") || "0");
+    const TEMPLATES = [
+      { id: "T63_01", badge: "T63_01 • JUDUL UTAMA 2 KATA (MACRO PULL + PUSH)", ref: "Ref 63163854 [00:00–00:02] Text -> Text Animation" },
+      { id: "T63_02", badge: "T63_02 • KALIMAT LEARNING OBJECTIVE (BASELINE RISE)", ref: "Ref 63163854 [00:02–00:03] Animate your text" },
+      { id: "T63_03", badge: "T63_03 • KONSEP INTI + TOP-SLIT CURTAIN EXIT", ref: "Ref 63163854 [00:03–00:04] Type (Metallic Tonal)" },
+      { id: "T63_04", badge: "T63_04 • KATA KERJA AKSI (FEATHERED TOP-MASK DROP)", ref: "Ref 63163854 [00:04–00:05] Adjust" },
+      { id: "T63_05", badge: "T63_05 • PASANGAN 2 TAHAP CEPAT (EVALUASI -> TERAPKAN)", ref: "Ref 63163854 [00:06–00:07] Preview -> Export" },
+      { id: "T63_06", badge: "T63_06 • DEFINISI RINGKAS 2 BARIS EDITORIAL", ref: "Ref 63163854 [00:08–00:09] Pre-built animations / ready" },
+      { id: "T63_07", badge: "T63_07 • ENUMERASI 3 ITEM MENGIKUTI KOMA VO", ref: "Ref 63163854 [00:09–00:11] For titles, ads, social" },
+      { id: "T63_08", badge: "T63_08 • MANFAAT UTAMA + BOKEH LENS DEFOCUS", ref: "Ref 63163854 [00:11–00:12] Boost your workflow" },
+      { id: "T63_09", badge: "T63_09 • PEMANDU BACA (WARNA AKSEN -> TINTA SOLID)", ref: "Ref 63163854 [00:12–00:14] Focus on creativity" },
+      { id: "T63_10", badge: "T63_10 • KATA DAMPAK HERO (HORIZONTAL STREAK)", ref: "Ref 63163854 [00:14–00:16] Build -> Faster" },
+      { id: "T63_11", badge: "T63_11 • AJAKAN PRAKTIK (CENTER BLOOM + MID ACCENT)", ref: "Ref 63163854 [00:16–00:17] Get started now" },
+      { id: "T63_12", badge: "T63_12 • SINGLE CARET | -> AUTO-CENTERED TAGLINE", ref: "Ref 63163854 [00:17–00:20] | -> your -> yoursite.com|" }
+    ];
+
+    const FULL_DUR = TEMPLATES.length * SLOT_DUR;
+    window.TOTAL = parseFloat(q.get("dur") || String(FULL_DUR));
+    window.EVENTS = TEMPLATES.map((p, idx) => ({ name: p.id, t: +(idx * SLOT_DUR).toFixed(2) }));
+
+    function drawSubtleHUD(item, idx, localT) {
+      const inP = SOGTMKineticText.easeSilk(Math.min(1, localT / 0.44));
+      const outP = localT > SLOT_DUR - 0.34 ? SOGTMKineticText.easeQuintInOut(Math.min(1, (localT - (SLOT_DUR - 0.34)) / 0.32)) : 0;
+      const textAlpha = inP * (1 - outP);
+
+      ctx.save();
+      if (textAlpha > 0.004) {
+        ctx.save();
+        ctx.globalAlpha = textAlpha;
+        ctx.font = "600 14.5px 'Poppins', sans-serif";
+        const bw = ctx.measureText(item.badge).width + 34;
+        ctx.fillStyle = "rgba(21, 37, 78, 0.075)";
+        ctx.beginPath();
+        ctx.roundRect(192, 108, bw, 34, 17);
+        ctx.fill();
+
+        ctx.fillStyle = "#15254E";
+        ctx.textBaseline = "middle";
+        ctx.fillText(item.badge, 209, 125.5);
+
+        ctx.font = "500 14px 'Poppins', sans-serif";
+        ctx.textAlign = "right";
+        ctx.fillStyle = "rgba(21, 37, 78, 0.50)";
+        ctx.fillText(item.ref, 1728, 125.5);
+        ctx.restore();
+      }
+
+      // Steady bottom progress dots inside 10% safe area (zero cut-blink!)
+      const dotGap = 22;
+      const sx = W / 2 - ((TEMPLATES.length - 1) * dotGap) / 2;
+      for (let i = 0; i < TEMPLATES.length; i++) {
+        const dx = sx + i * dotGap;
+        ctx.beginPath();
+        if (i === idx) {
+          ctx.fillStyle = "#057A7C";
+          ctx.roundRect(dx - 8, 954, 16, 6, 3);
+        } else {
+          ctx.fillStyle = "rgba(21,37,78,0.16)";
+          ctx.arc(dx, 957, 3, 0, Math.PI * 2);
+        }
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    window.renderAt = function (t) {
+      const clampedT = Math.max(0, Math.min(FULL_DUR - 0.001, t + T_OFFSET));
+      const idx = Math.min(TEMPLATES.length - 1, Math.floor(clampedT / SLOT_DUR));
+      const localT = clampedT - idx * SLOT_DUR;
+      const item = TEMPLATES[idx];
+
+      ctx.setTransform(S, 0, 0, S, 0, 0);
+      ctx.globalAlpha = 1;
+      ctx.filter = "none";
+
+      SOGTMKineticText.draw(ctx, item.id, localT, {
+        width: W,
+        height: H,
+        theme: "paper63",
+        palette: "sogtm",
+        slotDuration: SLOT_DUR,
+        enableExit: true
+      });
+      drawSubtleHUD(item, idx, localT);
+    };
+
+    const fontWait = Promise.race([
+      document.fonts.ready.then(() => document.fonts.load("600 96px 'Poppins'").catch(() => {})),
+      new Promise((r) => setTimeout(r, 1200)),
+    ]);
+    window.ready = fontWait.then(() => window.renderAt(parseFloat(q.get("t") || "0")));
+  </script>
+</body>
+</html>

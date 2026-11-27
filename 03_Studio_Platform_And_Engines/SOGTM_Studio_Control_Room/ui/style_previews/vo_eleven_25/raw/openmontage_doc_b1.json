@@ -1,0 +1,37 @@
+{
+  "text": "Sebelum merespons klaim dua puluh empat jam pesaing, periksa bukti kredibel dan data fungsi sendiri di lapangan.",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.83,
+  "char_count": 112,
+  "starts": [
+    0.0,
+    0.081,
+    0.186,
+    0.221,
+    0.267,
+    0.302,
+    0.383,
+    0.406,
+    0.43,
+    0.453,
+    0.499,
+    0.534,
+    0.58,
+    0.627,
+    0.673,
+    0.72,
+    0.766,
+    0.801,
+    0.836,
+    0.859
+  ],
+  "ends": [
+    4.493,
+    4.54,
+    4.609,
+    4.714,
+    4.83
+  ]
+}

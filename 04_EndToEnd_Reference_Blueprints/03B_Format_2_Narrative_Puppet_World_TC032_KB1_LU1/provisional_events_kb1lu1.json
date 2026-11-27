@@ -1,0 +1,920 @@
+{
+  "source": "ShotList_KB1V1_Pilot_LOCKED.md + kb1lu1_scenes (1:1 synced)",
+  "events": [
+    {
+      "t": 0.18,
+      "type": "card_pop",
+      "x": 960,
+      "label": "SC01a Opening Bumper TC-032 KB1 LU1"
+    },
+    {
+      "t": 0.28,
+      "type": "footstep",
+      "x": 330,
+      "label": "SC01a Rani 3/4 walk step 1"
+    },
+    {
+      "t": 0.76,
+      "type": "footstep",
+      "x": 380,
+      "label": "SC01a Rani 3/4 walk step 2"
+    },
+    {
+      "t": 1.24,
+      "type": "footstep",
+      "x": 435,
+      "label": "SC01a Rani 3/4 walk step 3"
+    },
+    {
+      "t": 1.72,
+      "type": "footstep",
+      "x": 490,
+      "label": "SC01a Rani 3/4 walk step 4"
+    },
+    {
+      "t": 2.2,
+      "type": "footstep",
+      "x": 530,
+      "label": "SC01a Rani 3/4 walk step 5"
+    },
+    {
+      "t": 2.45,
+      "type": "cloth",
+      "x": 535,
+      "label": "SC01a Rani 2.5D presenter turn & settle"
+    },
+    {
+      "t": 3.72,
+      "type": "sub_pop",
+      "x": 300,
+      "label": "SC01a Kok Bisa Bubble Chat Kalender penuh rapat"
+    },
+    {
+      "t": 5.4,
+      "type": "card_pop",
+      "x": 1040,
+      "label": "SC01a Card Minggu ke-2 Kalender Penuh"
+    },
+    {
+      "t": 6.28,
+      "type": "sub_pop",
+      "x": 890,
+      "label": "SC01a Card 14 Panggilan Masuk"
+    },
+    {
+      "t": 6.98,
+      "type": "sub_pop",
+      "x": 1190,
+      "label": "SC01a Card 8 Rapat Mingguan"
+    },
+    {
+      "t": 8.2,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC01b Sub-act partition wipe to 2-Zone Split"
+    },
+    {
+      "t": 9.75,
+      "type": "sub_pop",
+      "x": 506,
+      "label": "SC01b Card Pesan Rani ke Pak Darma"
+    },
+    {
+      "t": 10.6,
+      "type": "cross",
+      "x": 322,
+      "label": "SC01b Cross Belum Pernah Membalas Pesan"
+    },
+    {
+      "t": 13.05,
+      "type": "phone",
+      "x": 1410,
+      "label": "SC01b J-Cut Pre-Lap Phone vibrate Mas Joko #1"
+    },
+    {
+      "t": 13.2,
+      "type": "card_pop",
+      "x": 1414,
+      "label": "SC01b Card Mas Joko Menelpon Hampir Setiap Hari"
+    },
+    {
+      "t": 13.35,
+      "type": "sub_pop",
+      "x": 1410,
+      "label": "SC01b Kok Bisa Bubble Chat Halo Mbak Rani"
+    },
+    {
+      "t": 14.2,
+      "type": "check",
+      "x": 1226,
+      "label": "SC01b Check Mas Joko 5x/Minggu"
+    },
+    {
+      "t": 14.87,
+      "type": "phone",
+      "x": 1410,
+      "label": "SC01b Phone vibrate Mas Joko #2"
+    },
+    {
+      "t": 16.55,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC02a Transition wipe into Strategy Console"
+    },
+    {
+      "t": 16.82,
+      "type": "footstep",
+      "x": 340,
+      "label": "SC02a Rani 3/4 walk step 1"
+    },
+    {
+      "t": 17.1,
+      "type": "sub_pop",
+      "x": 935,
+      "label": "SC02a Card Sebelum Aktivitas Acak"
+    },
+    {
+      "t": 17.28,
+      "type": "footstep",
+      "x": 385,
+      "label": "SC02a Rani 3/4 walk step 2"
+    },
+    {
+      "t": 17.74,
+      "type": "footstep",
+      "x": 428,
+      "label": "SC02a Rani 3/4 walk step 3"
+    },
+    {
+      "t": 18.4,
+      "type": "tick",
+      "x": 1160,
+      "label": "SC02a Arrow transformation conduit"
+    },
+    {
+      "t": 18.9,
+      "type": "card_pop",
+      "x": 1385,
+      "label": "SC02a Card Sesudah Rencana Terarah"
+    },
+    {
+      "t": 21.92,
+      "type": "card_pop",
+      "x": 610,
+      "label": "SC02b Kompas 01 Siapa yang Dihubungi"
+    },
+    {
+      "t": 23.52,
+      "type": "card_pop",
+      "x": 1085,
+      "label": "SC02b Kompas 02 Seberapa Kuat Hubungan"
+    },
+    {
+      "t": 25.62,
+      "type": "card_pop",
+      "x": 1560,
+      "label": "SC02b Kompas 03 Dijaga Sesuai Etika"
+    },
+    {
+      "t": 28.6,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC03 Transition wipe into PT Mitra Logistik 3-Bay Hall"
+    },
+    {
+      "t": 30,
+      "type": "sub_pop",
+      "x": 390,
+      "label": "SC03 Bay 1 Pak Darma Kepala Ops"
+    },
+    {
+      "t": 32,
+      "type": "sub_pop",
+      "x": 960,
+      "label": "SC03 Bay 2 Bu Wulan Pengadaan"
+    },
+    {
+      "t": 33.35,
+      "type": "sub_pop",
+      "x": 1530,
+      "label": "SC03 Bay 3 Mas Joko Koordinator"
+    },
+    {
+      "t": 35.65,
+      "type": "tick",
+      "x": 400,
+      "label": "SC03 Relay current pulse start"
+    },
+    {
+      "t": 35.85,
+      "type": "card_pop",
+      "x": 960,
+      "label": "SC03 Badge Jejak Interaksi Konsisten"
+    },
+    {
+      "t": 36.58,
+      "type": "check",
+      "x": 1530,
+      "label": "SC03 Relay current locks all 3 bays"
+    },
+    {
+      "t": 38.35,
+      "type": "cross",
+      "x": 960,
+      "label": "SC03 Cross Satu Pertemuan Sesaat Padam"
+    },
+    {
+      "t": 40.25,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC04a Transition wipe into Reactive Traps"
+    },
+    {
+      "t": 41.7,
+      "type": "sub_pop",
+      "x": 615,
+      "label": "SC04a Kok Bisa Bubble Chat Kok teleponnya sepi ya"
+    },
+    {
+      "t": 44,
+      "type": "cross",
+      "x": 490,
+      "label": "SC04a Cross Menunggu Pelanggan Menghubungi"
+    },
+    {
+      "t": 46.9,
+      "type": "cross",
+      "x": 1430,
+      "label": "SC04a Cross Terlalu Sering ke Pihak Mudah Dijangkau"
+    },
+    {
+      "t": 49.75,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC04b Sub-act wipe into 4-Quadrant Command Console"
+    },
+    {
+      "t": 50,
+      "type": "footstep",
+      "x": 220,
+      "label": "SC04b Rani 3/4 walk step 1"
+    },
+    {
+      "t": 50.45,
+      "type": "footstep",
+      "x": 265,
+      "label": "SC04b Rani 3/4 walk step 2"
+    },
+    {
+      "t": 50.9,
+      "type": "footstep",
+      "x": 308,
+      "label": "SC04b Rani 3/4 walk step 3"
+    },
+    {
+      "t": 53.57,
+      "type": "card_pop",
+      "x": 840,
+      "label": "SC04b Keputusan 01 SIAPA yang Dihubungi"
+    },
+    {
+      "t": 54.6,
+      "type": "card_pop",
+      "x": 1420,
+      "label": "SC04b Keputusan 02 KAPAN Waktu Tepat"
+    },
+    {
+      "t": 55.55,
+      "type": "card_pop",
+      "x": 840,
+      "label": "SC04b Keputusan 03 SALURAN Komunikasi"
+    },
+    {
+      "t": 56.97,
+      "type": "card_pop",
+      "x": 1420,
+      "label": "SC04b Keputusan 04 TUJUAN Interaksi"
+    },
+    {
+      "t": 58.7,
+      "type": "lock",
+      "x": 1130,
+      "label": "SC04b Lock Koridor Batas Kewenangan Perusahaan"
+    },
+    {
+      "t": 61.95,
+      "type": "tick",
+      "x": 120,
+      "label": "SC05a Stepper #1 tick"
+    },
+    {
+      "t": 62.2,
+      "type": "footstep",
+      "x": 285,
+      "label": "SC05a Rani 3/4 walk step 1"
+    },
+    {
+      "t": 62.35,
+      "type": "card_pop",
+      "x": 1145,
+      "label": "SC05a Intro Concept Board Buying Center"
+    },
+    {
+      "t": 62.65,
+      "type": "footstep",
+      "x": 325,
+      "label": "SC05a Rani 3/4 walk step 2"
+    },
+    {
+      "t": 63.1,
+      "type": "footstep",
+      "x": 360,
+      "label": "SC05a Rani 3/4 walk step 3"
+    },
+    {
+      "t": 70.9,
+      "type": "card_pop",
+      "x": 715,
+      "label": "SC05a Role #01 Pengguna"
+    },
+    {
+      "t": 71.38,
+      "type": "card_pop",
+      "x": 1150,
+      "label": "SC05a Role #02 Pemberi Pengaruh"
+    },
+    {
+      "t": 72.35,
+      "type": "card_pop",
+      "x": 1585,
+      "label": "SC05a Role #03 Pembeli"
+    },
+    {
+      "t": 73.16,
+      "type": "card_pop",
+      "x": 930,
+      "label": "SC05a Role #04 Pengambil Keputusan"
+    },
+    {
+      "t": 74.21,
+      "type": "card_pop",
+      "x": 1385,
+      "label": "SC05a Role #05 Penjaga Akses"
+    },
+    {
+      "t": 75.8,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC05b Sub-act wipe into Internal Executive Boardroom"
+    },
+    {
+      "t": 76.05,
+      "type": "footstep",
+      "x": 905,
+      "label": "SC05b Mas Joko 3/4 walk step 1"
+    },
+    {
+      "t": 76.5,
+      "type": "footstep",
+      "x": 945,
+      "label": "SC05b Mas Joko 3/4 walk step 2"
+    },
+    {
+      "t": 76.95,
+      "type": "footstep",
+      "x": 982,
+      "label": "SC05b Mas Joko 3/4 walk step 3"
+    },
+    {
+      "t": 77.5,
+      "type": "sub_pop",
+      "x": 1040,
+      "label": "SC05b Kok Bisa Bubble Chat Solusi tim Rani terbukti"
+    },
+    {
+      "t": 78.9,
+      "type": "card_pop",
+      "x": 505,
+      "label": "SC05b Card Peran Tambahan Champion Internal"
+    },
+    {
+      "t": 79.2,
+      "type": "check",
+      "x": 227,
+      "label": "SC05b Check Membela Solusimu di Ruang Rapat"
+    },
+    {
+      "t": 84.7,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC05c Sub-act wipe into 3 Stakeholder Mapping Bays"
+    },
+    {
+      "t": 86.37,
+      "type": "card_pop",
+      "x": 390,
+      "label": "SC05c Badge Pak Darma Pengambil Keputusan"
+    },
+    {
+      "t": 89.22,
+      "type": "card_pop",
+      "x": 960,
+      "label": "SC05c Badge Bu Wulan Pembeli Resmi"
+    },
+    {
+      "t": 91.15,
+      "type": "card_pop",
+      "x": 1530,
+      "label": "SC05c Badge Mas Joko Pengguna & Champion"
+    },
+    {
+      "t": 93.6,
+      "type": "tick",
+      "x": 140,
+      "label": "SC06a Stepper #2 tick"
+    },
+    {
+      "t": 93.85,
+      "type": "footstep",
+      "x": 160,
+      "label": "SC06a Rani 3/4 walk step 1"
+    },
+    {
+      "t": 94.3,
+      "type": "footstep",
+      "x": 200,
+      "label": "SC06a Rani 3/4 walk step 2"
+    },
+    {
+      "t": 94.75,
+      "type": "footstep",
+      "x": 238,
+      "label": "SC06a Rani 3/4 walk step 3"
+    },
+    {
+      "t": 96.7,
+      "type": "sub_pop",
+      "x": 600,
+      "label": "SC06a Spectrum Pillar -3"
+    },
+    {
+      "t": 96.94,
+      "type": "sub_pop",
+      "x": 735,
+      "label": "SC06a Spectrum Pillar -2"
+    },
+    {
+      "t": 97.18,
+      "type": "sub_pop",
+      "x": 870,
+      "label": "SC06a Spectrum Pillar -1"
+    },
+    {
+      "t": 97.42,
+      "type": "sub_pop",
+      "x": 1005,
+      "label": "SC06a Spectrum Pillar 0"
+    },
+    {
+      "t": 97.66,
+      "type": "sub_pop",
+      "x": 1140,
+      "label": "SC06a Spectrum Pillar +1"
+    },
+    {
+      "t": 97.9,
+      "type": "sub_pop",
+      "x": 1275,
+      "label": "SC06a Spectrum Pillar +2"
+    },
+    {
+      "t": 98.14,
+      "type": "sub_pop",
+      "x": 1410,
+      "label": "SC06a Spectrum Pillar +3"
+    },
+    {
+      "t": 99.65,
+      "type": "card_pop",
+      "x": 1605,
+      "label": "SC06a Card Kode Khusus U Belum Dikenal"
+    },
+    {
+      "t": 102.6,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC06b Sub-act wipe into Brass Evidence Balance Scale"
+    },
+    {
+      "t": 106.12,
+      "type": "thud",
+      "x": 1430,
+      "label": "SC06b Evidence Weight 1 Rutin Memulai Kontak"
+    },
+    {
+      "t": 108.05,
+      "type": "thud",
+      "x": 1430,
+      "label": "SC06b Evidence Weight 2 Terbuka Berbagi Informasi"
+    },
+    {
+      "t": 110.77,
+      "type": "thud",
+      "x": 1430,
+      "label": "SC06b Evidence Weight 3 Sebutan Positif Perusahaan"
+    },
+    {
+      "t": 113.7,
+      "type": "cross",
+      "x": 750,
+      "label": "SC06b Cross Keramahan Bukanlah Bukti"
+    },
+    {
+      "t": 115.9,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC06c Sub-act wipe into Dossier Comparison Board"
+    },
+    {
+      "t": 116.45,
+      "type": "card_pop",
+      "x": 710,
+      "label": "SC06c Dossier 1 Pak Darma"
+    },
+    {
+      "t": 118.6,
+      "type": "tick",
+      "x": 545,
+      "label": "SC06c Odometer roll Pak Darma Skor 0"
+    },
+    {
+      "t": 120.35,
+      "type": "card_pop",
+      "x": 1360,
+      "label": "SC06c Dossier 2 Mas Joko"
+    },
+    {
+      "t": 124.25,
+      "type": "check",
+      "x": 1195,
+      "label": "SC06c Odometer roll Mas Joko Skor +2"
+    },
+    {
+      "t": 126.4,
+      "type": "sub_pop",
+      "x": 710,
+      "label": "SC06c Audit Row Tanggal & 1 Bukti Utama Darma"
+    },
+    {
+      "t": 127,
+      "type": "sub_pop",
+      "x": 1360,
+      "label": "SC06c Audit Row Tanggal & 1 Bukti Utama Joko"
+    },
+    {
+      "t": 130.2,
+      "type": "tick",
+      "x": 165,
+      "label": "SC07a Stepper #3 tick"
+    },
+    {
+      "t": 130.45,
+      "type": "footstep",
+      "x": 160,
+      "label": "SC07a Rani 3/4 walk step 1"
+    },
+    {
+      "t": 130.9,
+      "type": "footstep",
+      "x": 200,
+      "label": "SC07a Rani 3/4 walk step 2"
+    },
+    {
+      "t": 131.35,
+      "type": "footstep",
+      "x": 238,
+      "label": "SC07a Rani 3/4 walk step 3"
+    },
+    {
+      "t": 133.55,
+      "type": "check",
+      "x": 1215,
+      "label": "SC07a Target Skor +1 dalam 1 Periode"
+    },
+    {
+      "t": 137.15,
+      "type": "card_pop",
+      "x": 735,
+      "label": "SC07a Card Penanggung Jawab Utama Rani"
+    },
+    {
+      "t": 138.35,
+      "type": "card_pop",
+      "x": 1185,
+      "label": "SC07a Card Penanggung Jawab Cadangan Nadia"
+    },
+    {
+      "t": 140.4,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC07b Sub-act wipe into Contact Frequency Equalizer Towers"
+    },
+    {
+      "t": 140.95,
+      "type": "card_pop",
+      "x": 775,
+      "label": "SC07b Tower Prioritas 1 Pak Darma 3x/Bulan"
+    },
+    {
+      "t": 146.05,
+      "type": "card_pop",
+      "x": 1375,
+      "label": "SC07b Tower Prioritas 2 Mas Joko 1x/Bulan"
+    },
+    {
+      "t": 148.85,
+      "type": "tick",
+      "x": 190,
+      "label": "SC08a Stepper #4 tick"
+    },
+    {
+      "t": 149.2,
+      "type": "paper",
+      "x": 960,
+      "label": "SC08a Cream Vellum 1-Page Charter settle on walnut desk"
+    },
+    {
+      "t": 153.38,
+      "type": "typing",
+      "x": 960,
+      "dur": 7.4,
+      "label": "SC08a Drafting 7 blocks on 1-Page Interaction Charter"
+    },
+    {
+      "t": 153.38,
+      "type": "sub_pop",
+      "x": 648,
+      "label": "SC08a Unsur 1 Pihak & Peran Buying Center"
+    },
+    {
+      "t": 154.44,
+      "type": "sub_pop",
+      "x": 1272,
+      "label": "SC08a Unsur 2 Skor Saat Ini & Target (+1)"
+    },
+    {
+      "t": 155.5,
+      "type": "sub_pop",
+      "x": 648,
+      "label": "SC08a Unsur 3 Pesan Bernilai yang Dibawa"
+    },
+    {
+      "t": 156.49,
+      "type": "sub_pop",
+      "x": 1272,
+      "label": "SC08a Unsur 4 Saluran & Frekuensi Kontak"
+    },
+    {
+      "t": 158.51,
+      "type": "sub_pop",
+      "x": 648,
+      "label": "SC08a Unsur 5 Penanggung Jawab Utama & Cadangan"
+    },
+    {
+      "t": 159.2,
+      "type": "sub_pop",
+      "x": 1272,
+      "label": "SC08a Unsur 6 Bukti Keberhasilan Terukur"
+    },
+    {
+      "t": 160.54,
+      "type": "check",
+      "x": 960,
+      "label": "SC08a Unsur 7 Jadwal Tinjauan Berkala"
+    },
+    {
+      "t": 162.35,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC08b Sub-act wipe into 2-Room Value Contrast"
+    },
+    {
+      "t": 162.55,
+      "type": "footstep",
+      "x": 205,
+      "label": "SC08b Rani 3/4 walk step 1"
+    },
+    {
+      "t": 162.95,
+      "type": "footstep",
+      "x": 265,
+      "label": "SC08b Rani 3/4 walk step 2"
+    },
+    {
+      "t": 163.05,
+      "type": "check",
+      "x": 508,
+      "label": "SC08b Check Pesan Berguna Simulasi SLA -28%"
+    },
+    {
+      "t": 165.65,
+      "type": "cross",
+      "x": 1412,
+      "label": "SC08b Cross Sekadar Permintaan Bertemu"
+    },
+    {
+      "t": 168,
+      "type": "tick",
+      "x": 215,
+      "label": "SC09a Stepper #5 tick"
+    },
+    {
+      "t": 168.25,
+      "type": "footstep",
+      "x": 200,
+      "label": "SC09a Rani 3/4 walk step 1"
+    },
+    {
+      "t": 168.7,
+      "type": "footstep",
+      "x": 245,
+      "label": "SC09a Rani 3/4 walk step 2"
+    },
+    {
+      "t": 169.15,
+      "type": "footstep",
+      "x": 290,
+      "label": "SC09a Rani 3/4 walk step 3"
+    },
+    {
+      "t": 172.75,
+      "type": "sub_pop",
+      "x": 855,
+      "label": "SC09a Card 1 Data Jabatan & Peran Kerja"
+    },
+    {
+      "t": 173.85,
+      "type": "sub_pop",
+      "x": 855,
+      "label": "SC09a Card 2 Catatan & Bukti Interaksi Resmi"
+    },
+    {
+      "t": 175.75,
+      "type": "lock",
+      "x": 1380,
+      "label": "SC09a Padlock Brankas Sistem Resmi UU PDP"
+    },
+    {
+      "t": 178.3,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC09b Sub-act wipe into Compliance Shredder & Anti-Gratification"
+    },
+    {
+      "t": 179.15,
+      "type": "shred",
+      "x": 640,
+      "label": "SC09b Shred 1 Keyakinan / Agama Pribadi"
+    },
+    {
+      "t": 180.55,
+      "type": "shred",
+      "x": 640,
+      "label": "SC09b Shred 2 Kondisi Keluarga Tidak Resmi"
+    },
+    {
+      "t": 182.5,
+      "type": "shred",
+      "x": 640,
+      "label": "SC09b Shred 3 Opini Pribadi & Rumor Subjektif"
+    },
+    {
+      "t": 184.55,
+      "type": "stamp",
+      "x": 1412,
+      "label": "SC09b Stamp Kepatuhan Anti-Gratifikasi"
+    },
+    {
+      "t": 185.05,
+      "type": "lock",
+      "x": 1412,
+      "label": "SC09b Lock Kebijakan Anti-Gratifikasi"
+    },
+    {
+      "t": 188.25,
+      "type": "tick",
+      "x": 240,
+      "label": "SC10a Stepper #6 tick"
+    },
+    {
+      "t": 191.9,
+      "type": "card_pop",
+      "x": 1110,
+      "label": "SC10a Card Gejala Permukaan Skor Tetap 0"
+    },
+    {
+      "t": 193.25,
+      "type": "check",
+      "x": 865,
+      "label": "SC10a Check Ubah Isi & Cara Interaksinya"
+    },
+    {
+      "t": 195.5,
+      "type": "cross",
+      "x": 1355,
+      "label": "SC10a Cross Bukan Sekadar Tambah Frekuensi"
+    },
+    {
+      "t": 197.75,
+      "type": "tick",
+      "x": 1110,
+      "label": "SC10a 2.5x Loupe Uji Dugaan Akar Penyebab"
+    },
+    {
+      "t": 201.6,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC10b Sub-act wipe into 4-Pillar Account Strategy Hub"
+    },
+    {
+      "t": 203.85,
+      "type": "sub_pop",
+      "x": 510,
+      "label": "SC10b Pilar 01 Pemetaan Pihak"
+    },
+    {
+      "t": 205.38,
+      "type": "sub_pop",
+      "x": 810,
+      "label": "SC10b Pilar 02 Bukti Perilaku"
+    },
+    {
+      "t": 207.27,
+      "type": "sub_pop",
+      "x": 1110,
+      "label": "SC10b Pilar 03 Tujuan Jelas"
+    },
+    {
+      "t": 208.4,
+      "type": "sub_pop",
+      "x": 1410,
+      "label": "SC10b Pilar 04 Pencatatan Etis"
+    },
+    {
+      "t": 211.1,
+      "type": "check",
+      "x": 960,
+      "label": "SC10b Check Setiap Panggilan & Pertemuan Memiliki Arah"
+    },
+    {
+      "t": 215.55,
+      "type": "wipe",
+      "x": 960,
+      "dur": 0.48,
+      "label": "SC10c Sub-act wipe into Golden-Hour Campus Finale"
+    },
+    {
+      "t": 215.75,
+      "type": "check",
+      "x": 960,
+      "label": "SC10c Check Pak Darma & Bu Wulan Menyetujui Jadwal Tinjauan"
+    },
+    {
+      "t": 216,
+      "type": "card_pop",
+      "x": 960,
+      "label": "SC10c Solid Capsule Sampai Jumpa Slide-Wipe"
+    },
+    {
+      "t": 216.65,
+      "type": "footstep",
+      "x": 790,
+      "label": "SC10c Golden-hour promenade stroll step 1"
+    },
+    {
+      "t": 217.3,
+      "type": "footstep",
+      "x": 960,
+      "label": "SC10c Golden-hour promenade stroll step 2"
+    },
+    {
+      "t": 217.95,
+      "type": "footstep",
+      "x": 1110,
+      "label": "SC10c Golden-hour promenade stroll step 3"
+    }
+  ]
+}

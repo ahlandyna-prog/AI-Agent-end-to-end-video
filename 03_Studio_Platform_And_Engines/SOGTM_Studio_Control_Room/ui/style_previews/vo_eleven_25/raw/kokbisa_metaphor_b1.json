@@ -1,0 +1,37 @@
+{
+  "text": "Langkah ketiga, delapan puluh delapan persen memakai AI, tetapi hanya tiga puluh sembilan persen berdampak pada laba.",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 6.269,
+  "char_count": 117,
+  "starts": [
+    0.0,
+    0.104,
+    0.151,
+    0.174,
+    0.197,
+    0.232,
+    0.267,
+    0.29,
+    0.325,
+    0.348,
+    0.406,
+    0.453,
+    0.522,
+    0.58,
+    0.72,
+    0.859,
+    1.149,
+    1.184,
+    1.231,
+    1.277
+  ],
+  "ends": [
+    5.712,
+    5.782,
+    5.828,
+    5.968,
+    6.269
+  ]
+}

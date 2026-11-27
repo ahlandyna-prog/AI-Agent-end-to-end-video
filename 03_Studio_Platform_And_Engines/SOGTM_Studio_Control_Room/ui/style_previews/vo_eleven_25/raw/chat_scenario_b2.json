@@ -1,0 +1,37 @@
+{
+  "text": "Sisi karyawan diukur lewat jam pelatihan yang sejajar dengan pembelajaran dan pertumbuhan.",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.969,
+  "char_count": 90,
+  "starts": [
+    0.0,
+    0.093,
+    0.174,
+    0.221,
+    0.267,
+    0.313,
+    0.348,
+    0.395,
+    0.441,
+    0.499,
+    0.557,
+    0.604,
+    0.65,
+    0.673,
+    0.72,
+    0.755,
+    0.801,
+    0.906,
+    0.964,
+    1.022
+  ],
+  "ends": [
+    4.412,
+    4.481,
+    4.586,
+    4.702,
+    4.969
+  ]
+}

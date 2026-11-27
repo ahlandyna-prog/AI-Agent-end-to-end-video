@@ -1,0 +1,363 @@
+{
+  "nama_kegiatan": "Learning Unit Hyper Personalized Learning Demand Management",
+  "nomor_wbs": "",
+  "estimasi_anggaran": "Rp 262.500.000,- (Dua Ratus Enam Puluh Dua Juta Lima Ratus Ribu Rupiah, belum termasuk PPN)",
+  "tahun_anggaran": "2026",
+  "akun_anggaran": "T752E25/51505001/58192F",
+  "jenis_kebutuhan": "Barang dan/atau Jasa",
+  "pusat_pertanggungjawaban": "School of Go-To-Market",
+  "latar_belakang": [
+    "Program Prioritas CHCO (*Chief Human Capital Officer*) Tahun 2026, khususnya inisiatif *Integrated Reskill/Upskill* dalam agenda transformasi Telkom Group (InfraCo, B2B ICT, dan HoldCo), yang direncanakan akan dilaksanakan pada Triwulan III 2026 dengan pendekatan *Hyper Personalized Learning* (HPL);",
+    "Penetapan peran *Customer interface & Competency Owner* di Telkom Corpu Masa Transisi sesuai dengan Nota Dinas SGM C.Tel.83/UM 000/TCU-A1000000/2026 pada tanggal 11 Maret 2026;",
+    "Persiapan implementasi HPL pada tahap MVP 2 terkait mekanisme operasional *platform* serta pemanfaatan teknologi AI dalam pembuatan dan pengembangan konten pembelajaran guna mendukung kesiapan program Reskill/Upskil yang akan diimplementasikan pada Triwulan III 2026.",
+    "Tujuan dari pengembangan Learning Unit Hyper Personalized Learning (HPL) untuk memenuhi kebutuhan video learning yang kontennya merujuk pada Direktori Kompetensi 11, yaitu :"
+  ],
+  "latar_belakang_sub": [
+    "Learning Unit menyasar kompetensi TC-161 Solution Architect level 1,2,3 dan TC-140 Demand Management level 2,3"
+  ],
+  "aspek_strategis": [
+    "*Strategic Initiatives* CSS Telkom Indonesia 2026 - 2028, **LEAD FUTURE**, dimana Telkom CorpU mendukung poin Raise capability through high-performance merit-based organization culture and improved talent management;",
+    "Strategic Initiatives HCM Strategy 2026-2028, yaitu **FOSTER GROWTH**, dimana Telkom CorpU mendukung poin Strengthen Future-Fit Capabilities;",
+    "Peraturan Direktur Human Capital Management Perusahaan Perseroan (PERSERO) PT Telekomunikasi Indonesia Tbk Nomor PR.202.31/r.04/HK250/COP-A0200000/2024 tanggal 9 Desember 2024 perihal Organisasi Telkom Corporate University Center;",
+    "Telkom Corpu Masterplan 2026-2028, yaitu PROFIT khususnya pada poin P, yaitu Personalized learning approach for reskilling and upskilling programs across Telkom Group."
+  ],
+  "aspek_bisnis": [
+    "Pembuatan video learning diperlukan untuk memastikan kesiapan konten Hyper Personalized Learning Demand Management sebagai bagian dari Program Prioritas CHCO 2026 dan implementasi MVP platform tahap 2 pada Triwulan III 2026."
+  ],
+  "spesifikasi_pengantar": "Spesifikasi teknik dengan detail berikut :",
+  "catatan_pengantar": "Spesifikasi teknis dari pengadaan video pembelajaran tersebut di atas harus memenuhi persyaratan berikut:",
+  "catatan": [
+    "Untuk mitra dapat menyerahkan seluruh aset video beserta raw file video yang telah dibuat.",
+    "Seluruh barang dan/atau jasa program ini menjadi hak milik Telkom Corporate University Center yang akan digunakan sebagaimana mestinya."
+  ],
+  "volume_pengantar": "Adapun detail kebutuhan terlampir:",
+  "kolom_2": "Kompetensi",
+  "kolom_3": "Level",
+  "kolom_4": "Modul / Judul Video",
+  "kolom_5": "Estimasi Durasi (menit)",
+  "kolom_6": "Harga Satuan (Rp)",
+  "kolom_7": "Total (Rp)",
+  "items": [
+    {
+      "kolom_2": "Demand Management",
+      "kolom_3": "Level 2",
+      "kolom_4": "Konsep Product Roadmap dalam Pengembangan Produk dan Layanan Digital",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Mengolah Data Demand Sederhana Menggunakan Excel atau Google Sheets",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Menyusun Prioritas Roadmap Produk Berdasarkan Data, Urgensi, dan Value",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Mengidentifikasi Sumber Data Permintaan: Riset Pasar, Feedback Pengguna, dan Data Internal",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Menganalisis Permintaan Konsumen untuk Menemukan Potensi Peluang Bisnis",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "Level 3",
+      "kolom_4": "Agile untuk Manajemen Produk dan Layanan B2B: Prinsip, Siklus, dan Penerapan",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Stage-Gate Framework: Mengelola Siklus Hidup Produk dari Ideasi hingga Launch",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Komunikasi dan Presentasi Hasil Analisis kepada Stakeholder: Dari Data ke Keputusan",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Mendiagnosis Proses Demand Management Eksisting dengan DMAIC: Fase, Define & Measure",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Benchmarking Proses Demand Management: Mengidentifikasi Best Practice dan Gap Organisasi",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Merancang Proses Demand Management yang Disesuaikan: Kolaborasi Lintas Fungsi dan Siklus Berkelanjutan",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Kerangka Analisis Demand Terintegrasi: Data Historis, Faktor Internal, dan Faktor Eksternal",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Analisis Demand Bottom-Up: Dari Segmentasi hingga Scenario Planning",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Menyusun Technology Requirement Analysis (TRA): Komponen, Metodologi Forecasting, dan Komunikasi Eksekutif",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "Solution Architect",
+      "kolom_3": "Level 1",
+      "kolom_4": "Ruang Lingkup Solution Architect: Generalist dan Specialist",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Pemetaan Kebutuhan Bisnis ke Komponen Solusi Teknologi",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Siklus Pengelolaan Solusi setelah Desain Awal",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "TOGAF dan AWS Well-Architected sebagai Panduan Arsitektur Solusi",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Terminologi Dasar TI: Infrastruktur, Aplikasi, Data, dan Keamanan",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "Level 2",
+      "kolom_4": "Analisis Kebutuhan dan Constraint Solusi",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Analisis Biaya dalam Solution Architecture",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Analisis Timeline dan Resource Implementasi",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Analisis Risiko dan Trade-off Solusi",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Alignment Solusi dengan Strategi dan Roadmap Perusahaan",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Penyusunan Rekomendasi Arsitektur Solusi",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Roadmap Implementasi dan Governance Awal",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "Level 3",
+      "kolom_4": "Translating Corporate Goals into Architecture Layers",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Structural Mapping: Logical vs Operational Infrastructure",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Standardizing Visual Languages with Multi-Framework Notations",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Diagnostic Strategy: Technical & Legacy Integration Risks",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Implementation of Architecture Failover Patterns",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Architectural Defense and Operational Observability",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Financial Engineering: Pragmatic TCO & Architecture Trade-Offs",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Architecture Demands as Project Timeline Drivers",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    },
+    {
+      "kolom_2": "",
+      "kolom_3": "",
+      "kolom_4": "Strategic Cost Optimization & Agile Roadmap Execution",
+      "kolom_5": "5",
+      "kolom_6": "1.500.000",
+      "kolom_7": "7.500.000"
+    }
+  ],
+  "grand_total": "262.500.000",
+  "rencana_pengantar": "Pelaksanaan direncanakan dilakukan pada Triwulan II-2026 hingga Triwulan III-2026. Dengan estimasi pelaksanaan selama 6 minggu.",
+  "periode_1": "Minggu-1",
+  "periode_2": "Minggu-2",
+  "periode_3": "Minggu-3",
+  "periode_4": "Minggu-4",
+  "periode_5": "Minggu-5",
+  "periode_6": "Minggu-6",
+  "timeline_label": "Target Jumlah Video (kumulatif)",
+  "target_1": "5",
+  "target_2": "11",
+  "target_3": "17",
+  "target_4": "23",
+  "target_5": "29",
+  "target_6": "35",
+  "distribusi_penggunaan": "Justifikasi Kebutuhan Learning Unit Hyper Personalized Learning Demand Management didistribusikan pada unit School of Go-To-Market (SOGTM) Telkom Corporate University Center.",
+  "posisi_persediaan": "Persediaan jasa dimaksud secara internal TCUC tidak tersedia.",
+  "anggaran_paragraf": "Jumlah anggaran yang diperlukan untuk Kebutuhan Barang dan/atau Jasa ini adalah Rp 262.500.000,- (Dua Ratus Enam Puluh Dua Juta Lima Ratus Ribu Rupiah) anggaran untuk Kebutuhan Learning Unit Hyper Personalized Learning Demand Management ini menggunakan anggaran unit School of Go-To-Market yang telah dilakukan validasi ketersediaan anggaran melalui sistem dan konfirmasi kepada pemilik anggaran, dengan rincian sebagai berikut:",
+  "cost_center": "T752E25 (School of Go-To-Market)",
+  "gl_account": "51505001 (Beban Pelatihan Dalam Negeri)",
+  "code_activity": "58192F (A.1 Increase Learning Impact Measurement)",
+  "penandatangan": [
+    {
+      "uraian": "Dibuat oleh:",
+      "nama": "HERJUNA DONY AP",
+      "nik": "930224",
+      "jabatan": "OFF 1 LEARNING DEVT PRODUCT & SERVICE"
+    },
+    {
+      "uraian": "Diperiksa oleh:",
+      "nama": "IRMA R. HARRIRI",
+      "nik": "850170",
+      "jabatan": "MANAGER LEARNING DEVT PRODUCT & SERVICE"
+    },
+    {
+      "uraian": "Disetujui oleh:",
+      "nama": "RONNY RAHMAT HIDAYAT",
+      "nik": "720284",
+      "jabatan": "SENIOR MANAGER SCHOOL OF GO-TO-MARKET (GTM)"
+    }
+  ]
+}

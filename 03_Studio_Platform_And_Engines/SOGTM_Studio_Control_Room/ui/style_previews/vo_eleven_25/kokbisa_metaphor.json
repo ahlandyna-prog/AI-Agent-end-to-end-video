@@ -1,0 +1,30 @@
+{
+  "style_id": "kokbisa_metaphor",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "voice_name": "Adi (ElevenLabs ID Narrative)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Langkah 3: Paradoks Gunung Es 88% AI vs 39% Laba",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/kokbisa_metaphor.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "88% AI vs 39% Laba",
+      "tts": "Langkah ketiga, delapan puluh delapan persen memakai AI, tetapi hanya tiga puluh sembilan persen berdampak pada laba.",
+      "sub": "88 persen memakai AI tapi hanya 39 persen berdampak",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.79,
+      "raw_eleven_dur": 6.269
+    },
+    {
+      "babak": 2,
+      "label": "Rombak Alur Kerja",
+      "tts": "Alat saja tidak menjamin perbaikan; lima puluh lima persen organisasi unggul merombak alur kerjanya.",
+      "sub": "55 persen organisasi unggul merombak alur kerjanya",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.79,
+      "raw_eleven_dur": 5.48
+    }
+  ]
+}

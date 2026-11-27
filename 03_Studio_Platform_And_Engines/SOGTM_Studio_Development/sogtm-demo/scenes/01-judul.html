@@ -1,0 +1,100 @@
+<!doctype html><html><head><meta charset="utf-8"><title>01 sogtm-identitas</title></head><body style="margin:0"><canvas id="c"></canvas>
+<script src="lib.js"></script>
+<script>
+// Scene 1: SOGTM Studio Bumper & Identity Reveal on Deep Navy (#15254E).
+// At t = 2.2s, the Teal prism squashes 8% (anticipation) and expands across the frame into Scene 2.
+const B = { badge: 0.12, title: 0.28, sub: 0.88, wipe: 2.20 };
+window.EVENTS = [{ name: 'badge.pop', t: B.badge }, { name: 'wipe.teal', t: B.wipe }];
+
+scene(3.0, t => {
+  const bg = ctx.createLinearGradient(0, 0, W, H);
+  bg.addColorStop(0, NAVY);
+  bg.addColorStop(1, NAVY_MID);
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, W, H);
+
+  // Soft ambient teal glow behind hero
+  const glow = ctx.createRadialGradient(W / 2, H * 0.44, 40, W / 2, H * 0.44, 560);
+  glow.addColorStop(0, 'rgba(39, 150, 163, 0.26)');
+  glow.addColorStop(1, 'rgba(21, 37, 78, 0)');
+  ctx.fillStyle = glow;
+  ctx.fillRect(0, 0, W, H);
+
+  drawDotGrid(0.09, '#5CE1E6', (t / 3.0) * 18);
+
+  // Linear one-way push-in (camNull discipline, zero Math.sin wobble)
+  const push = 1 + 0.032 * easeIO(t / 3.0);
+  ctx.save();
+  ctx.translate(W / 2, H * 0.46);
+  ctx.scale(push, push);
+  ctx.translate(-W / 2, -H * 0.46);
+
+  // Top tag capsule (solid fill, stroke: none)
+  const pb = backOut(prog(t, B.badge, B.badge + 0.42), 1.22);
+  const ab = clamp(prog(t, B.badge, B.badge + 0.22));
+  if (ab > 0) {
+    ctx.save();
+    ctx.globalAlpha = ab;
+    ctx.translate(W / 2, 290);
+    ctx.scale(pb, pb);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath();
+    ctx.roundRect(-210, -25, 420, 50, 25);
+    ctx.fill();
+    ctx.fillStyle = NAVY;
+    ctx.font = `600 20px ${FONT}`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.letterSpacing = '1.8px';
+    ctx.fillText('TELKOM CORPU · STUDIO SOGTM', 0, 1);
+    ctx.restore();
+  }
+
+  // Main Headline: "SOGTM Studio" — staggered word reveal
+  const words = ['SOGTM', 'Studio'];
+  ctx.font = `700 148px ${FONT}`;
+  ctx.letterSpacing = '4px';
+  const gap = 36;
+  const widths = words.map(w => ctx.measureText(w).width);
+  const totalW = widths[0] + gap + widths[1];
+  let xCursor = (W - totalW) / 2;
+  for (let i = 0; i < words.length; i++) {
+    const p = ease(prog(t, B.title + i * 0.14, B.title + 0.68 + i * 0.14));
+    ctx.save();
+    ctx.globalAlpha = p;
+    ctx.fillStyle = i === 0 ? WHITE : CYAN;
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillText(words[i], xCursor, 498 + (1 - p) * 34);
+    ctx.restore();
+    xCursor += widths[i] + gap;
+  }
+
+  // Subtitle line inside 10% safe margin
+  const ps = ease(prog(t, B.sub, B.sub + 0.6));
+  ctx.save();
+  ctx.globalAlpha = ps;
+  ctx.fillStyle = SLATE;
+  ctx.font = `400 36px ${FONT}`;
+  ctx.letterSpacing = '1.2px';
+  ctx.textAlign = 'center';
+  ctx.fillText('Learning Development · Quad-Engine GPU', W / 2, 588 + (1 - ps) * 20);
+  ctx.restore();
+  ctx.restore();
+
+  const fadeOutUI = 1 - prog(t, B.wipe, B.wipe + 0.25);
+  drawStepper(1, ease(prog(t, 0.1, 0.5)) * fadeOutUI, false);
+  drawCapCutSubtitle('standar emas video pembelajaran interaktif', ease(prog(t, 0.45, 0.85)) * fadeOutUI);
+
+  // Shape handover: Teal orb appears below subtitle, squashes 8% in anticipation, then floods frame into Scene 2
+  const orbIn = backOut(prog(t, 0.75, 1.20), 1.25);
+  const ant = t >= B.wipe - 0.14 && t < B.wipe ? 1 - 0.08 * Math.sin(Math.PI * prog(t, B.wipe - 0.14, B.wipe)) : 1;
+  const grow = prog(t, B.wipe, 3.0);
+  const r = 26 * orbIn * ant + 2350 * grow * grow;
+  if (r > 0.5) {
+    ctx.fillStyle = TEAL;
+    ctx.beginPath();
+    ctx.arc(W / 2, 686, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+});
+</script></body></html>

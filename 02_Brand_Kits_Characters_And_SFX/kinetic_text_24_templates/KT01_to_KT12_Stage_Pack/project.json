@@ -1,0 +1,26 @@
+{
+  "fps": 60,
+  "sogtm": {
+    "tc": "SOGTM",
+    "level": "L3",
+    "kb": "KINETIC",
+    "lu": "KT01-12",
+    "quarter": "Q4",
+    "status": "approved",
+    "pic": "SOGTM MotionClone 60fps Lab",
+    "lo": "Katalog 12 preset tipografi kinetik kontekstual 60fps hasil pemindaian MotionClone (optical flow, sharpness decay & head-to-tail velocity ratio) dari 7 video referensi.",
+    "title": "Katalog 12 Preset Kinetic Text SOGTM (MotionClone 60fps)"
+  },
+  "scenes": [
+    "showcase.html"
+  ],
+  "audio": [
+    {
+      "file": "audio/sfx_pure_only.wav",
+      "label": "Pure SFX Only (0% Musik Latar)",
+      "role": "sfx",
+      "start": 0,
+      "volume": 1.0
+    }
+  ]
+}

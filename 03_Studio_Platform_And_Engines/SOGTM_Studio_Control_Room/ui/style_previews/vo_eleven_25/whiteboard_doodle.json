@@ -1,0 +1,30 @@
+{
+  "style_id": "whiteboard_doodle",
+  "voice_id": "nLQvrSbE39AWDklI866Y",
+  "voice_name": "Adi (ElevenLabs ID Narrative)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Rangkuman Kerja: Template 6 Bagian Siap Tinjau",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/whiteboard_doodle.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Template 6 Bagian",
+      "tts": "Rangkum analisis dalam template enam bagian: fungsi dan batas, tren lolos, serta tren dipantau.",
+      "sub": "rangkum fungsi batas serta tren lolos dan dipantau",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.646,
+      "raw_eleven_dur": 5.108
+    },
+    {
+      "babak": 2,
+      "label": "Garis Dasar & Data",
+      "tts": "Lengkapi pula dengan ukuran per sisi, garis dasar dan pembanding, serta data yang diperiksa.",
+      "sub": "lengkapi ukuran per sisi garis dasar dan pembanding",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.493,
+      "raw_eleven_dur": 4.969
+    }
+  ]
+}

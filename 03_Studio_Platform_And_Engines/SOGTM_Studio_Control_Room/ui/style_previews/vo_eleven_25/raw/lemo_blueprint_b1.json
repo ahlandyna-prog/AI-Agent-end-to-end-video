@@ -1,0 +1,37 @@
+{
+  "text": "Bila ukuran belum memiliki pembanding, minta target kepada atasan; jangan tulis sebagai alat.",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 5.712,
+  "char_count": 93,
+  "starts": [
+    0.0,
+    0.093,
+    0.163,
+    0.197,
+    0.232,
+    0.267,
+    0.325,
+    0.372,
+    0.441,
+    0.499,
+    0.557,
+    0.592,
+    0.639,
+    0.673,
+    0.72,
+    0.766,
+    0.813,
+    0.836,
+    0.859,
+    0.882
+  ],
+  "ends": [
+    5.132,
+    5.201,
+    5.306,
+    5.41,
+    5.712
+  ]
+}

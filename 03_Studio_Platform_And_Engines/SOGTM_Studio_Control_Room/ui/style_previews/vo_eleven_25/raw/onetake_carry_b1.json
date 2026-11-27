@@ -1,0 +1,37 @@
+{
+  "text": "Saat semua tren tampak penting, terapkan empat saringan; saat angka global muncul, cek data internal.",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 4.505,
+  "char_count": 101,
+  "starts": [
+    0.0,
+    0.07,
+    0.174,
+    0.221,
+    0.255,
+    0.29,
+    0.313,
+    0.36,
+    0.395,
+    0.441,
+    0.476,
+    0.511,
+    0.546,
+    0.592,
+    0.639,
+    0.662,
+    0.697,
+    0.72,
+    0.766,
+    0.801
+  ],
+  "ends": [
+    4.191,
+    4.249,
+    4.319,
+    4.389,
+    4.505
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "style_id": "lemo_papercut",
+  "voice_id": "WwYTGZjDYP0WzvTp4vRz",
+  "voice_name": "Lani (ElevenLabs ID Warm)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Perjalanan Aktivasi NusaNet: Garis Dasar 6 Hari ke Target 3 Hari",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/lemo_papercut.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Baseline 6 Hari",
+      "tts": "Di sisi operasional NusaNet, garis dasar waktu aktivasi pelanggan saat ini enam hari kerja.",
+      "sub": "garis dasar waktu aktivasi enam hari kerja",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.382,
+      "raw_eleven_dur": 4.83
+    },
+    {
+      "babak": 2,
+      "label": "Target 3 Hari",
+      "tts": "Melalui perbaikan alur onboarding, target pembanding ditetapkan menjadi tiga hari kerja.",
+      "sub": "target pembanding ditetapkan tiga hari kerja",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.259,
+      "raw_eleven_dur": 4.737
+    }
+  ]
+}

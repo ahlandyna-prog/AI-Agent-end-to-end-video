@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoGTM Office · 3D Studio 60fps, Knowledge Graph, Biaya Aktual &amp; Live Editor</title>
+  <link rel="icon" type="image/png" href="/logo.png">
+  <script src="/preload.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <!-- Minimalist Telkom CorpU / SoGTM Brand & Controls Header -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="logo-pill">
+          <img src="/logo.png" alt="SoGTM" class="brand-logo">
+        </div>
+        <div class="brand-titles">
+          <div class="brand-row">
+            <span class="brand-name">SoGTM</span>
+            <span class="brand-slash">/ STUDIO AI</span>
+            <span id="status-badge" class="status-badge standby">
+              <span class="status-dot"></span>
+              <span id="status-text">STANDBY</span>
+            </span>
+          </div>
+          <select id="session-select" class="session-select" title="Pilih proyek video atau sesi chat">
+            <option value="auto">Auto: Ikuti Chat Aktif</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="top-controls">
+        <button id="btn-open-studio-top" class="studio-quick-btn" type="button" title="Buka Live Editor SOGTM Studio (:4173)">
+          🎬 :4173
+        </button>
+        <label class="router-switch" title="Smart Model Router (Terhubung langsung ke PreInvocation Hook)">
+          <input id="router-toggle" type="checkbox">
+          <span class="switch-track"><span class="switch-thumb"></span></span>
+          <span class="switch-text">Router <strong id="router-state-txt">ON</strong> <em id="router-tier-pill" class="router-tier-pill">STD</em></span>
+        </label>
+        <button id="notif-btn" class="icon-btn notif-trigger" type="button" title="Notifikasi Cerdas Studio" aria-label="Notifikasi Cerdas">
+          <span id="notif-bell-ic">🔔</span>
+          <span id="notif-badge" class="notif-badge hidden">0</span>
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" title="Ganti Mode Gelap / Terang" aria-label="Ganti Tema"></button>
+      </div>
+    </header>
+
+    <!-- Smart Non-Spam Notification Drawer (Modul 5.1 — Solid Surface, Zero Blur) -->
+    <aside id="notif-drawer" class="notif-drawer hidden" role="region" aria-label="Notifikasi Cerdas Studio">
+      <div class="notif-head">
+        <div class="notif-head-left">
+          <strong>🔔 Notifikasi Cerdas</strong>
+          <span class="notif-sub-pill">Anti-Spam · Rp0 Langganan</span>
+        </div>
+        <div class="notif-head-actions">
+          <button type="button" id="btn-notif-dnd" class="mini-btn" title="Aktifkan/Matikan Mode Jangan Ganggu">🔕 Jangan Ganggu</button>
+          <button type="button" id="btn-notif-clear" class="mini-btn" title="Bersihkan Riwayat Notifikasi">Bersihkan</button>
+          <button type="button" id="btn-notif-close" class="icon-btn mini-ic" aria-label="Tutup Notifikasi">✕</button>
+        </div>
+      </div>
+      <div id="notif-list" class="notif-list">
+        <div class="empty-row">Belum ada notifikasi baru. Semua proses berjalan normal (Rp0 tagihan tambahan).</div>
+      </div>
+    </aside>
+
+    <!-- 4-Tab Unified Studio Navigation -->
+    <nav class="tabs" role="tablist" aria-label="Navigasi Studio">
+      <button type="button" role="tab" class="tab active" data-tab="office" aria-selected="true">🏢 3D Office</button>
+      <button type="button" role="tab" class="tab" data-tab="brain" aria-selected="false">◈ Knowledge Graph</button>
+      <button type="button" role="tab" class="tab" data-tab="costs" aria-selected="false">💰 Biaya &amp; Penggunaan</button>
+      <button type="button" role="tab" class="tab" data-tab="studio" aria-selected="false">🎬 Live Editor</button>
+    </nav>
+
+    <!-- Main Stage -->
+    <main class="stage">
+      <!-- TAB 1: 60 FPS Zero-Lag 3D Agent Office (A* Pathfinding + Matrix Freeze + sigRing) -->
+      <section id="tab-office" class="panel active" role="tabpanel">
+        <div class="office-viewport" id="office-viewport" tabindex="0">
+          <canvas id="office-3d-canvas" aria-label="Kantor 3D 8 Agent Studio SoGTM"></canvas>
+          <div id="labels-layer" class="labels-layer"></div>
+
+          <div class="hud-top">
+            <button type="button" class="hud-pill hud-free" data-jump="costs" title="Lihat rincian modal langganan & HPP murni">
+              ✓ Langganan · Rp0 Tambahan
+            </button>
+            <button type="button" id="pill-session" class="hud-pill" data-jump="costs">
+              HPP Murni: Rp0 ($0.00)
+            </button>
+            <span id="pill-crew" class="hud-pill hud-model">👑 Executive Producer + 7 Tim</span>
+            <span id="pill-prayer" class="hud-pill hud-prayer" title="Jadwal Shalat Kota Bandung (WIB)">🕌 Bandung: --:--</span>
+            <select id="office-sim-mode" class="hud-select" aria-label="Mode Simulasi Kantor 3D">
+              <option value="auto">⚡ Live · Kolaborasi Tim</option>
+              <option value="exec">👑 Fokus: Ruang Orchestrator</option>
+              <option value="pantry">☕ Fokus: Pantry &amp; TV Video</option>
+              <option value="briefing">📋 Lihat: Rapat Briefing</option>
+              <option value="idle">🛋️ Lihat: Aktivitas Natural</option>
+              <option value="shalat">🕌 Lihat: Shalat Musholla</option>
+            </select>
+          </div>
+
+          <!-- Instant Output Preview & Direct Chat / Healing Drawer -->
+          <div id="role-collab-card" class="role-collab-card hidden" role="dialog" aria-label="Detail Role, Pratinjau & Direct Chat">
+            <div class="rcc-head">
+              <div class="rcc-title-wrap">
+                <strong id="rcc-role-name">Executive Producer</strong>
+                <span id="rcc-role-state" class="rcc-state">Active</span>
+              </div>
+              <button type="button" id="rcc-close" class="mini-btn" aria-label="Tutup detail role">✕</button>
+            </div>
+            <div id="rcc-model" class="rcc-sub">Orchestrator (Carbon)</div>
+            <div id="rcc-metric" class="rcc-metric">Memindai artefak proyek…</div>
+            <div id="rcc-preview-box" class="rcc-preview-box">
+              <span id="rcc-preview-txt">📦 Pratinjau Output: Siap dibuka di Live Editor :4173</span>
+            </div>
+            <div id="rcc-handoff" class="rcc-handoff">Menunggu sinkronisasi antar-role…</div>
+            <form id="rcc-direct-form" class="rcc-direct-form">
+              <input id="rcc-chat-input" type="text" placeholder="Ketik instruksi langsung / healing ke agen ini…" aria-label="Pesan langsung ke agen">
+              <button type="submit" id="rcc-chat-send" class="btn-pri">Kirim ↗</button>
+            </form>
+            <div class="rcc-actions">
+              <button type="button" id="rcc-btn-audit" class="mini-btn">🔍 Audit Tim (Rp0)</button>
+              <button type="button" id="rcc-btn-studio" class="mini-btn">🎬 Pratinjau :4173</button>
+              <button type="button" id="rcc-btn-run" class="mini-btn">🚀 Auto-Handoff ↗</button>
+            </div>
+          </div>
+
+          <div class="hud-bottom">
+            <span class="hud-hint" id="office-fps-hint">👑 A* Anti-Tembus · Klik agen untuk pratinjau &amp; chat langsung</span>
+            <div class="hud-actions">
+              <button type="button" id="btn-anim-toggle" class="ctrl-btn icon-only-ctrl" title="Jeda / Jalankan Animasi 3D (Kamera tetap mulus 60 FPS saat OFF)" aria-label="ON/OFF Animasi">⏸</button>
+              <button type="button" id="btn-reload-office" class="ctrl-btn icon-only-ctrl" title="Muat Ulang State & Kantor 3D" aria-label="Muat Ulang">↻</button>
+              <button type="button" id="btn-pan" class="ctrl-btn" title="Mode Geser / Putar Kamera">✥ Geser</button>
+              <button type="button" id="btn-reset" class="ctrl-btn" title="Reset Sudut Pandang Kamera">↺ Reset</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: Live Knowledge Graph + SQLite FTS5 Memory CRUD Manager -->
+      <section id="tab-brain" class="panel panel-scroll" role="tabpanel">
+        <div class="brain-live-banner" id="brain-live-banner">
+          <span id="brain-live-dot" class="live-dot"></span>
+          <span id="brain-live-summary" class="live-text">◈ Menyiapkan sinapsis Knowledge Graph…</span>
+        </div>
+
+        <div class="stats-trio">
+          <div class="stat-box"><strong id="sb-nodes">266</strong><span>Simpul Otak</span></div>
+          <div class="stat-box"><strong id="sb-skills">206</strong><span>Skill Aktif</span></div>
+          <div class="stat-box"><strong id="sb-memories">34</strong><span>Memori FTS5</span></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head brain-card-head">
+            <h2>Knowledge Graph Hidup (Recall &amp; Sinapsis)</h2>
+            <div class="brain-head-tools">
+              <input id="brain-search" class="brain-search-in" type="search" placeholder="🔍 Cari simpul / MEM-xxx (Auto-Focus)…" aria-label="Cari simpul di Knowledge Graph">
+              <button type="button" id="btn-brain-reset" class="mini-btn" title="Reset posisi & zoom graf">↺ Fit</button>
+              <button type="button" id="btn-brain-inline" class="mini-btn" title="Buka peta Obsidian lengkap">⊞ Full</button>
+              <button type="button" id="btn-brain-browser" class="mini-btn" title="Buka di Browser">↗</button>
+            </div>
+          </div>
+          <div class="brain-wrap">
+            <canvas id="brain-canvas" aria-label="Graf Knowledge Graph Interaktif"></canvas>
+          </div>
+          <div class="brain-meta-row">Zoom-in untuk detail label anak · Simpul pasif 35% · Klik simpul untuk inspeksi / CRUD</div>
+          <div id="node-inspector" class="node-inspector">
+            <div class="ni-top">
+              <strong id="ni-title">SoGTM Core</strong>
+              <span id="ni-badge" class="ni-badge readonly">🔒 Aturan Sistem (Read-Only)</span>
+            </div>
+            <div id="ni-detail" class="ni-detail">Klik simpul mana pun pada graf untuk memeriksa aturan sistem atau mengedit memori dinamis.</div>
+            <div id="ni-actions" class="ni-actions">
+              <button type="button" id="ni-btn-edit" class="mini-btn" disabled>✎ Edit</button>
+              <button type="button" id="ni-btn-del" class="mini-btn btn-danger" disabled>🗑 Hapus</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SQLite + FTS5 Dynamic Memory CRUD Manager -->
+        <div class="card">
+          <div class="card-head">
+            <h2>Memory Manager (SQLite + FTS5 CRUD)</h2>
+            <button type="button" id="btn-mem-new" class="btn-pri">+ Tambah Memori</button>
+          </div>
+          <div class="mem-toolbar">
+            <input id="mem-fts-search" class="brain-search-in full-w" type="search" placeholder="🔎 Cari cepat isi memori dengan indeks SQLite FTS5…" aria-label="Cari memori FTS5">
+          </div>
+          <form id="mem-editor-form" class="mem-editor-form hidden">
+            <input type="hidden" id="mem-edit-id" value="">
+            <div class="mem-form-row">
+              <input id="mem-edit-title" type="text" placeholder="Judul memori (mis. Standar 6-Family SFX Motion Text)" required>
+              <select id="mem-edit-cat" aria-label="Kategori Memori">
+                <option value="audio">audio</option>
+                <option value="camera">camera</option>
+                <option value="anti-slop">anti-slop</option>
+                <option value="fix">fix</option>
+                <option value="general">general</option>
+              </select>
+            </div>
+            <textarea id="mem-edit-summary" rows="3" placeholder="Ringkasan aturan / pengetahuan yang wajib diingat Agent lintas sesi…" required></textarea>
+            <div class="mem-form-actions">
+              <span id="mem-form-status" class="muted-meta">Tersimpan di SQLite FTS5 &amp; MEMORY.md</span>
+              <div>
+                <button type="button" id="btn-mem-cancel" class="mini-btn">Batal</button>
+                <button type="submit" id="btn-mem-save" class="btn-pri">Simpan Memori</button>
+              </div>
+            </div>
+          </form>
+          <div id="memory-list" class="memory-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Status 8 Agent Studio (/sogtm-orchestrator)</h2>
+          </div>
+          <div id="crew-status-grid" class="crew-grid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Log Aktivitas Agent</h2>
+            <span id="activity-count" class="muted-meta">0 langkah</span>
+          </div>
+          <ul id="activity-list" class="activity-list">
+            <li class="empty-row">Menunggu aktivitas agent…</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Preferensi Anda (USER_PROFILE.md)</h2>
+          </div>
+          <ul id="profile-list" class="profile-list"></ul>
+        </div>
+      </section>
+
+      <!-- TAB 3: Transparent, Anti-Overlap Cost & Usage Tab + Viewport-Clamped ⓘ Pop-Over -->
+      <section id="tab-costs" class="panel panel-scroll" role="tabpanel">
+        <!-- 1-Row Compact Plan & Exchange Rate Bar -->
+        <div class="compact-plan-bar">
+          <div class="cpb-summary">
+            <span class="cpb-tag">✓ Rp0 Tagihan Ekstra</span>
+            <span id="cpb-text" class="cpb-text">Paket: $19.99/bln · Kurs: $1 = Rp16.300</span>
+          </div>
+          <div class="cpb-actions">
+            <button type="button" id="btn-toggle-plan-edit" class="mini-btn">Ubah</button>
+            <button type="button" class="info-ic-btn" data-info="plan" aria-label="Penjelasan Paket & Kurs">ⓘ</button>
+          </div>
+        </div>
+
+        <div id="plan-edit-drawer" class="plan-edit-drawer hidden">
+          <label>
+            <span>Paket Bulanan ($ USD)</span>
+            <input id="plan-usd-input" type="number" min="0" max="2000" step="0.01" value="19.99">
+          </label>
+          <label>
+            <span>Kurs ($1 ke IDR)</span>
+            <input id="rate-input" type="number" min="1000" max="100000" step="100" value="16300">
+          </label>
+          <button type="button" id="btn-save-rate" class="btn-pri">Simpan</button>
+        </div>
+
+        <!-- 3 Honest, Non-Overlapping Side-by-Side Metric Cards (max 3 rows each) -->
+        <div class="metrics-three-grid">
+          <div class="metric-card">
+            <div class="mc-row1">
+              <span class="mc-label">1. MODAL ASLI LANGGANAN</span>
+              <button type="button" class="info-ic-btn" data-info="modal" aria-label="Rumus Modal Asli Langganan">ⓘ</button>
+            </div>
+            <div id="mc-modal-rp" class="mc-val">Rp14.633</div>
+            <div id="mc-modal-sub" class="mc-sub">$0.90/output · 22 selesai bln ini</div>
+          </div>
+
+          <div class="metric-card highlight">
+            <div class="mc-row1">
+              <span class="mc-label">2. HPP PRODUKSI MURNI</span>
+              <button type="button" class="info-ic-btn" data-info="hpp" aria-label="Rumus HPP Produksi Murni">ⓘ</button>
+            </div>
+            <div id="hpp-session-total" class="mc-val">Rp0</div>
+            <div id="hpp-session-usd" class="mc-sub">$0.00 · Buat + Revisi Output</div>
+          </div>
+
+          <div class="metric-card">
+            <div class="mc-row1">
+              <span class="mc-label">3. ACUAN KOMERSIAL PENUH</span>
+              <button type="button" class="info-ic-btn" data-info="commercial" aria-label="Rumus Acuan Komersial API Penuh">ⓘ</button>
+            </div>
+            <div id="mc-comm-rp" class="mc-val">Rp0</div>
+            <div id="mc-comm-sub" class="mc-sub">$0.00 API · Hemat Router 0%</div>
+          </div>
+        </div>
+
+        <!-- 1 Proportional Horizontal Stacked Bar for Component Breakdown -->
+        <div class="card">
+          <div class="card-head">
+            <h2>Proporsi Komponen Sesi Ini</h2>
+            <div class="head-inline-r">
+              <span id="forensic-badge" class="forensic-pill">✓ Log Token Eksak</span>
+              <button type="button" class="info-ic-btn" data-info="components" aria-label="Detail Komponen & Token">ⓘ</button>
+            </div>
+          </div>
+          <div class="stacked-bar cost-comp-bar" aria-label="Proporsi Biaya Komponen">
+            <div id="bar-comp-video" class="seg seg-video" style="width:60%" title="Pembuatan Video"></div>
+            <div id="bar-comp-rev" class="seg seg-rev" style="width:25%" title="Revisi Output"></div>
+            <div id="bar-comp-chat" class="seg seg-chat" style="width:15%" title="Diskusi & Sistem (Dikecualikan dari HPP)"></div>
+          </div>
+          <div class="comp-legend">
+            <span><i class="dot dot-video"></i>🎬 Buat: <strong id="bd-video">Rp0</strong></span>
+            <span><i class="dot dot-rev"></i>✏️ Revisi: <strong id="bd-revision">Rp0</strong></span>
+            <span><i class="dot dot-chat"></i>💬 Diskusi/Sistem: <strong id="bd-chat">Rp0</strong></span>
+          </div>
+        </div>
+
+        <!-- Smart Model Router & Context Window Card -->
+        <div class="card">
+          <div class="card-head">
+            <h2>Smart Model Router (@routellm) &amp; Konteks</h2>
+            <button type="button" class="info-ic-btn" data-info="router" aria-label="Cara Kerja Smart Model Router">ⓘ</button>
+          </div>
+          <div class="meter-labels">
+            <span id="dist-readout">Lite 0 · Flash 0 · Claude/GPT 0 · Pro 0</span>
+            <span id="tokens-readout" class="muted-meta">0 token</span>
+          </div>
+          <div class="stacked-bar" style="margin-top:5px">
+            <div id="dist-lite" class="seg seg-lite" style="width:0%"></div>
+            <div id="dist-flash" class="seg seg-flash" style="width:0%"></div>
+            <div id="dist-claude" class="seg seg-claude" style="width:0%"></div>
+            <div id="dist-pro" class="seg seg-pro" style="width:100%"></div>
+          </div>
+          <div class="meter-row">
+            <div class="meter-labels">
+              <span>Kapasitas Konteks Sesi Ini</span>
+              <strong id="context-readout">0%</strong>
+            </div>
+            <div class="progress-track">
+              <div id="context-bar" class="progress-fill" style="width:0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Per-Project / Session List -->
+        <div class="card">
+          <div class="card-head">
+            <h2>Riwayat Proyek &amp; Sesi Bulan Ini</h2>
+            <span class="muted-meta">Klik untuk inspeksi</span>
+          </div>
+          <div id="sessions-cost-list" class="sessions-cost-list">
+            <div class="empty-row">Memuat daftar proyek &amp; sesi…</div>
+          </div>
+        </div>
+
+        <!-- Step-by-step Receipts -->
+        <div class="card">
+          <div class="card-head">
+            <h2>Struk per Perintah (<span id="runs-count">0 tahap</span>)</h2>
+          </div>
+          <div id="receipts-list" class="receipts-list">
+            <div class="empty-row">Belum ada tugas tercatat pada sesi ini.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: Embedded Live Editor (:4173) with Auto-Suspend Hygiene -->
+      <section id="tab-studio" class="panel" role="tabpanel">
+        <div class="studio-toolbar">
+          <span id="studio-live-dot" class="live-dot" title="Status Server :4173"></span>
+          <select id="studio-project-select" class="studio-select" aria-label="Pilih Proyek Video Studio"></select>
+          <button type="button" id="btn-studio-units-toggle" class="icon-btn" title="Daftar Unit Pembelajaran L&amp;D">☰</button>
+          <span id="studio-units-count" class="muted-meta" style="font-weight:700">0</span>
+          <button type="button" id="btn-studio-expand" class="icon-btn" title="Perbesar / Kecilkan Panel">⛶</button>
+          <button type="button" id="btn-studio-ext" class="icon-btn" title="Buka di Browser Eksternal">↗</button>
+        </div>
+
+        <div id="studio-units-drawer" class="card studio-drawer hidden">
+          <div class="card-head">
+            <h2>Unit Pembelajaran (<span id="studio-quarter">Q4</span>)</h2>
+            <button type="button" id="btn-studio-drawer-close" class="mini-btn">✕ Tutup</button>
+          </div>
+          <div id="studio-units-list" class="studio-units-list">
+            <div class="empty-row">Memindai daftar unit pembelajaran…</div>
+          </div>
+        </div>
+
+        <div id="studio-offline-box" class="studio-offline hidden">
+          <span id="studio-offline-msg">Server SOGTM Studio (:4173) sedang standby.</span>
+          <button type="button" id="btn-studio-wake" class="btn-pri">⚡ Nyalakan Studio :4173</button>
+        </div>
+
+        <div class="studio-iframe-wrap">
+          <iframe id="studio-inline-iframe" title="SOGTM Studio Development (:4173)" allow="autoplay; clipboard-write; clipboard-read"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- Viewport-Clamped High-Z-Index Info Pop-Over (`ⓘ`) -->
+    <div id="info-popover" class="info-popover hidden" role="dialog" aria-label="Rincian Teknis & Rumus">
+      <div class="ip-head">
+        <strong id="ip-title">Rincian Perhitungan</strong>
+        <button type="button" id="ip-close" class="mini-btn">✕</button>
+      </div>
+      <div id="ip-body" class="ip-body"></div>
+    </div>
+
+    <!-- Full-Panel Overlay for sogtm_agent_brain -->
+    <div id="brain-full-modal" class="brain-modal hidden">
+      <div class="brain-modal-bar">
+        <strong>◈ Peta Otak Lengkap (Otak_Agent_SOGTM_Obsidian_Graph)</strong>
+        <div class="brain-modal-actions">
+          <button type="button" id="btn-brain-modal-ext" class="mini-btn">↗ Browser</button>
+          <button type="button" id="btn-brain-modal-close" class="btn-pri">← Kembali</button>
+        </div>
+      </div>
+      <iframe id="brain-full-iframe" title="Otak Agent SOGTM Lengkap"></iframe>
+    </div>
+  </div>
+
+  <script src="/three-bundle.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

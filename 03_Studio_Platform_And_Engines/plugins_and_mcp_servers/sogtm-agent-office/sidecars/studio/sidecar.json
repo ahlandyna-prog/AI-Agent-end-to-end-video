@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "SOGTM 3D Office",
+  "description": "Live 3D Isometric AI Agent Office, Rupiah (Rp) per-video/revision cost receipts, @routellm toggle, and Second Brain overview.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": true
+  },
+  "ui_config": {
+    "display_name": "SOGTM 3D Office",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "SOGTM Office"
+      }
+    ]
+  }
+}

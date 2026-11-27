@@ -1,0 +1,30 @@
+{
+  "style_id": "onetake_carry",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "voice_name": "Agus (ElevenLabs ID Story)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Mengatasi Kendala: 4 Saringan, Cek Internal & Sumber Tunggal",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/onetake_carry.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Saring & Cek Internal",
+      "tts": "Saat semua tren tampak penting, terapkan empat saringan; saat angka global muncul, cek data internal.",
+      "sub": "terapkan empat saringan dan cek data internal",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.321,
+      "raw_eleven_dur": 4.505
+    },
+    {
+      "babak": 2,
+      "label": "Satu Sumber Tunggal",
+      "tts": "Jika garis dasar berbeda antarsumber, sepakati satu definisi dan sumber data tunggal.",
+      "sub": "sepakati satu definisi dan sumber data tunggal",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.391,
+      "raw_eleven_dur": 4.551
+    }
+  ]
+}

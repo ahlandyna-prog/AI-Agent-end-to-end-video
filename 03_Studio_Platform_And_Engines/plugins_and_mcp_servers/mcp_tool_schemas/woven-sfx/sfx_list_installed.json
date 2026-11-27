@@ -1,0 +1,1 @@
+{"name":"sfx_list_installed","description":"List .wav files in the project sound library","parameters":{"$schema":"https://json-schema.org/draft/2020-12/schema","properties":{},"type":"object"}}

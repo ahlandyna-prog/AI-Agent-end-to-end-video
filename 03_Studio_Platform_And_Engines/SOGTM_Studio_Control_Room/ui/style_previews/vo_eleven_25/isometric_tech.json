@@ -1,0 +1,30 @@
+{
+  "style_id": "isometric_tech",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "voice_name": "Arunika (ElevenLabs ID TV)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Otomasi 58% vs Merombak Alur Kerja 55% pada Sistem Onboarding",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/isometric_tech.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "Tren Otomasi 58%",
+      "tts": "Tren otomasi mencapai lima puluh delapan persen, namun jangan menulis kebutuhan sekadar membeli alat.",
+      "sub": "jangan menulis kebutuhan sekadar membeli alat",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.792,
+      "raw_eleven_dur": 6.177
+    },
+    {
+      "babak": 2,
+      "label": "55% Rombak Alur",
+      "tts": "Lima puluh lima persen organisasi unggul merombak alur kerja, dibanding dua puluh persen lainnya.",
+      "sub": "55 persen organisasi tinggi merombak alur kerja",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.787,
+      "raw_eleven_dur": 5.526
+    }
+  ]
+}

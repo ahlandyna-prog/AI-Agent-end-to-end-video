@@ -1,0 +1,704 @@
+{
+ "meta": {
+  "course_no": 3,
+  "course_judul": "Melaksanakan Administrasi Database Dasar Menengah untuk Keandalan dan Performa",
+  "modul_no": 1,
+  "modul_judul": "Menerapkan Backup, Restore, dan Disaster Recovery Database",
+  "kode_kompetensi": "TC-119",
+  "nama_kompetensi": "Database Management",
+  "level": 3,
+  "prasyarat": "Pemahaman dasar database relasional, tabel, kolom, tipe data, dan penggunaan tools database client, serta pengalaman membaca hasil query dan log pada lingkungan kerja.",
+  "sasaran_bloom": "Apply (C3) dan Analyze (C4) - peserta menerapkan dan menganalisis keputusan pada situasi kerja nyata, bukan sekadar mengingat definisi.",
+  "definisi_kompetensi": "Kemampuan dalam merancang, mengoperasikan, meningkatkan, memigrasikan, dan mengelola beberapa platform database untuk mengontrol dan memenuhi kondisi data yang diperlukan di seluruh siklus hidup data yang diperlukan.",
+  "key_behaviour": [
+   "Melakukan tugas-tugas administrasi database dasar-menengah seperti namun tidak terbatas pada disaster recovery dan performance tuning secara mandiri."
+  ],
+  "level_nama": "Intermediate",
+  "riset": {
+   "dokumen": "riset-TC119-L3-C03-M1.md",
+   "status": "disetujui",
+   "reviewer": "(nama reviewer)",
+   "tanggal_review": "2026-08-05"
+  },
+  "versi": "1.1.1"
+ },
+ "topik": [
+  {
+   "judul": "Menyusun Strategi Backup Berdasarkan Kebutuhan Pemulihan",
+   "konsep": [
+    "Strategi backup diturunkan dari kebutuhan pemulihan, bukan dari kapasitas penyimpanan yang kebetulan tersedia. Urutan berpikirnya searah: tetapkan skenario kegagalan yang ingin ditangani, tetapkan berapa banyak data yang boleh hilang dan berapa lama layanan boleh berhenti, baru pilih jenis dan frekuensi backup yang mampu memenuhinya. Tim yang memulai dari arah sebaliknya - memasang backup harian karena itu yang lazim - akan menemukan pada saat insiden bahwa mekanismenya tidak pernah mampu memenuhi janji yang sudah terlanjur disampaikan kepada bisnis.",
+    "Skenario kegagalan yang perlu dibedakan setidaknya ada empat, dan masing-masing menuntut perlindungan berbeda. Kegagalan perangkat penyimpanan ditangani dengan salinan di media dan lokasi berbeda. Kesalahan manusia seperti penghapusan tabel ditangani dengan kemampuan memulihkan ke titik waktu tepat sebelum kejadian. Kerusakan data yang menyebar perlahan ditangani dengan retensi yang cukup panjang untuk mundur melewati saat kerusakan dimulai. Serangan yang menghapus atau mengenkripsi data ditangani dengan salinan yang tidak dapat dihapus oleh kredensial yang sama dengan kredensial operasional. Satu jadwal backup harian tidak menutup keempatnya.",
+    "Pilihan jenis backup mengandung pertukaran yang nyata. Backup logis berupa ekspor perintah atau data bersifat portabel antar versi dan memungkinkan pemulihan sebagian tabel, tetapi proses ekspor dan terutama proses pemulihannya menjadi sangat lama pada database besar karena seluruh data harus ditulis ulang dan seluruh index dibangun kembali. Backup fisik berupa salinan berkas jauh lebih cepat dipulihkan, tetapi terikat pada versi dan tata letak sistem yang sama. Pemulihan ke titik waktu tertentu hanya mungkin bila salinan berkas dipadukan dengan pengarsipan log transaksi secara berkelanjutan - dan hanya mekanisme inilah yang dapat menghasilkan target kehilangan data dalam hitungan menit.",
+    "Backup adalah salinan lengkap seluruh data pelanggan dalam satu berkas yang mudah dipindahkan, sehingga perlakuannya harus setara dengan basis data produksi. Berkas backup dienkripsi, aksesnya dibatasi dan dicatat, serta disimpan pada lokasi yang tidak dapat dihapus oleh akun yang dipakai operasional harian. Selain itu, keberhasilan proses backup tidak boleh diukur dari status pekerjaan yang dilaporkan berhasil. Berkas yang terpotong, database yang terlewat dari daftar, atau salinan yang selesai lebih cepat dari biasanya adalah tanda yang hanya terlihat bila ukuran, jumlah objek, dan hasil pemeriksaan keutuhan ikut dicatat setiap kali."
+   ],
+   "pertimbangan": [
+    {
+     "judul": "Ketika durasi backup melampaui jendela yang tersedia.",
+     "isi": "Pertumbuhan data membuat proses yang dulu selesai dalam tiga jam kini memakan tujuh jam, sehingga menabrak jam sibuk pagi dan memperlambat layanan. Menambah kompresi memang mengecilkan berkas tetapi menambah beban pemroses dan sering justru memperpanjang durasi. Pilihan yang lebih berdampak adalah memindahkan pengambilan backup ke salinan replika sehingga produksi tidak terbebani, atau beralih dari salinan penuh setiap malam ke salinan penuh mingguan yang dilengkapi salinan bertahap harian. Yang perlu disadari, setiap pilihan itu memperpanjang durasi pemulihan - dan durasi pemulihan justru yang dijanjikan kepada bisnis. Keputusan ini karena itu bukan keputusan teknis murni."
+    },
+    {
+     "judul": "Ketika target kehilangan data yang diminta lebih kecil dari interval backup.",
+     "isi": "Bila unit bisnis meminta kehilangan data maksimal 15 menit sementara mekanisme yang berjalan adalah backup penuh setiap malam, maka target itu tidak dapat dipenuhi - bukan karena kurang usaha, melainkan karena secara matematis salinan terakhir berumur sampai 24 jam. Yang perlu dilatih adalah menyatakan selisih ini secara terbuka beserta pilihan yang tersedia dan biayanya: pengarsipan log berkelanjutan, replika siaga, atau menurunkan target. Menyetujui target yang tidak didukung mekanisme adalah bentuk kegagalan yang baru terlihat pada saat insiden, ketika sudah tidak ada yang dapat diperbaiki."
+    },
+    {
+     "judul": "Ketika backup tersimpan pada infrastruktur yang sama dengan database.",
+     "isi": "Menyimpan berkas backup di volume atau server yang sama terasa praktis dan cepat, tetapi menghilangkan perlindungan terhadap skenario yang paling sering menyebabkan kehilangan total: kegagalan perangkat penyimpanan dan penghapusan yang disengaja. Salinan yang dapat dihapus oleh kredensial yang sama dengan kredensial operasional juga tidak melindungi dari serangan yang menggunakan kredensial curian. Bentuk yang memadai adalah salinan pada lokasi terpisah dengan kredensial berbeda dan, bila tersedia, dengan perlindungan yang membuat berkas tidak dapat dihapus sebelum masa retensi berakhir."
+    },
+    {
+     "judul": "Ketika backup dilaporkan berhasil tetapi ternyata tidak lengkap.",
+     "isi": "Ini kegagalan yang paling berbahaya karena tidak menimbulkan gejala apa pun sampai saat dibutuhkan. Penyebab yang lazim: daftar database yang dicadangkan tidak ikut diperbarui ketika database baru dibuat, proses berhenti di tengah tetapi mengembalikan status berhasil, atau berkas tersalin sebagian karena penyimpanan tujuan penuh. Karena itu setiap pekerjaan backup perlu mencatat ukuran berkas, jumlah objek, dan hasil pemeriksaan keutuhan, lalu membandingkannya dengan periode sebelumnya. Ukuran berkas yang tiba-tiba turun 40 persen adalah peringatan, bukan efisiensi."
+    }
+   ],
+   "elemen_praktik": [
+    [
+     "Skenario kegagalan",
+     "Kegagalan apa saja yang ingin ditangani oleh strategi ini?",
+     "Kegagalan penyimpanan, penghapusan tabel oleh manusia, kerusakan bertahap, dan penghapusan oleh kredensial curian.",
+     "Strategi menutup satu skenario dan membiarkan tiga lainnya terbuka tanpa disadari."
+    ],
+    [
+     "Target pemulihan",
+     "Berapa lama layanan boleh berhenti dan berapa banyak data boleh hilang?",
+     "RTO 4 jam dan RPO 15 menit diminta unit; mekanisme saat ini hanya mendukung RPO 24 jam.",
+     "Target yang tidak didukung mekanisme baru ketahuan pada saat insiden."
+    ],
+    [
+     "Jenis dan frekuensi",
+     "Salinan penuh, bertahap, atau fisik dengan pengarsipan log berkelanjutan?",
+     "Salinan fisik mingguan, bertahap harian, dan pengarsipan log tiap 5 menit.",
+     "Pemulihan ke titik waktu tidak mungkin dilakukan karena log tidak pernah diarsipkan."
+    ],
+    [
+     "Retensi dan lokasi",
+     "Berapa lama disimpan, di media dan lokasi mana, dengan kredensial apa?",
+     "Salinan harian 30 hari di lokasi terpisah dengan kredensial berbeda.",
+     "Satu kegagalan penyimpanan atau satu kredensial bocor menghapus database dan cadangannya sekaligus."
+    ],
+    [
+     "Perlindungan berkas",
+     "Siapa dapat mengambil berkas backup, dan apakah isinya terenkripsi?",
+     "Berkas terenkripsi, akses dicatat, dan tidak dapat dihapus sebelum retensi berakhir.",
+     "Seluruh data pelanggan berpindah dalam satu berkas tanpa jejak siapa mengambilnya."
+    ],
+    [
+     "Verifikasi keberhasilan",
+     "Apa yang dicatat selain status pekerjaan?",
+     "Ukuran berkas, jumlah objek, hasil pemeriksaan keutuhan, dan perbandingan dengan periode sebelumnya.",
+     "Backup tidak lengkap dilaporkan berhasil dan baru diketahui saat dibutuhkan."
+    ]
+   ],
+   "matriks": [
+    [
+     "Durasi backup naik dari 3 jam menjadi 7 jam dan menabrak jam sibuk.",
+     "Layanan melambat pada pagi hari dan backup berpotensi tidak selesai.",
+     "Ambil backup dari replika, atau ubah pola menjadi penuh mingguan dan bertahap harian; nyatakan konsekuensinya terhadap durasi pemulihan.",
+     "Durasi per malam, beban produksi selama proses, dan perkiraan durasi pemulihan yang baru."
+    ],
+    [
+     "Unit meminta kehilangan data maksimal 15 menit.",
+     "Target disetujui tanpa mekanisme pendukung dan gagal pada saat insiden.",
+     "Nyatakan selisih secara terbuka, sajikan pilihan beserta biayanya - pengarsipan log berkelanjutan, replika siaga, atau penurunan target - dan minta keputusan pemilik layanan.",
+     "Perbandingan target diminta versus yang didukung mekanisme, pilihan yang diajukan, dan keputusan yang diambil."
+    ],
+    [
+     "Berkas backup disimpan pada volume yang sama dengan database.",
+     "Satu kegagalan penyimpanan atau satu penghapusan menghilangkan keduanya sekaligus.",
+     "Pindahkan salinan ke lokasi terpisah dengan kredensial berbeda; aktifkan perlindungan penghapusan selama masa retensi bila tersedia.",
+     "Lokasi salinan, kredensial yang berlaku, dan bukti uji bahwa penghapusan ditolak."
+    ],
+    [
+     "Ukuran berkas backup turun 40 persen dibanding minggu lalu, status tetap berhasil.",
+     "Backup tidak lengkap dianggap normal dan dipakai sebagai dasar rasa aman.",
+     "Bandingkan ukuran dan jumlah objek dengan periode sebelumnya setiap kali; tetapkan ambang selisih yang memicu pemeriksaan.",
+     "Riwayat ukuran dan jumlah objek per periode beserta ambang selisih yang ditetapkan."
+    ],
+    [
+     "Database baru dibuat tetapi tidak masuk daftar yang dicadangkan.",
+     "Database tersebut tidak memiliki cadangan sama sekali dan tidak ada yang menyadarinya.",
+     "Jadikan pendaftaran backup sebagai langkah wajib pada prosedur pembuatan database, dan lakukan pencocokan berkala antara daftar database dan daftar yang dicadangkan.",
+     "Hasil pencocokan berkala beserta daftar database yang belum tercakup."
+    ],
+    [
+     "Berkas backup dapat diunduh oleh beberapa akun operasional.",
+     "Seluruh data pelanggan dapat berpindah tanpa jejak dan tanpa dasar.",
+     "Enkripsi berkas, batasi akses pada peran khusus, dan aktifkan pencatatan setiap pengambilan.",
+     "Daftar peran yang berhak, log pengambilan berkas, dan bukti enkripsi."
+    ]
+   ],
+   "batas_praktik": {
+    "pengantar": "Peserta berwenang menyusun usulan strategi, menjalankan dan memantau pekerjaan backup, serta memverifikasi hasilnya. Penetapan target pemulihan, perubahan kebijakan retensi, dan perubahan arsitektur penyimpanan berada pada pemilik layanan.",
+    "poin": [
+     "Target RTO dan RPO ditetapkan pemilik layanan; tugas peserta adalah menyatakan apakah mekanisme yang ada mampu memenuhinya, dengan bukti.",
+     "Peserta tidak berwenang menyetujui target pemulihan yang tidak didukung mekanisme yang berjalan, meskipun diminta secara lisan.",
+     "Perubahan jadwal, jenis, atau lokasi backup pada produksi mengikuti prosedur perubahan dan diberitahukan kepada pemilik layanan.",
+     "Berkas backup diperlakukan setara data produksi: dienkripsi, akses terbatas, dan setiap pengambilan tercatat.",
+     "Eskalasi dilakukan bila durasi backup melampaui jendela yang disepakati, bila ditemukan database tanpa cadangan, atau bila ukuran berkas berubah melampaui ambang tanpa penjelasan."
+    ]
+   },
+   "studi_kasus": {
+    "narasi": "Database operasional berukuran 1,8 TB dan tumbuh sekitar 4 persen per bulan. Backup penuh berjalan setiap malam dan kini memerlukan 7 jam 40 menit, sementara jendela yang disepakati adalah 6 jam. Berkas backup disimpan pada volume penyimpanan yang sama dengan server database, dengan retensi 7 hari, dan dapat diakses oleh tiga akun operasional. Unit layanan enterprise baru saja meminta target kehilangan data maksimal 15 menit dan target pemulihan 4 jam. Pemeriksaan riwayat menunjukkan bahwa dua minggu lalu ukuran berkas turun dari 410 GB menjadi 240 GB, tetapi status pekerjaan tercatat berhasil dan tidak ada yang menindaklanjuti. Pengarsipan log transaksi saat ini tidak aktif.",
+    "tugas": [
+     "Petakan empat skenario kegagalan yang relevan dan tandai skenario mana yang saat ini tidak terlindungi sama sekali.",
+     "Jelaskan mengapa target kehilangan data 15 menit tidak dapat dipenuhi oleh mekanisme yang berjalan sekarang, dan susun dua pilihan beserta konsekuensi biayanya.",
+     "Susun urutan perbaikan dari yang paling mendesak, dan jelaskan mengapa penurunan ukuran berkas 40 persen berada di urutan atas meskipun tidak ada keluhan.",
+     "Rancang perubahan pola backup agar selesai dalam jendela 6 jam, dan nyatakan dampaknya terhadap target pemulihan 4 jam.",
+     "Tentukan tiga angka yang akan Anda catat setiap malam sebagai bukti keberhasilan backup, dan jelaskan mengapa status pekerjaan bukan salah satunya."
+    ]
+   },
+   "langkah_kerja": [
+    {
+     "panduan": "Petakan skenario kegagalan yang ingin ditangani beserta perlindungan yang dituntut masing-masing, lalu tandai skenario yang belum tertutup.",
+     "bukti": "Matriks skenario kegagalan versus perlindungan yang tersedia."
+    },
+    {
+     "panduan": "Konfirmasikan target RTO dan RPO kepada pemilik layanan, lalu hitung apakah mekanisme yang berjalan mampu memenuhinya. Nyatakan selisihnya secara terbuka.",
+     "bukti": "Pernyataan target versus kemampuan mekanisme beserta dasar perhitungannya."
+    },
+    {
+     "panduan": "Tetapkan jenis, frekuensi, dan pola backup yang sesuai, termasuk pengarsipan log bila target kehilangan data menuntutnya. Nyatakan dampaknya pada durasi pemulihan.",
+     "bukti": "Rancangan pola backup beserta perkiraan durasi backup dan durasi pemulihan."
+    },
+    {
+     "panduan": "Tetapkan retensi, lokasi salinan, kredensial yang berlaku, dan perlindungan penghapusan; uji bahwa penghapusan oleh akun operasional memang ditolak.",
+     "bukti": "Konfigurasi retensi dan lokasi beserta bukti uji penolakan penghapusan."
+    },
+    {
+     "panduan": "Tetapkan aturan verifikasi keberhasilan yang melampaui status pekerjaan: ukuran berkas, jumlah objek, pemeriksaan keutuhan, dan ambang selisih yang memicu pemeriksaan.",
+     "bukti": "Aturan verifikasi tertulis dan riwayat pencatatannya per periode."
+    },
+    {
+     "panduan": "Lakukan pencocokan berkala antara daftar database yang ada dan daftar yang dicadangkan, lalu laporkan yang belum tercakup.",
+     "bukti": "Hasil pencocokan berkala dan daftar database tanpa cadangan."
+    }
+   ],
+   "catatan_supervisor": "Supervisor menilai apakah peserta dapat menurunkan strategi dari kebutuhan pemulihan, bukan menyalin pola yang lazim. Pertanyaan yang dipakai: skenario kegagalan mana yang tidak tertutup oleh strategi Anda; apakah target yang diminta bisnis dapat dipenuhi mekanisme yang ada dan dari mana Anda tahu; serta apa yang Anda catat setiap malam selain status pekerjaan. Peserta yang menjawab \"backup berjalan setiap hari dan tidak pernah gagal\" tanpa dapat menyebut ukuran berkas dan jumlah objek belum memenuhi standar level intermediate.",
+   "soal": [
+    {
+     "stem": "Durasi backup penuh naik dari 3 jam menjadi 7 jam 40 menit dan menabrak jam sibuk pagi. Jendela yang disepakati 6 jam. Pilihan yang paling tepat dipertimbangkan lebih dahulu adalah...",
+     "opsi": {
+      "A": "Menaikkan tingkat kompresi agar berkas lebih kecil dan proses lebih cepat selesai.",
+      "B": "Memperpanjang jendela backup menjadi 8 jam karena data memang bertambah.",
+      "C": "Memindahkan pengambilan backup ke replika atau mengubah pola menjadi penuh mingguan dan bertahap harian, sambil menyatakan dampaknya terhadap durasi pemulihan.",
+      "D": "Mengurangi frekuensi backup menjadi dua kali seminggu agar beban berkurang."
+     },
+     "kunci": "C"
+    },
+    {
+     "stem": "Unit meminta target kehilangan data maksimal 15 menit, sementara mekanisme yang berjalan adalah backup penuh setiap malam tanpa pengarsipan log. Tanggapan yang paling tepat adalah...",
+     "opsi": {
+      "A": "Menyatakan secara terbuka bahwa mekanisme saat ini hanya mendukung kehilangan data sampai 24 jam, lalu menyajikan pilihan beserta biayanya untuk diputuskan pemilik layanan.",
+      "B": "Menyetujui target tersebut dan berusaha memperpendek durasi backup agar lebih sering dijalankan.",
+      "C": "Menolak permintaan karena target sekecil itu tidak lazim untuk database operasional.",
+      "D": "Menyetujui target tersebut sambil mencatat risikonya di dokumen internal tanpa memberitahu peminta."
+     },
+     "kunci": "A"
+    },
+    {
+     "stem": "Ukuran berkas backup semalam tercatat 240 GB, sementara rata-rata sebelumnya 410 GB. Status pekerjaan tercatat berhasil. Penilaian yang paling tepat adalah...",
+     "opsi": {
+      "A": "Ini efisiensi hasil kompresi yang membaik dan tidak memerlukan tindakan.",
+      "B": "Ini wajar karena volume transaksi memang menurun pada akhir pekan.",
+      "C": "Ini akan terkoreksi sendiri pada siklus backup berikutnya.",
+      "D": "Ini peringatan yang perlu diperiksa segera, karena backup tidak lengkap dapat dilaporkan berhasil dan baru diketahui saat dibutuhkan."
+     },
+     "kunci": "D"
+    },
+    {
+     "stem": "Berkas backup disimpan pada volume yang sama dengan server database dan dapat dihapus oleh akun operasional harian. Skenario kegagalan yang paling tidak terlindungi adalah...",
+     "opsi": {
+      "A": "Query lambat pada jam sibuk yang menyebabkan aplikasi kehabisan waktu tunggu.",
+      "B": "Kegagalan perangkat penyimpanan dan penghapusan oleh kredensial yang bocor, karena keduanya menghilangkan database beserta cadangannya sekaligus.",
+      "C": "Kesalahan penulisan kondisi pada perintah perubahan data oleh pengelola database.",
+      "D": "Perubahan struktur yang tidak kompatibel dengan versi aplikasi."
+     },
+     "kunci": "B"
+    },
+    {
+     "stem": "Sebuah database baru dibuat tiga bulan lalu dan ternyata tidak pernah masuk daftar yang dicadangkan. Kontrol yang paling dapat diandalkan untuk mencegah hal ini adalah...",
+     "opsi": {
+      "A": "Mengingatkan tim melalui rapat rutin agar tidak lupa mendaftarkan database baru.",
+      "B": "Menyalin seluruh volume penyimpanan setiap malam agar semua database pasti tercakup.",
+      "C": "Membatasi pembuatan database baru hanya kepada satu orang.",
+      "D": "Menjadikan pendaftaran backup sebagai langkah wajib pada prosedur pembuatan database, ditambah pencocokan berkala antara daftar database dan daftar yang dicadangkan."
+     },
+     "kunci": "D"
+    }
+   ],
+   "fokus_pembelajaran": "Menyusun Strategi Backup Berdasarkan Kebutuhan Pemulihan",
+   "situasi_kerja": "Durasi backup melampaui jendela yang tersedia; target kehilangan data lebih kecil dari interval backup; backup tersimpan di lokasi yang sama dengan database; job berstatus berhasil tetapi tidak lengkap.",
+   "output_peserta": "Peta skenario kegagalan, strategi backup beralasan, dan aturan verifikasi keberhasilan."
+  },
+  {
+   "judul": "Menguji Restore dan Menentukan RTO serta RPO Sederhana",
+   "konsep": [
+    "Backup yang belum pernah dipulihkan adalah asumsi, bukan cadangan. Yang perlu diuji bukan sekadar apakah berkas dapat dibaca, melainkan seluruh rantai yang akan dilewati pada saat insiden: menemukan berkas yang benar, memperoleh kredensial aksesnya, menyediakan kapasitas penyimpanan di tujuan, menjalankan pemulihan dengan urutan yang benar, menerapkan log sampai titik waktu yang dituju, memverifikasi data, mengembalikan hak akses, dan mengarahkan aplikasi kembali. Rantai ini putus pada mata rantai terlemahnya, dan mata rantai terlemah hampir tidak pernah berada pada perintah pemulihan itu sendiri.",
+    "Target waktu pemulihan yang dijanjikan kepada bisnis mencakup seluruh rentang dari saat gangguan terjadi sampai layanan dinyatakan normal. Rentang itu memuat waktu deteksi, waktu pengambilan keputusan, waktu persiapan, waktu pemulihan, waktu verifikasi, dan waktu pengalihan. Sebagian besar tim hanya mengukur satu bagian - durasi perintah pemulihan - lalu melaporkannya sebagai target yang tercapai. Pada saat insiden nyata, selisihnya sering dua sampai tiga kali lipat, dan selisih itu seluruhnya berasal dari bagian yang tidak pernah diukur.",
+    "Target kehilangan data yang nyata ditentukan oleh titik pemulihan terakhir yang benar-benar dapat dipakai, bukan oleh jadwal yang tertulis di dokumen. Bila backup berjalan setiap malam tetapi berkas semalam ternyata rusak, maka titik pemulihan yang sesungguhnya adalah dua malam sebelumnya. Karena itu pengukuran target kehilangan data selalu dipasangkan dengan verifikasi keutuhan berkas: angka yang dilaporkan hanya sah untuk berkas yang sudah terbukti dapat dipulihkan.",
+    "Uji pemulihan dijalankan pada lingkungan terpisah dengan kapasitas yang setara, bukan pada server produksi. Verifikasi setelah pemulihan tidak berhenti pada \"database dapat diakses\": perlu diperiksa jumlah baris pada tabel kunci, nilai agregat pembanding, keberadaan objek pendukung seperti view dan index, serta hal yang paling sering terlewat - hak akses peran dan nilai lanjutan penomoran otomatis. Aplikasi yang gagal menyala setelah pemulihan yang \"berhasil\" hampir selalu tersandung pada dua hal terakhir itu."
+   ],
+   "pertimbangan": [
+    {
+     "judul": "Ketika pemulihan berhasil tetapi aplikasi tetap tidak dapat berjalan.",
+     "isi": "Ini kejadian yang nyaris universal pada uji restore pertama. Data lengkap, tabel utuh, tetapi aplikasi gagal masuk karena peran dan hak akses tidak ikut terbawa pada jenis backup yang dipakai, atau karena nilai lanjutan penomoran otomatis kembali ke posisi lama sehingga penambahan data baru bertabrakan dengan data yang sudah ada. Objek di luar basis data - konfigurasi koneksi, sertifikat, atau tugas terjadwal - juga tidak ikut. Karena itu daftar periksa pasca-pemulihan harus memuat hal-hal ini secara eksplisit, dan cara paling murah menemukannya adalah menjalankan uji sekali sampai gagal."
+    },
+    {
+     "judul": "Ketika durasi pemulihan nyata jauh melampaui perkiraan.",
+     "isi": "Perkiraan biasanya disusun dari durasi perintah pemulihan pada dokumentasi atau dari pengalaman pada database kecil. Pada database besar yang berkasnya tersimpan di penyimpanan objek, waktu nyata terdiri dari pengunduhan berkas, pembacaan dan dekompresi, penulisan ulang data, pembangunan ulang index, dan penerapan log transaksi - dan pembangunan ulang index sering menjadi bagian terbesar yang tidak pernah diperhitungkan. Satu-satunya cara memperoleh angka yang dapat dipertanggungjawabkan adalah mengukur setiap tahap pada uji nyata, lalu melaporkan totalnya, bukan bagian yang paling menyenangkan."
+    },
+    {
+     "judul": "Ketika kerusakan baru terdeteksi beberapa hari setelah terjadi.",
+     "isi": "Kerusakan yang menyebar perlahan - misalnya proses yang menulis nilai keliru sejak sepuluh hari lalu - membuat seluruh backup terbaru ikut membawa data yang salah. Retensi tujuh hari pada kasus seperti ini berarti tidak ada satu pun titik pemulihan yang bersih. Yang perlu dilatih adalah menyadari bahwa retensi bukan sekadar soal biaya penyimpanan melainkan soal seberapa jauh ke belakang organisasi mampu mundur, dan bahwa pemulihan ke titik sebelum kerusakan berarti membuang seluruh transaksi sah yang terjadi sesudahnya. Keputusan itu milik pemilik data, dan tugas peserta adalah menyajikan pilihannya dengan angka."
+    },
+    {
+     "judul": "Ketika uji pemulihan selalu dijadwalkan dan selalu tertunda.",
+     "isi": "Uji penuh menuntut waktu, kapasitas, dan koordinasi, sehingga hampir selalu kalah oleh pekerjaan lain yang lebih mendesak - dan akibatnya tidak pernah terjadi sama sekali. Pola yang lebih bertahan adalah memisahkan uji parsial yang rutin dan murah, misalnya memulihkan satu tabel atau satu skema setiap bulan, dari uji penuh ujung ke ujung yang dijadwalkan lebih jarang namun benar-benar dilaksanakan. Uji kecil yang rutin memberi informasi jauh lebih banyak daripada uji besar yang selalu ditunda ke kuartal berikutnya."
+    }
+   ],
+   "elemen_praktik": [
+    [
+     "Cakupan uji",
+     "Apakah yang diuji hanya perintah pemulihan, atau seluruh rantai sampai aplikasi jalan?",
+     "Uji mencakup pencarian berkas, akses, pemulihan, penerapan log, verifikasi, dan pengalihan aplikasi.",
+     "Mata rantai terlemah tidak pernah ditemukan sampai insiden nyata terjadi."
+    ],
+    [
+     "Waktu per tahap",
+     "Berapa lama setiap tahap memakan waktu, bukan hanya totalnya?",
+     "Pencarian 25 menit, pengunduhan 1 jam 50 menit, pemulihan 2 jam 10 menit, penerapan log 40 menit.",
+     "Perbaikan diarahkan ke tahap yang salah karena penyumbang terbesar tidak diketahui."
+    ],
+    [
+     "Verifikasi data",
+     "Angka apa yang dibandingkan untuk memastikan data benar, bukan hanya ada?",
+     "Jumlah baris tabel kunci dan nilai agregat pembanding pada tanggal tertentu.",
+     "Pemulihan dinyatakan berhasil padahal sebagian data tidak lengkap."
+    ],
+    [
+     "Objek pendukung",
+     "Apakah peran, hak akses, penomoran otomatis, dan objek luar ikut pulih?",
+     "Daftar periksa memuat peran, hak akses, nilai lanjutan penomoran, dan tugas terjadwal.",
+     "Aplikasi gagal berjalan meskipun data lengkap, dan waktu terbuang mencari penyebabnya."
+    ],
+    [
+     "Titik pemulihan terbukti",
+     "Berkas mana yang sudah terbukti dapat dipulihkan, bukan sekadar ada?",
+     "Backup semalam terverifikasi; berkas dua malam lalu gagal pemeriksaan keutuhan.",
+     "Target kehilangan data yang dilaporkan lebih optimistis daripada kenyataan."
+    ],
+    [
+     "Irama pengujian",
+     "Uji parsial serutin apa, dan uji penuh sejarang apa?",
+     "Uji satu skema setiap bulan dan uji penuh ujung ke ujung setiap semester.",
+     "Uji penuh terus ditunda sehingga tidak ada satu pun uji yang pernah terjadi."
+    ]
+   ],
+   "matriks": [
+    [
+     "Pemulihan selesai tetapi aplikasi gagal masuk.",
+     "Waktu terbuang mencari penyebab pada saat tekanan tinggi.",
+     "Masukkan peran, hak akses, nilai lanjutan penomoran, dan objek luar ke dalam daftar periksa pasca-pemulihan; uji sekali sampai gagal untuk menemukan daftar sebenarnya.",
+     "Daftar periksa pasca-pemulihan beserta hasil uji per butir."
+    ],
+    [
+     "Perkiraan pemulihan 90 menit, hasil uji 6 jam 20 menit.",
+     "Target yang dijanjikan kepada bisnis tidak dapat dipenuhi pada saat insiden.",
+     "Ukur setiap tahap, laporkan total sebenarnya, dan ajukan perbaikan pada tahap penyumbang terbesar atau revisi target kepada pemilik layanan.",
+     "Waktu per tahap, total ujung ke ujung, dan usulan perbaikan atau revisi target."
+    ],
+    [
+     "Kerusakan data baru terdeteksi setelah sepuluh hari, retensi hanya tujuh hari.",
+     "Tidak ada titik pemulihan yang bersih dan kerusakan menjadi permanen.",
+     "Sesuaikan retensi dengan waktu deteksi terburuk yang realistis; sajikan pilihan pemulihan beserta jumlah transaksi sah yang akan hilang.",
+     "Kebijakan retensi baru, waktu deteksi historis, dan perhitungan transaksi terdampak."
+    ],
+    [
+     "Uji penuh selalu tertunda karena kesibukan operasional.",
+     "Kesiapan pemulihan tidak pernah diketahui sampai insiden nyata.",
+     "Pisahkan uji parsial bulanan yang murah dari uji penuh berkala; jadikan uji parsial sebagai kewajiban rutin dengan bukti.",
+     "Jadwal dan bukti uji parsial per bulan serta tanggal uji penuh terakhir."
+    ],
+    [
+     "Uji pemulihan diusulkan dijalankan pada server produksi.",
+     "Uji berubah menjadi insiden yang sesungguhnya.",
+     "Jalankan pada lingkungan terpisah dengan kapasitas setara; bila kapasitas belum tersedia, itu sendiri merupakan temuan yang dilaporkan.",
+     "Spesifikasi lingkungan uji dan catatan kesenjangan kapasitas bila ada."
+    ],
+    [
+     "Berkas backup semalam gagal pemeriksaan keutuhan.",
+     "Target kehilangan data yang dilaporkan lebih optimistis dari kenyataan.",
+     "Nyatakan titik pemulihan terbukti sebagai dasar pelaporan, bukan jadwal backup; selidiki penyebab kerusakan berkas sebagai temuan tersendiri.",
+     "Daftar berkas terverifikasi per tanggal dan tiket penyelidikan berkas rusak."
+    ]
+   ],
+   "batas_praktik": {
+    "pengantar": "Peserta berwenang merancang dan menjalankan uji pemulihan pada lingkungan terpisah serta menyusun laporan hasilnya. Pemulihan data produksi dan penetapan ulang target pemulihan berada pada pemilik layanan.",
+    "poin": [
+     "Uji pemulihan tidak pernah dijalankan pada server produksi, dalam keadaan apa pun.",
+     "Angka RTO dan RPO yang dilaporkan hanya boleh berasal dari pengukuran uji nyata ujung ke ujung, bukan dari perkiraan atau dokumentasi produk.",
+     "Peserta tidak berwenang menjalankan pemulihan produksi secara mandiri; kebutuhan itu dieskalasikan kepada pemilik layanan.",
+     "Salinan data produksi yang dipakai untuk uji diperlakukan setara produksi, termasuk penghapusan lingkungan uji setelah pengujian selesai.",
+     "Eskalasi dilakukan bila hasil uji menunjukkan target tidak dapat dipenuhi, bila ditemukan berkas backup yang tidak dapat dipulihkan, atau bila kapasitas lingkungan uji tidak tersedia."
+    ]
+   },
+   "studi_kasus": {
+    "narasi": "Uji pemulihan penuh dijalankan untuk pertama kalinya dalam 14 bulan. Target yang tercatat pada dokumen layanan adalah waktu pemulihan 4 jam dan kehilangan data maksimal 24 jam. Hasil uji: menemukan berkas yang benar memakan 25 menit karena penamaan berkas tidak konsisten, pengunduhan dari penyimpanan objek 1 jam 50 menit, proses pemulihan 2 jam 10 menit dengan pembangunan ulang index sebagai bagian terbesar, dan penerapan log 40 menit. Setelah itu aplikasi gagal masuk karena peran basis data tidak ikut terbawa, dan setelah peran dibuat ulang, penambahan data baru menimbulkan pelanggaran keunikan karena nilai lanjutan penomoran otomatis kembali ke posisi lama. Total sampai layanan uji dinyatakan berjalan: 6 jam 20 menit.",
+    "tugas": [
+     "Susun rincian waktu per tahap dan tentukan dua tahap yang paling layak diperbaiki lebih dahulu, beserta alasannya.",
+     "Jelaskan mengapa angka 4 jam pada dokumen layanan tidak dapat dipertahankan, dan susun kalimat yang akan Anda sampaikan kepada pemilik layanan.",
+     "Rancang daftar periksa pasca-pemulihan yang akan mencegah dua kegagalan terakhir terulang, dan jelaskan mengapa keduanya tidak tertangkap oleh verifikasi jumlah baris.",
+     "Tentukan apakah target kehilangan data 24 jam pada dokumen tersebut sudah terbukti, dan sebutkan bukti apa yang masih perlu dikumpulkan.",
+     "Susun irama pengujian ke depan yang realistis dijalankan di tengah beban operasional, dan jelaskan mengapa menjadwalkan uji penuh setiap bulan justru berisiko gagal."
+    ]
+   },
+   "langkah_kerja": [
+    {
+     "panduan": "Tetapkan cakupan uji sampai titik layanan dinyatakan berjalan, bukan sampai perintah pemulihan selesai. Siapkan lingkungan terpisah berkapasitas setara.",
+     "bukti": "Rencana uji dengan cakupan tahap dan spesifikasi lingkungan."
+    },
+    {
+     "panduan": "Jalankan uji dan catat waktu setiap tahap secara terpisah: pencarian berkas, akses, pengunduhan, pemulihan, penerapan log, verifikasi, dan pengalihan.",
+     "bukti": "Tabel waktu per tahap beserta total ujung ke ujung."
+    },
+    {
+     "panduan": "Verifikasi data melalui jumlah baris tabel kunci dan nilai agregat pembanding pada tanggal tertentu, bukan hanya melalui keberhasilan koneksi.",
+     "bukti": "Perbandingan angka verifikasi terhadap nilai acuan."
+    },
+    {
+     "panduan": "Periksa objek pendukung: peran dan hak akses, nilai lanjutan penomoran otomatis, view, index, dan tugas terjadwal.",
+     "bukti": "Daftar periksa objek pendukung beserta status masing-masing."
+    },
+    {
+     "panduan": "Bandingkan hasil terhadap target yang tercatat, dan nyatakan selisihnya secara terbuka beserta usulan perbaikan atau revisi target.",
+     "bukti": "Pernyataan target versus hasil terukur dan usulan tindak lanjut."
+    },
+    {
+     "panduan": "Tetapkan irama pengujian ke depan: uji parsial rutin dan uji penuh berkala, dengan bukti pelaksanaan yang tercatat.",
+     "bukti": "Jadwal pengujian dan bukti pelaksanaan per periode."
+    }
+   ],
+   "catatan_supervisor": "Supervisor menilai apakah peserta mengukur seluruh rantai atau hanya bagian yang mudah. Pertanyaan yang dipakai: berapa waktu dari gangguan sampai layanan dinyatakan normal, dan tahap mana penyumbang terbesarnya; apa yang gagal setelah pemulihan selesai dan mengapa tidak tertangkap verifikasi jumlah baris; serta berkas tanggal berapa yang sudah terbukti dapat dipulihkan. Peserta yang melaporkan \"restore berhasil dalam 2 jam\" tanpa menyebut tahap sebelum dan sesudahnya sedang melaporkan angka yang tidak akan berlaku pada saat insiden.",
+   "soal": [
+    {
+     "stem": "Uji pemulihan menunjukkan total 6 jam 20 menit, sementara target yang tercatat 4 jam. Rincian: pencarian berkas 25 menit, pengunduhan 1 jam 50 menit, pemulihan 2 jam 10 menit, penerapan log 40 menit, sisanya penanganan masalah pasca-pemulihan. Tindakan yang paling tepat adalah...",
+     "opsi": {
+      "A": "Melaporkan durasi pemulihan 2 jam 10 menit karena itulah proses pemulihan yang sesungguhnya.",
+      "B": "Melaporkan total sebenarnya beserta rincian per tahap, lalu mengajukan perbaikan pada tahap penyumbang terbesar atau revisi target kepada pemilik layanan.",
+      "C": "Mengulang uji beberapa kali sampai memperoleh hasil yang mendekati 4 jam.",
+      "D": "Menyesuaikan dokumen layanan menjadi 6 jam 20 menit tanpa mendiskusikannya."
+     },
+     "kunci": "B"
+    },
+    {
+     "stem": "Pemulihan selesai dan data lengkap, tetapi aplikasi gagal masuk dan penambahan data baru menimbulkan pelanggaran keunikan. Penyebab yang paling mungkin adalah...",
+     "opsi": {
+      "A": "Peran dan hak akses tidak ikut terbawa oleh jenis backup yang dipakai, dan nilai lanjutan penomoran otomatis kembali ke posisi lama.",
+      "B": "Berkas backup rusak sebagian sehingga sebagian tabel tidak ikut terpulihkan.",
+      "C": "Versi database pada lingkungan uji berbeda dengan versi produksi.",
+      "D": "Penerapan log transaksi belum selesai dijalankan sampai titik waktu yang dituju."
+     },
+     "kunci": "A"
+    },
+    {
+     "stem": "Sebuah proses menulis nilai keliru sejak sepuluh hari lalu dan baru terdeteksi sekarang. Retensi backup adalah tujuh hari. Konsekuensi yang paling tepat disimpulkan adalah...",
+     "opsi": {
+      "A": "Pemulihan dari backup semalam sudah memadai karena berkasnya paling lengkap.",
+      "B": "Kerusakan dapat diperbaiki dengan menjalankan ulang proses yang keliru tersebut.",
+      "C": "Tidak ada satu pun titik pemulihan yang bersih, sehingga retensi perlu disesuaikan dengan waktu deteksi terburuk yang realistis.",
+      "D": "Retensi tujuh hari sudah sesuai praktik umum dan tidak perlu diubah."
+     },
+     "kunci": "C"
+    },
+    {
+     "stem": "Uji pemulihan penuh selalu dijadwalkan setiap bulan dan selalu tertunda karena beban operasional. Irama pengujian yang paling realistis adalah...",
+     "opsi": {
+      "A": "Tetap menjadwalkan uji penuh bulanan dan menaikkan prioritasnya di atas pekerjaan lain.",
+      "B": "Menghentikan pengujian dan mengandalkan verifikasi keutuhan berkas secara otomatis.",
+      "C": "Menjadwalkan uji penuh setiap tahun agar pasti dapat dialokasikan.",
+      "D": "Memisahkan uji parsial bulanan yang murah - misalnya satu tabel atau satu skema - dari uji penuh ujung ke ujung yang lebih jarang namun benar-benar dilaksanakan."
+     },
+     "kunci": "D"
+    },
+    {
+     "stem": "Seorang rekan mengusulkan menjalankan uji pemulihan langsung pada server produksi agar hasilnya paling mendekati kenyataan. Tanggapan yang paling tepat adalah...",
+     "opsi": {
+      "A": "Menolaknya karena uji akan berubah menjadi insiden; uji dijalankan pada lingkungan terpisah berkapasitas setara, dan bila kapasitas belum tersedia hal itu sendiri merupakan temuan yang dilaporkan.",
+      "B": "Menyetujuinya selama dijalankan di luar jam kerja dan diberitahukan kepada pengguna.",
+      "C": "Menyetujuinya dengan syarat backup tambahan diambil terlebih dahulu.",
+      "D": "Menyetujuinya untuk sebagian tabel saja agar dampaknya terbatas."
+     },
+     "kunci": "A"
+    }
+   ],
+   "fokus_pembelajaran": "Menguji Restore dan Menentukan RTO serta RPO Sederhana",
+   "situasi_kerja": "Restore berhasil tetapi aplikasi tetap tidak jalan; durasi pemulihan nyata jauh melampaui perkiraan; kerusakan baru terdeteksi beberapa hari kemudian.",
+   "output_peserta": "Hasil uji restore ujung ke ujung dengan waktu per tahap, dan pernyataan RTO-RPO yang terbukti."
+  },
+  {
+   "judul": "Menyiapkan Runbook Disaster Recovery Database",
+   "konsep": [
+    "Runbook disaster recovery ditulis untuk dibaca pada pukul tiga dini hari oleh orang yang mengantuk, tertekan, dan mungkin bukan penulisnya. Implikasi praktisnya jelas: isinya berupa langkah perintah bernomor yang dapat diikuti secara harfiah, bukan uraian yang menjelaskan konsep. Setiap langkah menyebut perintah yang persis, lokasi berkas yang persis, dan hasil yang diharapkan agar pembaca tahu apakah langkah itu berhasil. Runbook yang berbunyi \"lakukan pemulihan dari backup terakhir\" bukan runbook, melainkan pengingat.",
+    "Bagian yang paling sering hilang justru bukan langkah teknisnya, melainkan kriteria aktivasi. Tanpa batas yang jelas antara \"gangguan operasional biasa\" dan \"situasi yang menuntut pemulihan dari cadangan\", keputusan akan tertunda berjam-jam sementara semua pihak berharap keadaan membaik sendiri. Kriteria yang berguna bersifat objektif dan dapat dinilai cepat: ambang durasi tanpa kemajuan, jenis kegagalan yang teramati, dan cakupan dampak. Selain kriteria, perlu dinyatakan siapa yang berwenang menyatakan aktivasi dan siapa penggantinya bila yang bersangkutan tidak terjangkau dalam batas waktu tertentu.",
+    "Runbook harus dapat diakses justru ketika sistem sedang tidak dapat diakses. Menyimpannya pada wiki internal yang berjalan di infrastruktur yang sama dengan database berarti runbook akan hilang bersamaan dengan objek yang hendak dipulihkan. Hal yang sama berlaku untuk kredensial, daftar kontak, dan informasi lokasi berkas backup. Salinan luar jaringan yang diperbarui secara berkala terasa kuno sampai hari ketika ia menjadi satu-satunya sumber informasi yang tersedia.",
+    "Runbook menua lebih cepat daripada dugaan penulisnya. Nama server berubah, jalur berkas berpindah, versi perangkat lunak naik, dan orang yang tercantum sebagai kontak sudah pindah unit. Karena itu pembaruan runbook dijadikan bagian dari setiap perubahan infrastruktur, dan uji berkala diperlakukan bukan hanya sebagai uji kesiapan pemulihan melainkan juga sebagai cara menemukan bagian runbook yang sudah tidak berlaku. Uji yang paling jujur dilakukan dengan menyerahkan runbook kepada orang yang tidak menulisnya dan meminta ia menjalankannya tanpa bertanya."
+   ],
+   "pertimbangan": [
+    {
+     "judul": "Ketika keputusan aktivasi tertunda karena pihak berwenang tidak terjangkau.",
+     "isi": "Pada dini hari, petugas jaga sering menemukan dirinya menghadapi kegagalan besar tanpa kewenangan memutuskan pemulihan, sementara pihak yang berwenang tidak menjawab panggilan. Waktu yang hilang di sini biasanya lebih panjang daripada waktu pemulihannya sendiri. Pencegahannya berupa aturan pendelegasian yang tertulis sebelum kejadian: siapa pengganti pertama dan kedua, berapa lama menunggu sebelum kewenangan berpindah, dan tindakan apa yang boleh dimulai lebih dahulu sambil menunggu - misalnya menyiapkan lingkungan tujuan dan mengunduh berkas, yang tidak mengubah keadaan apa pun namun memangkas waktu secara nyata."
+    },
+    {
+     "judul": "Ketika runbook ikut tidak dapat diakses.",
+     "isi": "Bila runbook, daftar kontak, dan informasi kredensial berada pada sistem yang sama dengan yang sedang terganggu, tim akan memulai pemulihan dengan mengandalkan ingatan. Ini persis kondisi yang runbook coba hindari. Yang perlu disiapkan adalah salinan pada lokasi yang terpisah secara infrastruktur, ditambah satu salinan cetak atau luring pada lokasi kerja jaga. Salinan itu tidak perlu memuat kredensial secara langsung, tetapi harus memuat cara memperolehnya dan siapa yang dapat memberikannya."
+    },
+    {
+     "judul": "Ketika hanya sebagian data yang rusak.",
+     "isi": "Tidak semua situasi menuntut pemulihan penuh. Bila hanya satu tabel dari empat puluh yang rusak, memulihkan seluruh database berarti membuang seluruh transaksi sah yang terjadi pada tiga puluh sembilan tabel lainnya sejak titik pemulihan. Pola yang lebih tepat adalah memulihkan ke instance sementara, lalu menyalin tabel yang bermasalah ke produksi. Pola ini memakan waktu lebih lama dari sisi teknis namun jauh lebih murah dari sisi bisnis, dan karena itu harus ada sebagai cabang tersendiri di dalam runbook - bukan diputuskan dadakan saat gangguan berlangsung."
+    },
+    {
+     "judul": "Ketika runbook ternyata sudah tidak sesuai kenyataan.",
+     "isi": "Situasi ini baru terasa pada langkah ketiga, ketika nama server yang tertulis tidak ada dan jalur berkas tidak ditemukan. Pada saat itu pilihannya adalah berimprovisasi di bawah tekanan atau berhenti. Pencegahannya bersifat prosedural, bukan teknis: setiap perubahan infrastruktur menyertakan langkah pembaruan runbook, dan setiap uji berkala mencatat bagian yang ternyata sudah usang sebagai temuan. Runbook yang tidak pernah menghasilkan temuan setelah uji biasanya berarti ujinya tidak benar-benar dijalankan."
+    }
+   ],
+   "elemen_praktik": [
+    [
+     "Kriteria aktivasi",
+     "Kapan situasi ini disebut bencana dan bukan gangguan biasa?",
+     "Kegagalan penyimpanan yang tidak pulih dalam 30 menit dan berdampak pada seluruh pengguna.",
+     "Keputusan tertunda berjam-jam sementara semua pihak berharap keadaan membaik sendiri."
+    ],
+    [
+     "Kewenangan dan pendelegasian",
+     "Siapa berwenang menyatakan aktivasi, dan siapa penggantinya?",
+     "Pemilik layanan; bila tidak terjangkau dalam 20 menit, kewenangan berpindah ke pengganti pertama.",
+     "Petugas jaga menunggu tanpa batas dan waktu pemulihan habis sebelum dimulai."
+    ],
+    [
+     "Langkah imperatif",
+     "Apakah setiap langkah dapat diikuti secara harfiah tanpa penafsiran?",
+     "Setiap langkah menyebut perintah persis, lokasi berkas persis, dan hasil yang diharapkan.",
+     "Pembaca berimprovisasi di bawah tekanan dan menghasilkan hasil yang tidak dapat diulang."
+    ],
+    [
+     "Aksesibilitas runbook",
+     "Apakah runbook tetap terbaca ketika sistem utama tidak dapat diakses?",
+     "Salinan pada lokasi terpisah secara infrastruktur dan satu salinan luring di meja jaga.",
+     "Runbook hilang bersamaan dengan objek yang hendak dipulihkan."
+    ],
+    [
+     "Cabang pemulihan sebagian",
+     "Apa yang dilakukan bila hanya sebagian data yang rusak?",
+     "Pemulihan ke instance sementara lalu penyalinan tabel terdampak ke produksi.",
+     "Seluruh transaksi sah pada tabel lain ikut dibuang tanpa perlu."
+    ],
+    [
+     "Kesegaran runbook",
+     "Kapan terakhir runbook diperbarui dan diuji oleh orang yang tidak menulisnya?",
+     "Diperbarui pada setiap perubahan infrastruktur dan diuji silang setiap semester.",
+     "Langkah ketiga gagal karena nama server sudah berubah enam bulan lalu."
+    ]
+   ],
+   "matriks": [
+    [
+     "Pukul 03.10 terjadi kegagalan besar dan pemilik layanan tidak menjawab panggilan.",
+     "Waktu terbuang menunggu kewenangan dan target pemulihan terlewati sebelum tindakan dimulai.",
+     "Terapkan aturan pendelegasian tertulis dengan batas waktu tunggu; mulai tindakan persiapan yang tidak mengubah keadaan sambil menunggu keputusan.",
+     "Waktu panggilan, waktu perpindahan kewenangan, dan daftar tindakan persiapan yang sudah dijalankan."
+    ],
+    [
+     "Runbook tersimpan pada wiki yang berjalan di infrastruktur yang sama.",
+     "Runbook tidak dapat diakses tepat pada saat dibutuhkan.",
+     "Simpan salinan pada lokasi terpisah secara infrastruktur dan satu salinan luring di lokasi jaga; perbarui salinan itu setiap kali runbook berubah.",
+     "Lokasi salinan, tanggal pembaruan terakhir, dan bukti keterbacaan saat sistem utama mati."
+    ],
+    [
+     "Hanya satu tabel dari empat puluh yang rusak.",
+     "Pemulihan penuh membuang seluruh transaksi sah pada tabel lain sejak titik pemulihan.",
+     "Sediakan cabang pemulihan sebagian di dalam runbook: pulihkan ke instance sementara, salin tabel terdampak, verifikasi, baru alihkan.",
+     "Langkah cabang pemulihan sebagian dan perhitungan transaksi yang terselamatkan."
+    ],
+    [
+     "Langkah ketiga runbook menyebut nama server yang sudah tidak ada.",
+     "Pelaksana berimprovisasi di bawah tekanan atau proses berhenti sama sekali.",
+     "Jadikan pembaruan runbook bagian dari setiap perubahan infrastruktur; catat bagian usang yang ditemukan pada uji sebagai temuan resmi.",
+     "Riwayat pembaruan runbook dan daftar temuan usang per pengujian."
+    ],
+    [
+     "Runbook hanya pernah dijalankan oleh penulisnya.",
+     "Ketergantungan pada satu orang membuat runbook tidak berfungsi saat orang itu tidak ada.",
+     "Uji dengan menyerahkan runbook kepada orang yang tidak menulisnya dan meminta ia menjalankannya tanpa bertanya; catat setiap titik ia terhenti.",
+     "Nama pelaksana uji, titik-titik ia terhenti, dan revisi yang dilakukan setelahnya."
+    ],
+    [
+     "Layanan sudah pulih tetapi tidak jelas kapan dinyatakan normal.",
+     "Insiden berlarut secara administratif dan komunikasi ke pengguna menjadi tidak konsisten.",
+     "Tetapkan kriteria layanan dinyatakan normal secara terukur di dalam runbook, beserta pihak yang menyatakannya dan pesan komunikasi penutup.",
+     "Kriteria normal yang terukur, waktu pernyataan, dan salinan komunikasi penutup."
+    ]
+   ],
+   "batas_praktik": {
+    "pengantar": "Peserta berwenang menyusun, memelihara, dan menguji runbook, serta menjalankan langkah-langkah yang berada dalam kewenangannya. Pernyataan aktivasi disaster recovery dan pernyataan layanan kembali normal berada pada pemilik layanan atau penggantinya sesuai aturan pendelegasian.",
+    "poin": [
+     "Runbook memuat kriteria aktivasi yang objektif dan aturan pendelegasian kewenangan beserta batas waktu tunggunya.",
+     "Peserta boleh memulai tindakan persiapan yang tidak mengubah keadaan sistem sambil menunggu keputusan aktivasi, dan wajib mencatatnya.",
+     "Peserta tidak berwenang menyatakan aktivasi disaster recovery maupun menyatakan layanan kembali normal secara mandiri.",
+     "Runbook wajib memiliki salinan pada lokasi yang terpisah secara infrastruktur dari sistem yang dilindunginya.",
+     "Eskalasi dilakukan bila kriteria aktivasi terpenuhi, bila runbook ditemukan tidak sesuai kenyataan saat dijalankan, atau bila pihak berwenang tidak terjangkau melampaui batas waktu yang ditetapkan."
+    ]
+   },
+   "studi_kasus": {
+    "narasi": "Pukul 03.10 terjadi kegagalan perangkat penyimpanan pada server database utama. Petugas jaga menemukan bahwa runbook disaster recovery tersimpan pada wiki internal yang berjalan pada infrastruktur yang sama dan kini tidak dapat diakses. Petugas jaga tidak berwenang menyatakan aktivasi; pemilik layanan tidak menjawab panggilan sampai pukul 04.35. Setelah runbook diperoleh dari salinan pribadi seorang rekan, langkah ketiga menyebut nama server tujuan yang sudah diganti pada migrasi tiga bulan lalu. Pemeriksaan awal menunjukkan kerusakan hanya menyentuh satu tabel besar dari empat puluh tabel yang ada. Target waktu pemulihan yang tercatat adalah 4 jam sejak gangguan.",
+    "tugas": [
+     "Hitung berapa banyak dari target 4 jam yang sudah habis sebelum satu langkah teknis pun dijalankan, dan tentukan penyebab utamanya.",
+     "Tentukan tindakan apa yang seharusnya boleh dimulai petugas jaga antara pukul 03.10 dan 04.35 tanpa melampaui kewenangan, dan jelaskan dasarnya.",
+     "Jelaskan mengapa pemulihan penuh bukan pilihan terbaik pada kasus ini, dan rancang cabang pemulihan sebagian yang seharusnya sudah ada di dalam runbook.",
+     "Susun tiga perbaikan struktural pada runbook yang menutup ketiga kelemahan yang terungkap malam itu, dan sebutkan pemilik masing-masing perbaikan.",
+     "Rancang cara menguji runbook hasil perbaikan sehingga kelemahan serupa ditemukan sebelum insiden, dan jelaskan mengapa membaca ulang runbook tidak cukup."
+    ]
+   },
+   "langkah_kerja": [
+    {
+     "panduan": "Tetapkan kriteria aktivasi yang objektif, pihak yang berwenang menyatakannya, aturan pendelegasian, dan batas waktu tunggu sebelum kewenangan berpindah.",
+     "bukti": "Kriteria aktivasi tertulis beserta daftar pihak berwenang dan penggantinya."
+    },
+    {
+     "panduan": "Tuliskan prasyarat pelaksanaan: lokasi berkas backup, cara memperoleh kredensial, kapasitas tujuan, dan kontak pihak terkait.",
+     "bukti": "Daftar prasyarat lengkap dengan cara memperoleh masing-masing."
+    },
+    {
+     "panduan": "Susun langkah pemulihan sebagai perintah bernomor yang dapat diikuti harfiah, lengkap dengan hasil yang diharapkan pada setiap langkah.",
+     "bukti": "Naskah langkah pemulihan dengan hasil yang diharapkan per langkah."
+    },
+    {
+     "panduan": "Tambahkan cabang untuk pemulihan sebagian dan kriteria pemilihan antara pemulihan penuh dan sebagian.",
+     "bukti": "Cabang pemulihan sebagian beserta kriteria pemilihannya."
+    },
+    {
+     "panduan": "Tetapkan titik verifikasi, kriteria layanan dinyatakan normal, pola komunikasi selama gangguan, dan langkah setelah pemulihan.",
+     "bukti": "Daftar titik verifikasi, kriteria normal terukur, dan templat komunikasi."
+    },
+    {
+     "panduan": "Simpan salinan pada lokasi terpisah secara infrastruktur, lalu uji dengan menyerahkan runbook kepada orang yang tidak menulisnya dan catat setiap titik ia terhenti.",
+     "bukti": "Lokasi salinan, nama pelaksana uji, titik terhenti, dan revisi yang dilakukan."
+    }
+   ],
+   "catatan_supervisor": "Supervisor menguji runbook dengan cara paling langsung: menyerahkannya kepada rekan yang tidak menulisnya dan meminta ia menjalankannya tanpa bertanya apa pun. Setiap titik ia terhenti adalah cacat runbook, bukan kekurangan pembacanya. Pertanyaan lain yang dipakai: kapan situasi ini disebut bencana dan siapa yang menyatakannya bila pemilik layanan tidak terjangkau; di mana runbook dapat dibaca ketika sistem utama mati; serta apa yang dilakukan bila hanya satu tabel yang rusak. Runbook yang tidak pernah menghasilkan temuan setelah pengujian biasanya berarti pengujiannya tidak benar-benar dijalankan.",
+   "soal": [
+    {
+     "stem": "Pada pukul 03.10 terjadi kegagalan besar, dan pemilik layanan yang berwenang menyatakan aktivasi tidak menjawab panggilan sampai pukul 04.35. Kontrol yang paling tepat untuk mencegah kehilangan waktu serupa adalah...",
+     "opsi": {
+      "A": "Memberikan kewenangan penuh kepada seluruh petugas jaga untuk menyatakan aktivasi.",
+      "B": "Menaikkan frekuensi backup agar dampak keterlambatan keputusan berkurang.",
+      "C": "Menetapkan aturan pendelegasian tertulis dengan batas waktu tunggu, disertai daftar tindakan persiapan yang boleh dimulai tanpa mengubah keadaan sistem.",
+      "D": "Meminta pemilik layanan mengaktifkan notifikasi khusus pada telepon pribadinya."
+     },
+     "kunci": "C"
+    },
+    {
+     "stem": "Runbook disaster recovery tersimpan pada wiki internal yang berjalan pada infrastruktur yang sama dengan database. Masalah utamanya adalah...",
+     "opsi": {
+      "A": "Wiki internal tidak memiliki fitur penomoran langkah yang memadai.",
+      "B": "Runbook menjadi tidak dapat diakses tepat pada saat dibutuhkan, sehingga tim memulai pemulihan dengan mengandalkan ingatan.",
+      "C": "Pembaruan runbook pada wiki sulit ditelusuri riwayatnya.",
+      "D": "Akses wiki tidak dapat dibatasi hanya untuk tim database."
+     },
+     "kunci": "B"
+    },
+    {
+     "stem": "Kerusakan hanya menyentuh satu tabel besar dari empat puluh tabel. Pilihan pemulihan yang paling tepat adalah...",
+     "opsi": {
+      "A": "Memulihkan ke instance sementara lalu menyalin tabel terdampak ke produksi, agar transaksi sah pada tabel lain tidak ikut dibuang.",
+      "B": "Pemulihan penuh ke titik waktu sebelum kerusakan, karena itulah prosedur baku.",
+      "C": "Menghapus tabel yang rusak dan membiarkan aplikasi membuatnya kembali.",
+      "D": "Menunggu sampai kerusakan menyebar agar pemulihan penuh menjadi pilihan yang jelas."
+     },
+     "kunci": "A"
+    },
+    {
+     "stem": "Cara paling efektif untuk mengetahui apakah sebuah runbook benar-benar dapat dijalankan adalah...",
+     "opsi": {
+      "A": "Meminta penulisnya membaca ulang runbook setiap kuartal.",
+      "B": "Memeriksa apakah seluruh langkah sudah bernomor dan memiliki tangkapan layar.",
+      "C": "Menyerahkannya kepada orang yang tidak menulisnya dan memintanya menjalankan tanpa bertanya, lalu mencatat setiap titik ia terhenti sebagai cacat runbook.",
+      "D": "Membandingkan runbook dengan templat standar yang berlaku di organisasi."
+     },
+     "kunci": "C"
+    },
+    {
+     "stem": "Bagian runbook yang paling sering hilang dan paling mahal akibatnya adalah...",
+     "opsi": {
+      "A": "Daftar perintah pemulihan beserta parameternya.",
+      "B": "Kriteria aktivasi yang objektif, karena tanpanya keputusan tertunda berjam-jam sementara semua pihak berharap keadaan membaik sendiri.",
+      "C": "Diagram arsitektur sistem yang dilindungi.",
+      "D": "Riwayat versi dokumen runbook itu sendiri."
+     },
+     "kunci": "B"
+    }
+   ],
+   "fokus_pembelajaran": "Menyiapkan Runbook Disaster Recovery Database",
+   "situasi_kerja": "Keputusan aktivasi tertunda karena tidak ada yang berwenang; runbook ikut mati bersama sistem; runbook usang setelah perubahan infrastruktur; kerusakan hanya pada sebagian data.",
+   "output_peserta": "Runbook dengan kriteria aktivasi, langkah imperatif, titik verifikasi, dan bukti uji keterbacaan oleh orang lain."
+  }
+ ],
+ "fokus": "Peserta mampu menyusun strategi backup, menguji pemulihan, dan menyiapkan runbook disaster recovery pada kondisi kerja nyata: ukuran database melampaui jendela backup, target pemulihan yang diminta bisnis tidak didukung mekanisme yang ada, backup berstatus berhasil ternyata tidak lengkap, dan runbook dipakai orang yang panik pada dini hari. Peserta menghasilkan strategi beralasan, bukti uji restore terukur, dan runbook yang dapat dijalankan orang lain.",
+ "elo": "Peserta mampu menyusun strategi backup, menguji restore, dan menyiapkan runbook disaster recovery secara mandiri dengan menurunkan keputusan dari skenario kegagalan dan target RTO serta RPO, membuktikan bahwa backup benar-benar dapat dipulihkan, serta menyatakan secara terbuka selisih antara target yang diminta dan yang benar-benar dapat dipenuhi.",
+ "deskripsi_course": "Course ini membekali peserta untuk menjalankan administrasi database dasar-menengah secara mandiri, mencakup backup, restore, disaster recovery, monitoring, penanganan gangguan operasional, serta performance tuning awal. Fokus course bukan hanya menjalankan prosedur, tetapi memastikan database tetap tersedia, benar-benar dapat dipulihkan, terpantau dengan indikator yang berarti, dan mampu melayani kebutuhan data yang bertumbuh tanpa mengorbankan keandalan.",
+ "rangkuman": [
+  "Strategi backup diturunkan dari skenario kegagalan dan target pemulihan, bukan dari kapasitas penyimpanan yang tersedia; satu jadwal harian tidak menutup kegagalan perangkat, kesalahan manusia, kerusakan bertahap, dan penghapusan oleh kredensial curian sekaligus.",
+  "Target kehilangan data dalam hitungan menit hanya mungkin melalui pengarsipan log berkelanjutan; menyetujui target yang tidak didukung mekanisme adalah kegagalan yang baru terlihat saat insiden.",
+  "Keberhasilan backup tidak diukur dari status pekerjaan melainkan dari ukuran berkas, jumlah objek, dan hasil pemeriksaan keutuhan yang dibandingkan dengan periode sebelumnya.",
+  "Waktu pemulihan yang dijanjikan mencakup deteksi, keputusan, persiapan, pemulihan, verifikasi, dan pengalihan; mengukur hanya durasi perintah pemulihan menghasilkan angka yang tidak akan berlaku pada saat insiden.",
+  "Pemulihan yang berhasil secara data sering tetap gagal secara layanan karena peran, hak akses, dan nilai lanjutan penomoran otomatis tidak ikut terbawa - hal yang hanya ditemukan dengan menjalankan uji sampai gagal.",
+  "Runbook dibaca oleh orang yang panik dan bukan penulisnya, sehingga harus berupa langkah imperatif, memuat kriteria aktivasi dan pendelegasian, tersimpan terpisah dari sistem yang dilindunginya, dan diuji dengan menyerahkannya kepada orang lain."
+ ],
+ "referensi": [
+  {
+   "sitasi": "PostgreSQL Global Development Group. (2026). PostgreSQL 18 Documentation: Backup and Restore. Diakses 5 Agustus 2026 dari https://www.postgresql.org/docs/18/backup.html",
+   "jenis": "Dokumentasi Platform",
+   "relevansi": "Topik 1 - jenis backup logis dan fisik beserta pertukarannya.",
+   "tahun": 2026,
+   "url": "https://www.postgresql.org/docs/18/backup.html",
+   "diakses": "5 Agustus 2026"
+  },
+  {
+   "sitasi": "PostgreSQL Global Development Group. (2026). PostgreSQL 18 Documentation: Continuous Archiving and Point-in-Time Recovery. Diakses 5 Agustus 2026 dari https://www.postgresql.org/docs/18/continuous-archiving.html",
+   "jenis": "Dokumentasi Platform",
+   "relevansi": "Topik 1-2 - dasar pemulihan ke titik waktu dan target kehilangan data.",
+   "tahun": 2026,
+   "url": "https://www.postgresql.org/docs/18/continuous-archiving.html",
+   "diakses": "5 Agustus 2026"
+  },
+  {
+   "sitasi": "MySQL. (2026). MySQL 8.4 Reference Manual: Backup and Recovery. Diakses 5 Agustus 2026 dari https://dev.mysql.com/doc/refman/8.4/en/backup-and-recovery.html",
+   "jenis": "Dokumentasi Platform",
+   "relevansi": "Topik 1-2 - pembanding strategi dan verifikasi antar platform.",
+   "tahun": 2026,
+   "url": "https://dev.mysql.com/doc/refman/8.4/en/backup-and-recovery.html",
+   "diakses": "5 Agustus 2026"
+  },
+  {
+   "sitasi": "Microsoft. (2026). Back Up and Restore of SQL Server Databases. Microsoft Learn. Diakses 5 Agustus 2026 dari https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-and-restore-of-sql-server-databases",
+   "jenis": "Dokumentasi Platform",
+   "relevansi": "Topik 2 - urutan pemulihan dan verifikasi pasca-restore.",
+   "tahun": 2026,
+   "url": "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-and-restore-of-sql-server-databases",
+   "diakses": "5 Agustus 2026"
+  },
+  {
+   "sitasi": "Oracle. (2026). Oracle AI Database Backup and Recovery User Guide 23ai. Diakses 5 Agustus 2026 dari https://docs.oracle.com/en/database/oracle/oracle-database/23/bradv/",
+   "jenis": "Dokumentasi Platform",
+   "relevansi": "Topik 1-3 - rujukan strategi pemulihan pada platform Oracle.",
+   "tahun": 2026,
+   "url": "https://docs.oracle.com/en/database/oracle/oracle-database/23/bradv/",
+   "diakses": "5 Agustus 2026"
+  },
+  {
+   "sitasi": "PostgreSQL Global Development Group. (2026). PostgreSQL 18 Documentation: High Availability, Load Balancing, and Replication. Diakses 5 Agustus 2026 dari https://www.postgresql.org/docs/18/high-availability.html",
+   "jenis": "Dokumentasi Platform",
+   "relevansi": "Topik 1-3 - replika sebagai sumber backup dan sebagai jalur pemulihan.",
+   "tahun": 2026,
+   "url": "https://www.postgresql.org/docs/18/high-availability.html",
+   "diakses": "5 Agustus 2026"
+  }
+ ],
+ "pengantar_soal": "Total soal: 15 soal (5 soal per topik x 3 topik) | Level: Intermediate. Soal disusun pada ranah Apply (C3) dan Analyze (C4) dengan konteks kesiapan pemulihan: peserta menimbang pertukaran antara durasi backup dan durasi pemulihan, membedakan target yang dijanjikan dari yang terbukti, serta menentukan batas kewenangan pada situasi bertekanan."
+}

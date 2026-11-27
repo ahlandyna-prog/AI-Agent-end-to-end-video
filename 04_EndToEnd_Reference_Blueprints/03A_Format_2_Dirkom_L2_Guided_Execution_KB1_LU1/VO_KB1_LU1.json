@@ -1,0 +1,3521 @@
+{
+  "voice": "Gemini_Leda_Female_Profesional_Analitis_Edukatif_Berwibawa",
+  "duration": 193.8,
+  "frames": 5814,
+  "fps": 30,
+  "sampleRate": 48000,
+  "introPad": 3.5,
+  "outroPad": 3.5,
+  "words": [
+    {
+      "word": "Antrean",
+      "w": "Antrean",
+      "start": 3.65,
+      "end": 4.057,
+      "t0": 3.65,
+      "t1": 4.057,
+      "block": "B01"
+    },
+    {
+      "word": "keluhan",
+      "w": "keluhan",
+      "start": 4.057,
+      "end": 4.314,
+      "t0": 4.057,
+      "t1": 4.314,
+      "block": "B01"
+    },
+    {
+      "word": "tidak",
+      "w": "tidak",
+      "start": 4.314,
+      "end": 4.604,
+      "t0": 4.314,
+      "t1": 4.604,
+      "block": "B01"
+    },
+    {
+      "word": "pernah",
+      "w": "pernah",
+      "start": 4.604,
+      "end": 5.0,
+      "t0": 4.604,
+      "t1": 5.0,
+      "block": "B01"
+    },
+    {
+      "word": "habis,",
+      "w": "habis,",
+      "start": 5.0,
+      "end": 5.375,
+      "t0": 5.0,
+      "t1": 5.375,
+      "block": "B01"
+    },
+    {
+      "word": "kami",
+      "w": "kami",
+      "start": 5.375,
+      "end": 5.782,
+      "t0": 5.375,
+      "t1": 5.782,
+      "block": "B01"
+    },
+    {
+      "word": "butuh",
+      "w": "butuh",
+      "start": 5.782,
+      "end": 5.9,
+      "t0": 5.782,
+      "t1": 5.9,
+      "block": "B01"
+    },
+    {
+      "word": "dukungan.",
+      "w": "dukungan.",
+      "start": 5.9,
+      "end": 6.628,
+      "t0": 5.9,
+      "t1": 6.628,
+      "block": "B01"
+    },
+    {
+      "word": "Kalimat",
+      "w": "Kalimat",
+      "start": 7.613,
+      "end": 7.998,
+      "t0": 7.613,
+      "t1": 7.998,
+      "block": "B01"
+    },
+    {
+      "word": "seperti",
+      "w": "seperti",
+      "start": 7.998,
+      "end": 8.052,
+      "t0": 7.998,
+      "t1": 8.052,
+      "block": "B01"
+    },
+    {
+      "word": "ini",
+      "w": "ini",
+      "start": 8.03,
+      "end": 8.18,
+      "t0": 8.03,
+      "t1": 8.18,
+      "block": "B01"
+    },
+    {
+      "word": "sering",
+      "w": "sering",
+      "start": 8.18,
+      "end": 8.48,
+      "t0": 8.18,
+      "t1": 8.48,
+      "block": "B01"
+    },
+    {
+      "word": "kita",
+      "w": "kita",
+      "start": 8.48,
+      "end": 8.694,
+      "t0": 8.48,
+      "t1": 8.694,
+      "block": "B01"
+    },
+    {
+      "word": "dengar",
+      "w": "dengar",
+      "start": 8.694,
+      "end": 9.016,
+      "t0": 8.694,
+      "t1": 9.016,
+      "block": "B01"
+    },
+    {
+      "word": "dari",
+      "w": "dari",
+      "start": 9.016,
+      "end": 9.23,
+      "t0": 9.016,
+      "t1": 9.23,
+      "block": "B01"
+    },
+    {
+      "word": "sebuah",
+      "w": "sebuah",
+      "start": 9.23,
+      "end": 9.551,
+      "t0": 9.23,
+      "t1": 9.551,
+      "block": "B01"
+    },
+    {
+      "word": "fungsi.",
+      "w": "fungsi.",
+      "start": 9.551,
+      "end": 10.097,
+      "t0": 9.551,
+      "t1": 10.097,
+      "block": "B01"
+    },
+    {
+      "word": "Namun,",
+      "w": "Namun,",
+      "start": 11.018,
+      "end": 11.157,
+      "t0": 11.018,
+      "t1": 11.157,
+      "block": "B01"
+    },
+    {
+      "word": "fungsi",
+      "w": "fungsi",
+      "start": 11.157,
+      "end": 11.49,
+      "t0": 11.157,
+      "t1": 11.49,
+      "block": "B01"
+    },
+    {
+      "word": "lain",
+      "w": "lain",
+      "start": 11.49,
+      "end": 11.737,
+      "t0": 11.49,
+      "t1": 11.737,
+      "block": "B01"
+    },
+    {
+      "word": "belum",
+      "w": "belum",
+      "start": 11.737,
+      "end": 12.037,
+      "t0": 11.737,
+      "t1": 12.037,
+      "block": "B01"
+    },
+    {
+      "word": "bisa",
+      "w": "bisa",
+      "start": 12.037,
+      "end": 12.295,
+      "t0": 12.037,
+      "t1": 12.295,
+      "block": "B01"
+    },
+    {
+      "word": "menindaklanjutinya,",
+      "w": "menindaklanjutinya,",
+      "start": 12.295,
+      "end": 13.572,
+      "t0": 12.295,
+      "t1": 13.572,
+      "block": "B01"
+    },
+    {
+      "word": "karena",
+      "w": "karena",
+      "start": 13.572,
+      "end": 13.915,
+      "t0": 13.572,
+      "t1": 13.915,
+      "block": "B01"
+    },
+    {
+      "word": "kebutuhannya",
+      "w": "kebutuhannya",
+      "start": 13.915,
+      "end": 14.57,
+      "t0": 13.915,
+      "t1": 14.57,
+      "block": "B01"
+    },
+    {
+      "word": "masih",
+      "w": "masih",
+      "start": 14.57,
+      "end": 14.838,
+      "t0": 14.57,
+      "t1": 14.838,
+      "block": "B01"
+    },
+    {
+      "word": "kabur.",
+      "w": "kabur.",
+      "start": 14.838,
+      "end": 15.353,
+      "t0": 14.838,
+      "t1": 15.353,
+      "block": "B01"
+    },
+    {
+      "word": "Di",
+      "w": "Di",
+      "start": 16.445,
+      "end": 16.499,
+      "t0": 16.445,
+      "t1": 16.499,
+      "block": "B01"
+    },
+    {
+      "word": "video",
+      "w": "video",
+      "start": 16.445,
+      "end": 16.563,
+      "t0": 16.445,
+      "t1": 16.563,
+      "block": "B01"
+    },
+    {
+      "word": "ini,",
+      "w": "ini,",
+      "start": 16.563,
+      "end": 16.863,
+      "t0": 16.563,
+      "t1": 16.863,
+      "block": "B01"
+    },
+    {
+      "word": "kita",
+      "w": "kita",
+      "start": 16.863,
+      "end": 17.046,
+      "t0": 16.863,
+      "t1": 17.046,
+      "block": "B01"
+    },
+    {
+      "word": "akan",
+      "w": "akan",
+      "start": 17.046,
+      "end": 17.314,
+      "t0": 17.046,
+      "t1": 17.314,
+      "block": "B01"
+    },
+    {
+      "word": "belajar",
+      "w": "belajar",
+      "start": 17.314,
+      "end": 17.797,
+      "t0": 17.314,
+      "t1": 17.797,
+      "block": "B01"
+    },
+    {
+      "word": "empat",
+      "w": "empat",
+      "start": 17.797,
+      "end": 18.108,
+      "t0": 17.797,
+      "t1": 18.108,
+      "block": "B01"
+    },
+    {
+      "word": "langkah",
+      "w": "langkah",
+      "start": 18.108,
+      "end": 18.601,
+      "t0": 18.108,
+      "t1": 18.601,
+      "block": "B01"
+    },
+    {
+      "word": "mengubah",
+      "w": "mengubah",
+      "start": 18.601,
+      "end": 19.105,
+      "t0": 18.601,
+      "t1": 19.105,
+      "block": "B01"
+    },
+    {
+      "word": "keluhan",
+      "w": "keluhan",
+      "start": 19.105,
+      "end": 19.706,
+      "t0": 19.105,
+      "t1": 19.706,
+      "block": "B01"
+    },
+    {
+      "word": "umum",
+      "w": "umum",
+      "start": 19.706,
+      "end": 19.985,
+      "t0": 19.706,
+      "t1": 19.985,
+      "block": "B01"
+    },
+    {
+      "word": "menjadi",
+      "w": "menjadi",
+      "start": 19.985,
+      "end": 20.318,
+      "t0": 19.985,
+      "t1": 20.318,
+      "block": "B01"
+    },
+    {
+      "word": "pernyataan",
+      "w": "pernyataan",
+      "start": 20.318,
+      "end": 20.822,
+      "t0": 20.318,
+      "t1": 20.822,
+      "block": "B01"
+    },
+    {
+      "word": "kebutuhan",
+      "w": "kebutuhan",
+      "start": 20.822,
+      "end": 21.272,
+      "t0": 20.822,
+      "t1": 21.272,
+      "block": "B01"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 21.272,
+      "end": 21.465,
+      "t0": 21.272,
+      "t1": 21.465,
+      "block": "B01"
+    },
+    {
+      "word": "spesifik",
+      "w": "spesifik",
+      "start": 21.465,
+      "end": 21.98,
+      "t0": 21.465,
+      "t1": 21.98,
+      "block": "B01"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 21.98,
+      "end": 22.109,
+      "t0": 21.98,
+      "t1": 22.109,
+      "block": "B01"
+    },
+    {
+      "word": "siap",
+      "w": "siap",
+      "start": 22.109,
+      "end": 22.474,
+      "t0": 22.109,
+      "t1": 22.474,
+      "block": "B01"
+    },
+    {
+      "word": "ditinjau",
+      "w": "ditinjau",
+      "start": 22.474,
+      "end": 22.838,
+      "t0": 22.474,
+      "t1": 22.838,
+      "block": "B01"
+    },
+    {
+      "word": "atasan.",
+      "w": "atasan.",
+      "start": 22.838,
+      "end": 23.46,
+      "t0": 22.838,
+      "t1": 23.46,
+      "block": "B01"
+    },
+    {
+      "word": "Mengapa",
+      "w": "Mengapa",
+      "start": 25.747,
+      "end": 25.865,
+      "t0": 25.747,
+      "t1": 25.865,
+      "block": "B02"
+    },
+    {
+      "word": "harus",
+      "w": "harus",
+      "start": 25.865,
+      "end": 26.111,
+      "t0": 25.865,
+      "t1": 26.111,
+      "block": "B02"
+    },
+    {
+      "word": "spesifik?",
+      "w": "spesifik?",
+      "start": 26.111,
+      "end": 26.731,
+      "t0": 26.111,
+      "t1": 26.731,
+      "block": "B02"
+    },
+    {
+      "word": "Tukang",
+      "w": "Tukang",
+      "start": 27.736,
+      "end": 27.854,
+      "t0": 27.736,
+      "t1": 27.854,
+      "block": "B02"
+    },
+    {
+      "word": "servis",
+      "w": "servis",
+      "start": 27.854,
+      "end": 28.154,
+      "t0": 27.854,
+      "t1": 28.154,
+      "block": "B02"
+    },
+    {
+      "word": "AC",
+      "w": "AC",
+      "start": 28.154,
+      "end": 28.251,
+      "t0": 28.154,
+      "t1": 28.251,
+      "block": "B02"
+    },
+    {
+      "word": "akan",
+      "w": "akan",
+      "start": 28.251,
+      "end": 28.508,
+      "t0": 28.251,
+      "t1": 28.508,
+      "block": "B02"
+    },
+    {
+      "word": "bertanya",
+      "w": "bertanya",
+      "start": 28.508,
+      "end": 29.194,
+      "t0": 28.508,
+      "t1": 29.194,
+      "block": "B02"
+    },
+    {
+      "word": "sejak",
+      "w": "sejak",
+      "start": 29.194,
+      "end": 29.473,
+      "t0": 29.194,
+      "t1": 29.473,
+      "block": "B02"
+    },
+    {
+      "word": "kapan",
+      "w": "kapan",
+      "start": 29.473,
+      "end": 29.891,
+      "t0": 29.473,
+      "t1": 29.891,
+      "block": "B02"
+    },
+    {
+      "word": "bermasalah,",
+      "w": "bermasalah,",
+      "start": 29.891,
+      "end": 30.524,
+      "t0": 29.891,
+      "t1": 30.524,
+      "block": "B02"
+    },
+    {
+      "word": "bunyinya",
+      "w": "bunyinya",
+      "start": 30.781,
+      "end": 31.199,
+      "t0": 30.781,
+      "t1": 31.199,
+      "block": "B02"
+    },
+    {
+      "word": "seperti",
+      "w": "seperti",
+      "start": 31.199,
+      "end": 31.349,
+      "t0": 31.199,
+      "t1": 31.349,
+      "block": "B02"
+    },
+    {
+      "word": "apa,",
+      "w": "apa,",
+      "start": 31.349,
+      "end": 31.682,
+      "t0": 31.349,
+      "t1": 31.682,
+      "block": "B02"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 31.682,
+      "end": 31.821,
+      "t0": 31.682,
+      "t1": 31.821,
+      "block": "B02"
+    },
+    {
+      "word": "di",
+      "w": "di",
+      "start": 31.821,
+      "end": 31.918,
+      "t0": 31.821,
+      "t1": 31.918,
+      "block": "B02"
+    },
+    {
+      "word": "ruangan",
+      "w": "ruangan",
+      "start": 31.918,
+      "end": 32.261,
+      "t0": 31.918,
+      "t1": 32.261,
+      "block": "B02"
+    },
+    {
+      "word": "mana.",
+      "w": "mana.",
+      "start": 32.261,
+      "end": 32.625,
+      "t0": 32.261,
+      "t1": 32.625,
+      "block": "B02"
+    },
+    {
+      "word": "Fungsi",
+      "w": "Fungsi",
+      "start": 33.76,
+      "end": 33.824,
+      "t0": 33.76,
+      "t1": 33.824,
+      "block": "B02"
+    },
+    {
+      "word": "lain",
+      "w": "lain",
+      "start": 33.824,
+      "end": 33.877,
+      "t0": 33.824,
+      "t1": 33.877,
+      "block": "B02"
+    },
+    {
+      "word": "pun",
+      "w": "pun",
+      "start": 33.877,
+      "end": 34.167,
+      "t0": 33.877,
+      "t1": 34.167,
+      "block": "B02"
+    },
+    {
+      "word": "membutuhkan",
+      "w": "membutuhkan",
+      "start": 34.167,
+      "end": 34.627,
+      "t0": 34.167,
+      "t1": 34.627,
+      "block": "B02"
+    },
+    {
+      "word": "kejelasan",
+      "w": "kejelasan",
+      "start": 34.627,
+      "end": 35.152,
+      "t0": 34.627,
+      "t1": 35.152,
+      "block": "B02"
+    },
+    {
+      "word": "serupa.",
+      "w": "serupa.",
+      "start": 35.152,
+      "end": 35.73,
+      "t0": 35.152,
+      "t1": 35.73,
+      "block": "B02"
+    },
+    {
+      "word": "Kebutuhan",
+      "w": "Kebutuhan",
+      "start": 36.908,
+      "end": 37.026,
+      "t0": 36.908,
+      "t1": 37.026,
+      "block": "B02"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 37.026,
+      "end": 37.23,
+      "t0": 37.026,
+      "t1": 37.23,
+      "block": "B02"
+    },
+    {
+      "word": "spesifik",
+      "w": "spesifik",
+      "start": 37.23,
+      "end": 37.584,
+      "t0": 37.23,
+      "t1": 37.584,
+      "block": "B02"
+    },
+    {
+      "word": "tidak",
+      "w": "tidak",
+      "start": 37.584,
+      "end": 37.927,
+      "t0": 37.584,
+      "t1": 37.927,
+      "block": "B02"
+    },
+    {
+      "word": "harus",
+      "w": "harus",
+      "start": 37.927,
+      "end": 38.185,
+      "t0": 37.927,
+      "t1": 38.185,
+      "block": "B02"
+    },
+    {
+      "word": "panjang,",
+      "w": "panjang,",
+      "start": 38.185,
+      "end": 38.711,
+      "t0": 38.185,
+      "t1": 38.711,
+      "block": "B02"
+    },
+    {
+      "word": "cukup",
+      "w": "cukup",
+      "start": 38.711,
+      "end": 39.065,
+      "t0": 38.711,
+      "t1": 39.065,
+      "block": "B02"
+    },
+    {
+      "word": "menjawab",
+      "w": "menjawab",
+      "start": 39.065,
+      "end": 39.462,
+      "t0": 39.065,
+      "t1": 39.462,
+      "block": "B02"
+    },
+    {
+      "word": "lima",
+      "w": "lima",
+      "start": 39.462,
+      "end": 39.688,
+      "t0": 39.462,
+      "t1": 39.688,
+      "block": "B02"
+    },
+    {
+      "word": "pertanyaan,",
+      "w": "pertanyaan,",
+      "start": 39.688,
+      "end": 40.557,
+      "t0": 39.688,
+      "t1": 40.557,
+      "block": "B02"
+    },
+    {
+      "word": "yaitu",
+      "w": "yaitu",
+      "start": 40.632,
+      "end": 40.975,
+      "t0": 40.632,
+      "t1": 40.975,
+      "block": "B02"
+    },
+    {
+      "word": "siapa,",
+      "w": "siapa,",
+      "start": 40.975,
+      "end": 41.501,
+      "t0": 40.975,
+      "t1": 41.501,
+      "block": "B02"
+    },
+    {
+      "word": "apa,",
+      "w": "apa,",
+      "start": 41.501,
+      "end": 41.909,
+      "t0": 41.501,
+      "t1": 41.909,
+      "block": "B02"
+    },
+    {
+      "word": "untuk",
+      "w": "untuk",
+      "start": 41.909,
+      "end": 42.306,
+      "t0": 41.909,
+      "t1": 42.306,
+      "block": "B02"
+    },
+    {
+      "word": "apa,",
+      "w": "apa,",
+      "start": 42.306,
+      "end": 42.714,
+      "t0": 42.306,
+      "t1": 42.714,
+      "block": "B02"
+    },
+    {
+      "word": "kapan,",
+      "w": "kapan,",
+      "start": 42.714,
+      "end": 43.337,
+      "t0": 42.714,
+      "t1": 43.337,
+      "block": "B02"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 43.337,
+      "end": 43.497,
+      "t0": 43.337,
+      "t1": 43.497,
+      "block": "B02"
+    },
+    {
+      "word": "bagaimana",
+      "w": "bagaimana",
+      "start": 43.497,
+      "end": 44.206,
+      "t0": 43.497,
+      "t1": 44.206,
+      "block": "B02"
+    },
+    {
+      "word": "mengukurnya.",
+      "w": "mengukurnya.",
+      "start": 44.206,
+      "end": 45.451,
+      "t0": 44.206,
+      "t1": 45.451,
+      "block": "B02"
+    },
+    {
+      "word": "Langkah",
+      "w": "Langkah",
+      "start": 47.702,
+      "end": 48.088,
+      "t0": 47.702,
+      "t1": 48.088,
+      "block": "B03"
+    },
+    {
+      "word": "pertama,",
+      "w": "pertama,",
+      "start": 48.088,
+      "end": 48.216,
+      "t0": 48.088,
+      "t1": 48.216,
+      "block": "B03"
+    },
+    {
+      "word": "gali",
+      "w": "gali",
+      "start": 48.216,
+      "end": 48.473,
+      "t0": 48.216,
+      "t1": 48.473,
+      "block": "B03"
+    },
+    {
+      "word": "lewat",
+      "w": "lewat",
+      "start": 48.473,
+      "end": 48.794,
+      "t0": 48.473,
+      "t1": 48.794,
+      "block": "B03"
+    },
+    {
+      "word": "percakapan.",
+      "w": "percakapan.",
+      "start": 48.794,
+      "end": 49.651,
+      "t0": 48.794,
+      "t1": 49.651,
+      "block": "B03"
+    },
+    {
+      "word": "Dengarkan",
+      "w": "Dengarkan",
+      "start": 50.679,
+      "end": 51.054,
+      "t0": 50.679,
+      "t1": 51.054,
+      "block": "B03"
+    },
+    {
+      "word": "dulu,",
+      "w": "dulu,",
+      "start": 51.054,
+      "end": 51.172,
+      "t0": 51.054,
+      "t1": 51.172,
+      "block": "B03"
+    },
+    {
+      "word": "lalu",
+      "w": "lalu",
+      "start": 51.172,
+      "end": 51.408,
+      "t0": 51.172,
+      "t1": 51.408,
+      "block": "B03"
+    },
+    {
+      "word": "tanyakan",
+      "w": "tanyakan",
+      "start": 51.408,
+      "end": 51.88,
+      "t0": 51.408,
+      "t1": 51.88,
+      "block": "B03"
+    },
+    {
+      "word": "apa",
+      "w": "apa",
+      "start": 51.88,
+      "end": 52.073,
+      "t0": 51.88,
+      "t1": 52.073,
+      "block": "B03"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 52.073,
+      "end": 52.309,
+      "t0": 52.073,
+      "t1": 52.309,
+      "block": "B03"
+    },
+    {
+      "word": "terjadi,",
+      "w": "terjadi,",
+      "start": 52.309,
+      "end": 52.845,
+      "t0": 52.309,
+      "t1": 52.845,
+      "block": "B03"
+    },
+    {
+      "word": "siapa",
+      "w": "siapa",
+      "start": 52.845,
+      "end": 53.188,
+      "t0": 52.845,
+      "t1": 53.188,
+      "block": "B03"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 53.188,
+      "end": 53.457,
+      "t0": 53.188,
+      "t1": 53.457,
+      "block": "B03"
+    },
+    {
+      "word": "terdampak,",
+      "w": "terdampak,",
+      "start": 53.457,
+      "end": 54.164,
+      "t0": 53.457,
+      "t1": 54.164,
+      "block": "B03"
+    },
+    {
+      "word": "sejak",
+      "w": "sejak",
+      "start": 54.164,
+      "end": 54.347,
+      "t0": 54.164,
+      "t1": 54.347,
+      "block": "B03"
+    },
+    {
+      "word": "kapan,",
+      "w": "kapan,",
+      "start": 54.347,
+      "end": 54.776,
+      "t0": 54.347,
+      "t1": 54.776,
+      "block": "B03"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 54.776,
+      "end": 54.937,
+      "t0": 54.776,
+      "t1": 54.937,
+      "block": "B03"
+    },
+    {
+      "word": "hasil",
+      "w": "hasil",
+      "start": 54.937,
+      "end": 55.269,
+      "t0": 54.937,
+      "t1": 55.269,
+      "block": "B03"
+    },
+    {
+      "word": "apa",
+      "w": "apa",
+      "start": 55.269,
+      "end": 55.419,
+      "t0": 55.269,
+      "t1": 55.419,
+      "block": "B03"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 55.419,
+      "end": 55.666,
+      "t0": 55.419,
+      "t1": 55.666,
+      "block": "B03"
+    },
+    {
+      "word": "diharapkan.",
+      "w": "diharapkan.",
+      "start": 55.666,
+      "end": 56.621,
+      "t0": 55.666,
+      "t1": 56.621,
+      "block": "B03"
+    },
+    {
+      "word": "Tutup",
+      "w": "Tutup",
+      "start": 57.713,
+      "end": 57.83,
+      "t0": 57.713,
+      "t1": 57.83,
+      "block": "B03"
+    },
+    {
+      "word": "dengan",
+      "w": "dengan",
+      "start": 57.83,
+      "end": 58.054,
+      "t0": 57.83,
+      "t1": 58.054,
+      "block": "B03"
+    },
+    {
+      "word": "merangkum",
+      "w": "merangkum",
+      "start": 58.054,
+      "end": 58.396,
+      "t0": 58.054,
+      "t1": 58.396,
+      "block": "B03"
+    },
+    {
+      "word": "pemahamanmu",
+      "w": "pemahamanmu",
+      "start": 58.396,
+      "end": 59.047,
+      "t0": 58.396,
+      "t1": 59.047,
+      "block": "B03"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 59.047,
+      "end": 59.207,
+      "t0": 59.047,
+      "t1": 59.207,
+      "block": "B03"
+    },
+    {
+      "word": "minta",
+      "w": "minta",
+      "start": 59.207,
+      "end": 59.495,
+      "t0": 59.207,
+      "t1": 59.495,
+      "block": "B03"
+    },
+    {
+      "word": "konfirmasi.",
+      "w": "konfirmasi.",
+      "start": 59.495,
+      "end": 60.381,
+      "t0": 59.495,
+      "t1": 60.381,
+      "block": "B03"
+    },
+    {
+      "word": "Libatkan",
+      "w": "Libatkan",
+      "start": 61.516,
+      "end": 61.634,
+      "t0": 61.516,
+      "t1": 61.634,
+      "block": "B03"
+    },
+    {
+      "word": "juga",
+      "w": "juga",
+      "start": 61.634,
+      "end": 61.688,
+      "t0": 61.634,
+      "t1": 61.688,
+      "block": "B03"
+    },
+    {
+      "word": "anggota",
+      "w": "anggota",
+      "start": 61.677,
+      "end": 62.085,
+      "t0": 61.677,
+      "t1": 62.085,
+      "block": "B03"
+    },
+    {
+      "word": "tim,",
+      "w": "tim,",
+      "start": 62.085,
+      "end": 62.343,
+      "t0": 62.085,
+      "t1": 62.343,
+      "block": "B03"
+    },
+    {
+      "word": "sebab",
+      "w": "sebab",
+      "start": 62.343,
+      "end": 62.622,
+      "t0": 62.343,
+      "t1": 62.622,
+      "block": "B03"
+    },
+    {
+      "word": "mereka",
+      "w": "mereka",
+      "start": 62.622,
+      "end": 62.965,
+      "t0": 62.622,
+      "t1": 62.965,
+      "block": "B03"
+    },
+    {
+      "word": "sering",
+      "w": "sering",
+      "start": 62.965,
+      "end": 63.309,
+      "t0": 62.965,
+      "t1": 63.309,
+      "block": "B03"
+    },
+    {
+      "word": "tahu",
+      "w": "tahu",
+      "start": 63.309,
+      "end": 63.588,
+      "t0": 63.309,
+      "t1": 63.588,
+      "block": "B03"
+    },
+    {
+      "word": "rincian",
+      "w": "rincian",
+      "start": 63.588,
+      "end": 63.931,
+      "t0": 63.588,
+      "t1": 63.931,
+      "block": "B03"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 63.931,
+      "end": 64.146,
+      "t0": 63.931,
+      "t1": 64.146,
+      "block": "B03"
+    },
+    {
+      "word": "tidak",
+      "w": "tidak",
+      "start": 64.146,
+      "end": 64.436,
+      "t0": 64.146,
+      "t1": 64.436,
+      "block": "B03"
+    },
+    {
+      "word": "terlihat",
+      "w": "terlihat",
+      "start": 64.436,
+      "end": 65.037,
+      "t0": 64.436,
+      "t1": 65.037,
+      "block": "B03"
+    },
+    {
+      "word": "dari",
+      "w": "dari",
+      "start": 65.037,
+      "end": 65.112,
+      "t0": 65.037,
+      "t1": 65.112,
+      "block": "B03"
+    },
+    {
+      "word": "atas.",
+      "w": "atas.",
+      "start": 65.112,
+      "end": 65.703,
+      "t0": 65.112,
+      "t1": 65.703,
+      "block": "B03"
+    },
+    {
+      "word": "Pada",
+      "w": "Pada",
+      "start": 67.914,
+      "end": 67.967,
+      "t0": 67.914,
+      "t1": 67.967,
+      "block": "B04"
+    },
+    {
+      "word": "kasus",
+      "w": "kasus",
+      "start": 67.914,
+      "end": 68.032,
+      "t0": 67.914,
+      "t1": 68.032,
+      "block": "B04"
+    },
+    {
+      "word": "Pusat",
+      "w": "Pusat",
+      "start": 68.032,
+      "end": 68.311,
+      "t0": 68.032,
+      "t1": 68.311,
+      "block": "B04"
+    },
+    {
+      "word": "Bantuan",
+      "w": "Bantuan",
+      "start": 68.311,
+      "end": 68.675,
+      "t0": 68.311,
+      "t1": 68.675,
+      "block": "B04"
+    },
+    {
+      "word": "di",
+      "w": "di",
+      "start": 68.675,
+      "end": 68.793,
+      "t0": 68.675,
+      "t1": 68.793,
+      "block": "B04"
+    },
+    {
+      "word": "perusahaan",
+      "w": "perusahaan",
+      "start": 68.793,
+      "end": 69.394,
+      "t0": 68.793,
+      "t1": 69.394,
+      "block": "B04"
+    },
+    {
+      "word": "internet",
+      "w": "internet",
+      "start": 69.394,
+      "end": 69.898,
+      "t0": 69.394,
+      "t1": 69.898,
+      "block": "B04"
+    },
+    {
+      "word": "fiktif,",
+      "w": "fiktif,",
+      "start": 69.898,
+      "end": 70.36,
+      "t0": 69.898,
+      "t1": 70.36,
+      "block": "B04"
+    },
+    {
+      "word": "laporan",
+      "w": "laporan",
+      "start": 70.36,
+      "end": 70.778,
+      "t0": 70.36,
+      "t1": 70.778,
+      "block": "B04"
+    },
+    {
+      "word": "gangguan",
+      "w": "gangguan",
+      "start": 70.778,
+      "end": 71.379,
+      "t0": 70.778,
+      "t1": 71.379,
+      "block": "B04"
+    },
+    {
+      "word": "naik",
+      "w": "naik",
+      "start": 71.379,
+      "end": 71.497,
+      "t0": 71.379,
+      "t1": 71.497,
+      "block": "B04"
+    },
+    {
+      "word": "sekitar",
+      "w": "sekitar",
+      "start": 71.497,
+      "end": 71.926,
+      "t0": 71.497,
+      "t1": 71.926,
+      "block": "B04"
+    },
+    {
+      "word": "30",
+      "w": "30",
+      "start": 71.926,
+      "end": 72.569,
+      "t0": 71.926,
+      "t1": 72.569,
+      "block": "B04"
+    },
+    {
+      "word": "persen,",
+      "w": "persen,",
+      "start": 72.569,
+      "end": 72.634,
+      "t0": 72.569,
+      "t1": 72.634,
+      "block": "B04"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 72.569,
+      "end": 72.977,
+      "t0": 72.569,
+      "t1": 72.977,
+      "block": "B04"
+    },
+    {
+      "word": "waktu",
+      "w": "waktu",
+      "start": 72.977,
+      "end": 73.031,
+      "t0": 72.977,
+      "t1": 73.031,
+      "block": "B04"
+    },
+    {
+      "word": "penyelesaian",
+      "w": "penyelesaian",
+      "start": 73.02,
+      "end": 73.696,
+      "t0": 73.02,
+      "t1": 73.696,
+      "block": "B04"
+    },
+    {
+      "word": "memanjang",
+      "w": "memanjang",
+      "start": 73.696,
+      "end": 74.2,
+      "t0": 73.696,
+      "t1": 74.2,
+      "block": "B04"
+    },
+    {
+      "word": "dari",
+      "w": "dari",
+      "start": 74.2,
+      "end": 74.425,
+      "t0": 74.2,
+      "t1": 74.425,
+      "block": "B04"
+    },
+    {
+      "word": "satu",
+      "w": "satu",
+      "start": 74.425,
+      "end": 74.725,
+      "t0": 74.425,
+      "t1": 74.725,
+      "block": "B04"
+    },
+    {
+      "word": "hari",
+      "w": "hari",
+      "start": 74.725,
+      "end": 74.876,
+      "t0": 74.725,
+      "t1": 74.876,
+      "block": "B04"
+    },
+    {
+      "word": "menjadi",
+      "w": "menjadi",
+      "start": 74.876,
+      "end": 75.326,
+      "t0": 74.876,
+      "t1": 75.326,
+      "block": "B04"
+    },
+    {
+      "word": "tiga",
+      "w": "tiga",
+      "start": 75.326,
+      "end": 75.498,
+      "t0": 75.326,
+      "t1": 75.498,
+      "block": "B04"
+    },
+    {
+      "word": "hari",
+      "w": "hari",
+      "start": 75.498,
+      "end": 75.981,
+      "t0": 75.498,
+      "t1": 75.981,
+      "block": "B04"
+    },
+    {
+      "word": "ini",
+      "w": "ini",
+      "start": 75.981,
+      "end": 76.399,
+      "t0": 75.981,
+      "t1": 76.399,
+      "block": "B04"
+    },
+    {
+      "word": "sebagai",
+      "w": "sebagai",
+      "start": 76.399,
+      "end": 76.667,
+      "t0": 76.399,
+      "t1": 76.667,
+      "block": "B04"
+    },
+    {
+      "word": "ilustrasi.",
+      "w": "ilustrasi.",
+      "start": 76.667,
+      "end": 77.525,
+      "t0": 76.667,
+      "t1": 77.525,
+      "block": "B04"
+    },
+    {
+      "word": "Langkah",
+      "w": "Langkah",
+      "start": 79.698,
+      "end": 80.094,
+      "t0": 79.698,
+      "t1": 80.094,
+      "block": "B05"
+    },
+    {
+      "word": "kedua,",
+      "w": "kedua,",
+      "start": 80.094,
+      "end": 80.716,
+      "t0": 80.094,
+      "t1": 80.716,
+      "block": "B05"
+    },
+    {
+      "word": "pilah",
+      "w": "pilah",
+      "start": 80.716,
+      "end": 80.919,
+      "t0": 80.716,
+      "t1": 80.919,
+      "block": "B05"
+    },
+    {
+      "word": "gejala,",
+      "w": "gejala,",
+      "start": 80.919,
+      "end": 81.637,
+      "t0": 80.919,
+      "t1": 81.637,
+      "block": "B05"
+    },
+    {
+      "word": "isu,",
+      "w": "isu,",
+      "start": 81.637,
+      "end": 81.851,
+      "t0": 81.637,
+      "t1": 81.851,
+      "block": "B05"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 81.851,
+      "end": 82.184,
+      "t0": 81.851,
+      "t1": 82.184,
+      "block": "B05"
+    },
+    {
+      "word": "kebutuhan.",
+      "w": "kebutuhan.",
+      "start": 82.184,
+      "end": 82.837,
+      "t0": 82.184,
+      "t1": 82.837,
+      "block": "B05"
+    },
+    {
+      "word": "Gejala",
+      "w": "Gejala",
+      "start": 83.927,
+      "end": 84.087,
+      "t0": 83.927,
+      "t1": 84.087,
+      "block": "B05"
+    },
+    {
+      "word": "adalah",
+      "w": "adalah",
+      "start": 84.087,
+      "end": 84.269,
+      "t0": 84.087,
+      "t1": 84.269,
+      "block": "B05"
+    },
+    {
+      "word": "apa",
+      "w": "apa",
+      "start": 84.269,
+      "end": 84.482,
+      "t0": 84.269,
+      "t1": 84.482,
+      "block": "B05"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 84.482,
+      "end": 84.739,
+      "t0": 84.482,
+      "t1": 84.739,
+      "block": "B05"
+    },
+    {
+      "word": "terlihat.",
+      "w": "terlihat.",
+      "start": 84.739,
+      "end": 85.464,
+      "t0": 84.739,
+      "t1": 85.464,
+      "block": "B05"
+    },
+    {
+      "word": "Isu",
+      "w": "Isu",
+      "start": 86.107,
+      "end": 86.223,
+      "t0": 86.107,
+      "t1": 86.223,
+      "block": "B05"
+    },
+    {
+      "word": "adalah",
+      "w": "adalah",
+      "start": 86.223,
+      "end": 86.693,
+      "t0": 86.223,
+      "t1": 86.693,
+      "block": "B05"
+    },
+    {
+      "word": "hambatan",
+      "w": "hambatan",
+      "start": 86.693,
+      "end": 86.906,
+      "t0": 86.693,
+      "t1": 86.906,
+      "block": "B05"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 86.906,
+      "end": 87.184,
+      "t0": 86.906,
+      "t1": 87.184,
+      "block": "B05"
+    },
+    {
+      "word": "menyebabkannya.",
+      "w": "menyebabkannya.",
+      "start": 87.184,
+      "end": 88.006,
+      "t0": 87.184,
+      "t1": 88.006,
+      "block": "B05"
+    },
+    {
+      "word": "Kebutuhan",
+      "w": "Kebutuhan",
+      "start": 89.118,
+      "end": 89.278,
+      "t0": 89.118,
+      "t1": 89.278,
+      "block": "B05"
+    },
+    {
+      "word": "adalah",
+      "w": "adalah",
+      "start": 89.278,
+      "end": 89.588,
+      "t0": 89.278,
+      "t1": 89.588,
+      "block": "B05"
+    },
+    {
+      "word": "apa",
+      "w": "apa",
+      "start": 89.588,
+      "end": 89.781,
+      "t0": 89.588,
+      "t1": 89.781,
+      "block": "B05"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 89.781,
+      "end": 90.006,
+      "t0": 89.781,
+      "t1": 90.006,
+      "block": "B05"
+    },
+    {
+      "word": "diperlukan",
+      "w": "diperlukan",
+      "start": 90.006,
+      "end": 90.68,
+      "t0": 90.006,
+      "t1": 90.68,
+      "block": "B05"
+    },
+    {
+      "word": "agar",
+      "w": "agar",
+      "start": 90.68,
+      "end": 90.936,
+      "t0": 90.68,
+      "t1": 90.936,
+      "block": "B05"
+    },
+    {
+      "word": "isu",
+      "w": "isu",
+      "start": 90.936,
+      "end": 91.268,
+      "t0": 90.936,
+      "t1": 91.268,
+      "block": "B05"
+    },
+    {
+      "word": "teratasi.",
+      "w": "teratasi.",
+      "start": 91.268,
+      "end": 91.856,
+      "t0": 91.268,
+      "t1": 91.856,
+      "block": "B05"
+    },
+    {
+      "word": "Ajukan",
+      "w": "Ajukan",
+      "start": 92.947,
+      "end": 93.001,
+      "t0": 92.947,
+      "t1": 93.001,
+      "block": "B05"
+    },
+    {
+      "word": "pertanyaan",
+      "w": "pertanyaan",
+      "start": 92.979,
+      "end": 93.279,
+      "t0": 92.979,
+      "t1": 93.279,
+      "block": "B05"
+    },
+    {
+      "word": "mengapa",
+      "w": "mengapa",
+      "start": 93.279,
+      "end": 93.633,
+      "t0": 93.279,
+      "t1": 93.633,
+      "block": "B05"
+    },
+    {
+      "word": "berulang",
+      "w": "berulang",
+      "start": 93.633,
+      "end": 94.126,
+      "t0": 93.633,
+      "t1": 94.126,
+      "block": "B05"
+    },
+    {
+      "word": "sampai",
+      "w": "sampai",
+      "start": 94.126,
+      "end": 94.34,
+      "t0": 94.126,
+      "t1": 94.34,
+      "block": "B05"
+    },
+    {
+      "word": "menemukan",
+      "w": "menemukan",
+      "start": 94.34,
+      "end": 94.79,
+      "t0": 94.34,
+      "t1": 94.79,
+      "block": "B05"
+    },
+    {
+      "word": "hambatan",
+      "w": "hambatan",
+      "start": 94.79,
+      "end": 95.208,
+      "t0": 94.79,
+      "t1": 95.208,
+      "block": "B05"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 95.208,
+      "end": 95.4,
+      "t0": 95.208,
+      "t1": 95.4,
+      "block": "B05"
+    },
+    {
+      "word": "dapat",
+      "w": "dapat",
+      "start": 95.4,
+      "end": 95.657,
+      "t0": 95.4,
+      "t1": 95.657,
+      "block": "B05"
+    },
+    {
+      "word": "ditindaklanjuti.",
+      "w": "ditindaklanjuti.",
+      "start": 95.657,
+      "end": 96.696,
+      "t0": 95.657,
+      "t1": 96.696,
+      "block": "B05"
+    },
+    {
+      "word": "Ternyata,",
+      "w": "Ternyata,",
+      "start": 98.942,
+      "end": 99.103,
+      "t0": 98.942,
+      "t1": 99.103,
+      "block": "B06"
+    },
+    {
+      "word": "tiket",
+      "w": "tiket",
+      "start": 99.103,
+      "end": 99.243,
+      "t0": 99.103,
+      "t1": 99.243,
+      "block": "B06"
+    },
+    {
+      "word": "lambat",
+      "w": "lambat",
+      "start": 99.243,
+      "end": 99.575,
+      "t0": 99.243,
+      "t1": 99.575,
+      "block": "B06"
+    },
+    {
+      "word": "diselesaikan",
+      "w": "diselesaikan",
+      "start": 99.575,
+      "end": 100.251,
+      "t0": 99.575,
+      "t1": 100.251,
+      "block": "B06"
+    },
+    {
+      "word": "karena",
+      "w": "karena",
+      "start": 100.251,
+      "end": 100.594,
+      "t0": 100.251,
+      "t1": 100.594,
+      "block": "B06"
+    },
+    {
+      "word": "petugas",
+      "w": "petugas",
+      "start": 100.594,
+      "end": 101.098,
+      "t0": 100.594,
+      "t1": 101.098,
+      "block": "B06"
+    },
+    {
+      "word": "menyalin",
+      "w": "menyalin",
+      "start": 101.098,
+      "end": 101.43,
+      "t0": 101.098,
+      "t1": 101.43,
+      "block": "B06"
+    },
+    {
+      "word": "data",
+      "w": "data",
+      "start": 101.43,
+      "end": 101.655,
+      "t0": 101.43,
+      "t1": 101.655,
+      "block": "B06"
+    },
+    {
+      "word": "secara",
+      "w": "secara",
+      "start": 101.655,
+      "end": 102.009,
+      "t0": 101.655,
+      "t1": 102.009,
+      "block": "B06"
+    },
+    {
+      "word": "manual",
+      "w": "manual",
+      "start": 102.009,
+      "end": 102.449,
+      "t0": 102.009,
+      "t1": 102.449,
+      "block": "B06"
+    },
+    {
+      "word": "di",
+      "w": "di",
+      "start": 102.449,
+      "end": 102.706,
+      "t0": 102.449,
+      "t1": 102.706,
+      "block": "B06"
+    },
+    {
+      "word": "antara",
+      "w": "antara",
+      "start": 102.706,
+      "end": 102.856,
+      "t0": 102.706,
+      "t1": 102.856,
+      "block": "B06"
+    },
+    {
+      "word": "dua",
+      "w": "dua",
+      "start": 102.856,
+      "end": 103.006,
+      "t0": 102.856,
+      "t1": 103.006,
+      "block": "B06"
+    },
+    {
+      "word": "sistem",
+      "w": "sistem",
+      "start": 103.006,
+      "end": 103.307,
+      "t0": 103.006,
+      "t1": 103.307,
+      "block": "B06"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 103.307,
+      "end": 103.532,
+      "t0": 103.307,
+      "t1": 103.532,
+      "block": "B06"
+    },
+    {
+      "word": "belum",
+      "w": "belum",
+      "start": 103.532,
+      "end": 103.746,
+      "t0": 103.532,
+      "t1": 103.746,
+      "block": "B06"
+    },
+    {
+      "word": "terhubung.",
+      "w": "terhubung.",
+      "start": 103.746,
+      "end": 104.368,
+      "t0": 103.746,
+      "t1": 104.368,
+      "block": "B06"
+    },
+    {
+      "word": "Maka",
+      "w": "Maka",
+      "start": 105.438,
+      "end": 105.492,
+      "t0": 105.438,
+      "t1": 105.492,
+      "block": "B06"
+    },
+    {
+      "word": "menambah",
+      "w": "menambah",
+      "start": 105.471,
+      "end": 105.739,
+      "t0": 105.471,
+      "t1": 105.739,
+      "block": "B06"
+    },
+    {
+      "word": "petugas",
+      "w": "petugas",
+      "start": 105.739,
+      "end": 106.114,
+      "t0": 105.739,
+      "t1": 106.114,
+      "block": "B06"
+    },
+    {
+      "word": "hanya",
+      "w": "hanya",
+      "start": 106.114,
+      "end": 106.543,
+      "t0": 106.114,
+      "t1": 106.543,
+      "block": "B06"
+    },
+    {
+      "word": "meredakan",
+      "w": "meredakan",
+      "start": 106.543,
+      "end": 106.907,
+      "t0": 106.543,
+      "t1": 106.907,
+      "block": "B06"
+    },
+    {
+      "word": "sementara;",
+      "w": "sementara;",
+      "start": 106.907,
+      "end": 107.519,
+      "t0": 106.907,
+      "t1": 107.519,
+      "block": "B06"
+    },
+    {
+      "word": "fungsi",
+      "w": "fungsi",
+      "start": 108.012,
+      "end": 108.065,
+      "t0": 108.012,
+      "t1": 108.065,
+      "block": "B06"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 108.055,
+      "end": 108.173,
+      "t0": 108.055,
+      "t1": 108.173,
+      "block": "B06"
+    },
+    {
+      "word": "perlu",
+      "w": "perlu",
+      "start": 108.173,
+      "end": 108.333,
+      "t0": 108.173,
+      "t1": 108.333,
+      "block": "B06"
+    },
+    {
+      "word": "dilibatkan",
+      "w": "dilibatkan",
+      "start": 108.333,
+      "end": 108.87,
+      "t0": 108.333,
+      "t1": 108.87,
+      "block": "B06"
+    },
+    {
+      "word": "adalah",
+      "w": "adalah",
+      "start": 108.87,
+      "end": 109.202,
+      "t0": 108.87,
+      "t1": 109.202,
+      "block": "B06"
+    },
+    {
+      "word": "Teknologi",
+      "w": "Teknologi",
+      "start": 109.202,
+      "end": 109.684,
+      "t0": 109.202,
+      "t1": 109.684,
+      "block": "B06"
+    },
+    {
+      "word": "Informasi.",
+      "w": "Informasi.",
+      "start": 109.684,
+      "end": 110.435,
+      "t0": 109.684,
+      "t1": 110.435,
+      "block": "B06"
+    },
+    {
+      "word": "Langkah",
+      "w": "Langkah",
+      "start": 112.663,
+      "end": 112.717,
+      "t0": 112.663,
+      "t1": 112.717,
+      "block": "B07"
+    },
+    {
+      "word": "ketiga,",
+      "w": "ketiga,",
+      "start": 112.684,
+      "end": 112.953,
+      "t0": 112.684,
+      "t1": 112.953,
+      "block": "B07"
+    },
+    {
+      "word": "tulis",
+      "w": "tulis",
+      "start": 112.953,
+      "end": 113.221,
+      "t0": 112.953,
+      "t1": 113.221,
+      "block": "B07"
+    },
+    {
+      "word": "pernyataan",
+      "w": "pernyataan",
+      "start": 113.221,
+      "end": 113.844,
+      "t0": 113.221,
+      "t1": 113.844,
+      "block": "B07"
+    },
+    {
+      "word": "kebutuhan",
+      "w": "kebutuhan",
+      "start": 113.844,
+      "end": 114.241,
+      "t0": 113.844,
+      "t1": 114.241,
+      "block": "B07"
+    },
+    {
+      "word": "dengan",
+      "w": "dengan",
+      "start": 114.241,
+      "end": 114.552,
+      "t0": 114.241,
+      "t1": 114.552,
+      "block": "B07"
+    },
+    {
+      "word": "kerangka",
+      "w": "kerangka",
+      "start": 114.552,
+      "end": 114.982,
+      "t0": 114.552,
+      "t1": 114.982,
+      "block": "B07"
+    },
+    {
+      "word": "baku,",
+      "w": "baku,",
+      "start": 114.982,
+      "end": 115.432,
+      "t0": 114.982,
+      "t1": 115.432,
+      "block": "B07"
+    },
+    {
+      "word": "seperti",
+      "w": "seperti",
+      "start": 115.593,
+      "end": 116.012,
+      "t0": 115.593,
+      "t1": 116.012,
+      "block": "B07"
+    },
+    {
+      "word": "fungsi",
+      "w": "fungsi",
+      "start": 116.012,
+      "end": 116.613,
+      "t0": 116.012,
+      "t1": 116.613,
+      "block": "B07"
+    },
+    {
+      "word": "membutuhkan",
+      "w": "membutuhkan",
+      "start": 116.613,
+      "end": 117.236,
+      "t0": 116.613,
+      "t1": 117.236,
+      "block": "B07"
+    },
+    {
+      "word": "apa,",
+      "w": "apa,",
+      "start": 117.236,
+      "end": 117.59,
+      "t0": 117.236,
+      "t1": 117.59,
+      "block": "B07"
+    },
+    {
+      "word": "agar",
+      "w": "agar",
+      "start": 117.59,
+      "end": 117.815,
+      "t0": 117.59,
+      "t1": 117.815,
+      "block": "B07"
+    },
+    {
+      "word": "tujuan",
+      "w": "tujuan",
+      "start": 117.815,
+      "end": 118.202,
+      "t0": 117.815,
+      "t1": 118.202,
+      "block": "B07"
+    },
+    {
+      "word": "apa,",
+      "w": "apa,",
+      "start": 118.202,
+      "end": 118.524,
+      "t0": 118.202,
+      "t1": 118.524,
+      "block": "B07"
+    },
+    {
+      "word": "paling",
+      "w": "paling",
+      "start": 118.524,
+      "end": 119.168,
+      "t0": 118.524,
+      "t1": 119.168,
+      "block": "B07"
+    },
+    {
+      "word": "lambat",
+      "w": "lambat",
+      "start": 119.168,
+      "end": 119.296,
+      "t0": 119.168,
+      "t1": 119.296,
+      "block": "B07"
+    },
+    {
+      "word": "kapan,",
+      "w": "kapan,",
+      "start": 119.296,
+      "end": 119.747,
+      "t0": 119.296,
+      "t1": 119.747,
+      "block": "B07"
+    },
+    {
+      "word": "karena",
+      "w": "karena",
+      "start": 119.747,
+      "end": 120.177,
+      "t0": 119.747,
+      "t1": 120.177,
+      "block": "B07"
+    },
+    {
+      "word": "isu",
+      "w": "isu",
+      "start": 120.177,
+      "end": 120.327,
+      "t0": 120.177,
+      "t1": 120.327,
+      "block": "B07"
+    },
+    {
+      "word": "apa.",
+      "w": "apa.",
+      "start": 120.327,
+      "end": 120.756,
+      "t0": 120.327,
+      "t1": 120.756,
+      "block": "B07"
+    },
+    {
+      "word": "Lengkapi",
+      "w": "Lengkapi",
+      "start": 121.87,
+      "end": 122.031,
+      "t0": 121.87,
+      "t1": 122.031,
+      "block": "B07"
+    },
+    {
+      "word": "dengan",
+      "w": "dengan",
+      "start": 122.031,
+      "end": 122.127,
+      "t0": 122.031,
+      "t1": 122.127,
+      "block": "B07"
+    },
+    {
+      "word": "ukuran",
+      "w": "ukuran",
+      "start": 122.127,
+      "end": 122.449,
+      "t0": 122.127,
+      "t1": 122.449,
+      "block": "B07"
+    },
+    {
+      "word": "keberhasilan,",
+      "w": "keberhasilan,",
+      "start": 122.449,
+      "end": 123.265,
+      "t0": 122.449,
+      "t1": 123.265,
+      "block": "B07"
+    },
+    {
+      "word": "misalnya",
+      "w": "misalnya",
+      "start": 123.651,
+      "end": 123.866,
+      "t0": 123.651,
+      "t1": 123.866,
+      "block": "B07"
+    },
+    {
+      "word": "sedikitnya",
+      "w": "sedikitnya",
+      "start": 123.866,
+      "end": 124.456,
+      "t0": 123.866,
+      "t1": 124.456,
+      "block": "B07"
+    },
+    {
+      "word": "80",
+      "w": "80",
+      "start": 124.456,
+      "end": 124.874,
+      "t0": 124.456,
+      "t1": 124.874,
+      "block": "B07"
+    },
+    {
+      "word": "persen",
+      "w": "persen",
+      "start": 124.874,
+      "end": 124.939,
+      "t0": 124.874,
+      "t1": 124.939,
+      "block": "B07"
+    },
+    {
+      "word": "tiket",
+      "w": "tiket",
+      "start": 124.874,
+      "end": 125.175,
+      "t0": 124.874,
+      "t1": 125.175,
+      "block": "B07"
+    },
+    {
+      "word": "tercatat",
+      "w": "tercatat",
+      "start": 125.175,
+      "end": 125.808,
+      "t0": 125.175,
+      "t1": 125.808,
+      "block": "B07"
+    },
+    {
+      "word": "tanpa",
+      "w": "tanpa",
+      "start": 125.808,
+      "end": 125.947,
+      "t0": 125.808,
+      "t1": 125.947,
+      "block": "B07"
+    },
+    {
+      "word": "salinan",
+      "w": "salinan",
+      "start": 125.947,
+      "end": 126.366,
+      "t0": 125.947,
+      "t1": 126.366,
+      "block": "B07"
+    },
+    {
+      "word": "manual.",
+      "w": "manual.",
+      "start": 126.366,
+      "end": 126.977,
+      "t0": 126.366,
+      "t1": 126.977,
+      "block": "B07"
+    },
+    {
+      "word": "Gunakan",
+      "w": "Gunakan",
+      "start": 128.111,
+      "end": 128.164,
+      "t0": 128.111,
+      "t1": 128.164,
+      "block": "B07"
+    },
+    {
+      "word": "kata",
+      "w": "kata",
+      "start": 128.111,
+      "end": 128.271,
+      "t0": 128.111,
+      "t1": 128.271,
+      "block": "B07"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 128.271,
+      "end": 128.399,
+      "t0": 128.271,
+      "t1": 128.399,
+      "block": "B07"
+    },
+    {
+      "word": "netral",
+      "w": "netral",
+      "start": 128.399,
+      "end": 128.72,
+      "t0": 128.399,
+      "t1": 128.72,
+      "block": "B07"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 128.72,
+      "end": 128.88,
+      "t0": 128.72,
+      "t1": 128.88,
+      "block": "B07"
+    },
+    {
+      "word": "hindari",
+      "w": "hindari",
+      "start": 128.88,
+      "end": 129.287,
+      "t0": 128.88,
+      "t1": 129.287,
+      "block": "B07"
+    },
+    {
+      "word": "kalimat",
+      "w": "kalimat",
+      "start": 129.287,
+      "end": 129.629,
+      "t0": 129.287,
+      "t1": 129.629,
+      "block": "B07"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 129.629,
+      "end": 129.842,
+      "t0": 129.629,
+      "t1": 129.842,
+      "block": "B07"
+    },
+    {
+      "word": "menyalahkan.",
+      "w": "menyalahkan.",
+      "start": 129.842,
+      "end": 130.633,
+      "t0": 129.842,
+      "t1": 130.633,
+      "block": "B07"
+    },
+    {
+      "word": "Ujinya",
+      "w": "Ujinya",
+      "start": 131.703,
+      "end": 131.81,
+      "t0": 131.703,
+      "t1": 131.81,
+      "block": "B07"
+    },
+    {
+      "word": "sederhana:",
+      "w": "sederhana:",
+      "start": 131.81,
+      "end": 132.409,
+      "t0": 131.81,
+      "t1": 132.409,
+      "block": "B07"
+    },
+    {
+      "word": "bila",
+      "w": "bila",
+      "start": 132.773,
+      "end": 132.826,
+      "t0": 132.773,
+      "t1": 132.826,
+      "block": "B07"
+    },
+    {
+      "word": "fungsi",
+      "w": "fungsi",
+      "start": 132.773,
+      "end": 132.933,
+      "t0": 132.773,
+      "t1": 132.933,
+      "block": "B07"
+    },
+    {
+      "word": "lain",
+      "w": "lain",
+      "start": 132.933,
+      "end": 133.094,
+      "t0": 132.933,
+      "t1": 133.094,
+      "block": "B07"
+    },
+    {
+      "word": "masih",
+      "w": "masih",
+      "start": 133.094,
+      "end": 133.34,
+      "t0": 133.094,
+      "t1": 133.34,
+      "block": "B07"
+    },
+    {
+      "word": "perlu",
+      "w": "perlu",
+      "start": 133.34,
+      "end": 133.586,
+      "t0": 133.34,
+      "t1": 133.586,
+      "block": "B07"
+    },
+    {
+      "word": "bertanya",
+      "w": "bertanya",
+      "start": 133.586,
+      "end": 133.993,
+      "t0": 133.586,
+      "t1": 133.993,
+      "block": "B07"
+    },
+    {
+      "word": "maksudnya",
+      "w": "maksudnya",
+      "start": 133.993,
+      "end": 134.443,
+      "t0": 133.993,
+      "t1": 134.443,
+      "block": "B07"
+    },
+    {
+      "word": "apa,",
+      "w": "apa,",
+      "start": 134.443,
+      "end": 134.838,
+      "t0": 134.443,
+      "t1": 134.838,
+      "block": "B07"
+    },
+    {
+      "word": "rumusan",
+      "w": "rumusan",
+      "start": 134.838,
+      "end": 135.042,
+      "t0": 134.838,
+      "t1": 135.042,
+      "block": "B07"
+    },
+    {
+      "word": "belum",
+      "w": "belum",
+      "start": 135.042,
+      "end": 135.416,
+      "t0": 135.042,
+      "t1": 135.416,
+      "block": "B07"
+    },
+    {
+      "word": "cukup",
+      "w": "cukup",
+      "start": 135.416,
+      "end": 135.534,
+      "t0": 135.416,
+      "t1": 135.534,
+      "block": "B07"
+    },
+    {
+      "word": "spesifik.",
+      "w": "spesifik.",
+      "start": 135.534,
+      "end": 136.198,
+      "t0": 135.534,
+      "t1": 136.198,
+      "block": "B07"
+    },
+    {
+      "word": "Langkah",
+      "w": "Langkah",
+      "start": 138.636,
+      "end": 138.915,
+      "t0": 138.636,
+      "t1": 138.915,
+      "block": "B08"
+    },
+    {
+      "word": "keempat,",
+      "w": "keempat,",
+      "start": 138.915,
+      "end": 139.612,
+      "t0": 138.915,
+      "t1": 139.612,
+      "block": "B08"
+    },
+    {
+      "word": "periksa",
+      "w": "periksa",
+      "start": 139.612,
+      "end": 139.913,
+      "t0": 139.612,
+      "t1": 139.913,
+      "block": "B08"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 139.913,
+      "end": 140.031,
+      "t0": 139.913,
+      "t1": 140.031,
+      "block": "B08"
+    },
+    {
+      "word": "minta",
+      "w": "minta",
+      "start": 140.031,
+      "end": 140.353,
+      "t0": 140.031,
+      "t1": 140.353,
+      "block": "B08"
+    },
+    {
+      "word": "tinjauan",
+      "w": "tinjauan",
+      "start": 140.353,
+      "end": 140.802,
+      "t0": 140.353,
+      "t1": 140.802,
+      "block": "B08"
+    },
+    {
+      "word": "atasan",
+      "w": "atasan",
+      "start": 140.802,
+      "end": 141.296,
+      "t0": 140.802,
+      "t1": 141.296,
+      "block": "B08"
+    },
+    {
+      "word": "sebelum",
+      "w": "sebelum",
+      "start": 141.296,
+      "end": 141.682,
+      "t0": 141.296,
+      "t1": 141.682,
+      "block": "B08"
+    },
+    {
+      "word": "dibawa",
+      "w": "dibawa",
+      "start": 141.682,
+      "end": 142.047,
+      "t0": 141.682,
+      "t1": 142.047,
+      "block": "B08"
+    },
+    {
+      "word": "ke",
+      "w": "ke",
+      "start": 142.047,
+      "end": 142.176,
+      "t0": 142.047,
+      "t1": 142.176,
+      "block": "B08"
+    },
+    {
+      "word": "fungsi",
+      "w": "fungsi",
+      "start": 142.176,
+      "end": 142.433,
+      "t0": 142.176,
+      "t1": 142.433,
+      "block": "B08"
+    },
+    {
+      "word": "lain.",
+      "w": "lain.",
+      "start": 142.433,
+      "end": 142.69,
+      "t0": 142.433,
+      "t1": 142.69,
+      "block": "B08"
+    },
+    {
+      "word": "Gunakan",
+      "w": "Gunakan",
+      "start": 143.805,
+      "end": 143.976,
+      "t0": 143.805,
+      "t1": 143.976,
+      "block": "B08"
+    },
+    {
+      "word": "checklist,",
+      "w": "checklist,",
+      "start": 143.976,
+      "end": 144.406,
+      "t0": 143.976,
+      "t1": 144.406,
+      "block": "B08"
+    },
+    {
+      "word": "seperti",
+      "w": "seperti",
+      "start": 144.406,
+      "end": 145.017,
+      "t0": 144.406,
+      "t1": 145.017,
+      "block": "B08"
+    },
+    {
+      "word": "apakah",
+      "w": "apakah",
+      "start": 145.017,
+      "end": 145.296,
+      "t0": 145.017,
+      "t1": 145.296,
+      "block": "B08"
+    },
+    {
+      "word": "pihak",
+      "w": "pihak",
+      "start": 145.296,
+      "end": 145.64,
+      "t0": 145.296,
+      "t1": 145.64,
+      "block": "B08"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 145.64,
+      "end": 145.844,
+      "t0": 145.64,
+      "t1": 145.844,
+      "block": "B08"
+    },
+    {
+      "word": "kebutuhan",
+      "w": "kebutuhan",
+      "start": 145.844,
+      "end": 146.456,
+      "t0": 145.844,
+      "t1": 146.456,
+      "block": "B08"
+    },
+    {
+      "word": "jelas,",
+      "w": "jelas,",
+      "start": 146.456,
+      "end": 147.003,
+      "t0": 146.456,
+      "t1": 147.003,
+      "block": "B08"
+    },
+    {
+      "word": "tujuan",
+      "w": "tujuan",
+      "start": 147.003,
+      "end": 147.422,
+      "t0": 147.003,
+      "t1": 147.422,
+      "block": "B08"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 147.422,
+      "end": 147.636,
+      "t0": 147.422,
+      "t1": 147.636,
+      "block": "B08"
+    },
+    {
+      "word": "batas",
+      "w": "batas",
+      "start": 147.636,
+      "end": 147.991,
+      "t0": 147.636,
+      "t1": 147.991,
+      "block": "B08"
+    },
+    {
+      "word": "waktu",
+      "w": "waktu",
+      "start": 147.991,
+      "end": 148.527,
+      "t0": 147.991,
+      "t1": 148.527,
+      "block": "B08"
+    },
+    {
+      "word": "masuk",
+      "w": "masuk",
+      "start": 148.527,
+      "end": 148.7,
+      "t0": 148.527,
+      "t1": 148.7,
+      "block": "B08"
+    },
+    {
+      "word": "akal,",
+      "w": "akal,",
+      "start": 148.7,
+      "end": 149.172,
+      "t0": 148.7,
+      "t1": 149.172,
+      "block": "B08"
+    },
+    {
+      "word": "rumusan",
+      "w": "rumusan",
+      "start": 149.58,
+      "end": 149.752,
+      "t0": 149.58,
+      "t1": 149.752,
+      "block": "B08"
+    },
+    {
+      "word": "berasal",
+      "w": "berasal",
+      "start": 149.752,
+      "end": 150.031,
+      "t0": 149.752,
+      "t1": 150.031,
+      "block": "B08"
+    },
+    {
+      "word": "dari",
+      "w": "dari",
+      "start": 150.031,
+      "end": 150.266,
+      "t0": 150.031,
+      "t1": 150.266,
+      "block": "B08"
+    },
+    {
+      "word": "isu,",
+      "w": "isu,",
+      "start": 150.266,
+      "end": 150.74,
+      "t0": 150.266,
+      "t1": 150.74,
+      "block": "B08"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 150.74,
+      "end": 150.793,
+      "t0": 150.74,
+      "t1": 150.793,
+      "block": "B08"
+    },
+    {
+      "word": "fungsi",
+      "w": "fungsi",
+      "start": 150.793,
+      "end": 151.093,
+      "t0": 150.793,
+      "t1": 151.093,
+      "block": "B08"
+    },
+    {
+      "word": "terdampak",
+      "w": "terdampak",
+      "start": 151.093,
+      "end": 151.63,
+      "t0": 151.093,
+      "t1": 151.63,
+      "block": "B08"
+    },
+    {
+      "word": "sudah",
+      "w": "sudah",
+      "start": 151.63,
+      "end": 151.942,
+      "t0": 151.63,
+      "t1": 151.942,
+      "block": "B08"
+    },
+    {
+      "word": "teridentifikasi.",
+      "w": "teridentifikasi.",
+      "start": 151.942,
+      "end": 153.272,
+      "t0": 151.942,
+      "t1": 153.272,
+      "block": "B08"
+    },
+    {
+      "word": "Pada",
+      "w": "Pada",
+      "start": 155.472,
+      "end": 155.525,
+      "t0": 155.472,
+      "t1": 155.525,
+      "block": "B09"
+    },
+    {
+      "word": "kasus",
+      "w": "kasus",
+      "start": 155.472,
+      "end": 155.643,
+      "t0": 155.472,
+      "t1": 155.643,
+      "block": "B09"
+    },
+    {
+      "word": "ini,",
+      "w": "ini,",
+      "start": 155.643,
+      "end": 155.804,
+      "t0": 155.643,
+      "t1": 155.804,
+      "block": "B09"
+    },
+    {
+      "word": "atasan",
+      "w": "atasan",
+      "start": 155.804,
+      "end": 156.157,
+      "t0": 155.804,
+      "t1": 156.157,
+      "block": "B09"
+    },
+    {
+      "word": "menyarankan",
+      "w": "menyarankan",
+      "start": 156.157,
+      "end": 156.844,
+      "t0": 156.157,
+      "t1": 156.844,
+      "block": "B09"
+    },
+    {
+      "word": "agar",
+      "w": "agar",
+      "start": 156.844,
+      "end": 157.037,
+      "t0": 156.844,
+      "t1": 157.037,
+      "block": "B09"
+    },
+    {
+      "word": "batas",
+      "w": "batas",
+      "start": 157.037,
+      "end": 157.359,
+      "t0": 157.037,
+      "t1": 157.359,
+      "block": "B09"
+    },
+    {
+      "word": "waktu",
+      "w": "waktu",
+      "start": 157.359,
+      "end": 157.627,
+      "t0": 157.359,
+      "t1": 157.627,
+      "block": "B09"
+    },
+    {
+      "word": "dikonfirmasi",
+      "w": "dikonfirmasi",
+      "start": 157.627,
+      "end": 158.314,
+      "t0": 157.627,
+      "t1": 158.314,
+      "block": "B09"
+    },
+    {
+      "word": "lebih",
+      "w": "lebih",
+      "start": 158.314,
+      "end": 158.615,
+      "t0": 158.314,
+      "t1": 158.615,
+      "block": "B09"
+    },
+    {
+      "word": "dulu",
+      "w": "dulu",
+      "start": 158.615,
+      "end": 158.85,
+      "t0": 158.615,
+      "t1": 158.85,
+      "block": "B09"
+    },
+    {
+      "word": "kepada",
+      "w": "kepada",
+      "start": 158.85,
+      "end": 159.205,
+      "t0": 158.85,
+      "t1": 159.205,
+      "block": "B09"
+    },
+    {
+      "word": "Teknologi",
+      "w": "Teknologi",
+      "start": 159.205,
+      "end": 159.719,
+      "t0": 159.205,
+      "t1": 159.719,
+      "block": "B09"
+    },
+    {
+      "word": "Informasi,",
+      "w": "Informasi,",
+      "start": 159.719,
+      "end": 160.429,
+      "t0": 159.719,
+      "t1": 160.429,
+      "block": "B09"
+    },
+    {
+      "word": "sehingga",
+      "w": "sehingga",
+      "start": 160.878,
+      "end": 161.05,
+      "t0": 160.878,
+      "t1": 161.05,
+      "block": "B09"
+    },
+    {
+      "word": "kamu",
+      "w": "kamu",
+      "start": 161.05,
+      "end": 161.104,
+      "t0": 161.05,
+      "t1": 161.104,
+      "block": "B09"
+    },
+    {
+      "word": "tidak",
+      "w": "tidak",
+      "start": 161.072,
+      "end": 161.341,
+      "t0": 161.072,
+      "t1": 161.341,
+      "block": "B09"
+    },
+    {
+      "word": "menjanjikan",
+      "w": "menjanjikan",
+      "start": 161.341,
+      "end": 162.092,
+      "t0": 161.341,
+      "t1": 162.092,
+      "block": "B09"
+    },
+    {
+      "word": "tenggat",
+      "w": "tenggat",
+      "start": 162.092,
+      "end": 162.328,
+      "t0": 162.092,
+      "t1": 162.328,
+      "block": "B09"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 162.328,
+      "end": 162.52,
+      "t0": 162.328,
+      "t1": 162.52,
+      "block": "B09"
+    },
+    {
+      "word": "belum",
+      "w": "belum",
+      "start": 162.52,
+      "end": 162.788,
+      "t0": 162.52,
+      "t1": 162.788,
+      "block": "B09"
+    },
+    {
+      "word": "tentu",
+      "w": "tentu",
+      "start": 162.788,
+      "end": 163.056,
+      "t0": 162.788,
+      "t1": 163.056,
+      "block": "B09"
+    },
+    {
+      "word": "terpenuhi.",
+      "w": "terpenuhi.",
+      "start": 163.056,
+      "end": 163.754,
+      "t0": 163.056,
+      "t1": 163.754,
+      "block": "B09"
+    },
+    {
+      "word": "Pembagian",
+      "w": "Pembagian",
+      "start": 164.825,
+      "end": 164.996,
+      "t0": 164.825,
+      "t1": 164.996,
+      "block": "B09"
+    },
+    {
+      "word": "perannya",
+      "w": "perannya",
+      "start": 164.996,
+      "end": 165.403,
+      "t0": 164.996,
+      "t1": 165.403,
+      "block": "B09"
+    },
+    {
+      "word": "jelas,",
+      "w": "jelas,",
+      "start": 165.403,
+      "end": 165.823,
+      "t0": 165.403,
+      "t1": 165.823,
+      "block": "B09"
+    },
+    {
+      "word": "yaitu",
+      "w": "yaitu",
+      "start": 165.823,
+      "end": 166.111,
+      "t0": 165.823,
+      "t1": 166.111,
+      "block": "B09"
+    },
+    {
+      "word": "kamu",
+      "w": "kamu",
+      "start": 166.111,
+      "end": 166.359,
+      "t0": 166.111,
+      "t1": 166.359,
+      "block": "B09"
+    },
+    {
+      "word": "menggali,",
+      "w": "menggali,",
+      "start": 166.359,
+      "end": 166.959,
+      "t0": 166.359,
+      "t1": 166.959,
+      "block": "B09"
+    },
+    {
+      "word": "memilah,",
+      "w": "memilah,",
+      "start": 166.959,
+      "end": 167.58,
+      "t0": 166.959,
+      "t1": 167.58,
+      "block": "B09"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 167.58,
+      "end": 167.688,
+      "t0": 167.58,
+      "t1": 167.688,
+      "block": "B09"
+    },
+    {
+      "word": "merumuskan;",
+      "w": "merumuskan;",
+      "start": 167.688,
+      "end": 168.621,
+      "t0": 167.688,
+      "t1": 168.621,
+      "block": "B09"
+    },
+    {
+      "word": "atasan",
+      "w": "atasan",
+      "start": 169.008,
+      "end": 169.104,
+      "t0": 169.008,
+      "t1": 169.104,
+      "block": "B09"
+    },
+    {
+      "word": "meninjau",
+      "w": "meninjau",
+      "start": 169.104,
+      "end": 169.479,
+      "t0": 169.104,
+      "t1": 169.479,
+      "block": "B09"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 169.479,
+      "end": 169.682,
+      "t0": 169.479,
+      "t1": 169.682,
+      "block": "B09"
+    },
+    {
+      "word": "memberi",
+      "w": "memberi",
+      "start": 169.682,
+      "end": 170.219,
+      "t0": 169.682,
+      "t1": 170.219,
+      "block": "B09"
+    },
+    {
+      "word": "pandangan.",
+      "w": "pandangan.",
+      "start": 170.219,
+      "end": 170.745,
+      "t0": 170.219,
+      "t1": 170.745,
+      "block": "B09"
+    },
+    {
+      "word": "Keluhan",
+      "w": "Keluhan",
+      "start": 172.921,
+      "end": 173.135,
+      "t0": 172.921,
+      "t1": 173.135,
+      "block": "B10"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 173.135,
+      "end": 173.351,
+      "t0": 173.135,
+      "t1": 173.351,
+      "block": "B10"
+    },
+    {
+      "word": "umum",
+      "w": "umum",
+      "start": 173.351,
+      "end": 173.566,
+      "t0": 173.351,
+      "t1": 173.566,
+      "block": "B10"
+    },
+    {
+      "word": "dapat",
+      "w": "dapat",
+      "start": 173.566,
+      "end": 173.973,
+      "t0": 173.566,
+      "t1": 173.973,
+      "block": "B10"
+    },
+    {
+      "word": "berubah",
+      "w": "berubah",
+      "start": 173.973,
+      "end": 174.221,
+      "t0": 173.973,
+      "t1": 174.221,
+      "block": "B10"
+    },
+    {
+      "word": "menjadi",
+      "w": "menjadi",
+      "start": 174.221,
+      "end": 174.608,
+      "t0": 174.221,
+      "t1": 174.608,
+      "block": "B10"
+    },
+    {
+      "word": "kebutuhan",
+      "w": "kebutuhan",
+      "start": 174.608,
+      "end": 175.091,
+      "t0": 174.608,
+      "t1": 175.091,
+      "block": "B10"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 175.091,
+      "end": 175.326,
+      "t0": 175.091,
+      "t1": 175.326,
+      "block": "B10"
+    },
+    {
+      "word": "jelas",
+      "w": "jelas",
+      "start": 175.326,
+      "end": 175.574,
+      "t0": 175.326,
+      "t1": 175.574,
+      "block": "B10"
+    },
+    {
+      "word": "lewat",
+      "w": "lewat",
+      "start": 175.574,
+      "end": 175.842,
+      "t0": 175.574,
+      "t1": 175.842,
+      "block": "B10"
+    },
+    {
+      "word": "empat",
+      "w": "empat",
+      "start": 175.842,
+      "end": 176.111,
+      "t0": 175.842,
+      "t1": 176.111,
+      "block": "B10"
+    },
+    {
+      "word": "langkah,",
+      "w": "langkah,",
+      "start": 176.111,
+      "end": 176.735,
+      "t0": 176.111,
+      "t1": 176.735,
+      "block": "B10"
+    },
+    {
+      "word": "yaitu",
+      "w": "yaitu",
+      "start": 177.078,
+      "end": 177.25,
+      "t0": 177.078,
+      "t1": 177.25,
+      "block": "B10"
+    },
+    {
+      "word": "menggali,",
+      "w": "menggali,",
+      "start": 177.25,
+      "end": 177.754,
+      "t0": 177.25,
+      "t1": 177.754,
+      "block": "B10"
+    },
+    {
+      "word": "memilah,",
+      "w": "memilah,",
+      "start": 177.754,
+      "end": 178.389,
+      "t0": 177.754,
+      "t1": 178.389,
+      "block": "B10"
+    },
+    {
+      "word": "menulis,",
+      "w": "menulis,",
+      "start": 178.389,
+      "end": 179.021,
+      "t0": 178.389,
+      "t1": 179.021,
+      "block": "B10"
+    },
+    {
+      "word": "dan",
+      "w": "dan",
+      "start": 179.021,
+      "end": 179.236,
+      "t0": 179.021,
+      "t1": 179.236,
+      "block": "B10"
+    },
+    {
+      "word": "meminta",
+      "w": "meminta",
+      "start": 179.236,
+      "end": 179.73,
+      "t0": 179.236,
+      "t1": 179.73,
+      "block": "B10"
+    },
+    {
+      "word": "tinjauan.",
+      "w": "tinjauan.",
+      "start": 179.73,
+      "end": 180.601,
+      "t0": 179.73,
+      "t1": 180.601,
+      "block": "B10"
+    },
+    {
+      "word": "Rumusan",
+      "w": "Rumusan",
+      "start": 181.563,
+      "end": 181.735,
+      "t0": 181.563,
+      "t1": 181.735,
+      "block": "B10"
+    },
+    {
+      "word": "yang",
+      "w": "yang",
+      "start": 181.735,
+      "end": 181.788,
+      "t0": 181.735,
+      "t1": 181.788,
+      "block": "B10"
+    },
+    {
+      "word": "matang",
+      "w": "matang",
+      "start": 181.777,
+      "end": 182.078,
+      "t0": 181.777,
+      "t1": 182.078,
+      "block": "B10"
+    },
+    {
+      "word": "menjadi",
+      "w": "menjadi",
+      "start": 182.078,
+      "end": 182.581,
+      "t0": 182.078,
+      "t1": 182.581,
+      "block": "B10"
+    },
+    {
+      "word": "bahan",
+      "w": "bahan",
+      "start": 182.581,
+      "end": 182.774,
+      "t0": 182.581,
+      "t1": 182.774,
+      "block": "B10"
+    },
+    {
+      "word": "untuk",
+      "w": "untuk",
+      "start": 182.774,
+      "end": 183.009,
+      "t0": 182.774,
+      "t1": 183.009,
+      "block": "B10"
+    },
+    {
+      "word": "mencari",
+      "w": "mencari",
+      "start": 183.009,
+      "end": 183.277,
+      "t0": 183.009,
+      "t1": 183.277,
+      "block": "B10"
+    },
+    {
+      "word": "titik",
+      "w": "titik",
+      "start": 183.277,
+      "end": 183.524,
+      "t0": 183.277,
+      "t1": 183.524,
+      "block": "B10"
+    },
+    {
+      "word": "temu",
+      "w": "temu",
+      "start": 183.524,
+      "end": 183.728,
+      "t0": 183.524,
+      "t1": 183.728,
+      "block": "B10"
+    },
+    {
+      "word": "dengan",
+      "w": "dengan",
+      "start": 183.728,
+      "end": 184.038,
+      "t0": 183.728,
+      "t1": 184.038,
+      "block": "B10"
+    },
+    {
+      "word": "fungsi",
+      "w": "fungsi",
+      "start": 184.038,
+      "end": 184.326,
+      "t0": 184.038,
+      "t1": 184.326,
+      "block": "B10"
+    },
+    {
+      "word": "lain.",
+      "w": "lain.",
+      "start": 184.326,
+      "end": 184.799,
+      "t0": 184.326,
+      "t1": 184.799,
+      "block": "B10"
+    },
+    {
+      "word": "Sampai",
+      "w": "Sampai",
+      "start": 188.817,
+      "end": 188.903,
+      "t0": 188.817,
+      "t1": 188.903,
+      "block": "B10"
+    },
+    {
+      "word": "jumpa",
+      "w": "jumpa",
+      "start": 188.903,
+      "end": 188.988,
+      "t0": 188.903,
+      "t1": 188.988,
+      "block": "B10"
+    },
+    {
+      "word": "di",
+      "w": "di",
+      "start": 188.988,
+      "end": 189.061,
+      "t0": 188.988,
+      "t1": 189.061,
+      "block": "B10"
+    },
+    {
+      "word": "video",
+      "w": "video",
+      "start": 189.061,
+      "end": 189.327,
+      "t0": 189.061,
+      "t1": 189.327,
+      "block": "B10"
+    },
+    {
+      "word": "selanjutnya.",
+      "w": "selanjutnya.",
+      "start": 189.327,
+      "end": 190.112,
+      "t0": 189.327,
+      "t1": 190.112,
+      "block": "B10"
+    }
+  ]
+}

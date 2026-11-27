@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visualisasi Interaktif Workflow End-to-End Agent Produksi Video SOGTM</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: var(--background, #090e1a);
+      color: var(--foreground, #eef2f9);
+      font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .tnum { font-variant-numeric: tabular-nums; }
+    .panel {
+      background: var(--card, #111827);
+      border: 1px solid var(--border, rgba(148, 163, 184, 0.2));
+      border-radius: 12px;
+    }
+    .panel-sub {
+      background: var(--muted, rgba(15, 23, 42, 0.72));
+      border: 1px solid var(--border, rgba(148, 163, 184, 0.16));
+      border-radius: 9px;
+    }
+    .btn-wf {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 8px;
+      border: 1px solid var(--border, rgba(148, 163, 184, 0.28));
+      background: var(--secondary, rgba(30, 41, 59, 0.9));
+      color: var(--foreground, #eef2f9);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn-wf:hover { border-color: #2dd4bf; }
+    .btn-wf.primary { background: #057A7C; border-color: #2dd4bf; color: #ffffff; }
+    .btn-wf.primary:hover { background: #069496; }
+    .wf-node {
+      cursor: pointer;
+      transition: transform 0.16s ease, filter 0.16s ease;
+    }
+    .wf-node:hover { filter: brightness(1.12); }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -28; }
+    }
+    .edge-active {
+      stroke-dasharray: 8 6;
+      animation: dashFlow 0.75s linear infinite;
+    }
+  </style>
+</head>
+<body>
+  <div class="p-3 flex flex-col gap-3 max-w-[1440px] mx-auto">
+    <!-- HEADER + SCENARIO CONTROLS -->
+    <header class="panel p-3 flex flex-wrap items-center justify-between gap-2.5">
+      <div>
+        <div class="flex items-center gap-2">
+          <a href="/" class="btn-wf" style="text-decoration:none;">← Personal Studio</a>
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold" style="background:#057A7C; color:#fff;">END-TO-END WORKFLOW</span>
+          <h1 class="text-base font-semibold m-0">Personal Studio — Alur Kerja 7-Agent End-to-End</h1>
+        </div>
+        <p class="text-xs opacity-75 m-0 mt-1">Klik simpul agent mana pun untuk membedah Input, Proses, 114 Skills, Irisan File Eksklusif, &amp; Track NLE — atau jalankan simulasi alur paket data.</p>
+      </div>
+
+      <div class="flex items-center gap-1.5 flex-wrap">
+        <button id="sim-happy" class="btn-wf primary">▶ Simulasi Alur Lulus (End-to-End)</button>
+        <button id="sim-gate" class="btn-wf">⏸ Simulasi Revisi Gate Storyboard</button>
+        <button id="sim-qcfail" class="btn-wf">🔄 Simulasi Loop Tiket Revisi QC</button>
+      </div>
+    </header>
+
+    <!-- LIVE STEP BANNER -->
+    <div id="step-banner" class="panel-sub px-3.5 py-2 flex items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2">
+        <span id="step-pill" class="px-2 py-0.5 rounded font-semibold tnum" style="background:rgba(45,212,191,0.2); color:#5eead4;">READY</span>
+        <span id="step-text" class="font-semibold">Pilih salah satu simpul di peta alur di bawah atau tekan tombol Simulasi di kanan atas.</span>
+      </div>
+      <span class="opacity-75 tnum">Mission Control Bus: 127.0.0.1:4877</span>
+    </div>
+
+    <!-- INTERACTIVE SVG DAG CANVAS -->
+    <div class="panel p-2 overflow-x-auto">
+      <svg id="dag-svg" viewBox="0 0 1360 560" class="w-full h-auto" style="min-width: 980px;">
+        <defs>
+          <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf" />
+          </marker>
+          <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24" />
+          </marker>
+          <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185" />
+          </marker>
+        </defs>
+
+        <!-- Stage Zone Columns -->
+        <g>
+          <rect x="14" y="14" width="224" height="466" rx="14" fill="rgba(15,23,42,0.75)" stroke="rgba(94,234,212,0.28)" />
+          <text x="28" y="38" fill="#5eead4" font-size="12" font-weight="600">TAHAP 0 · INTAKE &amp; LOCK SESI</text>
+
+          <rect x="252" y="14" width="268" height="466" rx="14" fill="rgba(15,23,42,0.75)" stroke="rgba(56,189,248,0.28)" />
+          <text x="266" y="38" fill="#38bdf8" font-size="12" font-weight="600">TAHAP 1 · PRA-PRODUKSI &amp; GATE</text>
+
+          <rect x="534" y="14" width="320" height="466" rx="14" fill="rgba(15,23,42,0.75)" stroke="rgba(45,212,191,0.38)" />
+          <text x="548" y="38" fill="#2dd4bf" font-size="12" font-weight="600">TAHAP 2 · PRODUKSI PARALEL (3x CEPAT)</text>
+
+          <rect x="868" y="14" width="256" height="466" rx="14" fill="rgba(15,23,42,0.75)" stroke="rgba(167,139,250,0.32)" />
+          <text x="882" y="38" fill="#a78bfa" font-size="12" font-weight="600">TAHAP 3 · PASCA &amp; READ-ONLY QC</text>
+
+          <rect x="1138" y="14" width="208" height="466" rx="14" fill="rgba(15,23,42,0.75)" stroke="rgba(52,211,153,0.32)" />
+          <text x="1152" y="38" fill="#34d399" font-size="12" font-weight="600">DELIVERY &amp; NLE PACK</text>
+
+          <!-- Bottom Telemetry Bus -->
+          <rect x="14" y="494" width="1332" height="52" rx="12" fill="rgba(5,122,124,0.2)" stroke="rgba(45,212,191,0.45)" />
+          <text x="32" y="525" fill="#5eead4" font-size="12" font-weight="600">
+            REAL-TIME TELEMETRY BUS (emit_telemetry.py -&gt; SSE http://127.0.0.1:4877) · Mission Control GO/NO-GO · Read-Only External Session Shield
+          </text>
+        </g>
+
+        <!-- Edges Mount -->
+        <g id="edges-layer"></g>
+        <!-- Nodes Mount -->
+        <g id="nodes-layer"></g>
+      </svg>
+    </div>
+
+    <!-- NODE DETAIL INSPECTOR + 7-TRACK MAPPING -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-3">
+      <div class="lg:col-span-7 panel p-3.5 flex flex-col gap-2">
+        <div class="flex items-center justify-between gap-2 border-b pb-2" style="border-color: rgba(148,163,184,0.18);">
+          <div>
+            <span id="ins-phase" class="px-2 py-0.5 rounded text-xs font-semibold" style="background:rgba(56,189,248,0.2); color:#7dd3fc;">TAHAP 0</span>
+            <h2 id="ins-title" class="text-sm font-semibold inline-block ml-2 m-0">Master Coordinator</h2>
+          </div>
+          <span id="ins-track" class="px-2.5 py-0.5 rounded-full text-xs font-semibold" style="background:rgba(5,122,124,0.3); color:#99f6e4;">Track: All</span>
+        </div>
+
+        <p id="ins-desc" class="text-xs opacity-90 m-0"></p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs mt-1">
+          <div class="panel-sub p-2.5">
+            <div class="opacity-70 font-semibold mb-1">Input yang Diterima</div>
+            <div id="ins-in" class="font-semibold text-sky-300"></div>
+          </div>
+          <div class="panel-sub p-2.5">
+            <div class="opacity-70 font-semibold mb-1">Output &amp; Irisan File Eksklusif</div>
+            <div id="ins-out" class="font-semibold text-emerald-300"></div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-1.5 flex-wrap pt-1" id="ins-skills"></div>
+      </div>
+
+      <!-- Key Architectural Guarantees -->
+      <div class="lg:col-span-5 panel p-3.5 flex flex-col gap-2 text-xs">
+        <div class="font-semibold text-sm border-b pb-2" style="border-color: rgba(148,163,184,0.18);">
+          4 Kunci Kecepatan &amp; Kualitas End-to-End SOGTM
+        </div>
+        <div class="panel-sub p-2">
+          <strong class="text-teal-300">1. Fan-Out Paralel 3-Jalur (Hemat ~60% Waktu Render):</strong>
+          Setelah Storyboard disetujui di Gate Tahap 2B, Subagent <code>03 V1</code>, <code>04 V2/V3</code>, dan <code>05 Audio</code> bekerja serentak pada file berbeda tanpa saling tunggu.
+        </div>
+        <div class="panel-sub p-2">
+          <strong class="text-amber-300">2. Stop Gate Visual Sebelum Render Penuh:</strong>
+          Pengguna meninjau <code>Storyboard_Master_Sheet.jpg</code> terlebih dahulu (bisa klik &amp; tandai gambar) sehingga tidak ada pemborosan waktu render MP4 penuh untuk konsep yang belum pas.
+        </div>
+        <div class="panel-sub p-2">
+          <strong class="text-pink-300">3. Verifier Independen 100% Read-Only:</strong>
+          <code>agent-qc-verifier</code> tidak pernah menilai karyanya sendiri dan tidak mengedit file; jika ada overlap/skew/LUFS meleset, ia mengirim tiket ke pemilik file.
+        </div>
+        <div class="panel-sub p-2">
+          <strong class="text-emerald-300">4. Zero Cross-Session Mixing:</strong>
+          Setiap sesi dikunci dengan <code>SESSION_KEY</code> unik; proyek sesi lain otomatis dilindungi <code>Read-Only Shield</code>.
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (() => {
+      const NODES = [
+        {
+          id: "user_in", x: 28, y: 66, w: 196, h: 120, color: "#5eead4",
+          phase: "TAHAP 0 · INTAKE", badge: "USER INPUT", title: "Permintaan & Menu 5 Opsi",
+          track: "Kontrak Produksi",
+          inTxt: "Materi modul/PPT/PDF, folder rekaman VO/video, atau contoh video referensi.",
+          outTxt: "Pilihan 5 menu ask_question (Format, VO, Varian MP4, Caption CapCut, Mode Storyboard).",
+          desc: "Pintu masuk wajib: pengguna memilih preferensi lewat menu interaktif tanpa perlu mengetik spesifikasi panjang.",
+          skills: ["ask_question", "7 Format Video Learning"],
+        },
+        {
+          id: "coord", x: 28, y: 244, w: 196, h: 146, color: "#34d399",
+          phase: "TAHAP 0 · KOORDINATOR", badge: "ORCHESTRATOR", title: "sogtm-orchestrator",
+          track: "Master Control",
+          inTxt: "Kontrak preferensi pengguna + deteksi status folder workspace.",
+          outTxt: "SESSION_KEY (<conv8>__<Slug>) di sessions/ + penugasan terisolasi 7 subagent.",
+          desc: "Mengunci namespace sesi unik agar tidak bercampur dengan sesi agent lain, mengaktifkan Read-Only Shield pada proyek eksternal, lalu memimpin alur Pra -> Paralel -> Pasca.",
+          skills: ["sogtm-orchestrator-learning-video", "sogtm-studio-monitor"],
+        },
+        {
+          id: "ag01", x: 268, y: 62, w: 236, h: 122, color: "#38bdf8",
+          phase: "TAHAP 1 · PRA-PRODUKSI", badge: "01 · INTAKE & VO", title: "agent-intake-script",
+          track: "Track A1 (VO)",
+          inTxt: "Naskah/modul atau rekaman VO + video referensi contoh.",
+          outTxt: "vo/*.wav + transcripts/VO_*.json (titik potong <= -50 dB, 0 hot-cut).",
+          desc: "Membedah video referensi dengan 5-Aspect Analyst (OpenMontage), men-generate Gemini 3.1 Flash TTS bila diminta, dan mengekstrak timestamp kata presisi.",
+          skills: ["openmontage", "tts-script-enhancer", "onetake", "video-script-builder"],
+        },
+        {
+          id: "ag02", x: 268, y: 206, w: 236, h: 122, color: "#38bdf8",
+          phase: "TAHAP 1 · PRA-PRODUKSI", badge: "02 · STORYBOARD", title: "agent-storyboard-director",
+          track: "Master Plan (00:00-End)",
+          inTxt: "Peta kata VO_*.json + hasil analisis referensi.",
+          outTxt: "MASTER_BLOCKS.json + Storyboard_Master_Sheet.jpg + frame b01..bxx.jpg.",
+          desc: "Merancang urutan utuh TH01..THxx + B01..Bxx dengan 4 Strategi Metafora Visual, 124 kartu shot video-shotcraft, 716 preseden motionmaxxing, dan Carry >= 0.50.",
+          skills: ["video-shotcraft", "motionmaxxing", "onetake", "openmontage"],
+        },
+        {
+          id: "gate", x: 268, y: 350, w: 236, h: 114, color: "#fbbf24",
+          phase: "STOP GATE · TAHAP 2B", badge: "USER GATE", title: "Review Visual Storyboard",
+          track: "Artifact Review",
+          inTxt: "Storyboard_Full_Preview.md (Master Sheet + gambar per scene).",
+          outTxt: "Klik Proceed (lanjut paralel) ATAU komentar gambar (revisi presisi ke 02).",
+          desc: "Pengguna memeriksa tampilan visual nyata (bukan kode!), bisa mengklik gambar mana pun untuk memberi catatan revisi sebelum render video penuh dimulai.",
+          skills: ["RequestFeedback: true", "Artifact Image Comment"],
+        },
+        {
+          id: "ag03", x: 552, y: 60, w: 284, h: 120, color: "#2dd4bf",
+          phase: "TAHAP 2 · PARALEL LANE A", badge: "03 · STAGE V1", title: "agent-talkinghead-stage",
+          track: "Track V1 (CleanTH)",
+          inTxt: "Rekaman presenter + jadwal blok TH01..THxx di MASTER_BLOCKS.",
+          outTxt: "build_tahap1_sync.mjs + klip V1 CleanTH 1.000x.",
+          desc: "Menyelaraskan bibir 1.000x tanpa speed-warping, jeda pembuka 2.0s, punch-in selektif 1.24x MCU, cutaway stok bersih bila durasi bibir kurang, & grading Teal-Navy.",
+          skills: ["talking-head-b-roll", "openmontage"],
+        },
+        {
+          id: "ag04", x: 552, y: 204, w: 284, h: 124, color: "#2dd4bf",
+          phase: "TAHAP 2 · PARALEL LANE B", badge: "04 · B-ROLL SHARDS", title: "agent-broll-animator (1..k)",
+          track: "Track V2 & V3",
+          inTxt: "Jadwal B01..Bxx + transkrip kata VO_*.json.",
+          outTxt: "Irisan file bebas tabrakan: _scenes_part1.js, _scenes_part2.js.",
+          desc: "Merender animasi slot real-time 1:1 (15.0s), kamera camNull linear + easeInOutCubic, reveal scale(U) 0% skew, UI tajam 4x CSS zoom PageCam, & kolase kertas 16:9.",
+          skills: ["gsap-timeline", "video-shotcraft", "collage-broll", "motionmaxxing", "onetake"],
+        },
+        {
+          id: "ag05", x: 552, y: 350, w: 284, h: 114, color: "#2dd4bf",
+          phase: "TAHAP 2 · PARALEL LANE C", badge: "05 · FOLEY & R128", title: "agent-audio-foley",
+          track: "Track A1, A2, A3",
+          inTxt: "Continuous VO + daftar frame kemunculan aset pop-up & ketikan.",
+          outTxt: "vo/audio_master_14lufs.wav (-14.0 LUFS, -1.0 dBTP).",
+          desc: "Memasang 1:1 Bubble-Marimba UI Pop (-18..-15 dB FS ter-ducking 4-5.5dB, EQ carve -2.5dB @ 640Hz), SFX keyboard mekanik, 0 SFX kamera zoom, & mastering Two-Pass.",
+          skills: ["video-sound", "video-shotcraft"],
+        },
+        {
+          id: "ag06", x: 884, y: 96, w: 224, h: 144, color: "#a78bfa",
+          phase: "TAHAP 3 · PASCA-PRODUKSI", badge: "06 · CAPCUT & MUX", title: "agent-caption-assembler",
+          track: "Track C1 + Master",
+          inTxt: "Output paralel V1, V2/V3, dan audio_master_14lufs.wav.",
+          outTxt: "Video_Final.mp4 (<250MB CBR) + .XML + .OTIO + .SRT.",
+          desc: "Memasang Burn-In Caption CapCut SOGTM (#057A7C 55% Opacity, Poppins SemiBold, Rounded 40%, W/H 28%, Optical Hxk Center) dan mengekspor paket timeline NLE.",
+          skills: ["sogtm-studio-monitor", "remotion-captions"],
+        },
+        {
+          id: "ag07", x: 884, y: 286, w: 224, h: 150, color: "#f472b6",
+          phase: "TAHAP 3 · INDEPENDENT QC", badge: "07 · READ-ONLY QC", title: "agent-qc-verifier",
+          track: "8-Gate GO / NO-GO",
+          inTxt: "Video_Final.mp4 + frame ekstraksi ffmpeg + jalur audio.",
+          outTxt: "Status GO 8/8 Gates ATAU Tiket Revisi spesifik ke Subagent 03/04/05/06.",
+          desc: "100% Read-Only (dilarang mengedit file sendiri). Memeriksa frame awal/tengah/akhir via read_file, Gates G0-G5, Carry >= 0.50, ebur128 -14.0 LUFS, & puncak SFX.",
+          skills: ["motionmaxxing", "onetake", "review-konten-pembelajaran-tcuc"],
+        },
+        {
+          id: "deliv", x: 1152, y: 168, w: 180, h: 176, color: "#34d399",
+          phase: "DELIVERY FINAL", badge: "FINAL ARTIFACT", title: "MP4 + Studio :4877",
+          track: "Siap Tayang LMS",
+          inTxt: "Video & Sheet yang telah lulus 8/8 Gate Verifier.",
+          outTxt: "Preview Video Artifact + FilmCraft .XML/.OTIO + Pembersihan Scratch.",
+          desc: "Diserahkan sebagai aset visual interaktif yang siap ditonton/dikomentari di Artifact Antigravity maupun diedit lanjut di Mission Control & FilmCraft Studio :4877.",
+          skills: ["CleanTH.mp4", "FilmCraft .XML", "OpenTimelineIO"],
+        },
+      ];
+
+      const EDGES = [
+        { id: "e_u_c", d: "M 126 186 L 126 240", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_c_01", d: "M 224 316 L 244 316 L 244 122 L 264 122", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_01_02", d: "M 386 184 L 386 202", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_02_g", d: "M 386 328 L 386 346", col: "#fbbf24", marker: "arr-amber" },
+        { id: "e_g_rev", d: "M 268 406 L 248 406 L 248 266 L 264 266", col: "#fbbf24", marker: "arr-amber", dashed: true },
+        { id: "e_g_03", d: "M 504 406 L 528 406 L 528 120 L 548 120", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_g_04", d: "M 504 406 L 528 406 L 528 266 L 548 266", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_g_05", d: "M 504 406 L 548 406", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_03_06", d: "M 836 120 L 860 120 L 860 168 L 880 168", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_04_06", d: "M 836 266 L 860 266 L 860 168 L 880 168", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_05_06", d: "M 836 406 L 860 406 L 860 168 L 880 168", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_06_07", d: "M 996 240 L 996 282", col: "#2dd4bf", marker: "arr-teal" },
+        { id: "e_07_fix", d: "M 996 436 L 996 472 L 694 472 L 694 466", col: "#fb7185", marker: "arr-rose", dashed: true },
+        { id: "e_07_del", d: "M 1108 360 L 1130 360 L 1130 256 L 1148 256", col: "#2dd4bf", marker: "arr-teal" },
+      ];
+
+      const svgNS = "http://www.w3.org/2000/svg";
+      const edgesLayer = document.getElementById("edges-layer");
+      const nodesLayer = document.getElementById("nodes-layer");
+      let selectedId = "coord";
+      let activeHighlightIds = new Set();
+      let activeEdges = new Set();
+
+      function drawGraph() {
+        edgesLayer.innerHTML = "";
+        EDGES.forEach((e) => {
+          const p = document.createElementNS(svgNS, "path");
+          p.setAttribute("d", e.d);
+          p.setAttribute("fill", "none");
+          p.setAttribute("stroke", e.col);
+          p.setAttribute("stroke-width", activeEdges.has(e.id) ? "3.5" : "2");
+          p.setAttribute("stroke-opacity", activeEdges.has(e.id) ? "1" : (e.dashed ? "0.45" : "0.65"));
+          if (e.dashed && !activeEdges.has(e.id)) p.setAttribute("stroke-dasharray", "5 5");
+          if (activeEdges.has(e.id)) p.setAttribute("class", "edge-active");
+          p.setAttribute("marker-end", `url(#${e.marker})`);
+          edgesLayer.appendChild(p);
+        });
+
+        nodesLayer.innerHTML = "";
+        NODES.forEach((n) => {
+          const g = document.createElementNS(svgNS, "g");
+          g.setAttribute("class", "wf-node");
+          const isSel = selectedId === n.id;
+          const isAct = activeHighlightIds.has(n.id);
+
+          const rect = document.createElementNS(svgNS, "rect");
+          rect.setAttribute("x", n.x);
+          rect.setAttribute("y", n.y);
+          rect.setAttribute("width", n.w);
+          rect.setAttribute("height", n.h);
+          rect.setAttribute("rx", "12");
+          rect.setAttribute("fill", isAct ? "#172e3c" : "#162038");
+          rect.setAttribute("stroke", isSel || isAct ? n.color : "rgba(148,163,184,0.35)");
+          rect.setAttribute("stroke-width", isSel || isAct ? "3" : "1.5");
+          g.appendChild(rect);
+
+          const pill = document.createElementNS(svgNS, "rect");
+          pill.setAttribute("x", n.x + 12);
+          pill.setAttribute("y", n.y + 12);
+          pill.setAttribute("width", Math.min(n.w - 24, n.badge.length * 7.4 + 18));
+          pill.setAttribute("height", "22");
+          pill.setAttribute("rx", "6");
+          pill.setAttribute("fill", n.color + "33");
+          g.appendChild(pill);
+
+          const btxt = document.createElementNS(svgNS, "text");
+          btxt.setAttribute("x", n.x + 21);
+          btxt.setAttribute("y", n.y + 27);
+          btxt.setAttribute("fill", n.color);
+          btxt.setAttribute("font-size", "11");
+          btxt.setAttribute("font-weight", "600");
+          btxt.textContent = n.badge;
+          g.appendChild(btxt);
+
+          const ttxt = document.createElementNS(svgNS, "text");
+          ttxt.setAttribute("x", n.x + 12);
+          ttxt.setAttribute("y", n.y + 54);
+          ttxt.setAttribute("fill", "#f8fafc");
+          ttxt.setAttribute("font-size", "13");
+          ttxt.setAttribute("font-weight", "600");
+          ttxt.textContent = n.title;
+          g.appendChild(ttxt);
+
+          const stxt = document.createElementNS(svgNS, "text");
+          stxt.setAttribute("x", n.x + 12);
+          stxt.setAttribute("y", n.y + 76);
+          stxt.setAttribute("fill", "#94a3b8");
+          stxt.setAttribute("font-size", "11.5");
+          stxt.textContent = n.track;
+          g.appendChild(stxt);
+
+          const sktxt = document.createElementNS(svgNS, "text");
+          sktxt.setAttribute("x", n.x + 12);
+          sktxt.setAttribute("y", n.y + n.h - 14);
+          sktxt.setAttribute("fill", "#5eead4");
+          sktxt.setAttribute("font-size", "11");
+          sktxt.textContent = n.skills.slice(0, 2).join(" · ");
+          g.appendChild(sktxt);
+
+          g.addEventListener("click", () => {
+            selectedId = n.id;
+            renderInspector();
+            drawGraph();
+          });
+          nodesLayer.appendChild(g);
+        });
+      }
+
+      function renderInspector() {
+        const n = NODES.find((x) => x.id === selectedId) || NODES[0];
+        document.getElementById("ins-phase").textContent = n.phase;
+        document.getElementById("ins-title").textContent = n.title;
+        document.getElementById("ins-track").textContent = n.track;
+        document.getElementById("ins-desc").textContent = n.desc;
+        document.getElementById("ins-in").textContent = n.inTxt;
+        document.getElementById("ins-out").textContent = n.outTxt;
+        document.getElementById("ins-skills").innerHTML = n.skills
+          .map((s) => `<span class="px-2 py-0.5 rounded text-xs font-semibold" style="background:rgba(5,122,124,0.32); color:#99f6e4;">${s}</span>`)
+          .join("");
+      }
+
+      let simTimer = null;
+      function runSequence(steps) {
+        if (simTimer) clearInterval(simTimer);
+        let i = 0;
+        const apply = () => {
+          const st = steps[i];
+          activeHighlightIds = new Set(st.nodes);
+          activeEdges = new Set(st.edges);
+          selectedId = st.nodes[0];
+          document.getElementById("step-pill").textContent = `STEP ${i + 1}/${steps.length}`;
+          document.getElementById("step-text").textContent = st.msg;
+          renderInspector();
+          drawGraph();
+          i++;
+          if (i >= steps.length) clearInterval(simTimer);
+        };
+        apply();
+        simTimer = setInterval(() => {
+          if (i < steps.length) apply();
+        }, 1250);
+      }
+
+      document.getElementById("sim-happy").addEventListener("click", () => {
+        runSequence([
+          { nodes: ["user_in"], edges: ["e_u_c"], msg: "1. Pengguna memilih 5 preferensi di menu interaktif ask_question." },
+          { nodes: ["coord"], edges: ["e_c_01"], msg: "2. Master Coordinator mengunci SESSION_KEY unik & mengaktifkan Read-Only Shield untuk proyek sesi lain." },
+          { nodes: ["ag01"], edges: ["e_01_02"], msg: "3. Subagent 01 membedah referensi 5 aspek & mengekstrak transkrip kata VO <= -50 dB (0 hot-cut)." },
+          { nodes: ["ag02"], edges: ["e_02_g"], msg: "4. Subagent 02 menyusun MASTER_BLOCKS 00:00-Selesai & merender Storyboard_Master_Sheet.jpg." },
+          { nodes: ["gate"], edges: ["e_g_03", "e_g_04", "e_g_05"], msg: "5. STOP GATE TAHAP 2B: Pengguna me-review visual Storyboard Sheet & menekan Proceed -> Fan-Out 3 Jalur!" },
+          { nodes: ["ag03", "ag04", "ag05"], edges: ["e_03_06", "e_04_06", "e_05_06"], msg: "6. PRODUKSI PARALEL 3-JALUR: V1 CleanTH, V2/V3 Sharded B-Roll, & A1-A3 Foley (-14 LUFS) berjalan serentak!" },
+          { nodes: ["ag06"], edges: ["e_06_07"], msg: "7. Subagent 06 merakit MP4 CBR tajam (<250MB), memasang CapCut #057A7C 55%, & mengekspor .XML/.OTIO." },
+          { nodes: ["ag07"], edges: ["e_07_del"], msg: "8. Subagent 07 (100% Read-Only Verifier) mengaudit Frame QC, Gates G0-G5, Carry >= 0.50 & R128 -> GO 8/8!" },
+          { nodes: ["deliv"], edges: [], msg: "9. SELESAI: Video Final & Storyboard diserahkan di Artifact + siap dipantau/diedit di Mission Control :4877." },
+        ]);
+      });
+
+      document.getElementById("sim-gate").addEventListener("click", () => {
+        runSequence([
+          { nodes: ["ag02"], edges: ["e_02_g"], msg: "1. Subagent 02 menyerahkan Storyboard_Master_Sheet.jpg + gambar b01..bxx.jpg." },
+          { nodes: ["gate"], edges: ["e_g_rev"], msg: "2. Pengguna mengklik gambar Scene B03 di Artifact & memberi komentar revisi -> kembali ke Subagent 02!" },
+          { nodes: ["ag02"], edges: ["e_02_g"], msg: "3. Subagent 02 merevisi khusus Scene B03 secara presisi & memperbarui preview visual." },
+          { nodes: ["gate"], edges: ["e_g_03", "e_g_04", "e_g_05"], msg: "4. Pengguna klik Proceed -> langsung meluncur ke 3 Jalur Produksi Paralel!" },
+        ]);
+      });
+
+      document.getElementById("sim-qcfail").addEventListener("click", () => {
+        runSequence([
+          { nodes: ["ag06"], edges: ["e_06_07"], msg: "1. Subagent 06 menyerahkan kandidat render ke Verifier Independen." },
+          { nodes: ["ag07"], edges: ["e_07_fix"], msg: "2. Read-Only Verifier mendeteksi overlap teks di B04 -> mengirim Tiket Revisi ke pemilik file (tanpa mengedit sendiri!)." },
+          { nodes: ["ag04"], edges: ["e_04_06"], msg: "3. Subagent 04 memperbaiki koordinat B04 di _scenes_part1.js lalu merender ulang slot terkait saja." },
+          { nodes: ["ag06", "ag07"], edges: ["e_07_del"], msg: "4. Re-mux instan & Verifier menyatakan 8/8 Gates GO -> lanjut serah terima final!" },
+        ]);
+      });
+
+      renderInspector();
+      drawGraph();
+    })();
+  </script>
+</body>
+</html>

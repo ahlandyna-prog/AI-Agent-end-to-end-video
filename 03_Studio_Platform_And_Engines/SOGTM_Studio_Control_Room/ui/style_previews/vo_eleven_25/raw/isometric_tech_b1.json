@@ -1,0 +1,37 @@
+{
+  "text": "Tren otomasi mencapai lima puluh delapan persen, namun jangan menulis kebutuhan sekadar membeli alat.",
+  "voice_id": "o5s6XRBkPSTD4syv6mZg",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "raw_duration": 6.177,
+  "char_count": 101,
+  "starts": [
+    0.0,
+    0.116,
+    0.163,
+    0.232,
+    0.255,
+    0.302,
+    0.348,
+    0.395,
+    0.453,
+    0.511,
+    0.592,
+    0.697,
+    0.917,
+    1.103,
+    1.161,
+    1.207,
+    1.254,
+    1.3,
+    1.37,
+    1.416
+  ],
+  "ends": [
+    5.654,
+    5.724,
+    5.828,
+    5.933,
+    6.177
+  ]
+}

@@ -1,0 +1,131 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/macbookpro/.nurropro/cache/whisper/ggml-large-v3-turbo.bin",
+		"language": "id",
+		"translate": false
+	},
+	"result": {
+		"language": "id"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5640
+			},
+			"text": " Kesenjangan sudah ditemukan, prioritasnya sudah ditentukan, tapi analisis saja tidak cukup."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,960",
+				"to": "00:00:11,220"
+			},
+			"offsets": {
+				"from": 5960,
+				"to": 11220
+			},
+			"text": " Tanpa opsi tindak lanjut yang konkret, semua temuan itu tidak memberikan nilai apapun bagi organisasi."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,620",
+				"to": "00:00:16,660"
+			},
+			"offsets": {
+				"from": 11620,
+				"to": 16660
+			},
+			"text": " Bagaimana merumuskan rekomendasi yang benar-benar bisa dijalankan? Itu yang akan kita bahas di video ini."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,960",
+				"to": "00:00:22,160"
+			},
+			"offsets": {
+				"from": 16960,
+				"to": 22160
+			},
+			"text": " Kesenjangan yang sudah diprioritaskan perlu diterjemahkan menjadi opsi-opsi konkret untuk menutupnya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,160",
+				"to": "00:00:31,180"
+			},
+			"offsets": {
+				"from": 22160,
+				"to": 31180
+			},
+			"text": " Opsi ini bisa berupa penambahan atau peningkatan fitur pada solusi CRM yang sudah ada, integrasi antar sistem agar data bisa mengalir lintas instrumen komunikasi,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,460",
+				"to": "00:00:36,020"
+			},
+			"offsets": {
+				"from": 31460,
+				"to": 36020
+			},
+			"text": " atau penyesuaian proses kerja dan pelatihan pengguna tanpa harus mengubah sistem itu sendiri."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,440",
+				"to": "00:00:41,800"
+			},
+			"offsets": {
+				"from": 36440,
+				"to": 41800
+			},
+			"text": " Menutup kesenjangan lewat kustomisasi sistem perlu mempertimbangkan risiko kompleksitas pemeliharaan di masa depan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,800",
+				"to": "00:00:49,540"
+			},
+			"offsets": {
+				"from": 41800,
+				"to": 49540
+			},
+			"text": " Pada banyak kasus, penyesuaian proses kerja atau pelatihan justru menjadi opsi yang lebih proporsional dibandingkan menambah kustomisasi pada sistem,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,900",
+				"to": "00:00:53,180"
+			},
+			"offsets": {
+				"from": 49900,
+				"to": 53180
+			},
+			"text": " terutama untuk kesenjangan yang sifatnya bukan kesenjangan fungsional murni."
+		}
+	]
+}

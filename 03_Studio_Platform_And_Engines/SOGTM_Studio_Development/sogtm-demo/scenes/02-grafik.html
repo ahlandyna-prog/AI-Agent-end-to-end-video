@@ -1,0 +1,93 @@
+<!doctype html><html><head><meta charset="utf-8"><title>02 sogtm-quad-engine</title></head><body style="margin:0"><canvas id="c"></canvas>
+<script src="lib.js"></script>
+<script>
+// Scene 2: SOGTM Quad-Engine & Quality Pillars on Signature Teal (#057A7C).
+// The 5th pillar morphs to Deep Navy (#15254E) and expands across the frame into Scene 3.
+const PILLARS = [
+  { val: 0.52, tag: 'VO 1:1', metric: '0 ms Drift' },
+  { val: 0.66, tag: 'Zero-Skew', metric: 'scale(U)' },
+  { val: 0.76, tag: 'Safe 10%', metric: 'Zero Clip' },
+  { val: 0.86, tag: 'Audio Master', metric: '-14 LUFS' },
+  { val: 1.00, tag: 'Metal GPU', metric: '152 FPS' },
+];
+const WIPE = 2.72;
+window.EVENTS = PILLARS.map((_, i) => ({ name: `pillar.${i + 1}`, t: 0.42 + i * 0.11 }));
+
+scene(3.5, t => {
+  ctx.fillStyle = TEAL;
+  ctx.fillRect(0, 0, W, H);
+
+  drawDotGrid(0.10, '#FFFFFF', 18 + (t / 3.5) * 18);
+
+  const fadeUI = 1 - prog(t, WIPE, WIPE + 0.28);
+  const head = ease(prog(t, 0.08, 0.68));
+
+  // Header inside 10% safe margin (y >= 108, x in 192..1728)
+  ctx.save();
+  ctx.globalAlpha = head * fadeUI;
+  ctx.fillStyle = WHITE;
+  ctx.textAlign = 'center';
+  ctx.font = `700 64px ${FONT}`;
+  ctx.letterSpacing = '1.8px';
+  ctx.fillText('Satu Perintah, Empat Mesin Render', W / 2, 224 + (1 - head) * 26);
+  ctx.font = `400 26px ${FONT}`;
+  ctx.fillStyle = 'rgba(253, 254, 254, 0.86)';
+  ctx.fillText('Remotion  ·  R2HF  ·  HyperFrames  ·  SOGTM Studio GPU', W / 2, 276 + (1 - head) * 20);
+  ctx.restore();
+
+  drawStepper(2, fadeUI, true);
+
+  // 5 Solid White Pillar Cards (stroke: none, generous breathing room inside x = 220..1700)
+  const bw = 228, gap = 52;
+  const totalW = PILLARS.length * bw + (PILLARS.length - 1) * gap;
+  const x0 = (W - totalW) / 2, base = 828, maxH = 440;
+
+  for (const [i, item] of PILLARS.entries()) {
+    const p = ease(prog(t, 0.42 + i * 0.11, 1.24 + i * 0.11));
+    const h = maxH * item.val * p;
+    const isLast = i === PILLARS.length - 1;
+    const g = isLast ? prog(t, WIPE, 3.5) : 0;
+    const k = easeIO(g);
+    const x = x0 + i * (bw + gap);
+
+    ctx.save();
+    ctx.globalAlpha = isLast ? 1 : fadeUI;
+
+    // Interpolate last card from pure white (#FDFEFE) to SOGTM Deep Navy (#15254E) for seamless handover
+    if (isLast && t > WIPE - 0.26) {
+      const m = prog(t, WIPE - 0.26, WIPE + 0.12);
+      const r = Math.round(253 + (21 - 253) * m);
+      const gr = Math.round(254 + (37 - 254) * m);
+      const b = Math.round(254 + (78 - 254) * m);
+      ctx.fillStyle = `rgb(${r},${gr},${b})`;
+    } else {
+      ctx.fillStyle = WHITE;
+    }
+
+    const rx = x - x * k;
+    const ry = (base - h) - (base - h) * k;
+    const rw = bw + (W - bw) * k;
+    const rh = Math.max(12, h) + (H - Math.max(12, h)) * k;
+
+    ctx.beginPath();
+    ctx.roundRect(rx, ry, rw, rh, 20 * (1 - k));
+    ctx.fill();
+
+    // Card labels fade out cleanly before expansion
+    const labelAlpha = p * fadeUI;
+    if (labelAlpha > 0.02 && h > 95) {
+      ctx.globalAlpha = labelAlpha;
+      ctx.textAlign = 'center';
+      ctx.fillStyle = TEAL;
+      ctx.font = `700 28px ${FONT}`;
+      ctx.fillText(item.metric, x + bw / 2, base - h + 52);
+      ctx.fillStyle = NAVY;
+      ctx.font = `600 22px ${FONT}`;
+      ctx.fillText(item.tag, x + bw / 2, base - 28);
+    }
+    ctx.restore();
+  }
+
+  drawCapCutSubtitle('sinkronisasi kata presisi dengan akselerasi metal gpu', ease(prog(t, 0.25, 0.65)) * fadeUI, true);
+});
+</script></body></html>

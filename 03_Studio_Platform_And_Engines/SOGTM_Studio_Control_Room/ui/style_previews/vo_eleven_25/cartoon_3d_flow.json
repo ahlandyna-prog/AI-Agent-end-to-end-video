@@ -1,0 +1,30 @@
+{
+  "style_id": "cartoon_3d_flow",
+  "voice_id": "GrxM8OEUWBzyFR2xP2Qd",
+  "voice_name": "Agus (ElevenLabs ID Story)",
+  "provider": "elevenlabs",
+  "model_id": "eleven_multilingual_v2",
+  "example_topic": "Langkah 1: Kenali Tiga Sisi Kinerja Balanced Scorecard",
+  "wav_path": "/Users/macbookpro/Downloads/Programatic Video - SOGTM/SOGTM_Studio_Control_Room/ui/style_previews/vo_eleven_25/cartoon_3d_flow.wav",
+  "duration_s": 10.0,
+  "clauses": [
+    {
+      "babak": 1,
+      "label": "3 Sisi Kinerja",
+      "tts": "Langkah pertama, kenali tiga sisi kinerja: sisi organisasi, operasional, dan karyawan.",
+      "sub": "kenali sisi organisasi operasional dan karyawan",
+      "slot_dur": 5.0,
+      "spoken_dur": 4.673,
+      "raw_eleven_dur": 4.83
+    },
+    {
+      "babak": 2,
+      "label": "Saling Memengaruhi",
+      "tts": "Ketiganya saling memengaruhi secara utuh, dan satu atau dua ukuran per sisi sudah cukup.",
+      "sub": "satu atau dua ukuran per sisi sudah cukup",
+      "slot_dur": 5.0,
+      "spoken_dur": 3.894,
+      "raw_eleven_dur": 4.272
+    }
+  ]
+}

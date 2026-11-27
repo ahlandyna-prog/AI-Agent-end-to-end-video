@@ -1,0 +1,32 @@
+{
+  "name": "sogtm-studio-development",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SOGTM Studio Development — Minimalist Learning Video Engine, WebCodecs Metal GPU Renderer, Frame-Box Review & L&D Portfolio Studio (SoGTM Learning Development).",
+  "license": "MIT",
+  "keywords": [
+    "sogtm",
+    "learning-development",
+    "learning-video",
+    "motion-graphics",
+    "canvas",
+    "webcodecs",
+    "agent-skills"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "sogtm-studio": "bin/sogtm-studio.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node bin/sogtm-studio.js doctor"
+  },
+  "dependencies": {
+    "hyperframes": "0.9.69",
+    "mediabunny": "1.65.2",
+    "tesseract.js": "7.0.0"
+  }
+}
