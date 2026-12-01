@@ -102,3 +102,208 @@ Dokumen referensi lengkap untuk `.agents/rules/animator-motion-engine-memory.md`
    - **Keyboard di Depan Dada, Mouse di Kanan, & Lengan Chibi `1-Kurva`**: *Keyboard* (`kbX0 = chairSeatX - 12`, `-4.5°`) di depan dada, *mouse* tepat di kanannya (`~115–130px` dari bahu), dijembatani lembar catatan kerja + pena; lengan digambar 1 kurva Bezier berisi (`rSh = 27px -> rCuff = 20.5px`, `cuff` ditarik `22px` dari telapak, `0%` batang pergelangan putih) sehingga telapak putih chibi mungil menangkup *mouse* putih secara natural.
 4. **Kunci Pijakan Lantai (`+4.5`) & Mekanika Duduk 2-Tahap**:
    - Kaki tumpu terkunci pada `groundedAnkleY = -15.5 - bobY` (`holderSoleY === +4.5` sejajar roda kursi & kaki meja); gerak duduk dibagi menjadi `0.00..0.62` (menurunkan pinggul dengan kedua kaki `100%` menapak lantai) dan `0.62..1.00` (setelah duduk di bantalan kursi, sepatu chibi terangkat sedikit `~12–16` unit dari lantai).
+
+---
+
+## 7. Blueprint *Signature Intro Materi Motion-Text Overlay* (`createIntroTitleOverlay` & `getIntroOverlaySfxEvents`)
+
+Digunakan **wajib** pada akhir `OPENING` menuju awal `NARASI UTAMA` (`<= 5.00 detik`, ideal `~4.85–4.95s`). Seluruh transisi adegan di bawahnya wajib **murni `smoothCrossFade` (`0%` glass wipe / partisi kolom `44px`)**, dengan kurva **After Effects Smooth Easy Ease (`cubic-bezier(0.42, 0.00, 0.18, 1.00)`)**, posisi **`100%` Dynamic Center `(960, 540)`**, **1 baris Bold (`54px`)** untuk judul ringkas atau **Bold (`54px`) + Subtitle kontekstual (`35px` Regular)** untuk judul panjang, *cascading each-character wave* bebas DOM-swap *kerning jump*, dan SFX eksklusif 6 keluarga **`Woven_SFX/`**:
+
+```js
+// Kurva After Effects Smooth Easy Ease: cubic-bezier(0.42, 0.00, 0.18, 1.00)
+function cubicBezierY(x, x1, y1, x2, y2) {
+  const cx = Math.max(0, Math.min(1, x));
+  let t = cx;
+  for (let i = 0; i < 8; i++) {
+    const u = 1 - t;
+    const bx = 3 * u * u * t * x1 + 3 * u * t * t * x2 + t * t * t;
+    const dx = 3 * u * u * x1 + 6 * u * t * (x2 - x1) + 3 * t * t * (1 - x2);
+    if (Math.abs(bx - cx) < 1e-5 || Math.abs(dx) < 1e-6) break;
+    t = Math.max(0, Math.min(1, t - (bx - cx) / dx));
+  }
+  const u = 1 - t;
+  return 3 * u * u * t * y1 + 3 * u * t * t * y2 + t * t * t;
+}
+const smoothEasyEase = (p) => cubicBezierY(p, 0.42, 0.00, 0.18, 1.00);
+
+function measureTextPx(text, fontPx, weight = 700) {
+  // SVG/Canvas approximation atau DOM getComputedTextLength() untuk akurasi 100% kerning Poppins
+  return text.length * fontPx * (weight >= 700 ? 0.56 : 0.51);
+}
+
+/**
+ * @param {SVGSVGElement} svgRoot - Root SVG 1920x1080
+ * @param {SVGGElement} stageRoot - Grup panggung adegan di bawah overlay (untuk blur 0 <-> 14px)
+ * @param {SVGDefsElement} defs - <defs> untuk filter blur overlay
+ * @param {{ line1: string, line2?: string, tStart: number, tEnd: number }} opts
+ */
+export function createIntroTitleOverlay(svgRoot, stageRoot, defs, { line1, line2 = '', tStart, tEnd }) {
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (tag, attrs = {}, parent = null) => {
+    const n = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+    if (parent) parent.appendChild(n);
+    return n;
+  };
+  const dur = Math.min(5.00, Math.max(3.80, tEnd - tStart)); // Hard-cap <= 5.00s
+  const tEffEnd = tStart + dur;
+
+  const flt = el('filter', { id: 'introBgBlur', x: '-10%', y: '-10%', width: '120%', height: '120%' }, defs);
+  const blurNode = el('feGaussianBlur', { stdDeviation: '0' }, flt);
+
+  const layer = el('g', { opacity: '0', 'pointer-events': 'none' }, svgRoot);
+  const scrim = el('rect', { x: 0, y: 0, width: 1920, height: 1080, fill: '#071024', opacity: '0' }, layer);
+
+  // Hitung Dynamic Center (960, 540) aktual
+  const videoFontPx = 106, boldFontPx = 54, subFontPx = 35, GAP = 26;
+  const wVideo = measureTextPx('Video', videoFontPx, 700);
+  const wL1 = measureTextPx(line1, boldFontPx, 700);
+  const wL2 = line2 ? measureTextPx(line2, subFontPx, 400) : 0;
+  const wTotal = wVideo + GAP + Math.max(wL1, wL2);
+  const xVideoLeft = 960 - wTotal / 2;
+  const xTitleLeft = xVideoLeft + wVideo + GAP;
+  const cyCenter = 540;
+  const yL1 = line2 ? cyCenter - 12 : cyCenter + 16;
+  const yL2 = cyCenter + 38;
+
+  const videoWordG = el('g', {}, layer);
+  const videoTxt = el('text', {
+    x: 0, y: 0, 'text-anchor': 'middle', 'font-family': 'Poppins, sans-serif',
+    'font-size': videoFontPx, 'font-weight': '700', fill: '#32B2B0', 'letter-spacing': '0.02em',
+  }, videoWordG);
+  videoTxt.textContent = 'Video';
+
+  const makeEachCharLine = (text, xStart, yBase, fontPx, weight, fill) => {
+    const tEl = el('text', {
+      x: xStart, y: yBase, 'text-anchor': 'start', 'font-family': 'Poppins, sans-serif',
+      'font-size': fontPx, 'font-weight': weight, fill, 'letter-spacing': '0.036em',
+    }, layer);
+    const spans = [...text].map((ch) => {
+      const sp = el('tspan', { opacity: '0' }, tEl);
+      sp.textContent = ch;
+      return sp;
+    });
+    return spans; // Tanpa DOM swap -> 0% kerning jump!
+  };
+  const spans1 = makeEachCharLine(line1, xTitleLeft, yL1, boldFontPx, 700, '#FDFEFE');
+  const spans2 = line2 ? makeEachCharLine(line2, xTitleLeft, yL2, subFontPx, 400, 'rgba(253,254,254,0.88)') : [];
+
+  return function update(t) {
+    if (t < tStart || t > tEffEnd) {
+      layer.setAttribute('opacity', '0');
+      blurNode.setAttribute('stdDeviation', '0');
+      stageRoot.removeAttribute('filter');
+      return;
+    }
+    const lt = t - tStart;
+    const inP = smoothEasyEase(Math.min(1, lt / 0.44));
+    const outP = lt > dur - 0.54 ? smoothEasyEase(Math.min(1, (tEffEnd - t) / 0.54)) : 1;
+    const masterOp = Math.min(inP, outP);
+
+    stageRoot.setAttribute('filter', 'url(#introBgBlur)');
+    blurNode.setAttribute('stdDeviation', (14 * masterOp).toFixed(2));
+    scrim.setAttribute('opacity', (0.50 * masterOp).toFixed(3));
+    layer.setAttribute('opacity', masterOp.toFixed(3));
+
+    // Fase Pop-Up "Video" (0.08..0.54s) -> Glide ke xVideoLeft (0.62..1.26s)
+    const popP = smoothEasyEase(Math.max(0, Math.min(1, (lt - 0.08) / 0.46)));
+    const glideP = smoothEasyEase(Math.max(0, Math.min(1, (lt - 0.62) / 0.64)));
+    const vx = 960 + ((xVideoLeft + wVideo / 2) - 960) * glideP;
+    const vScale = (0.76 + 0.24 * popP);
+    videoWordG.setAttribute('transform', `translate(${vx.toFixed(2)} ${(cyCenter + 34).toFixed(2)}) scale(${vScale.toFixed(4)})`);
+    videoWordG.setAttribute('opacity', popP.toFixed(3));
+
+    // Cascading each-character wave (mulai 1.10s, selesai <= dur - 0.90s)
+    const charWindow = Math.max(0.8, dur - 2.05);
+    const totalChars = spans1.length + spans2.length;
+    const step = totalChars > 1 ? (charWindow - 0.36) / totalChars : 0.03;
+    [...spans1, ...spans2].forEach((sp, idx) => {
+      const cp = smoothEasyEase(Math.max(0, Math.min(1, (lt - (1.10 + idx * step)) / 0.36)));
+      sp.setAttribute('opacity', cp.toFixed(3));
+    });
+  };
+}
+
+export function getIntroOverlaySfxEvents(tStart, tEnd) {
+  const dur = Math.min(5.00, Math.max(3.80, tEnd - tStart));
+  return [
+    { t: +(tStart + 0.08).toFixed(3), sfx: 'Woven_SFX/mouse-click-1.wav', gainDb: -13.5 },
+    { t: +(tStart + 0.12).toFixed(3), sfx: 'Woven_SFX/fast-whoosh.wav', gainDb: -14.0 },
+    { t: +(tStart + 0.62).toFixed(3), sfx: 'Woven_SFX/swish-whoosh-large.wav', gainDb: -13.5 },
+    { t: +(tStart + 1.10).toFixed(3), sfx: 'Woven_SFX/keyboard-typing-realistic.wav', gainDb: -13.0, maxDur: +(dur - 1.95).toFixed(2) },
+    { t: +(tStart + 1.18).toFixed(3), sfx: 'Woven_SFX/tick-sound.wav', gainDb: -15.0 },
+    { t: +(tStart + dur - 0.54).toFixed(3), sfx: 'Woven_SFX/deep-whoosh.wav', gainDb: -13.5 },
+  ];
+}
+```
+
+---
+
+## 8. Blueprint `createSmoothActStage` (6 Transisi Kamera/Objek/Karakter — `0%` Wipe Glass) + Koreografi Aksi Fisik (`03A` Loupe Scan & `09A` Escalation Handover)
+
+**LARANG KERAS** `glassMullionPan`, `partWipe_` (`COL_W = 44`), maupun *hard clip seam*! Gunakan `createSmoothActStage` dengan **6 Transisi Kamera/Objek/Karakter** yang dirotasi tanpa pengulangan berurutan, dipadu **Non-Mandatory Presenter (`<= 45%` sub-babak)** dan **Rantai Aksi 3-Tahap** (*Approach → Physical Contact → Detail Focus `z = 1.38..1.58`*):
+
+### A. 6 Mode Transisi Sinematik `createSmoothActStage` (`0%` Wipe Glass)
+```js
+export const SMOOTH_TRANSITION_MODES = [
+  'cameraDollyPan',      // 1. Pan horizontal mulus 1920px + motion blur halus antar-ruang
+  'cameraPushThrough',   // 2. Dolly-in menembus dokumen/layar fokus ke ruang adegan berikutnya
+  'cameraCraneDrift',    // 3. Pedestal/crane vertikal mulus tanpa garis potong tajam
+  'objectFolderPass',    // 4. Map berkas/folder foreground soft-bokeh melintas dekat lensa
+  'characterWalkPass',   // 5. Siluet rekan kerja foreground bokeh melintas alami di depan kamera
+  'opticalRackDissolve', // 6. Rack-focus depth-of-field blur optik lembut antar-ruang
+];
+
+// Kontrak pemakaian di build(camG, defs, idx):
+// const stage = createSmoothActStage(camG, defs, '03a_' + idx, [
+//   { t0: 10.05, dur: 0.52, mode: 'cameraPushThrough' }
+// ]);
+// const [act1, act2] = stage.slots.map((s) => s.camInner);
+// Di dalam tick(lt, t): stage.update(lt);
+export function createSmoothActStage(parentG, defs, tagId, transitions = []) {
+  const slots = Array.from({ length: transitions.length + 1 }, () => {
+    const outer = sG({ opacity: '0', display: 'none' }, parentG);
+    const camInner = sG({}, outer);
+    return { outer, camInner };
+  });
+  const fgPassG = sG({ 'pointer-events': 'none', opacity: '0' }, parentG);
+  return {
+    slots,
+    update(lt) {
+      let activeIdx = 0;
+      for (let i = 0; i < transitions.length; i++) {
+        if (lt >= transitions[i].t0) activeIdx = i + 1;
+      }
+      slots.forEach((s, i) => {
+        const trPrev = i > 0 ? transitions[i - 1] : null;
+        const trNext = transitions[i] || null;
+        let op = i === activeIdx ? 1 : 0;
+        let tx = 0, ty = 0, sc = 1;
+        if (trPrev && lt >= trPrev.t0 && lt <= trPrev.t0 + trPrev.dur) {
+          const u = easeInOutCubic((lt - trPrev.t0) / trPrev.dur);
+          op = u;
+          if (trPrev.mode === 'cameraDollyPan') tx = (1 - u) * 1920;
+          else if (trPrev.mode === 'cameraCraneDrift') ty = (1 - u) * 1080;
+          else if (trPrev.mode === 'cameraPushThrough') sc = 0.92 + 0.08 * u;
+        }
+        if (trNext && lt >= trNext.t0 && lt <= trNext.t0 + trNext.dur) {
+          const u = easeInOutCubic((lt - trNext.t0) / trNext.dur);
+          op = 1 - u;
+          if (trNext.mode === 'cameraDollyPan') tx = -u * 1920;
+          else if (trNext.mode === 'cameraCraneDrift') ty = -u * 1080;
+          else if (trNext.mode === 'cameraPushThrough') sc = 1 + 0.18 * u;
+        }
+        s.outer.setAttribute('display', op > 0.002 ? 'block' : 'none');
+        s.outer.setAttribute('opacity', op.toFixed(3));
+        s.outer.setAttribute('transform', `translate(${tx.toFixed(1)}, ${ty.toFixed(1)}) scale(${sc.toFixed(4)})`);
+      });
+    },
+  };
+}
+```
+
+### B. Pola Interaksi Fisik Karakter–Objek (`03A` Loupe Scan) & Antar-Karakter (`09A` Escalation Handover)
+1. **Loupe Document Scan (`03A` — Karakter–Objek):**
+   - Karakter berjalan dari `x = 520` mendekati meja arsip `x = 830` (`walkAmt` penuh via `easeInOutCubic`), mencondongkan badan, lalu **lensa kaca pembesar (`loupeScanG`)** berpindah fisik menyapu setiap tab berkas (`scanTimes = [4.25, 5.22, 6.24, 7.35, 8.46]`, `lx = lerp(...)`, `ly = -42 - Math.sin(uStep * Math.PI) * 14`) sementara kamera *track-in* **`z: 1.18 → 1.46`**.
+2. **Supervisor Escalation Walk-and-Handover (`09A` — Antar-Karakter `220–300px`):**
+   - **DILARANG** dua karakter berdiri kaku berjauhan (`|xA - xB| > 750px`)! Pelapor (`rani2`) berjalan melintasi ruangan dari `x = 540` ke `x = 945` menghampiri meja atasan (`laras` di `x = 1255 → 1220`, jarak alami **`275px`**), **menyerahkan 1 map fisik tunggal (`propR: 'redFolder'` → `bindG` mendarat di atas meja `x = 1100`)**, diikuti anggukan atasan dalam *Medium Two-Shot* (`z = 1.32..1.36`).

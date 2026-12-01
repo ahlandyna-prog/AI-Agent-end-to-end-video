@@ -17,7 +17,7 @@ Seluruh isi paket ini murni berisi **spesifikasi orkestrasi, standar kualitas no
   <tr>
     <td width="33%" valign="top"><a href="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_01_SOGTM_Studio_Portfolio_LD.jpg"><img src="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_01_SOGTM_Studio_Portfolio_LD.jpg" alt="Portofolio Kurikulum L&D (:4173)"></a><br><b><code>04</code> Portofolio Kurikulum L&D (:4173)</b><br>Kelola 35+ Learning Unit (Q1–Q4, status LMS, & ekspor CSV).</td>
     <td width="33%" valign="top"><a href="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_03_SOGTM_3D_Agent_Office_60fps.jpg"><img src="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_03_SOGTM_3D_Agent_Office_60fps.jpg" alt="3D Agent Office 60fps"></a><br><b><code>05</code> 3D Agent Office 60fps</b><br>Monitor real-time 5-Role Film Crew & 7-Subagent DAG.</td>
-    <td width="33%" valign="top"><a href="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_05_Otak_Agent_Obsidian_Knowledge_Graph.jpg"><img src="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_05_Otak_Agent_Obsidian_Knowledge_Graph.jpg" alt="Otak Obsidian Graph & FTS5"></a><br><b><code>06</code> Otak Obsidian Graph & FTS5</b><br>Self-learning 301 simpul & 67 memori teknis (MEM-001..067).</td>
+    <td width="33%" valign="top"><a href="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_05_Otak_Agent_Obsidian_Knowledge_Graph.jpg"><img src="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_05_Otak_Agent_Obsidian_Knowledge_Graph.jpg" alt="Otak Obsidian Graph & FTS5"></a><br><b><code>06</code> Otak Obsidian Graph & FTS5</b><br>Self-learning 301 simpul & 83 memori teknis (MEM-001..083).</td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_06_60fps_Character_Rig_Playground.jpg"><img src="./05_Showcase_Snapshots_And_Style_Samples/01_Feature_Snapshots/Snap_06_60fps_Character_Rig_Playground.jpg" alt="Rig Karakter Parametrik 60fps"></a><br><b><code>07</code> Rig Karakter Parametrik 60fps</b><br>12 tokoh Bezier + 2.5D Head Parallax (0% static masking).</td>
@@ -73,7 +73,7 @@ cd AI-Agent-end-to-end-video
 node setup_sogtm_dev.mjs --start
 ```
 
-- **Otomatis Siap Pakai (`< 60 detik`)**: Menginstal dependensi, mendaftarkan CLI `sogtm-studio`, merakit folder kerja `./SOGTM_Active_Workspace` (`AGENTS.md`, `158` skills, rules, memori `MEM-001..067`, Brand Kit, rig `60fps`, & `Woven_SFX`), membuat `mcp_config.generated.json`, dan membuka **SOGTM Studio Live Editor** di **`http://127.0.0.1:4173`**.
+- **Otomatis Siap Pakai (`< 60 detik`)**: Menginstal dependensi, mendaftarkan CLI `sogtm-studio`, merakit folder kerja `./SOGTM_Active_Workspace` (`AGENTS.md`, `159` skills, rules, memori **`MEM-001..083`**, *Taste/Anti-Slop Trainer*, *7-Gate Director Linter*, Brand Kit, rig karakter `60fps` terbaru, & `Woven_SFX`), membuat `mcp_config.generated.json`, dan membuka **SOGTM Studio Live Editor** di **`http://127.0.0.1:4173`**.
 - **Berjalan `Rp0` Tanpa API Key**: Langsung aktif menggunakan *Edge Neural TTS Bahasa Indonesia* + *Backsound Lokal Rp0*, atau hubungkan opsional ke Gemini/ElevenLabs via `sogtm-studio connect set <gemini|elevenlabs> <KEY>`.
 - 📖 **Panduan lengkap konfigurasi MCP, Windows/Linux, & uji coba pertama**: Lihat [**`INSTALL_AND_SETUP_GUIDE.md`**](./INSTALL_AND_SETUP_GUIDE.md).
 
@@ -97,7 +97,7 @@ SOGTM_Developer_Handover_Pack/
 │   │   ├── animator-motion-engine-memory.md      # 17 Pilar Penganimasian Sinematik 30/60fps, Kamera Tenang, & Audio -14 LUFS
 │   │   ├── illustrator-whimsical-animator.md     # Aturan ilustrasi & rigging vektor
 │   │   └── master-3d-animator-flow-guardrails.md # Guardrail produksi 3D Google Flow 4K
-│   ├── engineering_memory/                 # Basis pengetahuan teknis rekayasa terbaru (MEM-001 s.d. MEM-067) + sogtm_brain.py + Graph HTML
+│   ├── engineering_memory/                 # Basis pengetahuan teknis rekayasa terbaru (MEM-001 s.d. MEM-083) + sogtm_brain.py + Graph HTML
 │   ├── core_51_sogtm_skills/               # 51 Skill Inti yang aktif digunakan oleh /sogtm-orchestrator-learning-video:
 │   │   ├── sogtm-orchestrator-learning-video/    # ★ ENTRY POINT UTAMA (SKILL.md + 9 dokumen spesifikasi di references/)
 │   │   ├── hpl-video-tcuc/                       # Standar Pedagogi Telkom CorpU & Audience Profiling Dirkom Level 1–5
@@ -168,7 +168,7 @@ Agar tim engineering memahami bagaimana standar kualitas SOGTM diterjemahkan men
    - `references/cinematography-shot-angle-movement-bible.md` (Rumus matematika kamera 2D/2.5D).
    - `references/craft-and-style-pillars.md` (24 Template Kinetic Text + 6 Keluarga SFX + Quad-Engine).
    - `references/multi-agent-pipeline.md` (Arsitektur paralelisasi 7 worker pra-produksi s.d. QC).
-4. **`01_Orchestrator_And_Core_Rules/rules/animator-motion-engine-memory.md`** & **`engineering_memory/MEMORY.md`** — Berisi 67 *engineering lessons* hasil uji produksi nyata (misal: anti-floating feet `MEM-063`, proporsi meja 3D Top-Down vs OTS `MEM-060`/`MEM-062`, pencegahan glitch shader Skia `TwoPointConicalGradient`).
+4. **`01_Orchestrator_And_Core_Rules/rules/animator-motion-engine-memory.md`** & **`engineering_memory/MEMORY.md`** — Berisi 83 *engineering lessons* hasil uji produksi nyata (misal: anti-floating feet `MEM-063`, proporsi meja 3D Top-Down vs OTS `MEM-060`/`MEM-062`, pencegahan glitch shader Skia `TwoPointConicalGradient`).
 5. **`03_Studio_Platform_And_Engines/SOGTM_Studio_Development/`** & **`Narrative_2D_Engine_Kit_Latest/`** — Kode sumber runtime utama yang siap diintegrasikan ke arsitektur produk.
 
 ---

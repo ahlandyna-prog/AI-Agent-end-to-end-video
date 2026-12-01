@@ -243,6 +243,7 @@ function drawFullFrontDesk(parent, cx, floorY, w = 490, h = 124, topCol = KK.WOO
 const DIR_EXPR_PRESETS = {
   focused:   { lY:  1.5, lR:   4.8, rY:  0.9, rR:  -5.6, hood: 0.16, happy: 0.00, mMode: 'neutral', mAmt: 0.75 },
   curious:   { lY:  0.8, lR:   3.0, rY: -3.6, rR:  -8.5, hood: 0.00, happy: 0.00, mMode: 'gasp',    mAmt: 0.42 },
+  confused:  { lY:  1.6, lR:  11.5, rY: -3.4, rR:  13.2, hood: 0.34, happy: 0.00, mMode: 'frown',   mAmt: 0.88 },
   impatient: { lY:  1.8, lR:   9.5, rY: -1.4, rR:  -5.5, hood: 0.60, happy: 0.00, mMode: 'frown',   mAmt: 0.90 },
   stressed:  { lY: -1.3, lR: -12.8, rY: -2.0, rR:  14.2, hood: 0.40, happy: 0.00, mMode: 'frown',   mAmt: 0.92 },
   worried:   { lY: -1.4, lR: -11.6, rY: -2.2, rR:  13.2, hood: 0.28, happy: 0.00, mMode: 'frown',   mAmt: 0.85 },
@@ -297,6 +298,7 @@ function mkDirActor(parent, x, y, sc = 0.84, role = 'nadia', facing = 1, opts = 
   if (opts.seated) {
     ch.__isSeated = true;
     if (ch.floorShadow) ch.floorShadow.setAttribute('display', 'none');
+    if (ch.root && ch.root.pelvisBridge) ch.root.pelvisBridge.setAttribute('display', 'none');
     [ch.Lthigh, ch.Rthigh, ch.Lshin, ch.Rshin, ch.Lfoot, ch.Rfoot].forEach((pt) => {
       if (pt && pt.el) pt.el.setAttribute('display', 'none');
     });
@@ -460,72 +462,56 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     ch.Rhand.apply();
   }
 
-  if (ch.__walkEnv > 0.01 && !ch.__isSeated) {
-    const wEnv = clamp01(ch.__walkEnv);
-    const wFreq = (typeof opts.walkFreq === 'number') ? opts.walkFreq : 3.6;
+  if (ch.__walkEnv > 0.005 && !ch.__isSeated) {
+    // Pure LU3 Easy-Ease Alternating Pendulum Walk (ZERO thigh/shin Y detachment, ZERO same-direction leg glitch!)
+    const wEnv = easeInOutCubic(clamp01(ch.__walkEnv));
+    const wFreq = (typeof opts.walkFreq === 'number') ? opts.walkFreq : 5.8;
     const wPhase = (t - stageStartT) * wFreq + ph;
     const sVal = Math.sin(wPhase);
-    const cVal = Math.cos(wPhase);
-    const sLag = Math.sin(wPhase - 0.32);
-
-    const liftL = Math.max(0, sVal);
-    const liftR = Math.max(0, -sVal);
-    const passL = Math.pow(liftL, 1.15);
-    const passR = Math.pow(liftR, 1.15);
-    const stanceL = Math.max(0, -sVal);
-    const stanceR = Math.max(0,  sVal);
+    const sLag = Math.sin(wPhase - 0.28);
 
     if (ch.Lthigh && ch.Rthigh && ch.Lshin && ch.Rshin && ch.Lfoot && ch.Rfoot) {
-      const lTh = (ch.Lthigh.r || -1.8) * (1 - wEnv) + (-1.8 - sVal * 4.5) * wEnv;
-      const rTh = (ch.Rthigh.r ||  1.8) * (1 - wEnv) + ( 1.8 - sVal * 4.5) * wEnv;
-      const lSh = (ch.Lshin.r  ||  1.2) * (1 - wEnv) + ( 1.2 + cVal * 3.2) * wEnv;
-      const rSh = (ch.Rshin.r  || -1.2) * (1 - wEnv) + (-1.2 - cVal * 3.2) * wEnv;
+      const sw = sVal * 16.5 * wEnv;
+      const lTh = lerp(ch.Lthigh.r || -2.0,  sw, wEnv);
+      const rTh = lerp(ch.Rthigh.r ||  2.0, -sw, wEnv);
+      const lSh = lerp(ch.Lshin.r  ||  1.2, Math.max(0, -sw * 0.58), wEnv);
+      const rSh = lerp(ch.Rshin.r  || -1.2, Math.max(0,  sw * 0.58), wEnv);
 
+      // Lock leg joint pivots cleanly into pelvis/knee/ankle (0.0px vertical tear between torso & trousers!)
       ch.Lthigh.ty = -192; ch.Rthigh.ty = -192;
       ch.Lshin.ty  = 86;   ch.Rshin.ty  = 86;
       ch.Lfoot.ty  = 84;   ch.Rfoot.ty  = 84;
-
-      const stanceDepthL = stanceL * (cVal * 3.5);
-      const stanceDepthR = stanceR * (-cVal * 3.5);
-
-      ch.Lthigh.y = (-passL * 10.5 + stanceDepthL * 0.4) * wEnv;
-      ch.Rthigh.y = (-passR * 10.5 + stanceDepthR * 0.4) * wEnv;
-      ch.Lshin.y  = (-passL * 23.5 + stanceDepthL * 1.1) * wEnv;
-      ch.Rshin.y  = (-passR * 23.5 + stanceDepthR * 1.1) * wEnv;
-      ch.Lfoot.y  = (-passL * 11.0 + stanceDepthL * 0.8) * wEnv;
-      ch.Rfoot.y  = (-passR * 11.0 + stanceDepthR * 0.8) * wEnv;
-
-      ch.Lfoot.sy = 1.0 - (passL * 0.16 + Math.max(0,  cVal) * stanceL * 0.08) * wEnv;
-      ch.Rfoot.sy = 1.0 - (passR * 0.16 + Math.max(0, -cVal) * stanceR * 0.08) * wEnv;
+      ch.Lthigh.y  = 0;    ch.Rthigh.y  = 0;
+      ch.Lshin.y   = 0;    ch.Rshin.y   = 0;
+      ch.Lfoot.y   = 0;    ch.Rfoot.y   = 0;
+      ch.Lfoot.sy  = 1.0;  ch.Rfoot.sy  = 1.0;
 
       ch.Lthigh.r = lTh; ch.Lthigh.apply();
       ch.Rthigh.r = rTh; ch.Rthigh.apply();
       ch.Lshin.r  = lSh; ch.Lshin.apply();
       ch.Rshin.r  = rSh; ch.Rshin.apply();
-      ch.Lfoot.r  = -(lTh + lSh) * 0.36 + cVal * 6.0 * wEnv; ch.Lfoot.apply();
-      ch.Rfoot.r  = -(rTh + rSh) * 0.36 - cVal * 6.0 * wEnv; ch.Rfoot.apply();
+      ch.Lfoot.r  = -(lTh + lSh) * 0.34; ch.Lfoot.apply();
+      ch.Rfoot.r  = -(rTh + rSh) * 0.34; ch.Rfoot.apply();
     }
     if (ch.root) {
-      const bounceY = (-Math.abs(sVal) * 7.6 + Math.cos(wPhase * 2.0) * 2.2) * wEnv;
-      const shiftX  = -sVal * 4.4 * wEnv;
+      const bounceY = -Math.abs(sVal) * 5.2 * wEnv;
       ch.root.y = (ch.root.y || 0) + bounceY;
-      ch.root.x = (ch.root.x || 0) + shiftX;
       ch.root.apply();
     }
     if (ch.torso) {
-      ch.torso.r = (ch.torso.r || 0) + (1.2 + sVal * 2.6) * wEnv;
+      ch.torso.r = (ch.torso.r || 0) + sVal * 1.8 * wEnv;
       ch.torso.apply();
     }
     if (ch.head) {
-      ch.head.r = (ch.head.r || 0) - sLag * 1.8 * wEnv;
+      ch.head.r = (ch.head.r || 0) - sLag * 1.4 * wEnv;
       ch.head.apply();
     }
     if (opts.walkCounterArmL && ch.Larm && ch.Lfore && ch.Lhand) {
       const cArm0  = opts.counterArmBase  !== undefined ? opts.counterArmBase  : 17.5;
-      const cFore0 = opts.counterForeBase !== undefined ? opts.counterForeBase : -18.0;
-      ch.Larm.r  = cArm0  - sVal * 13.5 * wEnv;
-      ch.Lfore.r = cFore0 + sLag * 14.5 * wEnv;
-      ch.Lhand.r = -3.0   + sLag *  9.0 * wEnv;
+      const cFore0 = opts.counterForeBase !== undefined ? opts.counterForeBase : -14.0;
+      ch.Larm.r  = cArm0  - sVal * 11.5 * wEnv;
+      ch.Lfore.r = cFore0 + sLag * 12.0 * wEnv;
+      ch.Lhand.r = -2.5   + sLag *  7.0 * wEnv;
       ch.Larm.apply();
       ch.Lfore.apply();
       ch.Lhand.apply();
@@ -742,15 +728,13 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
   PA('M -38 -28 Q 0 -46 38 -28', 'none', phoneRingWave1a, { 'data-keep-facial-detail': '1', stroke: '#FFD166', 'stroke-width': '2.5', 'stroke-linecap': 'round' });
   PA('M -48 -38 Q 0 -60 48 -38', 'none', phoneRingWave1a, { 'data-keep-facial-detail': '1', stroke: '#FF6B8B', 'stroke-width': '2.2', 'stroke-linecap': 'round' });
 
-  // White Comic Speech Bubble Above Technician (Pops at lt = 3.58s when VO says "Antrean keluhan tidak pernah habis, kami butuh dukungan.")
+  // White Comic Speech Bubble Above Technician — Direct Dialog Only (Item #35: ZERO category tag badge!)
   const quoteBanner1a = G({ transform: 'translate(615, 310)', opacity: '0', 'data-self-tf': '1' }, actStudio1a);
   R(-282, -46, 564, 92, 'rgba(8, 16, 36, 0.34)', 24, quoteBanner1a, { transform: 'translate(6, 8)' });
   R(-282, -46, 564, 92, '#FFFFFF', 24, quoteBanner1a);
   PA('M 64 44 L 106 88 L 116 44 Z', '#FFFFFF', quoteBanner1a);
-  R(-264, -34, 184, 24, '#6E1433', 12, quoteBanner1a);
-  TX(-172, -17, 'KELUHAN UMUM FUNGSI', 11.5, '#FFD166', quoteBanner1a, { weight: 700 });
-  TX(0, 10, '"Antrean keluhan tidak pernah habis,', 16, '#15254E', quoteBanner1a, { weight: 700 });
-  TX(0, 32, 'kami butuh dukungan!"', 16, '#6E1433', quoteBanner1a, { weight: 700 });
+  TX(0, -7, '"Antrean keluhan tidak pernah habis,', 18, '#15254E', quoteBanner1a, { weight: 700 });
+  TX(0, 21, 'kami butuh dukungan!"', 18, '#6E1433', quoteBanner1a, { weight: 700 });
 
   const nadia1a = mkDirActor(actStudio1a, 395, 808, 0.86, 'nadia', 1, {
     architect: true,
@@ -778,7 +762,7 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     titleSize: 26.5,
     highlights: ['Fungsi', 'Lain', 'Belum', 'Bisa', 'Masih', 'Kabur'],
     tIn: 10.95,
-    tOut: 15.35
+    tOut: 13.40
   }, S);
 
   // Left Office Room: RUANG FUNGSI PEMOHON (x = 95..915)
@@ -787,19 +771,18 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
   R(125, 186, 760, 44, '#15254E', 14, leftRoom1b);
   TX(505, 214, '1. FUNGSI PEMOHON • MENYAMPAIKAN KELUHAN UMUM', 14.5, '#5CE1E6', leftRoom1b, { weight: 700 });
 
-  // Vague Request Summary Card in Left Room (pops at 7.50s)
+  // Vague Request Speech Bubble & Office Props in Left Room (pops at 7.61s — direct dialog, clean visual!)
   const vagueCard1b = G({ transform: 'translate(505, 368)', opacity: '0', 'data-self-tf': '1' }, leftRoom1b);
-  R(-335, -104, 670, 208, '#172E5C', 18, vagueCard1b, { 'data-keep-facial-detail': '1', stroke: '#FF6B8B', 'stroke-width': '2.2' });
-  CI(-245, -18, 42, '#6E1433', vagueCard1b);
-  drawClearIcon(vagueCard1b, 'split_docs', -245, -18, 1.05, '#FFD166');
-  TX(38, -52, 'PESAN KELUHAN YANG DIKIRIM KE FUNGSI LAIN:', 13, '#FF9EBB', vagueCard1b, { weight: 700 });
-  R(-172, -32, 476, 64, '#0D1C3B', 12, vagueCard1b);
-  TX(66, -4, '"Antrean keluhan tidak pernah habis,', 15.5, '#FFFFFF', vagueCard1b, { weight: 700 });
-  TX(66, 20, 'kami butuh dukungan segera!"', 15.5, '#FFD166', vagueCard1b, { weight: 700 });
-  R(-172, 46, 476, 40, '#6E1433', 20, vagueCard1b);
-  TX(66, 71, 'Hanya Keluhan Umum • Tanpa Rincian Spesifik ✕', 14, '#FFD6E0', vagueCard1b, { weight: 700 });
+  PA('M -310 -96 L 310 -96 Q 332 -96 332 -74 L 332 72 Q 332 94 310 94 L -120 94 L -165 130 L -158 94 L -310 94 Q -332 94 -332 72 L -332 -74 Q -332 -96 -310 -96 Z', '#172E5C', vagueCard1b, { 'data-keep-facial-detail': '1', stroke: '#FF6B8B', 'stroke-width': '2.2' });
+  CI(-245, -14, 42, '#6E1433', vagueCard1b);
+  drawClearIcon(vagueCard1b, 'split_docs', -245, -14, 1.05, '#FFD166');
+  R(-172, -52, 466, 76, '#0D1C3B', 12, vagueCard1b);
+  TX(60, -21, '"Antrean penuh, butuh', 17, '#FFFFFF', vagueCard1b, { weight: 700 });
+  TX(60, 7, 'dukungan segera!"', 17, '#FFD166', vagueCard1b, { weight: 700 });
+  R(-172, 40, 466, 36, '#6E1433', 18, vagueCard1b);
+  TX(60, 63, 'Tanpa Rincian Spesifik ✕', 14, '#FFD6E0', vagueCard1b, { weight: 700 });
 
-  // Seated Office Function Sender Damar & Desk in Left Room (Corporate Office Shirt + ID Lanyard, no helmet!)
+  // Seated Office Function Sender Damar & Desk + Office Props in Left Room
   const underLeftDesk1b = G({}, leftRoom1b);
   const sender1b = mkDirActor(underLeftDesk1b, 315, 764, 0.68, 'teknisi', 1, {
     seated: true,
@@ -807,16 +790,21 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     officeLanyard: true
   });
   drawFullFrontDesk(leftRoom1b, 335, 808, 250, 112, KK.WOOD_WARM, '#132A54');
+  // Physical Desk Props: Ringing Office Phone + Stacked Memos + Steaming Mug
+  PA('M 238 670 Q 252 658 266 670 L 266 682 L 238 682 Z', '#FF6B8B', leftRoom1b);
+  PA('M 234 656 Q 252 646 270 656', 'none', leftRoom1b, { stroke: '#FFD166', 'stroke-width': '2.4', 'stroke-linecap': 'round' });
+  R(398, 668, 42, 14, '#EBF3F5', 3, leftRoom1b);
+  PA('M 404 662 L 434 662 L 434 668 L 404 668 Z', '#FFD166', leftRoom1b);
 
   const pill1CU = G({ transform: 'translate(655, 738)', opacity: '0', 'data-self-tf': '1' }, leftRoom1b);
-  R(-195, -26, 390, 52, '#15254E', 18, pill1CU);
-  TX(0, 6, 'Sering Terdengar dari Suatu Fungsi', 14, '#5CE1E6', pill1CU, { weight: 700 });
+  R(-165, -24, 330, 48, '#15254E', 18, pill1CU);
+  TX(0, 6, 'Keluhan Umum Fungsi', 14, '#5CE1E6', pill1CU, { weight: 700 });
 
   // Right Office Room: RUANG FUNGSI LAIN / PENERIMA (x = 1005..1825)
   const rightRoom1b = G({}, actChartCU);
   R(1005, 164, 820, 644, '#131F42', 22, rightRoom1b, { 'data-keep-facial-detail': '1', stroke: '#FF6B8B', 'stroke-width': '2' });
   R(1035, 186, 760, 44, '#4A1530', 14, rightRoom1b);
-  TX(1415, 214, '2. FUNGSI LAIN • BELUM BISA MENINDAKLANJUTI (MASIH KABUR)', 14.5, '#FFD166', rightRoom1b, { weight: 700 });
+  TX(1415, 214, '2. FUNGSI LAIN • MASIH KABUR', 14.5, '#FFD166', rightRoom1b, { weight: 700 });
 
   // Center Architectural Glass Partition & Pass-Through Tray (x = 960, rendered above both rooms!)
   const glassWall1b = G({}, actChartCU);
@@ -830,7 +818,7 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
 
   // 4 Unanswered Questions Floating Above Receiving Function Desk (11.00..13.80s)
   const missingBoxG = G({ transform: 'translate(1415, 368)' }, rightRoom1b);
-  R(-345, -104, 690, 208, '#0D1B3A', 18, missingBoxG);
+  PA('M -330 -104 L 330 -104 Q 345 -104 345 -89 L 345 89 Q 345 104 330 104 L -330 104 Q -345 104 -345 89 L -345 -89 Q -345 -104 -330 -104 Z', '#0D1B3A', missingBoxG);
   const bpGridPath1b = PA(
     'M -320 -82 L 320 -82 L 320 42 L -320 42 Z M 0 -82 L 0 42 M -320 -20 L 320 -20',
     'none',
@@ -838,26 +826,35 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     { 'data-keep-facial-detail': '1', stroke: '#5CE1E6', 'stroke-width': '3.2', 'stroke-linecap': 'round', 'stroke-dasharray': '0 1800' }
   );
   const missingDetailsG = G({ opacity: '0' }, missingBoxG);
-  TX(-160, -44, '1. Dukungan Apa? → Belum Jelas ?', 13.8, '#FF9EBB', missingDetailsG, { weight: 700 });
-  TX(160,  -44, '2. Tujuan Apa? → Masih Kabur ?',   13.8, '#FF9EBB', missingDetailsG, { weight: 700 });
-  TX(-160, 18,  '3. Kapan Perlu? → Tanpa Tenggat ?', 13.8, '#FFD166', missingDetailsG, { weight: 700 });
-  TX(160,  18,  '4. Ukurannya? → 0% Indikator ?',    13.8, '#FFD166', missingDetailsG, { weight: 700 });
+  TX(-160, -44, '1. Apa Dukungannya? ?', 14, '#FF9EBB', missingDetailsG, { weight: 700 });
+  TX(160,  -44, '2. Apa Tujuannya? ?',   14, '#FF9EBB', missingDetailsG, { weight: 700 });
+  TX(-160, 18,  '3. Kapan Tenggat? ?',   14, '#FFD166', missingDetailsG, { weight: 700 });
+  TX(160,  18,  '4. Apa Ukurannya? ?',   14, '#FFD166', missingDetailsG, { weight: 700 });
 
   const missingBannerG = G({ opacity: '0' }, missingBoxG);
-  R(-285, 54, 570, 40, '#6E1433', 20, missingBannerG);
-  TX(0, 79, 'KEBUTUHAN MASIH KABUR • TINDAK LANJUT TERTUNDA ✕', 14, '#FFD166', missingBannerG, { weight: 700 });
+  R(-245, 54, 490, 38, '#6E1433', 19, missingBannerG);
+  TX(0, 78, 'TINDAK LANJUT TERTUNDA ✕', 14, '#FFD166', missingBannerG, { weight: 700 });
 
-  // Seated Receiving Specialist (`raka`) Looking Confused at His Desk in Right Room
+  // Seated Receiving Specialist (`raka`) + Desk Monitor with "?" Alert + Floating Confused "?" Manpu in Right Room
   const underRightDesk1b = G({}, rightRoom1b);
   const receiver1b = mkDirActor(underRightDesk1b, 1595, 764, 0.68, 'raka', -1, { seated: true, architect: true });
   drawFullFrontDesk(rightRoom1b, 1575, 808, 250, 112, KK.WOOD_WARM, '#162850');
+  R(1466, 636, 62, 44, '#0D1E3D', 6, rightRoom1b, { stroke: '#FFD166', 'stroke-width': '1.8' });
+  PA('M 1488 680 L 1506 680 L 1502 686 L 1492 686 Z', '#2796A3', rightRoom1b);
+  TX(1497, 665, '?', 18, '#FFD166', rightRoom1b, { weight: 700 });
+  const confusedManpu1b = G({ transform: 'translate(1674, 536)', opacity: '0' }, rightRoom1b);
+  CI(0, 0, 24, '#6E1433', confusedManpu1b, { 'data-keep-facial-detail': '1', stroke: '#FFD166', 'stroke-width': '2.4' });
+  TX(0, 9, '?', 26, '#FFD166', confusedManpu1b, { weight: 700 });
+  const confusedManpuSmall1b = G({ transform: 'translate(1522, 548)', opacity: '0' }, rightRoom1b);
+  CI(0, 0, 16, '#4A1530', confusedManpuSmall1b, { 'data-keep-facial-detail': '1', stroke: '#FF9EBB', 'stroke-width': '2.0' });
+  TX(0, 6, '?', 18, '#FF9EBB', confusedManpuSmall1b, { weight: 700 });
 
   const pill3CU = G({ transform: 'translate(1245, 738)', opacity: '0', 'data-self-tf': '1' }, rightRoom1b);
-  R(-205, -26, 410, 52, '#178F68', 18, pill3CU);
-  TX(0, 6, 'Wajib Diubah Jadi Rumusan Spesifik ✓', 14, '#FFD166', pill3CU, { weight: 700 });
+  R(-175, -24, 350, 48, '#178F68', 18, pill3CU);
+  TX(0, 6, 'Perlu Rumusan Spesifik ✓', 14, '#FFD166', pill3CU, { weight: 700 });
 
   // =========================================================================
-  // ACT 1C (15.90..24.267s): CHARACTER SCENE -> CAMERA ZOOM TO 4 LANGKAH -> MOTION MORPH INTO PERNYATAAN KEBUTUHAN SPESIFIK!
+  // ACT 1C (16.45..24.267s): STRICT LEFT-TO-RIGHT 1 -> 2 -> 3 -> 4 PROGRESSION -> MORPH INTO 1-4 CHECKLIST SHEET!
   // =========================================================================
   const actRoadmap1c = G({ opacity: '0' }, st.hero);
   drawAppleKeynoteText(st.ui, 960, 108, {
@@ -865,49 +862,54 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     title: 'Empat Langkah Mengubah Keluhan Menjadi Kebutuhan Spesifik',
     titleSize: 27,
     highlights: ['Empat', 'Langkah', 'Kebutuhan', 'Spesifik'],
-    tIn: 17.20,
-    tOut: 21.80
+    tIn: 17.30,
+    tOut: 21.85
   }, S);
 
   const morphCenter1c = G({ transform: 'translate(960, 474)' }, actRoadmap1c);
-  const morphOuterFrame = R(-475, -258, 950, 516, '#0D2145', 24, morphCenter1c);
-  const morphInnerFrame = R(-457, -240, 914, 480, '#132E5C', 18, morphCenter1c);
+  const morphOuterFrame = R(-520, -248, 1040, 496, '#0D2145', 24, morphCenter1c);
+  const morphInnerFrame = R(-502, -230, 1004, 460, '#132E5C', 18, morphCenter1c);
 
-  const threadPath1c = PA('M -85 -106 L 85 -106 M 215 -24 L 215 32 M 85 114 L -85 114', 'none', morphCenter1c, {
-    'data-keep-facial-detail': '1', stroke: '#FFD166', 'stroke-width': '4.0', 'stroke-linecap': 'round', 'stroke-dasharray': '0 450'
+  // Strict Left-to-Right Directional Arrows strictly connecting 01 -> 02 -> 03 -> 04 (Item #37: ZERO reversed order!)
+  const arrowConns1c = [-240, 0, 240].map((ax, idx) => {
+    const ag = G({ transform: `translate(${ax}, 0)`, opacity: '0' }, morphCenter1c);
+    LN('M -20 0 L 14 0', '#FFD166', 4.2, ag, { 'data-keep-facial-detail': '1', 'stroke-linecap': 'round' });
+    PA('M 8 -9 L 22 0 L 8 9 Z', '#FFD166', ag);
+    return { ag, t0: 18.08 + idx * 0.44 };
   });
 
-  const onePageHdrG = G({ transform: 'translate(0, -194)', opacity: '0', 'data-self-tf': '1' }, morphCenter1c);
+  const onePageHdrG = G({ transform: 'translate(0, -184)', opacity: '0', 'data-self-tf': '1' }, morphCenter1c);
   R(-305, -23, 610, 46, '#15254E', 14, onePageHdrG);
   const morphEmblemWrap = G({ transform: 'translate(-270, 0) scale(0.24)' }, onePageHdrG);
   const morphShapeEl = PA(kkPtsToPath(KK_MORPH_SHAPES.compass), '#5CE1E6', morphEmblemWrap);
   TX(12, 6, 'PERNYATAAN KEBUTUHAN SPESIFIK • SIAP DITINJAU ATASAN', 14.5, '#FFD166', onePageHdrG, { weight: 700 });
 
+  // Strict 1 -> 2 -> 3 -> 4 left-to-right cards morphing smoothly into sequential top-to-bottom 1 -> 2 -> 3 -> 4 list!
   const pinSteps = [
-    { x: -215, y: -106, tx: -170, ty: -64, n: '01', t0: 17.80, col: '#5CE1E6', ic: 'customer_happy', lbl: '1. Gali Percakapan',    mN: '1', mCol: '#1B6CA8', mIcCol: '#5CE1E6', mIc: 'customer_happy', mLbl: 'Gali Lewat Percakapan' },
-    { x:  215, y: -106, tx:  170, ty: -64, n: '02', t0: 18.11, col: '#2ED598', ic: 'radar_eye',      lbl: '2. Pilah Gejala & Isu', mN: '2', mCol: '#147A63', mIcCol: '#2ED598', mIc: 'radar_eye',      mLbl: 'Pilah Gejala & Akar Isu' },
-    { x: -215, y:  114, tx: -170, ty:  44, n: '03', t0: 18.60, col: '#FFD166', ic: 'workflow_3step', lbl: '3. Tulis Kerangka Baku', mN: '3', mCol: '#8C5A1B', mIcCol: '#FFD166', mIc: 'workflow_3step', mLbl: 'Tulis Kerangka Baku 80%' },
-    { x:  215, y:  114, tx:  170, ty:  44, n: '04', t0: 19.11, col: '#5CE1E6', ic: 'scope_shield',   lbl: '4. Periksa & Tinjauan', mN: '4', mCol: '#147A63', mIcCol: '#2ED598', mIc: 'scope_shield',   mLbl: 'Checklist & Tinjau Atasan' }
+    { x: -360, y: 0, tx: 0, ty: -108, n: '01', t0: 17.80, col: '#5CE1E6', ic: 'customer_happy', lbl: '1. Gali Percakapan',    mN: '1', mCol: '#1B6CA8', mIcCol: '#5CE1E6', mIc: 'customer_happy', mLbl: 'Gali Lewat Percakapan' },
+    { x: -120, y: 0, tx: 0, ty: -36,  n: '02', t0: 18.22, col: '#2ED598', ic: 'radar_eye',      lbl: '2. Pilah Gejala & Isu', mN: '2', mCol: '#147A63', mIcCol: '#2ED598', mIc: 'radar_eye',      mLbl: 'Pilah Gejala & Akar Isu' },
+    { x:  120, y: 0, tx: 0, ty:  36,  n: '03', t0: 18.66, col: '#FFD166', ic: 'workflow_3step', lbl: '3. Tulis Kerangka Baku', mN: '3', mCol: '#8C5A1B', mIcCol: '#FFD166', mIc: 'workflow_3step', mLbl: 'Tulis Kerangka Baku 80%' },
+    { x:  360, y: 0, tx: 0, ty:  108, n: '04', t0: 19.11, col: '#5CE1E6', ic: 'scope_shield',   lbl: '4. Periksa & Tinjauan', mN: '4', mCol: '#147A63', mIcCol: '#2ED598', mIc: 'scope_shield',   mLbl: 'Checklist & Tinjau Atasan' }
   ].map((ps) => {
-    const pg = G({ transform: `translate(${ps.x}, ${ps.y})`, opacity: '0.36', 'data-self-tf': '1' }, morphCenter1c);
-    const cardRect = R(-145, -82, 290, 164, '#0B1B3B', 18, pg);
-    const leftStripe = R(-158, -36, 10, 72, ps.mCol, 5, pg, { opacity: '0' });
-    const pinDot = CI(0, -82, 7, '#FF6B8B', pg);
-    const badgeG = G({ transform: 'translate(-102, -54)' }, pg);
-    R(-21, -12, 42, 24, ps.col, 8, badgeG);
-    TX(0, 5, ps.n, 13, '#0B1B3B', badgeG, { weight: 700 });
-    const icOldG = G({ transform: 'translate(0, -14)' }, pg);
-    CI(0, 0, 27, '#14305E', icOldG);
-    drawClearIcon(icOldG, ps.ic, 0, 0, 0.76, ps.col);
-    const icNewG = G({ transform: 'translate(-128, 0) scale(0.50)', opacity: '0' }, pg);
+    const pg = G({ transform: `translate(${ps.x}, ${ps.y})`, opacity: '0.25', 'data-self-tf': '1' }, morphCenter1c);
+    const cardRect = R(-96, -106, 192, 212, '#0B1B3B', 18, pg);
+    const leftStripe = R(-288, -26, 10, 52, ps.mCol, 5, pg, { opacity: '0' });
+    const pinDot = CI(0, -106, 7, ps.col, pg);
+    const badgeG = G({ transform: 'translate(0, -72)' }, pg);
+    R(-26, -13, 52, 26, ps.col, 10, badgeG);
+    TX(0, 5, ps.n, 14, '#0B1B3B', badgeG, { weight: 700 });
+    const icOldG = G({ transform: 'translate(0, -12)' }, pg);
+    CI(0, 0, 30, '#14305E', icOldG);
+    drawClearIcon(icOldG, ps.ic, 0, 0, 0.82, ps.col);
+    const icNewG = G({ transform: 'translate(-246, 0) scale(0.46)', opacity: '0' }, pg);
     CI(0, 0, 27, '#14305E', icNewG);
     drawClearIcon(icNewG, ps.mIc, 0, 0, 0.76, ps.mIcCol);
-    const lblWrapG = G({ transform: 'translate(0, 48)' }, pg);
-    const lblEl = TX(0, 0, ps.lbl, 15.5, '#FFFFFF', lblWrapG, { weight: 700 });
+    const lblWrapG = G({ transform: 'translate(0, 58)' }, pg);
+    const lblEl = TX(0, 0, ps.lbl, 14.2, '#FFFFFF', lblWrapG, { weight: 700 });
     return { ps, pg, cardRect, leftStripe, pinDot, badgeG, icOldG, icNewG, lblWrapG, lblEl };
   });
 
-  const onePageSeal = G({ transform: 'translate(0, 174)', opacity: '0', 'data-self-tf': '1' }, morphCenter1c);
+  const onePageSeal = G({ transform: 'translate(0, 178)', opacity: '0', 'data-self-tf': '1' }, morphCenter1c);
   R(-235, -24, 470, 48, '#178F68', 24, onePageSeal);
   TX(0, 7, 'Rumusan Spesifik • Siap Ditinjau Atasan ✓', 15.5, '#FFD166', onePageSeal, { weight: 700 });
 
@@ -918,7 +920,7 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
   ANIM((t) => {
     const lt = Math.max(0, t - S);
     const uTo1b = easeInOutCubic(clamp01((lt - 7.12) / 0.52));
-    const uTo1c = easeInOutCubic(clamp01((lt - 15.90) / 0.52));
+    const uTo1c = easeInOutCubic(clamp01((lt - 16.45) / 0.52));
     const op1a = smoothUnderOp(Math.max(uTo1b, uTo1c));
     const op1b = clamp01(uTo1b * smoothUnderOp(uTo1c));
     const op1c = uTo1c;
@@ -985,10 +987,13 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     }
 
     if (op1b > 0.004) {
+      // Item #36: Smooth camera focus push-in to right-side confused character (13.30..16.85s)!
       applyActCam(actChartCU, [
-        [7.12,  945, 512, 0.99],
-        [10.80, 960, 508, 1.00],
-        [15.85, 975, 504, 1.02]
+        [7.12,   945, 512, 1.00],
+        [10.80,  960, 508, 1.00],
+        [13.20,  995, 510, 1.02],
+        [14.55, 1435, 558, 1.40],
+        [16.95, 1475, 578, 1.46]
       ], lt);
 
       popCardUniform(vagueCard1b, 505, 368, lt, 7.61, 0.42, 0.0);
@@ -1005,70 +1010,82 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
       missingBannerG.setAttribute('opacity', easeOutCubic(clamp01((lt - 13.57) / 0.38)).toFixed(3));
       popCardUniform(pill3CU, 1245, 738, lt, 14.57, 0.38, 0.0);
 
+      // Animated "?" manpu bubbles around confused right-side character
+      const uManpu1b = easeOutCubic(clamp01((lt - 11.20) / 0.42));
+      const bobM1b = Math.sin(lt * 3.4) * 5.0;
+      confusedManpu1b.setAttribute('opacity', uManpu1b.toFixed(3));
+      confusedManpu1b.setAttribute('transform', `translate(1674, ${(536 + bobM1b).toFixed(2)}) scale(${lerp(0.65, 1.0, uManpu1b).toFixed(3)})`);
+      const uManpu2b = easeOutCubic(clamp01((lt - 13.45) / 0.40));
+      confusedManpuSmall1b.setAttribute('opacity', uManpu2b.toFixed(3));
+      confusedManpuSmall1b.setAttribute('transform', `translate(1522, ${(548 - bobM1b * 0.8).toFixed(2)}) scale(${lerp(0.65, 1.0, uManpu2b).toFixed(3)})`);
+
       actDirChar(sender1b, t, S, [
         { t: S + 7.2, dur: 0,    pose: 'presentRight' },
         { t: S + 8.5, dur: 0.95, pose: 'pointR' }
       ], 'complain', { posture: 'leanIn' });
 
+      const swRec1b = clamp01((lt - 12.6) / 0.65) * 0.86;
       actDirChar(receiver1b, t, S, [
         { t: S + 7.2,  dur: 0,    pose: 'ponderChin' },
         { t: S + 11.0, dur: 0.95, pose: 'confused' },
-        { t: S + 13.2, dur: 0.95, pose: 'shrugQuestion' }
+        { t: S + 13.5, dur: 0.95, pose: 'shrugQuestion' }
       ], [
         { t: S + 7.2,  expr: 'curious' },
         { t: S + 11.0, dur: 0.65, expr: 'confused' }
-      ], { manpu: lt >= 11.0 ? '?' : null, posture: 'slump' });
+      ], { sweat: swRec1b, posture: 'slump' });
     }
 
     if (op1c > 0.004) {
       const camKfs1c = [
-        [15.90, 960, 514, 1.00],
-        [17.30, 960, 510, 1.02],
-        [18.50, 960, 474, 1.28],
-        [23.35, 960, 474, 1.28],
-        [24.26, 960, 430, 1.16]
+        [16.45, 960, 514, 1.00],
+        [17.45, 960, 502, 1.04],
+        [18.55, 960, 474, 1.20],
+        [23.35, 960, 474, 1.22],
+        [24.26, 960, 434, 1.14]
       ];
       applyActCam(actRoadmap1c, camKfs1c, lt);
       const curCam1c = evalActCam(camKfs1c, lt);
       const tiltFade1c = 1.0 - easeInOutCubic(clamp01((lt - 23.55) / 0.55));
       morphCenter1c.setAttribute('opacity', tiltFade1c.toFixed(3));
 
-      const zoomOutShift1c = clamp01((curCam1c.z - 1.05) / 0.22) * 250;
-      const charEdgeOp1c = clamp01(1.0 - (curCam1c.z - 1.07) / 0.13);
+      const zoomOutShift1c = clamp01((curCam1c.z - 1.05) / 0.16) * 250;
+      const charEdgeOp1c = clamp01(1.0 - (curCam1c.z - 1.06) / 0.11);
 
       const morphU = easeInOutCubic(clamp01((lt - 20.32) / 0.92));
 
-      const threadInU = easeInOutCubic(clamp01((lt - 17.60) / 1.80));
-      const threadOutU = clamp01(1.0 - morphU * 2.8);
-      threadPath1c.setAttribute('stroke-dasharray', (420 * threadInU * threadOutU).toFixed(2) + ' 460');
-      threadPath1c.setAttribute('opacity', (threadInU > 0.01 && threadOutU > 0.01) ? threadOutU.toFixed(3) : '0');
+      // Strict Left-to-Right Arrows (01 -> 02 -> 03 -> 04), fading out cleanly during morph
+      const arrowOutU = clamp01(1.0 - morphU * 3.0);
+      arrowConns1c.forEach(({ ag, t0 }) => {
+        const aIn = easeOutCubic(clamp01((lt - t0) / 0.30));
+        ag.setAttribute('opacity', (aIn * arrowOutU).toFixed(3));
+      });
 
       pinSteps.forEach(({ ps, pg, cardRect, leftStripe, pinDot, badgeG, icOldG, icNewG, lblWrapG, lblEl }) => {
         if (morphU <= 0.001) {
-          popCardUniform(pg, ps.x, ps.y, lt, ps.t0, 0.38, 0.36);
-          cardRect.setAttribute('x', '-145');
-          cardRect.setAttribute('y', '-82');
-          cardRect.setAttribute('width', '290');
-          cardRect.setAttribute('height', '164');
+          popCardUniform(pg, ps.x, ps.y, lt, ps.t0, 0.38, 0.25);
+          cardRect.setAttribute('x', '-96');
+          cardRect.setAttribute('y', '-106');
+          cardRect.setAttribute('width', '192');
+          cardRect.setAttribute('height', '212');
           cardRect.setAttribute('rx', '18');
           cardRect.setAttribute('fill', '#0B1B3B');
           leftStripe.setAttribute('opacity', '0');
           pinDot.setAttribute('opacity', '1');
           badgeG.setAttribute('opacity', '1');
-          badgeG.setAttribute('transform', 'translate(-102, -54)');
+          badgeG.setAttribute('transform', 'translate(0, -72)');
           icOldG.setAttribute('opacity', '1');
-          icOldG.setAttribute('transform', 'translate(0, -14) scale(1)');
+          icOldG.setAttribute('transform', 'translate(0, -12) scale(1)');
           icNewG.setAttribute('opacity', '0');
           lblWrapG.setAttribute('opacity', '1');
-          lblWrapG.setAttribute('transform', 'translate(0, 48)');
+          lblWrapG.setAttribute('transform', 'translate(0, 58)');
           lblEl.setAttribute('fill', '#FFFFFF');
+          lblEl.setAttribute('font-size', '14.2');
           lblEl.textContent = ps.lbl;
         } else {
-          const oldContentOp = 1.0 - easeInOutCubic(clamp01(morphU / 0.16));
-          const uH = easeInOutCubic(clamp01((morphU - 0.14) / 0.17));
-          const uMoveY = easeInOutCubic(clamp01((morphU - 0.14) / 0.17));
-          const uMoveX = easeInOutCubic(clamp01((morphU - 0.24) / 0.20));
-          const newContentOp = easeOutCubic(clamp01((morphU - 0.38) / 0.48));
+          const oldContentOp = 1.0 - easeInOutCubic(clamp01(morphU / 0.18));
+          const uMoveX = easeInOutCubic(clamp01((morphU - 0.12) / 0.28));
+          const uMoveY = easeInOutCubic(clamp01((morphU - 0.16) / 0.30));
+          const newContentOp = easeOutCubic(clamp01((morphU - 0.38) / 0.46));
 
           const mx = lerp(ps.x, ps.tx, uMoveX);
           const my = lerp(ps.y, ps.ty, uMoveY);
@@ -1076,14 +1093,14 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
           pg.setAttribute('opacity', '1');
           pg.setAttribute('transform', `translate(${mx.toFixed(2)}, ${my.toFixed(2)})`);
 
-          const cw = lerp(290, 324, uMoveX);
-          const ch = lerp(164, 78, uH);
+          const cw = lerp(192, 592, uMoveX);
+          const ch = lerp(212, 60, uMoveY);
           const colU = easeInOutCubic(clamp01((morphU - 0.14) / 0.42));
           cardRect.setAttribute('x', (-cw / 2).toFixed(2));
           cardRect.setAttribute('y', (-ch / 2).toFixed(2));
           cardRect.setAttribute('width', cw.toFixed(2));
           cardRect.setAttribute('height', ch.toFixed(2));
-          cardRect.setAttribute('rx', lerp(18, 12, uH).toFixed(1));
+          cardRect.setAttribute('rx', lerp(18, 12, uMoveY).toFixed(1));
           cardRect.setAttribute('fill', kkLerpColor('#0B1B3B', '#E8F0F8', colU));
 
           leftStripe.setAttribute('opacity', newContentOp.toFixed(3));
@@ -1094,23 +1111,23 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
 
           if (morphU < 0.30) {
             lblWrapG.setAttribute('opacity', oldContentOp.toFixed(3));
-            lblWrapG.setAttribute('transform', `translate(0, ${lerp(48, 16, uH).toFixed(2)})`);
+            lblWrapG.setAttribute('transform', `translate(0, ${lerp(58, 12, uMoveY).toFixed(2)})`);
             lblEl.setAttribute('fill', '#FFFFFF');
-            lblEl.setAttribute('font-size', '15.5');
+            lblEl.setAttribute('font-size', '14.2');
             lblEl.textContent = ps.lbl;
           } else {
             lblWrapG.setAttribute('opacity', newContentOp.toFixed(3));
-            lblWrapG.setAttribute('transform', 'translate(22, 6)');
+            lblWrapG.setAttribute('transform', 'translate(16, 6)');
             lblEl.setAttribute('fill', '#15254E');
-            lblEl.setAttribute('font-size', '14.2');
+            lblEl.setAttribute('font-size', '15.5');
             lblEl.textContent = `${ps.mN}. ${ps.mLbl} ✓`;
           }
         }
       });
 
       const frameU = easeInOutCubic(clamp01(morphU / 0.65));
-      const curW = lerp(950, 748, frameU);
-      const curH = lerp(516, 496, frameU);
+      const curW = lerp(1040, 748, frameU);
+      const curH = lerp(496, 488, frameU);
       morphOuterFrame.setAttribute('x', (-curW / 2).toFixed(2));
       morphOuterFrame.setAttribute('y', (-curH / 2).toFixed(2));
       morphOuterFrame.setAttribute('width', curW.toFixed(2));
@@ -1127,16 +1144,16 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
 
       const hdrOp = easeOutCubic(clamp01((morphU - 0.18) / 0.65));
       onePageHdrG.setAttribute('opacity', hdrOp.toFixed(3));
-      onePageHdrG.setAttribute('transform', `translate(0, ${lerp(-208, -190, hdrOp).toFixed(2)}) scale(${lerp(0.92, 1.0, hdrOp).toFixed(3)})`);
+      onePageHdrG.setAttribute('transform', `translate(0, ${lerp(-204, -184, hdrOp).toFixed(2)}) scale(${lerp(0.92, 1.0, hdrOp).toFixed(3)})`);
       const ptsA = KK_MORPH_SHAPES.compass;
       const ptsB = KK_MORPH_SHAPES.doc;
       const mixPts = ptsA.map((p, i) => [lerp(p[0], ptsB[i][0], morphU), lerp(p[1], ptsB[i][1], morphU)]);
       morphShapeEl.setAttribute('d', kkPtsToPath(mixPts));
       morphShapeEl.setAttribute('fill', kkLerpColor('#5CE1E6', '#FFD166', morphU));
 
-      popCardUniform(onePageSeal, 0, 174, lt, 22.11, 0.38, 0.0);
+      popCardUniform(onePageSeal, 0, 178, lt, 22.11, 0.38, 0.0);
 
-      const stepIn1c = easeInOutCubic(clamp01((lt - 15.95) / 0.88));
+      const stepIn1c = easeInOutCubic(clamp01((lt - 16.50) / 0.85));
       const walkEnv1c = Math.sin(stepIn1c * Math.PI) * 0.55;
       nadia1c.baseX = lerp(148, 192, stepIn1c) - zoomOutShift1c;
       nadia1c.place.setAttribute('transform', `translate(${nadia1c.baseX.toFixed(2)}, 808) scale(0.80)`);
@@ -1152,18 +1169,19 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
 
       if (charEdgeOp1c > 0.01) {
         actDirChar(nadia1c, t, S, [
-          { t: S + 15.9, dur: 0,    pose: 'presentRight' },
-          { t: S + 17.3, dur: 0.95, pose: 'pointR' }
+          { t: S + 16.4, dur: 0,    pose: 'presentRight' },
+          { t: S + 17.5, dur: 0.95, pose: 'pointR' }
         ], [
-          { t: S + 15.9, expr: 'focused' },
+          { t: S + 16.4, expr: 'focused' },
           { t: S + 17.5, dur: 0.75, expr: 'proud' }
-        ], { isSpeaking: lt >= 16.40 && lt <= 23.50, walkEnv: walkEnv1c, posture: 'leanIn' });
+        ], { isSpeaking: lt >= 16.45 && lt <= 23.50, walkEnv: walkEnv1c, posture: 'leanIn' });
 
+        // Note: raka1c is mirrored via scale(-0.78, 0.78), so 'presentRight' / 'pointR' points INWARD toward center board!
         actDirChar(raka1c, t, S, [
-          { t: S + 15.9, dur: 0,    pose: 'presentLeft' },
-          { t: S + 17.5, dur: 0.95, pose: 'pointL' }
+          { t: S + 16.4, dur: 0,    pose: 'presentRight' },
+          { t: S + 17.6, dur: 0.95, pose: 'pointR' }
         ], [
-          { t: S + 15.9, expr: 'curious' },
+          { t: S + 16.4, expr: 'curious' },
           { t: S + 17.6, dur: 0.75, expr: 'warmSmile' }
         ], { walkEnv: walkEnv1c, posture: 'nod' });
       }
@@ -1192,7 +1210,7 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     titleSize: 27,
     highlights: ['Tukang', 'Servis', 'AC:', 'Rincian', 'Spesifik'],
     tIn: 1.45,
-    tOut: 8.60
+    tOut: 4.55
   }, S);
 
   // Wall-Mounted Split AC Unit on Upper Center Wall (x = 960, y = 236)
@@ -1236,21 +1254,22 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
   PA('M 30 -46 C 30 -60 62 -60 62 -46', 'none', ladderToolG2a, { stroke: '#FFD166', 'stroke-width': '3' });
   R(38, -28, 16, 10, '#FFD166', 2, ladderToolG2a);
 
-  // 3 Diagnostic Questions Asked by the AC Technician (Exact VO Word Lock: 4.93s, 6.51s, 7.55s!)
+  // #41: 3 Animated Rounded White Comic Speech Bubbles Popping Smoothly Above/Beside AC Technician's Head
+  // (Exact VO Word Lock: 4.93s "sejak kapan", 6.51s "bunyinya seperti apa", 7.55s "di ruangan mana" — 100% clear below AC unit!)
   const acQuestions = [
-    { cx: 640,  t0: 4.93, col: '#5CE1E6', bg: '#102D54', ic: 'stopwatch',      num: 'PERTANYAAN #1', lbl: '1. Sejak Kapan?',        sub: 'Kronologi awal bermasalah' },
-    { cx: 995,  t0: 6.51, col: '#FFD166', bg: '#3B2B14', ic: 'radar_eye',      num: 'PERTANYAAN #2', lbl: '2. Bunyinya Seperti Apa?', sub: 'Gejala fisik spesifik unit' },
-    { cx: 1350, t0: 7.55, col: '#2ED598', bg: '#113D3C', ic: 'globe_digital',  num: 'PERTANYAAN #3', lbl: '3. Di Ruangan Mana?',    sub: 'Lokasi & unit terdampak' }
+    { cx: 1365, cy: 342, w: 428, tail: 'M 178 24 L 240 52 L 204 12 Z', t0: 4.93, col: '#0E7490', badgeBg: '#E0F7FA', ic: 'stopwatch',     lbl: '"Sejak kapan bermasalah?"' },
+    { cx: 1320, cy: 422, w: 416, tail: 'M 184 18 L 246 44 L 204 4 Z',  t0: 6.51, col: '#B45309', badgeBg: '#FEF3C7', ic: 'radar_eye',     lbl: '"Bunyinya seperti apa?"' },
+    { cx: 1370, cy: 502, w: 368, tail: 'M 158 14 L 222 34 L 180 -2 Z', t0: 7.55, col: '#0F766E', badgeBg: '#D1FAE5', ic: 'globe_digital', lbl: '"Di ruangan mana?"' }
   ].map((aq) => {
-    const qg = G({ transform: `translate(${aq.cx}, 538)`, opacity: '0', 'data-self-tf': '1' }, act2a);
-    R(-162, -92, 324, 184, aq.bg, 18, qg, { 'data-keep-facial-detail': '1', stroke: aq.col, 'stroke-width': '2.2' });
-    R(-162, -92, 324, 10, aq.col, 5, qg);
-    R(-98, -72, 196, 26, 'rgba(8, 18, 42, 0.65)', 13, qg);
-    TX(0, -54, aq.num, 11.5, aq.col, qg, { weight: 700 });
-    CI(0, -12, 25, '#0A1936', qg);
-    drawClearIcon(qg, aq.ic, 0, -12, 0.72, aq.col);
-    TX(0, 40, aq.lbl, 15.2, '#FFFFFF', qg, { weight: 700 });
-    TX(0, 66, aq.sub, 12.5, '#DCEEFF', qg, { weight: 500 });
+    const hw = aq.w / 2;
+    const qg = G({ transform: `translate(${aq.cx}, ${aq.cy})`, opacity: '0', 'data-self-tf': '1' }, act2a);
+    // Soft ambient drop shadow behind white comic bubble (zero harsh stroke!)
+    R(-hw + 3, -29, aq.w, 64, 'rgba(6, 14, 34, 0.32)', 22, qg);
+    PA(aq.tail, '#FFFFFF', qg);
+    R(-hw, -32, aq.w, 64, '#FFFFFF', 22, qg);
+    CI(-hw + 38, 0, 21, aq.badgeBg, qg);
+    drawClearIcon(qg, aq.ic, -hw + 38, 0, 0.62, aq.col);
+    TX(22, 6, aq.lbl, 17.5, '#15254E', qg, { weight: 700 });
     return { aq, qg };
   });
 
@@ -1258,7 +1277,7 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
   R(-305, -24, 610, 48, '#178F68', 24, clarityBanner2a);
   TX(0, 7, 'FUNGSI LAIN PUN MEMBUTUHKAN KEJELASAN SERUPA ✓', 15.5, '#FFD166', clarityBanner2a, { weight: 700 });
 
-  const tech2a  = mkDirActor(act2a, 1752, 796, 0.76, 'teknisi', -1);
+  const tech2a  = mkDirActor(act2a, 1710, 796, 0.78, 'teknisi', -1);
   // 2.5D Foreground Protagonist: Nadia in Foreground Left (y = 862, sc = 0.86, 100% sharp, zero hand overlap with background staff!)
   const nadia2a = mkDirActor(act2a, 136,  862, 0.86, 'nadia',   1,  { architect: true });
   // Attach AC Diagnostic Pressure Gauge in Technician's Left Hand (Rule 6 Z-Order!)
@@ -1327,24 +1346,34 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     showAct(act2b, opB);
 
     if (opA > 0.004) {
-      // Calm Centered Camera Framing keeping Foreground Nadia & Right AC Technician 100% inside frame
+      // #41: Smooth Camera Movement Gliding & Zooming Over to AC Technician (tech2a) as the 3 Comic Speech Bubbles Pop Above His Head!
+      // At z=1.42, cx=1455 -> viewport x=779..2131 (nadia2a@164 & staffHot2a@375 100% off-screen, tech2a@1710 & all 3 bubbles 100% inside!)
       const camKfs2a = [
-        [0.0,  960, 524, 0.99],
-        [4.7,  960, 518, 1.00],
-        [8.2,  960, 512, 1.02],
-        [11.9, 960, 512, 1.03]
+        [0.00,  960, 524, 0.99],
+        [3.65,  960, 520, 1.00],
+        [4.85, 1455, 522, 1.42],
+        [8.95, 1455, 518, 1.44],
+        [10.45, 960, 516, 1.02],
+        [11.95, 960, 514, 1.03]
       ];
       applyActCam(act2a, camKfs2a, lt);
 
       popCardUniform(acStageG, 960, 236, lt, 0.45, 0.42, 0.0);
       popCardUniform(acComplaintBubble2a, 415, 362, lt, 1.48, 0.38, 0.0);
-      if (lt >= 4.65) {
-        const fadeBubble = 1.0 - easeInOutCubic(clamp01((lt - 4.65) / 0.35));
+      if (lt >= 4.20) {
+        const fadeBubble = 1.0 - easeInOutCubic(clamp01((lt - 4.20) / 0.38));
         acComplaintBubble2a.setAttribute('opacity', fadeBubble.toFixed(3));
       }
       acFaultLed.setAttribute('opacity', (0.45 + 0.55 * Math.sin(lt * 8.0)).toFixed(2));
-      acQuestions.forEach(({ aq, qg }) => popCardUniform(qg, aq.cx, 538, lt, aq.t0, 0.40, 0.0));
-      popCardUniform(clarityBanner2a, 960, 694, lt, 9.49, 0.42, 0.0);
+      acQuestions.forEach(({ aq, qg }, idx) => {
+        popCardUniform(qg, aq.cx, aq.cy, lt, aq.t0, 0.40, 0.0);
+        if (lt >= aq.t0 + 0.40) {
+          // Subtle living float on each comic speech bubble after landing
+          const bob = Math.sin(lt * 2.4 + idx * 1.3) * 2.2;
+          qg.setAttribute('transform', `translate(${aq.cx}, ${(aq.cy + bob).toFixed(2)})`);
+        }
+      });
+      popCardUniform(clarityBanner2a, 960, 694, lt, 9.55, 0.42, 0.0);
 
       const stepN2a = easeInOutCubic(clamp01((lt - 0.85) / 0.85));
       nadia2a.baseX = lerp(142, 164, stepN2a);
@@ -1355,8 +1384,8 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
       }
 
       const stepT2a = easeInOutCubic(clamp01((lt - 3.47) / 0.90));
-      tech2a.baseX = lerp(1775, 1752, stepT2a);
-      tech2a.place.setAttribute('transform', `translate(${tech2a.baseX.toFixed(2)}, 796) scale(-0.76, 0.76)`);
+      tech2a.baseX = lerp(1760, 1710, stepT2a);
+      tech2a.place.setAttribute('transform', `translate(${tech2a.baseX.toFixed(2)}, 796) scale(-0.78, 0.78)`);
       if (tech2a.floorShadow) {
         tech2a.floorShadow.setAttribute('cx', tech2a.baseX.toFixed(2));
         tech2a.floorShadow.setAttribute('cy', '797');
@@ -1378,21 +1407,33 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
         { t: S + 9.5, dur: 0.70, expr: 'proud' }
       ], { isSpeaking: lt >= 1.40 && lt <= 11.50, walkEnv: Math.sin(stepN2a * Math.PI) * 0.5, posture: 'leanIn' });
 
+      // #41: Rich, Smooth Expressive Diagnostic Acting & Facial Emotions for AC Technician (tech2a)
       actDirChar(tech2a, t, S, [
-        { t: S + 0.5, dur: 0,    pose: 'ponderChin' },
-        { t: S + 3.5, dur: 0.95, pose: 'pointL' },
-        { t: S + 7.5, dur: 0.95, pose: 'presentLeft' }
+        { t: S + 0.50, dur: 0,    pose: 'ponderChin' },
+        { t: S + 3.60, dur: 0.85, pose: 'pointL' },
+        { t: S + 4.85, dur: 0.72, pose: 'shrugQuestion' },
+        { t: S + 6.42, dur: 0.72, pose: 'ponderChin' },
+        { t: S + 7.48, dur: 0.72, pose: 'pointL' },
+        { t: S + 9.35, dur: 0.85, pose: 'presentLeft' }
       ], [
-        { t: S + 0.5, expr: 'focused' },
-        { t: S + 9.4, dur: 0.70, expr: 'warmSmile' }
-      ], { walkEnv: Math.sin(stepT2a * Math.PI) * 0.55, posture: 'nod' });
+        { t: S + 0.50, expr: 'focused' },
+        { t: S + 4.85, dur: 0.45, expr: 'curious' },
+        { t: S + 6.42, dur: 0.45, expr: 'confused' },
+        { t: S + 7.48, dur: 0.45, expr: 'curious' },
+        { t: S + 9.35, dur: 0.55, expr: 'warmSmile' }
+      ], { isSpeaking: false, walkEnv: Math.sin(stepT2a * Math.PI) * 0.55, posture: lt >= 4.85 && lt <= 9.20 ? 'leanIn' : 'nod' });
     }
 
     if (opB > 0.004) {
+      // #42: Smooth Camera Zoom-In Focusing Directly on the 5-Question Blueprint Material (37.73..45.83s)
       applyActCam(act2b, [
-        [12.00, 960, 488, 0.97],
-        [13.20, 960, 468, 1.00],
-        [21.90, 960, 464, 1.05]
+        [12.00,  960, 488, 0.98],
+        [13.45,  960, 452, 1.18],
+        [16.35,  745, 450, 1.36],
+        [17.85,  960, 450, 1.36],
+        [19.30, 1175, 450, 1.36],
+        [20.85,  960, 452, 1.14],
+        [21.95,  960, 452, 1.14]
       ], lt);
 
       popCardUniform(sheet2b, 960, 438, lt, 12.18, 0.48, 0.0);
@@ -1551,12 +1592,17 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     showAct(act3b, opB);
 
     if (opA > 0.004) {
-      // Contextual Highlight Track-In toward the Backlit Glass Consultation Board as the 4 open questions pop
+      // #43: Smooth Context-Driven Camera Movement Focusing on the 4 Probing Questions & Summary Confirmation
       applyActCam(act3a, [
-        [0.0,   950, 524, 1.00],
-        [4.30,  960, 514, 1.02],
-        [9.10,  960, 488, 1.11],
-        [14.50, 960, 486, 1.12]
+        [0.00,  960, 524, 1.00],
+        [4.15,  960, 434, 1.24],
+        [5.75,  910, 398, 1.32],
+        [6.95, 1010, 398, 1.32],
+        [8.15,  910, 448, 1.32],
+        [9.25, 1010, 448, 1.32],
+        [11.35, 960, 446, 1.22],
+        [13.20, 960, 488, 1.12],
+        [14.50, 960, 496, 1.08]
       ], lt);
 
       popCardUniform(listenHeader3a, 0, -142, lt, 4.45, 0.38, 0.0);
@@ -1593,15 +1639,17 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     }
 
     if (opB > 0.004) {
+      // #43 & #44: Smooth Context-Driven Camera Focus (Frontline Team -> Top-Down Report -> Wide Hold for Seamless Zoom-In to B04!)
       applyActCam(act3b, [
-        [14.55, 960, 520, 0.99],
-        [15.40, 960, 514, 1.00],
-        [20.50, 960, 510, 1.02]
+        [14.55,  960, 504, 1.00],
+        [15.45, 1345, 448, 1.34],
+        [17.05, 1345, 448, 1.34],
+        [17.95,  585, 448, 1.34],
+        [19.25,  585, 448, 1.32],
+        [20.25,  960, 496, 1.04],
+        [20.50,  960, 496, 1.04]
       ], lt);
-      let stgOp3b = easeOutCubic(clamp01((lt - 14.60) / 0.38));
-      if (lt >= 19.85) {
-        stgOp3b *= 1.0 - easeInOutCubic(clamp01((lt - 19.85) / 0.50));
-      }
+      const stgOp3b = easeOutCubic(clamp01((lt - 14.60) / 0.38));
       teamStage3b.setAttribute('opacity', stgOp3b.toFixed(3));
 
       // Exact VO Order: "Libatkan@15.28 juga anggota tim, sebab mereka sering tahu rincian@17.35 yang tidak@17.91 terlihat dari atas.@18.88"
@@ -1866,19 +1914,64 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
   buildKokBisaWorld(st, 'command_cyan', { floorY: 808, widthSpan: 2400 });
 
   // =========================================================================
-  // ACT 5A (0.00..14.13s): 3-STATION VISUAL DIAGNOSTIC CROSS-SECTION
+  // ACT 5A (0.00..14.13s): ITEM #38 — 2.5D SLIDESHOW CARD CAROUSEL WITH CAMERA FOCUS,
+  // OPTICAL DEPTH OF FIELD (DoF BOKEH ON SIDE SLIDES), & VO-SYNCED KINETIC MOTION TEXT!
   // =========================================================================
   const act5a = G({}, st.hero);
-  drawAppleKeynoteText(st.ui, 960, 102, {
+  // Dedicated Optical DoF Bokeh filters for smooth rack-focus across the 3 slideshow cards
+  const defsEl5a = document.querySelector('defs') || act5a;
+  if (!document.getElementById('b05SlideBlurSoft')) {
+    const fSoft = document.createElementNS('http://www.w3.org/2000/svg', 'filter');
+    fSoft.setAttribute('id', 'b05SlideBlurSoft');
+    fSoft.setAttribute('color-interpolation-filters', 'sRGB');
+    fSoft.setAttribute('x', '-15%'); fSoft.setAttribute('y', '-15%');
+    fSoft.setAttribute('width', '130%'); fSoft.setAttribute('height', '130%');
+    const bSoft = document.createElementNS('http://www.w3.org/2000/svg', 'feGaussianBlur');
+    bSoft.setAttribute('stdDeviation', '3.2');
+    fSoft.appendChild(bSoft);
+    defsEl5a.appendChild(fSoft);
+  }
+  if (!document.getElementById('b05SlideBlurDeep')) {
+    const fDeep = document.createElementNS('http://www.w3.org/2000/svg', 'filter');
+    fDeep.setAttribute('id', 'b05SlideBlurDeep');
+    fDeep.setAttribute('color-interpolation-filters', 'sRGB');
+    fDeep.setAttribute('x', '-20%'); fDeep.setAttribute('y', '-20%');
+    fDeep.setAttribute('width', '140%'); fDeep.setAttribute('height', '140%');
+    const bDeep = document.createElementNS('http://www.w3.org/2000/svg', 'feGaussianBlur');
+    bDeep.setAttribute('stdDeviation', '6.0');
+    fDeep.appendChild(bDeep);
+    defsEl5a.appendChild(fDeep);
+  }
+
+  drawAppleKeynoteText(st.ui, 960, 96, {
     align: 'center', variant: 'riseBlur',
     title: 'Langkah 2: Pilah Gejala, Isu Penyebab, dan Kebutuhan',
     titleSize: 27, highlights: ['Pilah', 'Gejala,', 'Isu', 'Penyebab,', 'Kebutuhan'],
-    tIn: 1.40, tOut: 5.40
+    tIn: 1.40, tOut: 5.30
   }, S);
+
+  // Buttery Soft Atmospheric Ambient Spotlight Behind Active Center Slide (stdDeviation 36 — zero hard ellipse edge!)
+  if (!document.getElementById('b05SpotSoft')) {
+    const fSp = document.createElementNS('http://www.w3.org/2000/svg', 'filter');
+    fSp.setAttribute('id', 'b05SpotSoft');
+    fSp.setAttribute('color-interpolation-filters', 'sRGB');
+    fSp.setAttribute('x', '-40%'); fSp.setAttribute('y', '-40%');
+    fSp.setAttribute('width', '180%'); fSp.setAttribute('height', '180%');
+    const bSp = document.createElementNS('http://www.w3.org/2000/svg', 'feGaussianBlur');
+    bSp.setAttribute('stdDeviation', '38');
+    fSp.appendChild(bSp);
+    defsEl5a.appendChild(fSp);
+  }
+  const slideSpotGlow5a = EL(960, 488, 340, 230, '#FF6B8B', act5a, { opacity: '0.16', filter: 'url(#b05SpotSoft)' });
+
+  // 2.5D Depth-of-Field Slideshow Track (Cards glide smoothly to Center Focus 1:1 with VO!)
+  const slideTrack5a = G({}, act5a);
 
   const diagCards5a = [
     {
-      cx: 485, tHead: 2.65, tBody: 5.66, col: '#FF6B8B', bg: '#26122C', hdrBg: '#6E1433', mode: 'gejala',
+      idx: 0, tIntro: 2.65, tFocus: 5.50, tLine1: 5.75, tLine2: 6.18, tBadge: 6.65,
+      col: '#FF6B8B', bg: '#26122C', hdrBg: '#6E1433', mode: 'gejala',
+      stepTag: 'SLIDE 1 / 3',
       hdr: '1. GEJALA • YANG TERLIHAT',
       title: 'Tampak di Permukaan',
       sub1: '• Laporan gangguan naik +30%',
@@ -1886,7 +1979,9 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
       badge: 'Bukan Akar Masalah !', badgeBg: '#4A1530'
     },
     {
-      cx: 960, tHead: 3.37, tBody: 7.84, col: '#FFD166', bg: '#2B2112', hdrBg: '#8C5A1B', mode: 'isu',
+      idx: 1, tIntro: 3.35, tFocus: 7.70, tLine1: 7.96, tLine2: 8.48, tBadge: 8.95,
+      col: '#FFD166', bg: '#2B2112', hdrBg: '#8C5A1B', mode: 'isu',
+      stepTag: 'SLIDE 2 / 3',
       hdr: '2. ISU • HAMBATAN PENYEBAB',
       title: 'Hambatan di Balik Layar',
       sub1: '• Mengapa penyelesaian tiket lambat?',
@@ -1894,7 +1989,9 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
       badge: 'Hambatan Penyebab Gejala 🔍', badgeBg: '#5C3B10'
     },
     {
-      cx: 1435, tHead: 3.92, tBody: 10.85, col: '#2ED598', bg: '#0E3339', hdrBg: '#178F68', mode: 'kebutuhan',
+      idx: 2, tIntro: 3.92, tFocus: 10.70, tLine1: 11.00, tLine2: 11.65, tBadge: 12.40,
+      col: '#2ED598', bg: '#0E3339', hdrBg: '#178F68', mode: 'kebutuhan',
+      stepTag: 'SLIDE 3 / 3',
       hdr: '3. KEBUTUHAN • PENGATASI ISU',
       title: 'Apa yang Diperlukan Agar Tuntas',
       sub1: '• Penghubung otomatis kedua sistem',
@@ -1902,52 +1999,75 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
       badge: 'Agar Isu Teratasi Tuntas ✓', badgeBg: '#134E3E'
     }
   ].map((dc) => {
-    const cg = G({ transform: `translate(${dc.cx}, 498)`, opacity: '0', 'data-self-tf': '1' }, act5a);
-    R(-215, -220, 430, 436, dc.bg, 22, cg, { 'data-keep-facial-detail': '1', stroke: dc.col, 'stroke-width': '2.2' });
-    R(-215, -220, 430, 48, dc.hdrBg, 16, cg);
-    TX(0, -190, dc.hdr, 14.5, '#FFD166', cg, { weight: 700 });
+    const cg = G({ transform: `translate(${960 + (dc.idx - 1) * 580}, 484)`, opacity: '0', 'data-self-tf': '1' }, slideTrack5a);
+    // Soft Card Ground Shadow & Active Focus Rim
+    R(-252, -220, 504, 444, 'rgba(5, 11, 28, 0.50)', 26, cg, { transform: 'translate(0, 14)' });
+    const focusRim = R(-258, -226, 516, 456, 'none', 28, cg, {
+      'data-keep-facial-detail': '1', stroke: dc.col, 'stroke-width': '3.5', opacity: '0'
+    });
+    R(-252, -220, 504, 444, dc.bg, 24, cg, { 'data-keep-facial-detail': '1', stroke: dc.col, 'stroke-width': '2.4' });
+    R(-252, -220, 504, 54, dc.hdrBg, 18, cg);
+    TX(0, -187, dc.hdr, 16, '#FFD166', cg, { weight: 700 });
 
-    // Custom Visual Metaphor Illustration Box inside Top Half of Each Station!
-    const illustG = G({ transform: 'translate(0, -104)' }, cg);
-    R(-178, -46, 356, 92, 'rgba(8, 16, 36, 0.58)', 14, illustG);
+    // Custom Animated Visual Metaphor Illustration Box inside Top Half of Slide!
+    const illustG = G({ transform: 'translate(0, -98)' }, cg);
+    R(-212, -52, 424, 104, 'rgba(8, 16, 36, 0.62)', 16, illustG);
+    let animPart = null;
     if (dc.mode === 'gejala') {
-      // Surface Alarm & Mini Bar Spike Illustration
-      R(-135, -6, 34, 34, '#2B5B84', 5, illustG);
-      R(-88, -32, 34, 60, '#FF4D6D', 5, illustG);
-      TX(-22, -6, '+30% ↗', 16, '#FFD166', illustG, { weight: 700 });
-      R(48, -22, 96, 44, '#6E1433', 10, illustG, { 'data-keep-facial-detail': '1', stroke: '#FF6B8B', 'stroke-width': '1.8' });
-      TX(96, 5, '1H → 3H !', 13.5, '#FFFFFF', illustG, { weight: 700 });
+      R(-152, -4, 40, 38, '#2B5B84', 6, illustG);
+      animPart = R(-96, -36, 40, 70, '#FF4D6D', 6, illustG);
+      TX(-18, -4, '+30% ↗', 19, '#FFD166', illustG, { weight: 700 });
+      R(56, -24, 116, 48, '#6E1433', 12, illustG, { 'data-keep-facial-detail': '1', stroke: '#FF6B8B', 'stroke-width': '2' });
+      TX(114, 6, '1H → 3H !', 15.5, '#FFFFFF', illustG, { weight: 700 });
     } else if (dc.mode === 'isu') {
-      // Disconnected Conduit & Red Bottleneck Lock Illustration
-      R(-142, -22, 86, 44, '#142E58', 8, illustG, { 'data-keep-facial-detail': '1', stroke: '#5CE1E6', 'stroke-width': '1.8' });
-      TX(-99, 5, 'SISTEM A', 11.5, '#5CE1E6', illustG, { weight: 700 });
-      CI(0, 0, 24, '#6E1433', illustG, { 'data-keep-facial-detail': '1', stroke: '#FFD166', 'stroke-width': '2' });
-      TX(0, 6, '✕', 18, '#FFD166', illustG, { weight: 700 });
-      R(56, -22, 86, 44, '#142E58', 8, illustG, { 'data-keep-facial-detail': '1', stroke: '#FF9F1C', 'stroke-width': '1.8' });
-      TX(99, 5, 'SISTEM B', 11.5, '#FFD166', illustG, { weight: 700 });
+      R(-168, -24, 104, 48, '#142E58', 10, illustG, { 'data-keep-facial-detail': '1', stroke: '#5CE1E6', 'stroke-width': '2' });
+      TX(-116, 6, 'SISTEM A', 13, '#5CE1E6', illustG, { weight: 700 });
+      animPart = G({}, illustG);
+      CI(0, 0, 27, '#6E1433', animPart, { 'data-keep-facial-detail': '1', stroke: '#FFD166', 'stroke-width': '2.2' });
+      TX(0, 7, '✕', 20, '#FFD166', animPart, { weight: 700 });
+      R(64, -24, 104, 48, '#142E58', 10, illustG, { 'data-keep-facial-detail': '1', stroke: '#FF9F1C', 'stroke-width': '2' });
+      TX(116, 6, 'SISTEM B', 13, '#FFD166', illustG, { weight: 700 });
     } else {
-      // Connected Automated Bridge Module Illustration
-      R(-142, -22, 86, 44, '#143E46', 8, illustG, { 'data-keep-facial-detail': '1', stroke: '#2ED598', 'stroke-width': '1.8' });
-      TX(-99, 5, 'SISTEM A', 11.5, '#5CE1E6', illustG, { weight: 700 });
-      R(-48, -12, 96, 24, '#178F68', 12, illustG);
-      TX(0, 4, '⇄ TERPADU ✓', 11, '#FFD166', illustG, { weight: 700 });
-      R(56, -22, 86, 44, '#143E46', 8, illustG, { 'data-keep-facial-detail': '1', stroke: '#2ED598', 'stroke-width': '1.8' });
-      TX(99, 5, 'SISTEM B', 11.5, '#2ED598', illustG, { weight: 700 });
+      R(-168, -24, 104, 48, '#143E46', 10, illustG, { 'data-keep-facial-detail': '1', stroke: '#2ED598', 'stroke-width': '2' });
+      TX(-116, 6, 'SISTEM A', 13, '#5CE1E6', illustG, { weight: 700 });
+      animPart = G({}, illustG);
+      R(-56, -14, 112, 28, '#178F68', 14, animPart);
+      TX(0, 5, '⇄ TERPADU ✓', 12.5, '#FFD166', animPart, { weight: 700 });
+      R(64, -24, 104, 48, '#143E46', 10, illustG, { 'data-keep-facial-detail': '1', stroke: '#2ED598', 'stroke-width': '2' });
+      TX(116, 6, 'SISTEM B', 13, '#2ED598', illustG, { weight: 700 });
     }
 
-    const bodyG = G({ opacity: '0' }, cg);
-    TX(0, -22, dc.title, 17, '#FFFFFF', bodyG, { weight: 700 });
-    R(-190, 4, 380, 102, 'rgba(8, 16, 36, 0.52)', 14, bodyG);
-    TX(0, 40, dc.sub1, 14, '#DCEEFF', bodyG, { weight: 600 });
-    TX(0, 76, dc.sub2, 14, dc.col, bodyG, { weight: 600 });
-    R(-178, 134, 356, 46, dc.badgeBg, 23, bodyG);
-    TX(0, 163, dc.badge, 14.5, '#FFFFFF', bodyG, { weight: 700 });
-    return { dc, cg, bodyG };
+    // Staggered Kinetic Motion Text Layers (each line glides & reveals smoothly with VO!)
+    const titleG = G({ opacity: '0' }, cg);
+    TX(0, -14, dc.title, 20, '#FFFFFF', titleG, { weight: 700 });
+
+    const boxBgG = G({ opacity: '0' }, cg);
+    R(-216, 12, 432, 108, 'rgba(8, 16, 36, 0.56)', 16, boxBgG);
+    const line1G = G({ opacity: '0' }, cg);
+    TX(0, 50, dc.sub1, 16.5, '#DCEEFF', line1G, { weight: 600 });
+    const line2G = G({ opacity: '0' }, cg);
+    TX(0, 90, dc.sub2, 16.5, dc.col, line2G, { weight: 600 });
+
+    const badgeG = G({ opacity: '0' }, cg);
+    R(-200, 144, 400, 50, dc.badgeBg, 25, badgeG);
+    TX(0, 175, dc.badge, 16, '#FFFFFF', badgeG, { weight: 700 });
+
+    return { dc, cg, focusRim, animPart, titleG, boxBgG, line1G, line2G, badgeG };
   });
 
-  // Varied Blocking: Right-Third Counter-Lead (Nadia on Right x=1778 facing Left -1, Raka on Left x=142 facing Right 1)
-  const raka5a  = mkDirActor(act5a, 142,  808, 0.78, 'raka',  1,  { architect: true });
-  const nadia5a = mkDirActor(act5a, 1778, 808, 0.78, 'nadia', -1, { architect: true });
+  // Clean Slideshow Step Indicator Bar Below Carousel (y = 776, safely above subtitle zone y = 850..1080!)
+  const slideNav5a = G({ transform: 'translate(960, 774)', opacity: '0' }, act5a);
+  R(-235, -22, 470, 44, 'rgba(13, 30, 62, 0.85)', 22, slideNav5a, { 'data-keep-facial-detail': '1', stroke: '#2796A3', 'stroke-width': '1.5' });
+  const navPills5a = [
+    { x: -152, col: '#FF6B8B', lbl: '1. Gejala' },
+    { x:    0, col: '#FFD166', lbl: '2. Isu' },
+    { x:  152, col: '#2ED598', lbl: '3. Kebutuhan' }
+  ].map((np) => {
+    const pg = G({ transform: `translate(${np.x}, 0)` }, slideNav5a);
+    const bg = R(-68, -15, 136, 30, np.col, 15, pg, { opacity: '0.16' });
+    const tx = TX(0, 5, np.lbl, 13.5, '#DCEEFF', pg, { weight: 700 });
+    return { np, bg, tx };
+  });
 
   // =========================================================================
   // ACT 5B (14.13..19.200s): STEPPED 3-TIER "MENGAPA?" ROOT-CAUSE EXCAVATION & BRASS LOUPE
@@ -2001,35 +2121,105 @@ function actDirChar(ch, t, stageStartT, poseOrTimeline = 'presentRight', exprOrT
     showAct(act5b, opB);
 
     if (opA > 0.004) {
-      // Subject-Led Camera Pan from Nadia (Right-Third Counter-Lead) across the 3 Diagnostic Stations
+      // Item #38: Smooth 2.5D Slideshow Card Carousel with Camera Focus & Optical Depth of Field (DoF)!
+      // Phase 0 (0.00..5.20s): Wide intro showing 3 cards entering -> glides into Slide 0 focus at 5.20s!
+      // Phase 1 (5.20..7.55s): Slide 0 (GEJALA) razor-sharp center focus; side slides blurred with DoF!
+      // Phase 2 (7.55..10.55s): Slideshow glides to Slide 1 (ISU) razor-sharp center focus; Slide 0 & 2 blurred!
+      // Phase 3 (10.55..13.95s): Slideshow glides to Slide 2 (KEBUTUHAN) razor-sharp center focus!
+      const uMode = easeInOutCubic(clamp01((lt - 4.85) / 0.75)); // 0 = overview intro, 1 = active 2.5D DoF carousel
+      const uSlide01 = easeInOutCubic(clamp01((lt - 7.45) / 0.72));
+      const uSlide12 = easeInOutCubic(clamp01((lt - 10.45) / 0.72));
+      const activeIdx = uSlide01 + uSlide12; // smoothly 0.0 -> 1.0 -> 2.0!
+
+      // Camera Focus Push-In + Gentle Depth Breathing synchronized to each slide transition
       applyActCam(act5a, [
-        [0.0,  1005, 524, 1.05],
-        [2.3,   960, 516, 1.00],
-        [13.9,  960, 512, 1.02]
+        [0.00,  960, 504, 0.98],
+        [4.80,  960, 496, 1.00],
+        [5.85,  960, 478, 1.08],
+        [7.40,  960, 482, 1.05],
+        [8.35,  960, 478, 1.09],
+        [10.40, 960, 482, 1.05],
+        [11.45, 960, 478, 1.09],
+        [13.95, 960, 486, 1.04]
       ], lt);
 
-      diagCards5a.forEach(({ dc, cg, bodyG }) => {
-        popCardUniform(cg, dc.cx, 498, lt, dc.tHead, 0.42, 0.0);
-        bodyG.setAttribute('opacity', easeOutCubic(clamp01((lt - dc.tBody) / 0.40)).toFixed(3));
+      // Ambient backlight hue shifts cleanly to active slide accent color
+      const glowCol = activeIdx < 0.5 ? '#FF6B8B' : (activeIdx < 1.5 ? '#FFD166' : '#2ED598');
+      slideSpotGlow5a.setAttribute('fill', glowCol);
+      slideSpotGlow5a.setAttribute('opacity', (0.10 + 0.14 * uMode).toFixed(3));
+
+      slideNav5a.setAttribute('opacity', easeOutCubic(clamp01((lt - 4.70) / 0.45)).toFixed(3));
+      navPills5a.forEach(({ np, bg, tx }, i) => {
+        const focusAmt = clamp01(1.0 - Math.abs(i - activeIdx) * 1.15);
+        bg.setAttribute('opacity', (0.12 + 0.78 * focusAmt).toFixed(3));
+        tx.setAttribute('fill', focusAmt > 0.5 ? '#0B1B3B' : '#A9C2DE');
       });
 
-      actDirChar(nadia5a, t, S, [
-        { t: S + 0.4,  dur: 0,    pose: 'presentLeft' },
-        { t: S + 5.6,  dur: 0.95, pose: 'pointL' },
-        { t: S + 10.8, dur: 0.95, pose: 'presentBoth' }
-      ], [
-        { t: S + 0.4, expr: 'focused' },
-        { t: S + 10.8, dur: 0.70, expr: 'proud' }
-      ], { isSpeaking: lt >= 1.40 && lt <= 13.65, posture: 'leanIn' });
+      const glideText = (el, t0, dur = 0.38, dy = 18) => {
+        const u = easeOutCubic(clamp01((lt - t0) / dur));
+        el.setAttribute('opacity', u.toFixed(3));
+        el.setAttribute('transform', `translate(0, ${((1 - u) * dy).toFixed(2)})`);
+      };
 
-      actDirChar(raka5a, t, S, [
-        { t: S + 0.4,  dur: 0,    pose: 'ponderChin' },
-        { t: S + 7.8,  dur: 0.95, pose: 'pointR' },
-        { t: S + 10.8, dur: 0.95, pose: 'presentRight' }
-      ], [
-        { t: S + 0.4, expr: 'curious' },
-        { t: S + 10.8, dur: 0.70, expr: 'warmSmile' }
-      ], { posture: 'nod' });
+      // Sort rendering order so focused center slide always paints ON TOP of blurred flanking slides!
+      const ordered = diagCards5a.slice().sort((a, b) => Math.abs(b.dc.idx - activeIdx) - Math.abs(a.dc.idx - activeIdx));
+      ordered.forEach(({ cg }) => slideTrack5a.appendChild(cg));
+
+      diagCards5a.forEach(({ dc, cg, focusRim, animPart, titleG, boxBgG, line1G, line2G, badgeG }) => {
+        const popU = backOutC(clamp01((lt - dc.tIntro) / 0.44), 1.25);
+        const introAlpha = clamp01((lt - dc.tIntro) / 0.22);
+
+        // Overview position (compact 3-up) -> Slideshow Carousel position (640px pitch with 2.5D scale & DoF!)
+        const overviewX = 960 + (dc.idx - 1) * 536;
+        const overviewSc = 0.84;
+
+        const rel = dc.idx - activeIdx; // 0 = center focus, ±1 = flanking DoF bokeh, ±2 = far edge
+        const dist = Math.abs(rel);
+        const carouselX = 960 + rel * 620;
+        const carouselY = 478 + Math.min(dist, 1.4) * 24;
+        const carouselSc = lerp(1.10, 0.78, clamp01(dist));
+        const carouselOp = lerp(1.00, 0.46, clamp01(dist * 0.95)) * (dist > 1.35 ? clamp01(1.85 - dist) : 1.0);
+
+        const cx = lerp(overviewX, carouselX, uMode);
+        const cy = lerp(494, carouselY, uMode);
+        const sc = lerp(overviewSc, carouselSc, uMode) * lerp(0.84, 1.0, popU);
+        const op = introAlpha * lerp(1.0, carouselOp, uMode);
+
+        cg.setAttribute('opacity', op.toFixed(3));
+        cg.setAttribute('transform', `translate(${cx.toFixed(2)}, ${cy.toFixed(2)}) scale(${sc.toFixed(3)})`);
+
+        // Optical Depth-of-Field Rack Focus: active slide = 0.0px RAZOR SHARP; side slides = soft/deep optical blur!
+        const dofAmt = uMode * clamp01((dist - 0.18) / 0.52);
+        if (dofAmt > 0.55) {
+          cg.setAttribute('filter', 'url(#b05SlideBlurDeep)');
+        } else if (dofAmt > 0.14) {
+          cg.setAttribute('filter', 'url(#b05SlideBlurSoft)');
+        } else {
+          cg.removeAttribute('filter');
+        }
+
+        const activeGlow = uMode * clamp01(1.0 - dist * 1.45);
+        focusRim.setAttribute('opacity', (activeGlow * (0.72 + 0.25 * Math.sin(lt * 4.2))).toFixed(3));
+
+        // Micro-animation on active card illustration
+        if (animPart) {
+          const pulse = 1.0 + 0.045 * Math.sin(lt * 4.5 + dc.idx) * activeGlow;
+          if (dc.mode === 'gejala') {
+            const hBar = lerp(24, 70, easeOutCubic(clamp01((lt - dc.tFocus) / 0.55)));
+            animPart.setAttribute('y', (34 - hBar).toFixed(1));
+            animPart.setAttribute('height', hBar.toFixed(1));
+          } else {
+            animPart.setAttribute('transform', `scale(${pulse.toFixed(3)})`);
+          }
+        }
+
+        // VO-Synced Staggered Kinetic Motion Text Reveals inside each slide!
+        glideText(titleG, dc.tFocus, 0.36, 16);
+        glideText(boxBgG, dc.tLine1 - 0.10, 0.34, 14);
+        glideText(line1G, dc.tLine1, 0.36, 16);
+        glideText(line2G, dc.tLine2, 0.36, 16);
+        glideText(badgeG, dc.tBadge, 0.38, 18);
+      });
     }
 
     if (opB > 0.004) {

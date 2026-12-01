@@ -338,3 +338,83 @@ Memori jangka panjang terkurasi otomatis oleh siklus pembelajaran mandiri Studio
 - **Category**: `camera`
 - **Updated**: `2026-11-27`
 - **Summary**: Replaced passive z=0.98..1.08 wide idle floats with Direct Context-Driven Camera Movements (Direct Push-In to evidence/expression, Character-First Medium->Pull-Back Reveal, Guided Pan-Reframe + 0.8-1.2s purposeful hold) and enforced 3-Phase Animated Split-Screens (Full-Screen Establish -> Motivated Split-In + Auto-Recenter -> Split-Out Resolution to 100% full screen before cut).
+
+### [MEM-068] Context-Adaptive Outro Subject & Solo Story-Bookend Callback (Zero Mandatory 4-Character Foreground Lineup)
+- **Category**: `camera`
+- **Updated**: `2026-11-27`
+- **Summary**: Barisan 4 karakter melambai di foreground (fgTeamWaveG) tidak harus selalu ada di setiap outro video. Sesuaikan siapa yang melambaikan tangan dengan konteks cerita penutup: bila menggunakan Story-Bookend Callback (seperti Teknisi AC di atas tangga memperbaiki Outdoor AC pada fasad Gedung Kantor), jadikan Teknisi AC tersebut satu-satunya karakter yang melambai (100% tajam 0.0px blur sepanjang Jimmy Jib Out z: 2.54 -> 1.00, tanpa fgTeamWaveG dan tanpa mem-blur gedung kantor).
+
+### [MEM-069] Director Visual QC, Joint-Angle Gesture Smoothing & Contiguous Pre-Roll
+- **Category**: `anti-slop`
+- **Updated**: `2026-11-28`
+- **Summary**: Interpolasi sudut sendi (th1, th2) pakai lerpAngleRad eksponensial + contiguous 240-frame worker chunk dengan 16-frame pre-roll agar gesture tidak patah 1-frame; wajib 10+ mood kontekstual (angry/startled/concerned/empathetic/relieved/curious/determined/proud), dilarang papan/monitor kosong >1.5s, dan wajib audit OVERLAY<->OVERLAY + BUBBLE<->BOARD + inspeksi visual 44 frame MP4 sebagai Director.
+
+### [MEM-070] Zero Finite Tint Rects on Split-Out & Zero Overhead-vs-Front Laptop Perspective Clash
+- **Category**: `anti-slop`
+- **Updated**: `2026-11-29`
+- **Summary**: 1) Never place finite-width color tint rects inside split-screen panels that pan to full-screen on Split-Out (causes visible translucent vertical box seams); span [-1200..4800] and fade tint to 0 on Split-Out, and always place desk laptops on the opposite side from the character's phone ear. 2) Never mix 90-deg top-down desks with front-facing laptops and stretched vertical arms; use a 2-shot sequence (Medium 3/4 Desk Action -> 3/4 Ergonomic OTS Workstation with two-hand keyboard typing gliding to mouse click).
+
+### [MEM-071] Zero ZCR Sibilant Scrubbing & Zero Per-Sentence WSOLA Chopping in Gemini TTS VO
+- **Category**: `audio`
+- **Updated**: `2026-11-29`
+- **Summary**: Jangan pernah men-zero-kan segmen high-ZCR (scrub_high_zcr_static_bursts) atau memotong per kalimat untuk atempo/WSOLA karena memotong konsonan s/t/k di tengah kata (30-160ms dropout); proses tiap Part TTS sebagai 1 stream kontinu utuh dan potong antar-blok hanya di tengah pulau hening <= -48 dB.
+
+### [MEM-072] Show Don't Tell Real Vehicles/Environments & Bespoke Video-Specific B10a/B10b Finale
+- **Category**: `anti-slop`
+- **Updated**: `2026-11-29`
+- **Summary**: Gambarkan analogi sesuai kondisi fisik nyata (mis. persimpangan jalan raya nyata dengan 4 mobil sedan/SUV/van beroda, kaca kabin, lampu & zebra cross; meja dapur nyata; 2 ruang kerja SDM vs Operasi) dan pastikan B10a-B10b unik sesuai cerita video tersebut (dilarang menyalin adegan Tukang AC dari Video 1 ke Video 2).
+
+### [MEM-073] 3-Layer 3D Canal Water Occlusion & Zero Top-Down Insect Arms Across KB1
+- **Category**: `fix`
+- **Updated**: `2026-11-29`
+- **Summary**: Untuk adegan saluran air/irigasi (LU3 01A), pisahkan menjadi 3 layer oklusi: (1) upstream reservoir clip di belakang daun pintu baja, (2) downstream trough clip tepat di sepanjang garis air dinding belakang s.d. bibir dalam kanal dengan permukaan gelombang sinusoidal + tinggi busa depan sesuai tinggi air aktual yFrontSurf (0% busa mencuat ke udara kering), dan (3) daun pintu air baja + pilar batu depan + bibir beton + dek putih di depan air agar air biru-teal terlihat mengalir nyata di kolong pintu yang terangkat. Selalu ganti topdown_desk berlengan terpisah (drawTopDownHandIK) dengan sekuens ruang kerja 3/4 atau OTS 2-tangan mengetik ke mouse.
+
+### [MEM-074] Zero Non-Protagonist Lip-Sync & 100% Situational Acting Over Text Boards
+- **Category**: `anti-slop`
+- **Updated**: `2026-11-30`
+- **Summary**: Pada video narasi suara perempuan tunggal (Lani/Kore): (1) DILARANG KERAS memberi isSpeaking:true atau talkOpen>0 pada karakter pria (joko, darma, riko, bram, hendra) maupun karakter pendamping/klien (wulan, sinta, nadia, laras) karena memicu lip-sync salah gender & tidak realistis; selama beraktivitas di adegan situasi nyata, karakter berakting lewat ekspresi emosi + gestur fisik (isSpeaking:false), dan lip-sync hanya boleh dipakai selektif pada protagonis perempuan (rani) saat menyapa langsung ke kamera. (2) DILARANG menyampaikan materi dengan papan teks paragraf panjang (Tell); wajib 100% adegan aktivitas/kondisi nyata yang diperankan karakter (Show) dengan label diegetik maksimal 1-3 kata.
+
+### [MEM-075] Zero Chair-Over-Chest Z-Order & Zero 3D Room Opacity Ghosting
+- **Category**: `fix`
+- **Updated**: `2026-11-30`
+- **Summary**: Saat createNarrativeActor duduk di belakang drawMetricDesk, wajib panggil createNarrativeActor SEBELUM drawMetricDesk DAN set prePlacedChair: false pada drawMetricDesk (karena actor sudah merender chairBackG di belakang tubuh). Selain itu, dilarang cross-dissolve opacity antar 2 ruangan 3D berbeda; wajib gunakan <clipPath> partition wipe agar 0% double-exposure ghosting.
+
+### [MEM-076] 7-Gate Fail-Fast Director Linter (sogtm_director_gate.mjs) & Show Don't Tell Anti-PPT
+- **Category**: `anti-slop`
+- **Updated**: `2026-11-30`
+- **Summary**: Wajib menjalankan scripts/sogtm_director_gate.mjs (exit 1 sebelum render) untuk mengunci 7 gerbang otomatis: (1) Side-Parking <=25% & 0 berturut-turut (Pure Story World Full-Bleed tanpa presenter pinggir), (2) Shot Diversity >=3 pola, (3) Seated-Desk Z-Order (Actor -> Desk -> Props -> Front-Panel Nameplate), (4) Viewport-Safe Camera (charX+-95 dalam cx+-960/z), (5) Natural Tapered Wrist & Curved-Finger Hand Rig (0% manset kotak 42px & 0% lateral splay +42deg), (6) Individualized Acting Diversity (anti-clone kecuali synchronized:true), dan (7) Show Don't Tell Anti-PPT (blokir dinding kartu teks infografis, wajib >=70% ilustrasi adegan nyata).
+
+### [MEM-077] Natural Tapered Wrist & Curved Bezier Hand Rig + Unified Vehicle Plane
+- **Category**: `fix`
+- **Updated**: `2026-11-30`
+- **Summary**: Hapus manset kotak R(-21,41,42,14), bola pergelangan CI(0,0,11.5), jari garis lurus, dan formula lateral splay ang=26+ci*42; ganti dengan tapered cuff-to-wrist neck, jari kurva Bezier Q dengan sudut rileks -4..+10deg, ibu jari 16..36deg, bayangan lembut telapak, dan perspektif kendaraan 100% seragam bidang kamera (90deg top-down vs side-elevation) searah jalur kiri Indonesia.
+
+### [MEM-078] Zero Flamingo Mid-Air Sit & Mandatory Context-Driven Detail Shots (z=1.34..1.48)
+- **Category**: `camera`
+- **Updated**: `2026-11-30`
+- **Summary**: 1) Dilarang memberi sitAmt > 0 pada karakter di ruang terbuka jauh dari meja (menyebabkan paha miring satu sisi / flamingo leg) atau menaruh prop penting seperti ponsel bergetar di armBackSlot belakang pinggul; dudukkan tepat di belakang meja dengan showChair: true (dan prePlacedChair: false pada meja) lalu berdirikan mulus (sitAmt 1->0) dengan abs(uBodyDir) < 0.20 agar kedua tangan berada di armFrontSlot depan tubuh. 2) Jangan membiarkan seluruh video tertahan pada Wide Shot z=1.00..1.14; kombinasikan Wide Establish (1.00..1.08), Medium Close-Up (1.28..1.38), dan Detail Shot (1.38..1.50) langsung ke objek/ekspresi yang di-highlight VO.
+
+### [MEM-079] Single-Master Live Editor Full Package (:4173) & Signature Intro Materi Title Overlay
+- **Category**: `anti-slop`
+- **Updated**: `2026-11-30`
+- **Summary**: 1) DILARANG membuat 2 varian duplikat MP4 (_CleanMaster & _FullPackage) di disk: simpan hanya 1 file Video_Final_<Unit>_1080p.mp4 per unit dan set watermark:true, bumperIn:true, bumperOut:true di ~/.sogtm-studio/studio-media/<slug>/config.json agar Full Package (Bumper In/Out + Stinger + WM + CC #057A7C 55%) langsung aktif di Live Preview & Export :4173. 2) Pasang Signature Intro Materi Overlay ('Video' Teal #2EB3C0 tengah -> geser ke x=176 + Judul 2 Baris Bold/Light #FDFEFE feathered wipe di atas Optical Rack-Focus Blur 14px + Scrim rgba(8,17,38,0.46)) tepat pada kalimat akhir OPENING menjembatani masuk ke NARASI UTAMA.
+
+### [MEM-080] Anti-Duplikasi Metadata, Canonical Slug/Title, Multi-Conversation Isolation & Anti-Lag Studio Engine
+- **Category**: `fix`
+- **Updated**: `2026-11-30`
+- **Summary**: Patch SOGTM_Studio_Development/src/ld.js & src/editor.js dengan canonicalUnitKey(root) (TC002_L2_KB1_LU2), format judul kanonik 'TC-XXX - Level Y - KB Z - LU N <Judul>', isolasi penuh selections/dispatch antar-chat paralel, throttle pollWorkspaceVideos (30s discovery + 5s statSync + LRU 40 entri), dan 1 sumber manifest tunggal (timeline_final_manifest.json) + verifikasi live /project.json sebelum kirim link.
+
+### [MEM-081] Exact 5 Rules of Signature Intro Materi Motion-Text Overlay
+- **Category**: `anti-slop`
+- **Updated**: `2026-11-30`
+- **Summary**: 1) Transisi In/Out overlay & pergantian scene di bawahnya WAJIB murni Fade-In / Fade-Out (smoothCrossFade, DILARANG wipe glass / glassMullionPan / partisi kolom 44px!). 2) Kata 'Video' muncul dengan animasi Pop-Up (backOut scale 0.25->1.08->1.00) tepat di tengah (960,540). 3) Judul menggunakan animasi per-karakter (each character stagger) berurutan. 4) Seluruh gabungan [Video + Gap + Blok Judul] WAJIB dihitung dinamis agar 100% CENTER di (960,540) (margin kiri == margin kanan, dilarang hardcode x=176!). 5) Judul inti tetap 1 baris Bold utama (54px); baris kedua Subtitle Regular lebih kecil (35px) HANYA dipakai bila judul terlalu panjang untuk 1 baris Bold, dipotong sesuai konteks keterangan.
+
+### [MEM-082] Single-Master Full Package + Default CC (:4173) & <=5s Easy-Ease Intro Overlay
+- **Category**: `fix`
+- **Updated**: `2026-11-30`
+- **Summary**: Store only 1 Video_Final_<Unit>_1080p.mp4 per unit; set config.json {captions:true, watermark:true, bumperIn:true, bumperOut:true} in :4173; enforce <=5.00s Smooth Easy-Ease centered Intro Materi Overlay + 6-family Woven_SFX.
+
+### [MEM-083] Director Action-Storyline Choreography, <=45% Presenter, & 6 Non-Glass Transitions
+- **Category**: `camera`
+- **Updated**: `2026-11-30`
+- **Summary**: Require Stage-0 Action-Storyline Sheet (approach -> physical contact/loupe scan/220-300px handover -> Detail focus z=1.38..1.58); cap passive presenter <=45% sub-acts; ban glassMullionPan & 44px partWipe_ in favor of 6 varied transitions (cameraDollyPan, cameraPushThrough, cameraCraneDrift, objectFolderPass, characterWalkPass, opticalRackDissolve); enforce via sogtm_director_gate.mjs on scenes_narrative_*.js.

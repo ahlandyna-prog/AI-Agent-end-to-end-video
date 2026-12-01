@@ -74,6 +74,15 @@ export function savePortfolioState(state) {
   } catch {}
 }
 
+export function canonicalUnitKey(root) {
+  const clean = basename(String(root || '')).trim();
+  const parentName = root ? basename(dirname(String(root))).trim() : '';
+  if (!/^TC[-_]?\d+/i.test(clean) && /^TC[-_]?\d+/i.test(parentName)) {
+    return `${parentName}_${clean}`;
+  }
+  return clean;
+}
+
 export function inferUnitFromFolder(folderName, rootDir = '') {
   const clean = String(folderName || '').trim();
   const parentName = rootDir ? basename(dirname(rootDir)).trim() : '';
@@ -100,7 +109,7 @@ export function inferUnitFromFolder(folderName, rootDir = '') {
       kb: `KB${mTc[3]}`,
       lu: `LU${mTc[4]}`,
       quarter: 'Q4',
-      title: `${topic} (KB${mTc[3]} · LU${mTc[4]})`,
+      title: `TC-${tcNum} - Level ${mTc[2]} - KB ${mTc[3]} - LU ${mTc[4]} ${topic}`,
       lo: defaultLo,
       pic: 'Tim Learning Development SoGTM',
     };
@@ -844,10 +853,23 @@ function discoverAudioStems(root, idx, mp4, info, voOffsetSec) {
 }
 
 const virtualDataCache = new Map();
+const VIRTUAL_CACHE_MAX = 40;
 export function buildVirtualProjectData(root, idx, mp4, info, sogtm) {
-  const cacheKey = `${root}|${idx}|${mp4.rel}|${Math.round(mp4.mtimeMs)}`;
+  let extraMtime = 0;
+  try {
+    for (const f of readdirSync(root)) {
+      if (/^(timeline.*manifest|VO_.*)\.json$/i.test(f)) {
+        const mt = statSync(join(root, f)).mtimeMs || 0;
+        if (mt > extraMtime) extraMtime = mt;
+      }
+    }
+  } catch {}
+  const cacheKey = `${root}|${idx}|${mp4.rel}|${Math.round(mp4.mtimeMs)}|${Math.round(extraMtime)}`;
   if (virtualDataCache.has(cacheKey)) {
-    return { ...virtualDataCache.get(cacheKey), sogtm };
+    const hit = virtualDataCache.get(cacheKey);
+    virtualDataCache.delete(cacheKey);
+    virtualDataCache.set(cacheKey, hit);
+    return { ...hit, sogtm };
   }
   const fps = info.fps || 30;
   const totalDur = Math.max(1 / fps, Math.round(info.duration * fps) / fps);
@@ -952,6 +974,10 @@ export function buildVirtualProjectData(root, idx, mp4, info, sogtm) {
     captions,
     sfxCues,
   };
+  if (virtualDataCache.size >= VIRTUAL_CACHE_MAX) {
+    const oldest = virtualDataCache.keys().next().value;
+    if (oldest !== undefined) virtualDataCache.delete(oldest);
+  }
   virtualDataCache.set(cacheKey, payload);
   return { ...payload, sogtm };
 }
@@ -1083,13 +1109,21 @@ export function discoverWorkspaceLearningUnits(workspace) {
 }
 
 export function resolveUnitMeta(root, projectJsonFile, portfolioState) {
-  const key = basename(root);
-  const inferred = inferUnitFromFolder(key, root);
+  const key = canonicalUnitKey(root);
+  const shortKey = basename(root);
+  const inferred = inferUnitFromFolder(shortKey, root);
   let fromProj = {};
   if (projectJsonFile && existsSync(projectJsonFile)) {
     try { fromProj = JSON.parse(readFileSync(projectJsonFile, 'utf8')).sogtm || {}; } catch {}
   }
-  const saved = portfolioState?.units?.[key] || {};
+  let saved = portfolioState?.units?.[key];
+  if (!saved && key !== shortKey) {
+    const legacy = portfolioState?.units?.[shortKey];
+    if (legacy && (!legacy.tc || !inferred.tc || legacy.tc === inferred.tc) && (!legacy.level || !inferred.level || legacy.level === inferred.level)) {
+      saved = legacy;
+    }
+  }
+  saved = saved || {};
   const hasFinalMp4 = findMasterMp4s(root).length > 0;
   const status = saved.status || fromProj.status || (hasFinalMp4 ? 'review' : 'draft');
   return {

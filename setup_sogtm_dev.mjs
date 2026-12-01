@@ -205,7 +205,7 @@ if (existsSync(join(RULES_ROOT, 'engineering_memory'))) {
     const dest = join(targetWorkspace, '.agents', 'memory', f);
     if (!existsSync(dest)) cpSync(join(RULES_ROOT, 'engineering_memory', f), dest, { recursive: true });
   }
-  ok('Installed .agents/memory/ (sogtm_brain.py + MEM-001..067 + Obsidian Graph)');
+  ok('Installed .agents/memory/ (sogtm_brain.py + MEM-001..083 + Obsidian Graph)');
 }
 
 let skillCount = 0;
@@ -219,7 +219,7 @@ for (const bucket of ['core_51_sogtm_skills', 'supporting_107_framework_skills']
     skillCount++;
   }
 }
-ok(`Linked ${skillCount} SOGTM & Motion Framework skills into .agents/skills/`);
+ok(`Linked ${skillCount} SOGTM, Taste/Anti-Slop, 2D SOGTM Style & Motion Framework skills into .agents/skills/`);
 
 safeLinkOrCopy(join(BRAND_ROOT, 'sogtm-brand'), join(targetWorkspace, 'kits', 'sogtm-brand'));
 safeLinkOrCopy(join(BRAND_ROOT, 'character_master_vectors'), join(targetWorkspace, 'character_master_vectors'));

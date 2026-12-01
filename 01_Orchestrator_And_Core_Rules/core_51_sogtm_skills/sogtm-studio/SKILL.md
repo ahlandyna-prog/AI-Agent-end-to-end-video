@@ -37,3 +37,20 @@ Key commands:
 ## Page Contract & Runtime Modules (`/__sogtm/*`)
 
 Every scene page in `scenes/` exposes `<canvas id="c">`, `window.TOTAL`, `window.ready`, `window.renderAt(t)`, and optional `window.EVENTS`. Built-in modules: `/__sogtm/motion.js`, `/__sogtm/footage.js`, `/__sogtm/cuts.js`, `/__sogtm/transitions.js`, `/__sogtm/kinetic-text.js` (`v3.3.0-telkom-corpu-silk-woven-sfx` — 24 MotionClone `60 fps` contextual kinetic-text presets `KT01`–`KT12` & `T63_01`–`T63_12`, also scaffolded into `scenes/sogtm_kinetic_text.js` on `sogtm-studio init`), and `/__sogtm/three.module.min.js` (with `/__motlab/*` compatibility alias).
+
+## Single-Source Metadata, Penamaan Kanonik, Isolasi Multi-Conversation, & Verifikasi Live Link
+
+1. **Aturan 1 File Sumber Tunggal (`Zero Duplicate Metadata`)**:
+   - Simpan tepat **1** `timeline_final_manifest.json` (prioritas #1 di `src/ld.js`), **1** `VO_<CODE>.json`, dan **1** folder `Storyboard_Preview/b01.jpg..b10.jpg` per proyek.
+   - Arsipkan atau hapus manifest duplikat (`timeline_*lu*.json`), `storyboard/s*.jpg` versi lama, `REVISI_SOGTM.md` lama, dan `sfx_stem_*.wav` usang sebelum mendaftarkan proyek ke Live Studio.
+2. **Standar Penamaan Kanonik & Isolasi Multi-Conversation (`canonicalUnitKey`)**:
+   - Format judul tampilan & portofolio (`~/.sogtm-studio/ld-portfolio.json` + dropdown Studio + `SOGTM Office`):
+     **`TC-XXX - Level Y - KB Z - LU N <Judul Materi>`**
+     *(Contoh: `TC-002 - Level 2 - KB 1 - LU 2 Memetakan Kepentingan dan Titik Temu Antarfungsi`)*
+   - Kunci portofolio memakai `canonicalUnitKey(root)` (`TC002_L2_KB1_LU2`), sehingga URL slug menjadi unik penuh (`/p/tc002_l2_kb1_lu2/`), catatan revisi (`selections/<slug>.json`) dan *dispatch listener* (`/dispatch/wait?slug=<slug>`) terisolasi 100% antar-sesi chat paralel tanpa tabrakan folder basename (`KB1_LU1`) atau akhiran `-2`.
+3. **Checklist Wajib Pra-Kirim Link Live Studio**:
+   - Verifikasi `/p/<slug>/project.json` pada port Studio aktif (`:4173` atau `:4174`):
+     1. `project.path` menunjuk folder proyek yang tepat dan `sogtm.title` memakai format kanonik.
+     2. Total durasi `scenes` cocok dengan durasi MP4 (`Δ <= 0.1s`) dan tidak ada `clipFrom` meleset.
+     3. Seluruh `thumbUrl` mengembalikan `HTTP 200` (bukan thumbnail versi lama).
+     4. *Timestamp* `captions` sinkron `0.00s` dengan narasi VO pada MP4 master.

@@ -45,7 +45,7 @@ node setup_sogtm_dev.mjs
 4. **Provisioning Workspace AI Agent (`4/6`)**: Membangun folder kerja bersih (`./SOGTM_Active_Workspace`, atau lokasi pilihan via `--workspace <path>`) yang berisi:
    - `AGENTS.md` (*10 Standar Emas Studio & 4-Gate Pipeline*)
    - `.agents/rules/` (*17 Pilar Animator Motion Engine Memory*)
-   - `.agents/skills/` (`158` skill lengkap: `51` skill inti SOGTM + `107` skill *motion framework* non-Blender)
+   - `.agents/skills/` (`159` skill lengkap: `51` skill inti SOGTM + `107` skill *motion framework* non-Blender)
    - `.agents/memory/` (`sogtm_brain.py`, `MEMORY.md` s.d. `MEM-067`, & `Otak_Agent_SOGTM_Obsidian_Graph.html`)
    - Symlink hemat-disk ke `kits/sogtm-brand`, `character_master_vectors`, `SFX_OneShots_Studio_SOGTM`, dan `Narrative_2D_Engine_Kit_Latest`.
 5. **Generasi Konfigurasi MCP Lokal (`5/6`)**: Membuat file **`SOGTM_Active_Workspace/mcp_config.generated.json`** dengan *absolute path* komputer developer masing-masing + template `.env.example` bersih.

@@ -41,6 +41,7 @@ export function studioSlugDir(slug) {
 
 export function defaultStudioConfig() {
   return {
+    captions: true,
     watermark: true,
     bumperIn: true,
     bumperOut: true,
@@ -66,7 +67,9 @@ export function loadStudioConfig(slug) {
     const raw = JSON.parse(readFileSync(f, 'utf8'));
     const toBool = (v, fallback) =>
       typeof v === 'boolean' ? v : (typeof v === 'object' && v !== null && 'enabled' in v ? !!v.enabled : fallback);
+    const rawCap = raw.captions !== undefined ? raw.captions : raw.cc;
     return {
+      captions: toBool(rawCap, def.captions),
       watermark: toBool(raw.watermark, def.watermark),
       bumperIn: toBool(raw.bumperIn, def.bumperIn),
       bumperOut: toBool(raw.bumperOut, def.bumperOut),
@@ -79,7 +82,11 @@ export function loadStudioConfig(slug) {
 
 export function saveStudioConfig(slug, patch = {}) {
   const cur = loadStudioConfig(slug);
+  const patchCaptions = typeof patch.captions === 'boolean'
+    ? patch.captions
+    : (typeof patch.cc === 'boolean' ? patch.cc : cur.captions);
   const next = {
+    captions: patchCaptions,
     watermark: typeof patch.watermark === 'boolean' ? patch.watermark : cur.watermark,
     bumperIn: typeof patch.bumperIn === 'boolean' ? patch.bumperIn : cur.bumperIn,
     bumperOut: typeof patch.bumperOut === 'boolean' ? patch.bumperOut : cur.bumperOut,

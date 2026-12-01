@@ -6,9 +6,9 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CHROME_PATH = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const ART_DIR  = process.env.SOGTM_OUT_DIR || path.join(__dirname, 'out');
-const KIT_DIR  = __dirname;
-const HERMES_SVG_DIR = path.join(__dirname, '../character_master_vectors/02_Legacy_Illustrator_Source_Static/KARAKTER/SVG');
+const ART_DIR  = '/Users/macbookpro/.gemini/antigravity/brain/c364a2ae-1b2c-4c02-b044-506d5982c8c9';
+const KIT_DIR  = '/Users/macbookpro/Downloads/Programatic Video - SOGTM/kits/sogtm-brand';
+const HERMES_SVG_DIR = '/Users/macbookpro/Documents/Hermes/knowledge/Asset Video HPL/Karakter Illustrasi Animasi/SVG';
 
 fs.mkdirSync(KIT_DIR, { recursive: true });
 

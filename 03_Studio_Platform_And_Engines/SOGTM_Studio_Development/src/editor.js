@@ -11,7 +11,7 @@ import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'nod
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   buildCapCutAss, buildHandoverMarkdown, buildPortfolioCsv, buildVirtualProjectData,
-  countVoWords, discoverWorkspaceLearningUnits, ensureAudioProxy, EXPORTS_DIR,
+  canonicalUnitKey, countVoWords, discoverWorkspaceLearningUnits, ensureAudioProxy, EXPORTS_DIR,
   findMasterMp4s, loadPortfolioState, probeMp4Fast, readOpenNotesCount,
   resolveUnitMeta, savePortfolioState, SELECTIONS_DIR, STATE_DIR, virtualSceneHtml,
 } from './ld.js';
@@ -218,7 +218,7 @@ export function startEditor(target, port = 4173) {
   };
 
   function makeSlug(root) {
-    const base = basename(root).toLowerCase().replace(/[^a-z0-9._-]+/g, '-') || 'project';
+    const base = canonicalUnitKey(root).toLowerCase().replace(/[^a-z0-9._-]+/g, '-') || 'project';
     let slug = base; for (let i = 2; projects.has(slug) && projects.get(slug).root.toLowerCase() !== root.toLowerCase(); i++) slug = `${base}-${i}`;
     return slug;
   }
@@ -249,7 +249,7 @@ export function startEditor(target, port = 4173) {
 
   function saveUnitMeta(p, clean) {
     portfolioState = loadPortfolioState(workspace);
-    const key = basename(p.root);
+    const key = canonicalUnitKey(p.root);
     portfolioState.units[key] = { ...(portfolioState.units[key] || {}), ...clean };
     savePortfolioState(portfolioState);
     if (!p.virtual && existsSync(p.file)) {
@@ -261,8 +261,12 @@ export function startEditor(target, port = 4173) {
     }
   }
 
-  function list() {
-    portfolioState = loadPortfolioState(workspace);
+  let lastDiscoveryMs = 0;
+  const DISCOVERY_TTL_MS = 30000;
+  function discoverProjects(force = false) {
+    const now = Date.now();
+    if (!force && projects.size > 0 && now - lastDiscoveryMs < DISCOVERY_TTL_MS) return false;
+    lastDiscoveryMs = now;
     const demo = join(ENGINE_ROOT, 'sogtm-demo', 'project.json');
     for (const f of [...scan(workspace), ...(existsSync(demo) ? [demo] : []), ...readRecent()]) {
       try { registerAny(f); } catch {}
@@ -270,18 +274,26 @@ export function startEditor(target, port = 4173) {
     for (const u of discoverWorkspaceLearningUnits(workspace)) {
       try { registerVirtual(u.root, u.mp4s); } catch {}
     }
+    return true;
+  }
+
+  function list(forceDiscovery = false) {
+    portfolioState = loadPortfolioState(workspace);
+    const ranDiscovery = discoverProjects(forceDiscovery);
     const out = [];
     for (const [slug, p] of projects) {
       if (!p.virtual && !existsSync(p.file)) continue;
       if (p.virtual) {
-        p.mp4s = findMasterMp4s(p.root);
+        if (ranDiscovery || !p.mp4s?.length || !existsSync(p.mp4s[0].abs)) {
+          p.mp4s = findMasterMp4s(p.root);
+        }
         if (!p.mp4s.length) continue;
       }
       const sogtm = resolveUnitMeta(p.root, p.virtual ? null : p.file, portfolioState);
       const openNotes = readOpenNotesCount(p.root, slug);
       out.push({
         slug,
-        name: basename(p.root),
+        name: sogtm.title || canonicalUnitKey(p.root),
         path: show(p.root),
         kind: p.virtual ? 'mp4' : 'canvas',
         sogtm,
@@ -424,20 +436,33 @@ export function startEditor(target, port = 4173) {
     }
   };
 
-  // Live Cross-Session Workspace Video Watcher: detects any newly rendered/updated MP4 from ANY chat session!
+  // Live Cross-Session Workspace Video Watcher (Anti-Lag: 5s lightweight statSync on known MP4s, 30s full workspace discovery)
   const mp4MtimeMap = new Map();
   let watcherInitialized = false;
   const pollWorkspaceVideos = () => {
     try {
-      list();
+      const ranDiscovery = discoverProjects(!watcherInitialized);
       for (const [slug, p] of projects) {
-        const mp4s = findMasterMp4s(p.root);
-        if (p.virtual && mp4s.length) p.mp4s = mp4s;
+        let mp4s = p.mp4s || [];
+        if (p.virtual && (ranDiscovery || !mp4s.length)) {
+          mp4s = findMasterMp4s(p.root);
+          if (mp4s.length) p.mp4s = mp4s;
+        }
         let maxMtime = 0;
+        let missing = false;
         for (const m of mp4s) {
-          let mt = m.mtimeMs || 0;
-          try { mt = Math.max(mt, statSync(m.abs).mtimeMs || 0); } catch {}
-          if (mt > maxMtime) maxMtime = mt;
+          try {
+            const mt = statSync(m.abs).mtimeMs || 0;
+            m.mtimeMs = mt;
+            if (mt > maxMtime) maxMtime = mt;
+          } catch {
+            missing = true;
+          }
+        }
+        if (missing && p.virtual) {
+          const refreshed = findMasterMp4s(p.root);
+          p.mp4s = refreshed;
+          for (const m of refreshed) if ((m.mtimeMs || 0) > maxMtime) maxMtime = m.mtimeMs || 0;
         }
         if (!maxMtime && !p.virtual && existsSync(p.file)) {
           try { maxMtime = statSync(p.file).mtimeMs || 0; } catch {}
@@ -449,14 +474,16 @@ export function startEditor(target, port = 4173) {
             latestActiveSlug = slug;
             remember(p.virtual ? p.root : p.file);
             markProjectRevisionsDone(slug, { renderMtimeMs: maxMtime });
-            broadcastDispatchStatus({ event: 'video_updated', updatedSlug: slug, updatedName: basename(p.root), mtimeMs: maxMtime });
+            const uMeta = resolveUnitMeta(p.root, p.virtual ? null : p.file, loadPortfolioState(workspace));
+            broadcastDispatchStatus({ event: 'video_updated', updatedSlug: slug, updatedName: uMeta.title || canonicalUnitKey(p.root), mtimeMs: maxMtime });
           }
         } else if (maxMtime > prev + 50) {
           mp4MtimeMap.set(slug, maxMtime);
           latestActiveSlug = slug;
           remember(p.virtual ? p.root : p.file);
           markProjectRevisionsDone(slug, { renderMtimeMs: maxMtime });
-          broadcastDispatchStatus({ event: 'video_updated', updatedSlug: slug, updatedName: basename(p.root), mtimeMs: maxMtime });
+          const uMeta = resolveUnitMeta(p.root, p.virtual ? null : p.file, loadPortfolioState(workspace));
+          broadcastDispatchStatus({ event: 'video_updated', updatedSlug: slug, updatedName: uMeta.title || canonicalUnitKey(p.root), mtimeMs: maxMtime });
         }
       }
       if (!latestActiveSlug && mp4MtimeMap.size > 0) {
@@ -470,7 +497,7 @@ export function startEditor(target, port = 4173) {
     } catch {}
   };
   pollWorkspaceVideos();
-  setInterval(pollWorkspaceVideos, 2000).unref?.();
+  setInterval(pollWorkspaceVideos, 5000).unref?.();
   const enqueueAndWakeAgent = payload => {
     const q = readDispatchQueue();
     const seq = (Number(q.seq) || 0) + 1;
@@ -770,7 +797,8 @@ window.parent?.postMessage({ type: 'sogtm-office-bridge-ready' }, '*');
         if (p?.virtual) p.mp4s = findMasterMp4s(p.root);
         latestActiveSlug = slug;
         remember(p.virtual ? p.root : p.file);
-        broadcastDispatchStatus({ event: 'project_opened', updatedSlug: slug, updatedName: basename(p.root), mtimeMs: Date.now() });
+        const uMeta = resolveUnitMeta(p.root, p.virtual ? null : p.file, loadPortfolioState(workspace));
+        broadcastDispatchStatus({ event: 'project_opened', updatedSlug: slug, updatedName: uMeta.title || canonicalUnitKey(p.root), mtimeMs: Date.now() });
         return json(res, { url: `/p/${slug}/` });
       } catch (e) { return res.writeHead(400).end(e.message); }
     }
@@ -1319,10 +1347,17 @@ window.parent?.postMessage({ type: 'sogtm-office-bridge-ready' }, '*');
     if (req.method === 'POST' && sub === '/export') {
       if (p.virtual) {
         // Master MP4 export: supports -14 LUFS, CapCut (#057A7C 55%) CC, Telkom CorpU Watermark, Telkom CorpU Bumper In/Out, & Custom/ElevenLabs Backsound
-        const { project, lufs14 = true, captions = false, watermark = false, bumperIn = false, bumperOut = false } = JSON.parse(await readBody(req)), v = version(project);
+        const scfg = loadStudioConfig(m[1]);
+        const {
+          project,
+          lufs14 = true,
+          captions = scfg.captions !== false,
+          watermark = scfg.watermark === true,
+          bumperIn = scfg.bumperIn === true,
+          bumperOut = scfg.bumperOut === true,
+        } = JSON.parse(await readBody(req)), v = version(project);
         const idx = v === 'project.json' ? 0 : Number(v.match(/\d+/)?.[0] || 0);
         const mp4 = p.mp4s[idx] || p.mp4s[0];
-        const scfg = loadStudioConfig(m[1]);
         const bgmFile = scfg?.backsound?.enabled && scfg.backsound.fileUrl
           ? join(studioSlugDir(m[1]), basename(scfg.backsound.fileUrl.split('?')[0]))
           : null;
@@ -1413,14 +1448,23 @@ window.parent?.postMessage({ type: 'sogtm-office-bridge-ready' }, '*');
       const started = Date.now(), { signal } = exporting, body = await readBody(req);
       res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
       try {
-        const { project, scale, tag, lufs14 = true, captions = true, watermark = false, bumperIn = false, bumperOut = false } = JSON.parse(body), file = join(root, version(project));
+        const scfgCanvas = loadStudioConfig(m[1]);
+        const {
+          project,
+          scale,
+          tag,
+          lufs14 = true,
+          captions = scfgCanvas.captions !== false,
+          watermark = scfgCanvas.watermark === true,
+          bumperIn = scfgCanvas.bumperIn === true,
+          bumperOut = scfgCanvas.bumperOut === true,
+        } = JSON.parse(body), file = join(root, version(project));
         const ccSuffix = captions === false ? '-NoCC' : '';
         const wmSuffix = watermark ? '-WM' : '';
         const bpSuffix = (bumperIn || bumperOut) ? '-Bumper' : '';
         const rel = `out/${projectPaths(file).name}-${String(tag).replace(/\W/g, '')}${ccSuffix}${wmSuffix}${bpSuffix}.mp4`;
         const absFinal = join(root, rel);
         await renderProject({ dir: file, out: absFinal, scale: Number(scale) || 2, lufs14: lufs14 !== false, captions: captions !== false, signal, log: line => { console.log(line); res.write(line + '\n'); } });
-        const scfgCanvas = loadStudioConfig(m[1]);
         const bgmCanvasFile = scfgCanvas?.backsound?.enabled && scfgCanvas.backsound.fileUrl
           ? join(studioSlugDir(m[1]), basename(scfgCanvas.backsound.fileUrl.split('?')[0]))
           : null;
@@ -1495,7 +1539,8 @@ window.parent?.postMessage({ type: 'sogtm-office-bridge-ready' }, '*');
       res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate' });
       const file = version(url.searchParams.get('v'));
       const verLabel = all.find(x => x.file === file)?.label || label(file);
-      const fill = { name: basename(root), project: file, version: verLabel, slug: m[1], bootId: BOOT_ID };
+      const uTitle = resolveUnitMeta(root, p.virtual ? null : p.file, loadPortfolioState(workspace)).title || canonicalUnitKey(root);
+      const fill = { name: uTitle, project: file, version: verLabel, slug: m[1], bootId: BOOT_ID };
       return res.end(readFileSync(new URL('./editor.html', import.meta.url), 'utf8').replace(/\{\{(\w+)\}\}/g, (allMatch, k) => fill[k] ?? allMatch));
     }
     const asset = join(root, sub);
@@ -1524,6 +1569,12 @@ window.parent?.postMessage({ type: 'sogtm-office-bridge-ready' }, '*');
       server.listen(++port, '127.0.0.1');
     });
     server.on('listening', () => {
+      try {
+        mkdirSync(join(homedir(), '.sogtm-studio'), { recursive: true });
+        writeFileSync(join(homedir(), '.sogtm-studio', 'server.json'), JSON.stringify({
+          port, pid: process.pid, home: homedir(), workspace, updatedAt: new Date().toISOString()
+        }, null, 2));
+      } catch {}
       const n = list().length;
       const p = opened ? projects.get(opened) : null;
       console.log(`SOGTM Studio Development: http://127.0.0.1:${port}${opened ? `/p/${opened}/  (${p.virtual ? p.root : p.file})` : ''}`);

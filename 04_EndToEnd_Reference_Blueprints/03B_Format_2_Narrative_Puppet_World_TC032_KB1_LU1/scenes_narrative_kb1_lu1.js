@@ -16,7 +16,7 @@
     charScaleAt, createNarrativeActor, buildWorkplaceEnv,
     drawDeskOfficeChair, drawMetricDesk, drawDiegeticWindow, drawOtsDeskForeground,
     drawStoryBubble, drawContextPill, drawStepBadge,
-    drawOtsShoulder, drawTopDownHandIK, createShutterFlashOverlay
+    drawOtsShoulder, drawTopDownHandIK, drawKineticCalloutText, createShutterFlashOverlay
   } = N;
 
   // ---------------------------------------------------------------------------
@@ -317,7 +317,7 @@
       title: 'Pagi di Area Kerja Rani: Jalan Masuk Halus & Aktif Bekerja di Depan Monitor Kalender',
       setSetup: 'Studio B2B Rani Pagi → 50mm Active OTS Monitor Meja', size: 'Medium Follow → Active OTS', angle: 'Eye-level 35mm → OTS 50mm',
       camMove: 'Calm Follow Walk z1.08→1.02 → Active OTS Drift z1.00→1.06', lens: '35mm / 50mm',
-      start: 0.00, end: 8.40, inT: 0.70, midT: 4.35, peakT: 7.55, transMode: 'windowDaylightLapse',
+      start: 0.00, end: 8.40, inT: 0.70, midT: 4.35, peakT: 7.55, transMode: 'characterWalkPass',
       sfx: [
         { t: 0.48, type: 'footstep', x: 700, label: '01A Rani calm morning walk step 1' },
         { t: 1.24, type: 'footstep', x: 605, label: '01A Rani calm morning walk step 2' },
@@ -330,25 +330,45 @@
       camKfs: [[0, 960, 540, 1.00], [8.40, 960, 540, 1.00]],
       build(camG, defs, idx) {
         const act1 = sG({}, camG);
-        const env1 = buildWorkplaceEnv(act1, defs, idx, 'rani_desk_office', { clockHour: 8.15, signSide: 'R', sDoorA: 2.02, sDoorB: 2.60 });
-        const bgColleague = createNarrativeActor(env1.hero, defs, 'riko', 1155, 638, 0.42, { initDir: -0.55 });
+        const env1 = buildWorkplaceEnv(act1, defs, idx, 'rani_desk_office', {
+          vp: { x: 960, y: 452 }, roomHalfW: 355, clockHour: 8.15, noDoor: true, noSign: true
+        });
+        drawDeskOfficeChair(env1.hero, 1265, 686, 0.44);
+        const bgColleague = createNarrativeActor(env1.hero, defs, 'riko', 1265, 688, 0.46, { initDir: -0.55 });
         bgColleague.holder.querySelectorAll('[data-char-head-box]').forEach((el) => el.removeAttribute('data-char-head-box'));
-        drawMetricDesk(env1.hero, 1125, 640, env1.horizonY, { widthCm: 125, laptop: true, laptopOffset: -42 });
+        drawMetricDesk(env1.hero, 1230, 692, env1.horizonY, { widthCm: 125, laptop: true, laptopOffset: -42 });
 
-        const raniGroundY = 815;
+        const raniGroundY = 838;
         const scRani = charScaleAt(raniGroundY, env1.horizonY, 166);
-        // Note #24: Permanent ergonomic swivel office chair already present behind Rani's desk from t=0.00s!
-        drawDeskOfficeChair(env1.hero, 490, raniGroundY, scRani);
-        // Note #28 & #30: Start Rani in clear aisle at x=738 on exact desk floor plane (815 + 4.5*sc = 818.5 — 0.0px float!)
-        const rani = createNarrativeActor(env1.hero, defs, 'rani', 738, raniGroundY, scRani, { initDir: -0.78 });
-        drawMetricDesk(env1.hero, 500, 818, env1.horizonY, { widthCm: 146, laptop: true, laptopOffset: 90, mug: true, calendar: true, phone: true });
-        const pillIn = drawContextPill(act1, 1085, 745, 'Minggu ke-2 · Akun Baru', { bg: PAL.NAVY_PRIMARY });
-        // Direct Subject-Led Follow Walk (z=1.20 -> 1.16 following Rani to her chair -> Smooth Pull-Back 1.04)
-        const act1CamKfs = [[0.00, 710, 590, 1.20], [2.46, 565, 592, 1.18], [3.10, 565, 592, 1.18], [4.05, 860, 555, 1.04]];
+        // Grounded squarely on open tiled floor (140px clear of left wall wainscot!)
+        drawDeskOfficeChair(env1.hero, 545, 836, scRani * 0.95);
+        const rani = createNarrativeActor(env1.hero, defs, 'rani', 825, raniGroundY, scRani, { initDir: -0.78 });
+        const desk01 = drawMetricDesk(env1.hero, 560, 844, env1.horizonY, {
+          widthCm: 144, laptop: true, laptopOffset: 88, mug: true, calendar: true, phone: true
+        });
 
-        // Sub-Act 2: Active 3/4-Rear Seated Working Rani at Desk + -15% Monitor Kalender (Note #22)!
+        // Live incoming notification badge above laptop as Rani sits down at her busy desk!
+        const notifPingG = sG({ 'data-self-tf': '1', opacity: '0' }, env1.uiG);
+        sR(-118, -22, 236, 44, PAL.CORAL_DARK, 22, notifPingG);
+        sCI(-92, 0, 10, PAL.GOLD_ACCENT, notifPingG);
+        sTX(12, 6, '6 Agenda & Panggilan!', 13.4, PAL.WHITE, notifPingG, { weight: 700 });
+
+        const pillIn = drawContextPill(act1, 435, 258, 'Minggu ke-2 · Akun Baru', { bg: PAL.NAVY_PRIMARY });
+        const kinIntro = drawKineticCalloutText(act1, defs, 885, 188, {
+          text: 'Jadwal padat belum tentu punya arah jelas',
+          accentWords: ['padat', 'arah', 'jelas'],
+          size: 20,
+          tIn: 0.45,
+          tOut: 3.05,
+          wordStep: 0.085
+        });
+        const act1CamKfs = [[0.00, 760, 585, 1.16], [2.46, 635, 582, 1.15], [3.10, 635, 582, 1.15], [4.05, 860, 555, 1.04]];
+
+        // Sub-Act 2: Active 3/4-Rear Seated Working Rani (2-Hand Keyboard Typing -> Mouse) + Monitor Kalender!
         const act2 = sG({ display: 'none', opacity: '0' }, camG);
-        const env2 = buildWorkplaceEnv(act2, defs, idx, 'rani_desk_office', { clockHour: 8.20, noDoor: true, noSign: true });
+        const env2 = buildWorkplaceEnv(act2, defs, idx, 'rani_desk_office', {
+          solidBoardWall: true, clockHour: 8.20, noDoor: true, noSign: true
+        });
         drawOtsDeskForeground(env2.hero);
         const ots = drawOtsShoulder(env2.fgG, defs, 'left', 'rani');
 
@@ -375,8 +395,7 @@
         const sumBar = sG({ opacity: '0' }, calInner);
         sR(-555, 130, 1110, 68, '#EAF6F8', 12, sumBar);
         sTX(0, 171, 'Kalender Penuh Panggilan & Rapat — Namun Apakah Arahnya Sudah Tepat?', 15.2, PAL.TEAL_DARK, sumBar, { weight: 700 });
-        // Direct Push-In onto crowded calendar & question bar as narrator asks if the direction is right!
-        const act2CamKfs = [[3.45, 960, 540, 1.00], [5.55, 960, 540, 1.00], [7.25, 1085, 488, 1.22], [8.40, 1085, 488, 1.22]];
+        const act2CamKfs = [[3.45, 960, 540, 1.00], [5.55, 960, 540, 1.00], [7.25, 1085, 488, 1.20], [8.40, 1085, 488, 1.20]];
 
         return {
           tick(lt, t) {
@@ -386,27 +405,31 @@
             applyActCam(act2, act2CamKfs, lt);
 
             if (uSw < 0.999) {
-              bgColleague.update({ t, sitAmt: 1.0, showChair: true, uBodyDir: -0.55, mood: 'focused', gesture: 'typeDesk' });
-              const wSeg = evalEasyEaseWalk(lt, 0.06, 2.38, 738, 490, 1.65);
+              bgColleague.update({ t, sitAmt: 1.0, showChair: false, uBodyDir: -0.55, mood: 'focused', gesture: 'typeDesk' });
+              const wSeg = evalEasyEaseWalk(lt, 0.06, 2.32, 825, 545, 1.65);
               let sit = 0, mood = 'smile', gest = 'idle';
               let turn = { uBodyDir: -0.78, uHeadDir: -0.78, uGaze: -0.88, uBangs: -0.78, uBackHair: -0.78 };
               if (wSeg.done) {
-                // Note #31: Linear sit progress (0.00..0.62 lowers onto chair with feet planted on floor; 0.62..1.00 gently lifts seated feet!)
-                sit = clamp01((lt - 2.46) / 0.88);
-                turn = rani.evalStaggeredTurn(lt, 2.46, 0.68, -0.78, 0.65);
-                mood = 'focused';
+                sit = clamp01((lt - 2.40) / 0.85);
+                turn = rani.evalStaggeredTurn(lt, 2.40, 0.65, -0.78, 0.65);
+                mood = lt > 2.75 ? 'concerned' : 'focused';
                 gest = sit > 0.62 ? 'typeDesk' : 'idle';
               }
               rani.setPlace(wSeg.x, raniGroundY, scRani, 1);
               rani.update({
                 t, walkAmt: wSeg.walkAmt, phase: wSeg.active ? wSeg.phase : undefined,
                 sitAmt: sit, showChair: false, mood, gesture: gest, propL: sit < 0.35 ? 'folder' : null,
+                isSpeaking: lt > 0.35 && lt < 3.25, nodAmt: lt > 2.6 ? 1.8 : 0.8,
                 ...turn, extraBlinks: [2.15]
               });
+              const uPing = easeOutBackSoft(clamp01((lt - 2.48) / 0.36)) * (1 - easeInOutCubic(clamp01((lt - 3.32) / 0.25)));
+              notifPingG.setAttribute('opacity', clamp01(uPing * 1.2).toFixed(3));
+              notifPingG.setAttribute('transform', `translate(865, 536) scale(${lerp(0.88, 1.0, clamp01(uPing)).toFixed(3)})`);
               pillIn.show(lt, 0.25, 3.20);
+              kinIntro.update(lt);
             }
             if (uSw > 0.001) {
-              ots.work(t);
+              ots.work(t, { mode: lt < 6.35 ? 'typing' : 'mouse' });
               calMon.pop(lt, 3.85);
               slotEls.forEach((se) => se.sg.setAttribute('opacity', easeInOutCubic(clamp01((lt - se.t0) / 0.35)).toFixed(3)));
               sumBar.setAttribute('opacity', easeInOutCubic(clamp01((lt - 5.85) / 0.42)).toFixed(3));
@@ -424,7 +447,7 @@
       title: 'Full-Screen Kepala Operasional Bisu → Split-In Gudang Mas Joko → Split-Out',
       setSetup: 'Full-Screen Ruang Pak Darma → Split-In ↔ Split-Out Gudang Mas Joko', size: 'Full → 50/50 Split → Full', angle: 'Eye-level 50mm',
       camMove: 'Direct Push-In Pak Darma z1.00→1.18 → Pull-Back Split-In z1.00 → Split-Out Push z1.14', lens: '50mm',
-      start: 8.40, end: 16.60, inT: 10.80, midT: 14.30, peakT: 16.25, transMode: 'windowDaylightLapse',
+      start: 8.40, end: 16.60, inT: 10.80, midT: 14.30, peakT: 16.25, transMode: 'cameraDollyPan',
       sfx: [
         { t: 10.20, type: 'cross',   x: 960,  label: '02A Pak Darma 0 balasan' },
         { t: 12.58, type: 'wipe',    x: 960, dur: 0.44, label: '02A Motivated Split-In opens Mas Joko' },
@@ -445,38 +468,51 @@
         const splitRig = createFullToSplitRig(camG, defs, '02a_' + idx);
 
         const envL = buildWorkplaceEnv(splitRig.leftPanG, defs, idx, 'client_darma_office', {
-          vp: { x: 480, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true, lowWindow: true, noClock: true
+          vp: { x: 480, y: 452 }, roomHalfW: 355, noDoor: true, noSign: true, lowWindow: true, noClock: true
         });
-        const scDarma = charScaleAt(808, envL.horizonY, 172);
-        const darma = createNarrativeActor(envL.hero, defs, 'darma', 500, 808, scDarma, { initDir: 0.52 });
-        drawMetricDesk(envL.hero, 520, 816, envL.horizonY, { widthCm: 126, executive: true, laptop: true, laptopOffset: 80 });
+        const scDarma = charScaleAt(828, envL.horizonY, 172);
+        drawDeskOfficeChair(envL.hero, 495, 826, scDarma * 0.94);
+        const darma = createNarrativeActor(envL.hero, defs, 'darma', 495, 828, scDarma, { initDir: 0.52 });
+        drawMetricDesk(envL.hero, 520, 838, envL.horizonY, { widthCm: 126, executive: true, laptop: true, laptopOffset: 80 });
 
-        const chatMon = drawDiegeticWindow(splitRig.leftPanG, 480, 200, 456, 172, 'KOTAK PESAN · PAK DARMA (KEPALA OPS)', {
+        const chatMon = drawDiegeticWindow(splitRig.leftPanG, 480, 198, 456, 172, 'KOTAK PESAN · PAK DARMA (KEPALA OPS)', {
           fixture: 'monitor', withDeskStand: false, ceilingRods: true, hdrCol: PAL.NAVY_DEEP, accent: PAL.CORAL_WARN
         });
-        sR(-204, -24, 330, 34, '#EBF3F7', 8, chatMon.body);
-        sTX(-188, -2, 'Rani: Selamat pagi Pak, izin kirim...', 12.8, PAL.NAVY_PRIMARY, chatMon.body, { anchor: 'start' });
-        sR(-204, 18, 408, 42, '#FDECEC', 8, chatMon.body);
-        sTX(0, 44, '3 Pesan Terkirim · 0 Balasan', 14.2, PAL.CORAL_DARK, chatMon.body, { weight: 700 });
-        const pillL = drawContextPill(splitRig.leftPanG, 495, 738, 'Belum Membalas', { bg: PAL.CORAL_DARK, badge: 'cross' });
+        const msgSentG = sG({ opacity: '0' }, chatMon.body);
+        sR(-204, -24, 330, 34, '#EBF3F7', 8, msgSentG);
+        sTX(-188, -2, 'Rani: Selamat pagi Pak, izin kirim...', 12.8, PAL.NAVY_PRIMARY, msgSentG, { anchor: 'start' });
+        const msgZeroG = sG({ opacity: '0' }, chatMon.body);
+        sR(-204, 18, 408, 42, '#FDECEC', 8, msgZeroG);
+        sTX(0, 44, '3 Pesan Terkirim · 0 Balasan', 14.2, PAL.CORAL_DARK, msgZeroG, { weight: 700 });
+        // Cleanly placed in open space between chatMon and Pak Darma (ZERO desk/leg overlap!)
+        const pillL = drawContextPill(splitRig.leftPanG, 485, 386, 'Belum Membalas', { bg: PAL.CORAL_DARK, badge: 'cross' });
 
         const envR = buildWorkplaceEnv(splitRig.rightHost, defs, idx, 'client_warehouse', {
-          vp: { x: 1440, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true
+          vp: { x: 1440, y: 452 }, roomHalfW: 355, noDoor: true, noSign: true
         });
-        const scJoko = charScaleAt(812, envR.horizonY, 171);
-        const joko = createNarrativeActor(envR.hero, defs, 'joko', 1410, 812, scJoko, { initDir: -0.35 });
-        const bubJoko = drawStoryBubble(splitRig.rightHost, 1410, 228, 'Halo Mbak Rani!', 'Truk Dok 2 sudah siap muat!', 'downRight');
-        const pillR = drawContextPill(splitRig.rightHost, 1410, 738, 'Menelepon Tiap Hari', { bg: PAL.TEAL_PRIMARY, badge: 'check' });
+        const scJoko = charScaleAt(828, envR.horizonY, 171);
+        const joko = createNarrativeActor(envR.hero, defs, 'joko', 1415, 828, scJoko, { initDir: -0.35 });
+        const bubJoko = drawStoryBubble(splitRig.rightHost, 1420, 212, 'Halo Mbak Rani!', 'Truk Dok 2 sudah siap muat!', 'downRight');
+        // Cleanly placed in open space below bubble & above Mas Joko (ZERO leg overlap!)
+        const pillR = drawContextPill(splitRig.rightHost, 1435, 376, 'Menelepon Tiap Hari', { bg: PAL.TEAL_PRIMARY, badge: 'check' });
 
         return {
           tick(lt, t) {
-            // Phase 1: Full-Screen Pak Darma (0..4.15s) -> Phase 2: Split-In Mas Joko (4.15..4.78s) -> Phase 3: Split-Out Right (7.10..7.72s)!
             const uIn  = (lt - 4.15) / 0.63;
             const uOut = (lt - 7.10) / 0.62;
             splitRig.updateSplit(uIn, uOut, 'right');
 
-            darma.update({ t, sitAmt: 1.0, uBodyDir: 0.52, uHeadDir: 0.62, uGaze: 0.82, mood: 'focused', gesture: 'typeDesk', lookDown: 0.6 });
+            darma.update({
+              t, sitAmt: 1.0, showChair: false, uBodyDir: 0.52, uHeadDir: 0.62, uGaze: 0.82,
+              mood: 'focused', gesture: 'typeDesk', lookDown: 0.55
+            });
             chatMon.pop(lt, 0.35);
+            const uMsg1 = easeOutCubic(clamp01((lt - 0.65) / 0.38));
+            msgSentG.setAttribute('opacity', uMsg1.toFixed(3));
+            msgSentG.setAttribute('transform', `translate(0, ${((1 - uMsg1) * 8).toFixed(1)})`);
+            const uMsg2 = easeOutBackSoft(clamp01((lt - 1.55) / 0.42));
+            msgZeroG.setAttribute('opacity', clamp01(uMsg2 * 1.2).toFixed(3));
+            msgZeroG.setAttribute('transform', `scale(${lerp(0.92, 1.0, clamp01(uMsg2)).toFixed(3)})`);
             pillL.show(lt, 1.75);
 
             if (uIn > 0.005) {
@@ -487,7 +523,8 @@
                 gesture: jokoActive ? 'phoneEar' : 'idle',
                 propL: 'clipboard',
                 propR: jokoActive ? 'phone' : null,
-                talkOpen: jokoActive ? (0.35 + 0.35 * Math.sin(t * 11)) : 0
+                nodAmt: jokoActive ? 2.2 : 0.8,
+                isSpeaking: jokoActive && lt < 7.05
               });
               bubJoko.show(lt, 4.55);
               pillR.show(lt, 5.25);
@@ -498,46 +535,58 @@
     },
 
     // =========================================================================
-    // 02B (16.60 - 28.60s): 90° Top-Down Meja Kayu + Connected Seated Rani Rig (Note #2)
+    // 02B (16.60 - 28.60s): Realistic Grounded 3/4 Office Consultation (Rani & Nadia + 3 Fokus Glassboard!)
     // =========================================================================
     {
       id: '02B', file: 's02b.jpg', scene: 'SC02 · Tiga Fokus Rencana Interaksi',
-      title: 'Sudut Pandang Meja Rani (90° POV): Menyusun 3 Fokus Rencana dengan Tangan Proporsional',
-      setSetup: 'Meja Kayu Rani 90° Top-Down + Duduk Natural', size: 'Wide 90° Desk POV', angle: 'Top-Down 90°',
-      camMove: 'Direct Guided Push-In & Pan Across Fokus 01 → 02 → 03 z1.20 → Pull-Back z1.00', lens: '35mm Overhead',
-      start: 16.60, end: 28.60, inT: 18.20, midT: 22.65, peakT: 28.15, transMode: 'portalZoomScreen',
+      title: 'Diskusi Meja Rani & Team Lead Nadia: Menyusun 3 Fokus Rencana Interaksi Akun B2B',
+      setSetup: 'Ruang Kerja Rani & Nadia + Papan Kaca 3 Fokus Rencana Interaksi', size: 'Wide Collaboration → Guided Push-In → Wide', angle: 'Eye-level 35mm',
+      camMove: 'Wide Two-Shot z1.00 → Guided Push-In Fokus 01–03 z1.14 → Pull-Back z1.00', lens: '35mm',
+      start: 16.60, end: 28.60, inT: 18.20, midT: 22.65, peakT: 28.15, transMode: 'smoothCrossFade', transDur: 0.20,
       sfx: [
-        { t: 17.05, type: 'paper',    x: 960, label: '02B Lembar Rencana Interaksi settles' },
-        { t: 21.85, type: 'card_pop', x: 580, label: '02B Kolom 1 Siapa Dihubungi' },
-        { t: 23.45, type: 'card_pop', x: 960, label: '02B Kolom 2 Kekuatan Hubungan' },
-        { t: 25.55, type: 'card_pop', x: 1340, label: '02B Kolom 3 Sesuai Etika' }
+        { t: 17.05, type: 'paper',    x: 960, label: '02B Papan 3 Fokus Rencana settles' },
+        { t: 21.85, type: 'card_pop', x: 1050, label: '02B Kolom 1 Siapa Dihubungi' },
+        { t: 23.45, type: 'card_pop', x: 1325, label: '02B Kolom 2 Kekuatan Hubungan' },
+        { t: 25.55, type: 'card_pop', x: 1600, label: '02B Kolom 3 Sesuai Etika' }
       ],
       camKfs: [
-        [0.00, 960, 540, 1.00],
-        [1.90, 960, 540, 1.00],
-        [3.10, 775, 455, 1.20],
-        [4.95, 775, 455, 1.20],
-        [6.25, 960, 455, 1.20],
-        [8.00, 960, 455, 1.20],
-        [9.25, 1145, 455, 1.20],
-        [10.55, 1145, 455, 1.20],
-        [11.65, 960, 540, 1.00],
+        [0.00, 960,  540, 1.00],
+        [1.90, 960,  540, 1.00],
+        [3.20, 1085, 472, 1.14],
+        [10.40, 1085, 472, 1.14],
+        [11.60, 960, 540, 1.00],
         [12.00, 960, 540, 1.00]
       ],
       build(camG, defs, idx) {
-        const env = buildWorkplaceEnv(camG, defs, idx, 'topdown_desk');
-        // Notes #21 & #25: Worksheet (1008x428 at cy=414) sits ON the oak desk while Rani sits ON her chair ON the office floor!
-        const sheet = drawDiegeticWindow(env.hero, 960, 414, 1008, 428, 'LEMBAR KERJA · RENCANA INTERAKSI AKUN B2B', {
-          fixture: 'paper', hdrSize: 13.8, bg: PAL.CREAM_PAPER, hdrCol: PAL.NAVY_PRIMARY, accent: PAL.GOLD_ACCENT
+        const env = buildWorkplaceEnv(camG, defs, idx, 'rani_desk_office', {
+          vp: { x: 960, y: 452 }, roomHalfW: 355, solidBoardWall: true, noClock: true, noDoor: true, noSign: true
         });
-        const sheetInner = sG({ transform: 'translate(0, 8) scale(0.802)' }, sheet.body);
-        sTX(0, -182, 'AKUN SASARAN: PT MITRA LOGISTIK', 17.0, PAL.TEAL_PRIMARY, sheetInner, { weight: 700, allCaps: true });
+        const sc = charScaleAt(840, env.horizonY, 166);
+        drawDeskOfficeChair(env.hero, 445, 838, sc * 0.94);
+        const rani  = createNarrativeActor(env.hero, defs, 'rani',  445, 840, sc, { initDir: 0.68 });
+        drawMetricDesk(env.hero, 482, 848, env.horizonY, { widthCm: 132, laptop: true, laptopOffset: -72, mug: true, mugOffset: 78 });
+        const nadia = createNarrativeActor(env.hero, defs, 'nadia', 725, 840, sc * 0.99, { initDir: 0.58 });
+
+        const sheet = drawDiegeticWindow(env.uiG, 1335, 398, 860, 418, 'LEMBAR KERJA · RENCANA INTERAKSI AKUN B2B', {
+          fixture: 'glassboard', hdrSize: 13.8, bg: PAL.CREAM_PAPER, hdrCol: PAL.NAVY_PRIMARY, accent: PAL.GOLD_ACCENT
+        });
+        const sheetInner = sG({ transform: 'translate(0, 10) scale(0.715)' }, sheet.body);
+        sTX(0, -182, 'AKUN SASARAN: PT MITRA LOGISTIK', 17.5, PAL.TEAL_PRIMARY, sheetInner, { weight: 700, allCaps: true });
 
         const cols = [
           { cx: -385, t0: 2.15, num: '01', title: 'Siapa Dihubungi', sub: 'Pemetaan peran Buying Center', col: PAL.NAVY_PRIMARY, icon: 'net' },
           { cx:    0, t0: 5.40, num: '02', title: 'Seberapa Kuat',   sub: 'Skor bukti perilaku (-3..+3)', col: PAL.TEAL_PRIMARY, icon: 'bar' },
           { cx:  385, t0: 8.40, num: '03', title: 'Sesuai Etika',    sub: 'Patuh UU PDP & antigratifikasi', col: PAL.TEAL_DARK,   icon: 'shield' }
         ];
+        const skelG = sG({}, sheetInner);
+        const skelCols = cols.map((c) => {
+          const sg1 = sG({ opacity: '0' }, skelG);
+          const r = sR(c.cx - 174, -142, 348, 348, 'none', 16, sg1);
+          r.setAttribute('stroke', '#B8C7D3'); r.setAttribute('stroke-width', '2'); r.setAttribute('stroke-dasharray', '8 7');
+          sTX(c.cx, 32, `FOKUS ${c.num}`, 16, '#9AAABB', sg1, { weight: 600, allCaps: true });
+          return { sg1, t0: c.t0 };
+        });
+
         const colCards = cols.map((c) => {
           const cg = sG({ 'data-self-tf': '1', opacity: '0' }, sheetInner);
           sR(c.cx - 174, -142, 348, 348, '#F2F7FA', 16, cg);
@@ -565,32 +614,29 @@
           return { cg, ...c };
         });
 
-        const skelG = sG({}, sheetInner);
-        const skelCols = cols.map((c) => {
-          const sg1 = sG({ opacity: '0' }, skelG);
-          const r = sR(c.cx - 174, -142, 348, 348, 'none', 16, sg1);
-          r.setAttribute('stroke', '#B8C7D3'); r.setAttribute('stroke-width', '2'); r.setAttribute('stroke-dasharray', '8 7');
-          sTX(c.cx, 32, `FOKUS ${c.num}`, 16, '#9AAABB', sg1, { weight: 600, allCaps: true });
-          return { sg1, t0: c.t0 };
-        });
-        const handR = drawTopDownHandIK(env.fgG, 'right', '#24919E', true);
-
         return {
           tick(lt, t) {
             sheet.pop(lt, 0.20);
-            skelCols.forEach((k) => k.sg1.setAttribute('opacity', (easeInOutCubic(clamp01((lt - 0.65) / 0.5)) * (1 - clamp01((lt - k.t0 + 0.05) / 0.12))).toFixed(3)));
+            skelCols.forEach((k) => {
+              const alive = lt < k.t0 - 0.04 ? easeInOutCubic(clamp01((lt - 0.65) / 0.45)) : 0;
+              k.sg1.setAttribute('opacity', alive.toFixed(3));
+            });
             colCards.forEach((c) => {
               const u = easeInOutCubic(clamp01((lt - c.t0) / 0.48));
               c.cg.setAttribute('opacity', u.toFixed(3));
               c.cg.setAttribute('transform', `translate(0, ${((1 - u) * 14).toFixed(1)})`);
             });
-            // Short curved chibi forearm crosses front desk edge (y=768) so pen writes ON the cream worksheet (y=612..618, Notes #21 & #25)
-            let hx = 760, hy = 612;
-            if (lt >= 2.15 && lt < 3.2) { hx = lerp(760, 975, easeInOutCubic(clamp01((lt - 2.15) / 0.85))); hy = 614; }
-            else if (lt >= 3.2 && lt < 5.4) { hx = 975; hy = 616; }
-            else if (lt >= 5.4 && lt < 6.5) { hx = lerp(975, 1168, easeInOutCubic(clamp01((lt - 5.4) / 0.9))); hy = 617; }
-            else if (lt >= 6.5) { hx = 1168; hy = 618; }
-            handR.reachTo(hx + Math.sin(t * 4.2) * 4, hy + Math.cos(t * 4.2) * 2.5, t);
+            rani.update({
+              t, sitAmt: 1.0, showChair: false, uBodyDir: 0.68,
+              mood: lt > 8.4 ? 'calm_assured' : 'focused',
+              gesture: lt > 5.4 ? 'pointR' : 'writeDesk',
+              propR: 'pen', nodAmt: lt > 5.4 ? 2.0 : 1.2
+            });
+            nadia.update({
+              t: t + 0.4, sitAmt: 0, uBodyDir: lt > 2.0 ? 0.65 : -0.62,
+              mood: 'calm_assured', gesture: lt > 2.1 ? 'pointR' : 'explain',
+              propL: 'guideBook', isSpeaking: lt < 11.4, nodAmt: 2.0
+            });
           }
         };
       }
@@ -604,7 +650,7 @@
       title: 'Gedung 2 Lantai PT Mitra Logistik: Jejak Langkah Interaksi Terhubung Berkedip Halus',
       setSetup: 'Cutaway 2 Lantai PT Mitra Logistik', size: 'Wide 2-Floor Cutaway', angle: 'Eye-level 28mm',
       camMove: 'Direct Follow Lt.1 Mas Joko z1.24 → Crane-Pan Up Lt.2 z1.20 → Wide Trail Overview z1.00', lens: '28mm',
-      start: 28.60, end: 40.25, inT: 30.20, midT: 35.60, peakT: 39.20, transMode: 'portalZoomScreen',
+      start: 28.60, end: 40.25, inT: 30.20, midT: 35.60, peakT: 39.20, transMode: 'cameraPushThrough',
       sfx: [
         { t: 29.30, type: 'sub_pop', x: 560,  label: '03A Lt.1 Mas Joko' },
         { t: 31.80, type: 'sub_pop', x: 980,  label: '03A Lt.2 Bu Wulan & Riko' },
@@ -641,10 +687,14 @@
 
         return {
           tick(lt, t) {
-            riko.update({ t, sitAmt: 1.0, showChair: false, uBodyDir: 0.62, mood: 'focused', gesture: 'typeDesk' });
+            const uRikoIn = clamp01(lt / 0.85);
+            riko.setPlace(lerp(465, 495, easeInOutCubic(uRikoIn)), 454, 0.45);
+            riko.update({ t, sitAmt: easeInOutCubic(uRikoIn), walkAmt: uRikoIn < 0.9 ? 0.5 : 0, showChair: false, uBodyDir: 0.62, mood: 'focused', gesture: 'typeDesk' });
             wulan.update({ t, sitAmt: 1.0, showChair: false, uBodyDir: 0.58, mood: 'focused', gesture: 'writeDesk' });
             darma.update({ t, sitAmt: 1.0, showChair: false, uBodyDir: -0.58, mood: 'focused', gesture: 'chinPonder', nodAmt: 1.4 });
-            joko.update({ t, sitAmt: 0, uBodyDir: 0.65, mood: 'smile', gesture: 'pointR', propL: 'clipboard' });
+            const uJokoIn = clamp01((lt - 0.5) / 2.2);
+            joko.setPlace(lerp(565, 625, easeInOutCubic(uJokoIn)), 812, 0.47);
+            joko.update({ t, sitAmt: 0, walkAmt: (uJokoIn > 0.04 && uJokoIn < 0.94) ? Math.sin(uJokoIn * Math.PI) : 0, uBodyDir: 0.65, mood: 'smile', gesture: 'pointR', propL: 'clipboard' });
             sinta.update({ t, sitAmt: 1.0, showChair: false, uBodyDir: -0.55, mood: 'smile', gesture: 'phoneEar', propR: 'phone' });
 
             footTrail.update(lt, t, 4.55);
@@ -663,7 +713,7 @@
       title: 'Full Screen ke Split Screen: Membayangkan Panggilan (Hitam-Putih) vs Hanya ke Gudang',
       setSetup: 'Full Screen Kantor Rani → Split Gudang Mas Joko', size: 'Full Screen → 50/50 Split', angle: 'Eye-level 35mm',
       camMove: 'Direct Medium Focus Rani z1.20 → Pull-Back Split-In z1.00 → Split-Out Warehouse', lens: '35mm',
-      start: 40.25, end: 49.75, inT: 43.10, midT: 47.40, peakT: 49.30, transMode: 'rackFocusDissolve',
+      start: 40.25, end: 49.75, inT: 43.10, midT: 47.40, peakT: 49.30, transMode: 'opticalRackDissolve',
       sfx: [
         { t: 41.20, type: 'sub_pop', x: 960, label: '03B Thought bubble customer call' },
         { t: 42.60, type: 'tick',    x: 960, label: '03B Clock ticking on silent desk' },
@@ -681,33 +731,33 @@
       build(camG, defs, idx) {
         const splitRig = createFullToSplitRig(camG, defs, '03b_' + idx);
 
-        // Left Room (Starts Full-Screen centered at x=960 via +480 pan, then pans smoothly to x=480!)
+        // Left Room (Grounded on tiled floor + solidBoardWall so monochrome cloud never touches window/clock!)
         const envL = buildWorkplaceEnv(splitRig.leftPanG, defs, idx, 'rani_desk_office', {
-          vp: { x: 480, y: 452 }, roomHalfW: 280, noDoor: true, noSign: true, clockHour: 11.4
+          vp: { x: 480, y: 452 }, roomHalfW: 355, solidBoardWall: true, noClock: true, noDoor: true, noSign: true
         });
-        const scL = charScaleAt(810, envL.horizonY, 166);
-        const raniWait = createNarrativeActor(envL.hero, defs, 'rani', 485, 810, scL, { initDir: 0.42 });
-        drawMetricDesk(envL.hero, 515, 820, envL.horizonY, { widthCm: 132, laptop: true, laptopOffset: 76, phone: true });
+        const scL = charScaleAt(828, envL.horizonY, 166);
+        drawDeskOfficeChair(envL.hero, 485, 826, scL * 0.94);
+        const raniWait = createNarrativeActor(envL.hero, defs, 'rani', 485, 828, scL, { initDir: 0.42 });
+        drawMetricDesk(envL.hero, 515, 838, envL.horizonY, { widthCm: 132, laptop: true, laptopOffset: 76, phone: true });
 
-        const monoCloud = drawMonochromeCallThoughtCloud(splitRig.leftPanG, 625, 294);
-        // Notes #26 & #27: Elevate motion callout pills from hidden floor (y=790) to prominent upper eye-line (y=92) with crisp white halo!
+        const monoCloud = drawMonochromeCallThoughtCloud(splitRig.leftPanG, 615, 292);
         const pillWait = drawContextPill(splitRig.leftPanG, 480, 92, 'Menunggu Dihubungi', {
           bg: PAL.NAVY_PRIMARY, badge: 'cross', size: 20, haloRing: true, haloCol: PAL.WHITE
         });
 
-        // Right Room (Warehouse — revealed smoothly at lt = 5.45..6.18s, then expands Full-Screen at lt = 8.62..9.20s!)
+        // Right Room (Warehouse — grounded on floor!)
         const envR = buildWorkplaceEnv(splitRig.rightHost, defs, idx, 'client_warehouse', {
-          vp: { x: 1440, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true
+          vp: { x: 1440, y: 452 }, roomHalfW: 355, noDoor: true, noSign: true
         });
         sR(1248, 158, 344, 104, '#1B2E54', 10, envR.bgMid);
         sR(1262, 184, 316, 68, '#344B6E', 6, envR.bgMid);
         for (let by = 196; by <= 240; by += 14) sLN(`M 1270 ${by} L 1570 ${by}`, '#5A7396', 2.8, envR.bgMid);
         sTX(1420, 176, 'LT. 2 KEPALA OPS · BELUM TERJANGKAU', 11.2, PAL.GOLD_ACCENT, envR.bgMid, { weight: 700 });
 
-        const scR = charScaleAt(814, envR.horizonY, 168);
-        const raniEasy = createNarrativeActor(splitRig.rightHost, defs, 'rani', 1305, 814, scR * 0.96, { initDir: 0.68 });
-        const jokoEasy = createNarrativeActor(splitRig.rightHost, defs, 'joko', 1515, 814, scR * 0.98, { initDir: -0.68 });
-        const bubEasy  = drawStoryBubble(splitRig.rightHost, 1415, 318, 'Ngobrol di gudang lagi yuk!', '', 'downRight');
+        const scR = charScaleAt(828, envR.horizonY, 168);
+        const raniEasy = createNarrativeActor(splitRig.rightHost, defs, 'rani', 1315, 828, scR * 0.96, { initDir: 0.68 });
+        const jokoEasy = createNarrativeActor(splitRig.rightHost, defs, 'joko', 1525, 828, scR * 0.98, { initDir: -0.68 });
+        const bubEasy  = drawStoryBubble(splitRig.rightHost, 1420, 318, 'Ngobrol di gudang lagi yuk!', '', 'downRight');
         const pillEasy = drawContextPill(splitRig.rightHost, 1440, 92, 'Hanya Pihak Mudah', {
           bg: PAL.NAVY_PRIMARY, badge: 'cross', size: 20, haloRing: true, haloCol: PAL.WHITE
         });
@@ -749,7 +799,7 @@
             }
 
             raniWait.update({
-              t, sitAmt: 1.0, uBodyDir: 0.42, uHeadDir: headDir, uGaze: gazeDir,
+              t, sitAmt: 1.0, showChair: false, uBodyDir: 0.42, uHeadDir: headDir, uGaze: gazeDir,
               mood, gesture: gest, sighAmt: sigh, lookDown, fingerTap: fTap,
               extraBlinks: [1.85, 3.72, 5.20]
             });
@@ -776,7 +826,7 @@
       title: 'Ruang Diskusi Nadia: Memutuskan Siapa, Kapan, Saluran & Tujuan di Papan Kaca Dinding',
       setSetup: 'Ruang Diskusi Kaca Team Lead Nadia', size: 'Wide Two-Shot', angle: 'Eye-level 35mm',
       camMove: 'Character-First Follow Walk z1.20 → Direct Push-In Glassboard z1.24 → Wide Two-Shot z1.00', lens: '35mm',
-      start: 49.75, end: 61.95, inT: 51.00, midT: 57.40, peakT: 61.10, transMode: 'glassMullionPan',
+      start: 49.75, end: 61.95, inT: 51.00, midT: 57.40, peakT: 61.10, transMode: 'cameraDollyPan',
       sfx: [
         { t: 50.10, type: 'footstep', x: 340, label: '03C Rani enters Nadia room 1' },
         { t: 50.55, type: 'footstep', x: 430, label: '03C Rani enters Nadia room 2' },
@@ -785,19 +835,21 @@
         { t: 58.75, type: 'lock',     x: 1005, label: '03C Batas Kewenangan & Kebijakan' }
       ],
       camKfs: [
-        [0.00, 680, 585, 1.20],
-        [1.80, 860, 555, 1.08],
-        [3.50, 1005, 425, 1.24],
-        [7.85, 1005, 425, 1.24],
+        [0.00, 760, 565, 1.14],
+        [1.80, 910, 548, 1.06],
+        [3.50, 965, 445, 1.15],
+        [7.85, 965, 445, 1.15],
         [9.20, 960, 540, 1.00],
         [12.20, 960, 540, 1.00]
       ],
       build(camG, defs, idx) {
-        const env = buildWorkplaceEnv(camG, defs, idx, 'nadia_huddle_room', { vp: { x: 960, y: 452 }, signSide: 'L', sDoorA: 2.05, sDoorB: 2.65 });
-        const scRani  = charScaleAt(812, env.horizonY, 166);
-        const scNadia = charScaleAt(812, env.horizonY, 167);
+        const env = buildWorkplaceEnv(camG, defs, idx, 'nadia_huddle_room', {
+          vp: { x: 960, y: 452 }, roomHalfW: 355, solidBoardWall: true, noDoor: true, noSign: true
+        });
+        const scRani  = charScaleAt(832, env.horizonY, 166);
+        const scNadia = charScaleAt(832, env.horizonY, 167);
 
-        const board = drawDiegeticWindow(env.hero, 1005, 342, 720, 355, 'PAPAN RENCANA INTERAKSI PROAKTIF', {
+        const board = drawDiegeticWindow(env.hero, 965, 346, 720, 355, 'PAPAN RENCANA INTERAKSI PROAKTIF', {
           fixture: 'glassboard', bg: '#F4FAFC', hdrCol: PAL.TEAL_DARK, accent: PAL.CYAN_ELEC
         });
         const qBoxes = [
@@ -815,22 +867,26 @@
           return { g, t0: q.t0 };
         });
 
-        const policyBar = drawContextPill(env.uiG, 1005, 615, 'Dalam Batas Kewenangan', { bg: PAL.TEAL_PRIMARY, badge: 'check' });
-        const rani  = createNarrativeActor(env.hero, defs, 'rani',  330,  812, scRani,  { initDir: 0.72 });
-        const nadia = createNarrativeActor(env.hero, defs, 'nadia', 1555, 812, scNadia, { initDir: -0.68 });
+        const policyBar = drawContextPill(env.uiG, 965, 598, 'Dalam Batas Kewenangan', { bg: PAL.TEAL_PRIMARY, badge: 'check' });
+        const rani  = createNarrativeActor(env.hero, defs, 'rani',  395,  832, scRani,  { initDir: 0.72 });
+        const nadia = createNarrativeActor(env.hero, defs, 'nadia', 1465, 832, scNadia, { initDir: -0.68 });
 
         return {
           tick(lt, t) {
-            const wSeg = evalEasyEaseWalk(lt, 0.05, 1.45, 330, 455);
-            rani.setPlace(wSeg.x, 812, scRani, 1);
+            const uRWalk = clamp01((lt - 0.05) / 1.45);
+            const rx3c = lerp(395, 515, easeInOutCubic(uRWalk));
+            const walk3c = uRWalk > 0.04 && uRWalk < 0.94 ? Math.sin(uRWalk * Math.PI) : 0;
+            rani.setPlace(rx3c, 832, scRani, 1);
             rani.update({
-              t, walkAmt: wSeg.walkAmt, phase: wSeg.active ? wSeg.phase : undefined,
+              t, walkAmt: walk3c,
               uBodyDir: 0.72, uHeadDir: 0.65, uGaze: 0.80,
-              mood: 'smile', gesture: lt > 3.5 ? 'pointR' : 'explain'
+              mood: 'smile', gesture: lt > 3.5 ? 'pointR' : 'explain',
+              isSpeaking: lt >= 1.5 && lt < 7.2
             });
             nadia.update({
               t, walkAmt: 0, uBodyDir: -0.68, uHeadDir: -0.60, uGaze: -0.75,
-              mood: 'smile', gesture: 'explain', propR: 'guideBook', nodAmt: lt > 8.5 ? 2.5 : 0
+              mood: 'smile', gesture: 'explain', propR: 'guideBook',
+              nodAmt: lt > 8.5 ? 2.5 : 1.4, isSpeaking: lt >= 7.2
             });
             board.pop(lt, 0.35);
             qEls.forEach((qe) => {
@@ -850,7 +906,7 @@
       title: 'Langkah 1: Aktivitas Sibuk 5 Ruangan & 5 Badge Peran di Atas Kepala Karakter',
       setSetup: 'Cutaway 2 Lantai Buying Center Aktif', size: 'Wide Multi-Room Ensemble', angle: 'Eye-level 28mm',
       camMove: 'Guided Room Tour Lt.1 z1.22 → Lt.2 z1.20 → Pull-Back 5-Role Reveal z1.00', lens: '28mm',
-      start: 61.95, end: 75.80, inT: 64.20, midT: 72.30, peakT: 75.25, transMode: 'floorCraneTilt',
+      start: 61.95, end: 75.80, inT: 64.20, midT: 72.30, peakT: 75.25, transMode: 'cameraCraneDrift',
       sfx: [
         { t: 62.10, type: 'tick',     x: 160,  label: '04A Step 1/6 badge' },
         { t: 63.40, type: 'typing',   x: 520, dur: 1.8, label: '04A Busy IT & Procurement activity' },
@@ -937,10 +993,12 @@
             });
             dockBeacon.setAttribute('opacity', (0.45 + 0.55 * Math.abs(Math.sin(t * 3.6))).toFixed(2));
 
-            // 2) Riko actively typing & checking server rack in Lt.2 IT
+            // 2) Riko walks up to seat & actively checks server rack in Lt.2 IT
+            const uRiko04 = clamp01(lt / 0.70);
+            riko.setPlace(lerp(465, 495, easeInOutCubic(uRiko04)), 454, 0.45);
             const rikoPoint = (lt > 2.2 && lt < 4.5);
             riko.update({
-              t, sitAmt: 1.0, showChair: false,
+              t, sitAmt: easeInOutCubic(uRiko04), showChair: false,
               uBodyDir: rikoPoint ? -0.52 : 0.58,
               mood: 'focused',
               gesture: rikoPoint ? 'pointL' : 'typeDesk',
@@ -999,33 +1057,36 @@
       title: 'Kamera Menembus Kaca Koridor Masuk ke Ruang Rapat & Menyorot Champion Mas Joko',
       setSetup: 'Koridor Kaca → Masuk Menembus Kaca ke Mas Joko', size: 'Wide Corridor → Medium Close-Up Champion → Room Wide', angle: 'Eye-level 50mm',
       camMove: 'Corridor Wide z1.00 → Zoom Pass-Through Glass onto Mas Joko z1.38 → Boardroom z1.12', lens: '50mm',
-      start: 75.80, end: 84.70, inT: 76.70, midT: 80.50, peakT: 84.10, transMode: 'rackFocusDissolve',
+      start: 75.80, end: 84.70, inT: 76.70, midT: 80.50, peakT: 84.10, transMode: 'objectFolderPass',
       sfx: [
         { t: 77.60, type: 'sub_pop', x: 640, label: '04B Bubble Joko defends solution' },
         { t: 79.05, type: 'check',   x: 685, label: '04B Champion Internal badge' }
       ],
       camKfs: [
         [0.00, 960, 540, 1.00], [1.15, 960, 540, 1.00],
-        [3.45, 815, 500, 1.28], [5.75, 815, 500, 1.28],
-        [7.75, 955, 522, 1.12], [8.90, 955, 522, 1.12]
+        [3.45, 865, 505, 1.16], [5.75, 865, 505, 1.16],
+        [7.75, 960, 526, 1.08], [8.90, 960, 526, 1.08]
       ],
       build(camG, defs, idx) {
-        const env = buildWorkplaceEnv(camG, defs, idx, 'client_boardroom_corridor', { vp: { x: 960, y: 452 }, signSide: 'L', sDoorA: 2.12, sDoorB: 2.72 });
+        const env = buildWorkplaceEnv(camG, defs, idx, 'client_boardroom_corridor', {
+          vp: { x: 960, y: 452 }, roomHalfW: 365, solidBoardWall: true, noArt: true, noDoor: true, noSign: true
+        });
 
-        const tv = drawDiegeticWindow(env.hero, 995, 295, 500, 245, 'LAYAR TV RAPAT · ANTREAN TRUK TURUN 28%', {
+        // Lifted to cy=242 (bottom=358) for generous 85px headroom above Bu Wulan & Pak Darma!
+        const tv = drawDiegeticWindow(env.hero, 1240, 242, 500, 232, 'LAYAR TV RAPAT · ANTREAN TRUK TURUN 28%', {
           fixture: 'monitor', withDeskStand: false, ceilingRods: true, hdrCol: PAL.TEAL_DARK, accent: PAL.MINT_OK
         });
-        sR(-205, 40, 74, 48, PAL.SLATE_COOL, 6, tv.body);
-        sR(-92,  10, 74, 78, PAL.TEAL_BRIGHT, 6, tv.body);
-        sR( 22, -36, 74, 124, PAL.MINT_OK, 6, tv.body);
-        sTX(162, 18, '-28%', 34, PAL.MINT_DARK, tv.body, { weight: 700 });
+        const tvBar1 = sR(-205, 88, 74, 0, PAL.SLATE_COOL, 6, tv.body);
+        const tvBar2 = sR(-92,  88, 74, 0, PAL.TEAL_BRIGHT, 6, tv.body);
+        const tvBar3 = sR( 22,  88, 74, 0, PAL.MINT_OK, 6, tv.body);
+        const tvPctTx = sTX(162, 18, '0%', 34, PAL.MINT_DARK, tv.body, { weight: 700 });
         sTX(162, 52, 'Waktu Tunggu', 13.8, PAL.NAVY_PRIMARY, tv.body);
 
-        const sc = charScaleAt(815, env.horizonY, 170);
-        const joko  = createNarrativeActor(env.hero, defs, 'joko',  535,  815, sc, { initDir: 0.72 });
-        const wulan = createNarrativeActor(env.hero, defs, 'wulan', 985, 818, sc * 0.98, { initDir: -0.65 });
-        const darma = createNarrativeActor(env.hero, defs, 'darma', 1195, 818, sc * 1.01, { initDir: -0.75 });
-        drawMetricDesk(env.hero, 1090, 824, env.horizonY, { widthCm: 185, executive: true, laptop: false });
+        const sc = charScaleAt(832, env.horizonY, 170);
+        const joko  = createNarrativeActor(env.hero, defs, 'joko',  455,  832, sc, { initDir: 0.72 });
+        const wulan = createNarrativeActor(env.hero, defs, 'wulan', 1095, 834, sc * 0.98, { initDir: -0.65 });
+        const darma = createNarrativeActor(env.hero, defs, 'darma', 1325, 834, sc * 1.01, { initDir: -0.75 });
+        drawMetricDesk(env.hero, 1210, 842, env.horizonY, { widthCm: 185, executive: true, laptop: false });
 
         // Dedicated Parallax Corridor Glass Partition Plane (scales outward & fades to 0 as camera passes THROUGH glass!)
         const corridorGlassG = sG({ 'data-bg-fixed': '1' }, env.fgG);
@@ -1041,12 +1102,21 @@
 
         drawStepBadge(env.uiG, 1, 6, 'Peran Tambahan: Champion');
 
-        const bub = drawStoryBubble(env.uiG, 645, 282, 'Sistem tim Rani terbukti', 'memangkas antrean gudang Pak!', 'downLeft');
-        const pill = drawContextPill(env.uiG, 685, 652, 'Champion Internal', { bg: PAL.TEAL_PRIMARY, badge: 'check' });
+        // Cleanly placed in open space (ZERO overlap with TV bezel or Mas Joko's orange vest!)
+        const bub = drawStoryBubble(env.uiG, 585, 248, 'Sistem tim Rani terbukti', 'memangkas antrean gudang Pak!', 'downLeft');
+        const pill = drawContextPill(env.uiG, 755, 428, 'Champion Internal', { bg: PAL.TEAL_PRIMARY, badge: 'check' });
 
         return {
           tick(lt, t) {
             tv.pop(lt, 0.15);
+            const h1 = 48 * easeOutCubic(clamp01((lt - 0.55) / 0.48));
+            const h2 = 78 * easeOutCubic(clamp01((lt - 0.95) / 0.52));
+            const h3 = 124 * easeOutCubic(clamp01((lt - 1.35) / 0.58));
+            setA(tvBar1, { y: (88 - h1).toFixed(1), height: h1.toFixed(1) });
+            setA(tvBar2, { y: (88 - h2).toFixed(1), height: h2.toFixed(1) });
+            setA(tvBar3, { y: (88 - h3).toFixed(1), height: h3.toFixed(1) });
+            const pctVal = Math.round(28 * easeOutCubic(clamp01((lt - 1.40) / 0.85)));
+            tvPctTx.textContent = pctVal > 0 ? `-${pctVal}%` : '0%';
             // Camera physically passes THROUGH the corridor glass between lt = 1.15s and lt = 3.25s!
             const uPass = easeInOutCubic(clamp01((lt - 1.15) / 2.10));
             if (uPass >= 0.995) {
@@ -1060,8 +1130,11 @@
               corridorGlassG.setAttribute('transform', `translate(${(px - px * gSc).toFixed(1)}, ${(py - py * gSc).toFixed(1)}) scale(${gSc.toFixed(4)})`);
             }
 
+            const uJ4b = clamp01((lt - 0.15) / 1.40);
+            joko.setPlace(lerp(400, 455, easeInOutCubic(uJ4b)), 832, sc);
             joko.update({
-              t, uBodyDir: 0.72, uHeadDir: 0.65, uGaze: 0.85, mood: 'smile',
+              t, walkAmt: uJ4b > 0.04 && uJ4b < 0.94 ? Math.sin(uJ4b * Math.PI) : 0,
+              uBodyDir: 0.72, uHeadDir: 0.65, uGaze: 0.85, mood: 'smile',
               gesture: 'pointR', propL: 'clipboard', talkOpen: (lt > 1.3 && lt < 7.2) ? (0.3 + 0.3 * Math.sin(t * 10)) : 0
             });
             wulan.update({ t, sitAmt: 1.0, showChair: true, uBodyDir: -0.65, mood: lt > 5.5 ? 'smile' : 'focused', gesture: 'idle', nodAmt: lt > 4.2 ? 2.4 : 0 });
@@ -1081,7 +1154,7 @@
       title: 'Active OTS Rani Bekerja di Komputer → Rack-Focus Zoom Masuk ke Layar Langkah 2',
       setSetup: '50mm Active OTS Meja Rani → Zoom-In ke Layar Monitor', size: 'Active OTS → Zoom-Into-Screen', angle: 'Over-The-Shoulder 50mm',
       camMove: 'Active OTS Work z1.00→1.05 → Rack-Focus Zoom-In Into Monitor z1.56', lens: '50mm',
-      start: 84.70, end: 93.60, inT: 85.65, midT: 88.50, peakT: 92.40, transMode: 'portalZoomScreen',
+      start: 84.70, end: 93.60, inT: 85.65, midT: 88.50, peakT: 92.40, transMode: 'cameraPushThrough',
       sfx: [
         { t: 85.50, type: 'typing',   x: 720, dur: 1.8, label: '04C Rani types CRM Buying Center' },
         { t: 86.35, type: 'card_pop', x: 760,  label: '04C Pak Darma Pengambil Keputusan' },
@@ -1098,12 +1171,11 @@
         [8.90, 1118, 466, 1.82]
       ],
       build(camG, defs, idx) {
-        const env = buildWorkplaceEnv(camG, defs, idx, 'rani_desk_office', { noDoor: true, noSign: true });
+        const env = buildWorkplaceEnv(camG, defs, idx, 'rani_desk_office', { solidBoardWall: true, noDoor: true, noSign: true });
         drawOtsDeskForeground(env.hero);
         drawStepBadge(env.uiG, 1, 6, 'Peta Akun PT Mitra Logistik');
         const ots = drawOtsShoulder(env.fgG, defs, 'left', 'rani');
 
-        // Note #22: Monitor bezel scaled down -15% (1010x442) ergonomically aligned on desk while preserving CRM header & cards!
         const crm = drawDiegeticWindow(env.hero, 1118, 466, 1010, 442, 'SISTEM CRM · PROFIL BUYING CENTER PT MITRA LOGISTIK', {
           fixture: 'monitor', withDeskStand: true, standH: 54, hdrSize: 13.8, stickyNote: true, bg: '#F5FAFC', hdrCol: PAL.NAVY_PRIMARY, accent: PAL.TEAL_BRIGHT
         });
@@ -1128,7 +1200,7 @@
 
         return {
           tick(lt, t) {
-            ots.work(t);
+            ots.work(t, { mode: lt < 3.4 ? 'typing' : 'mouse' });
             // Note #10: Keep Active OTS Rani 100% crisp through 92.98s (lt=8.28s), then Rack-Focus + Zoom into Monitor!
             const uRack = easeInOutCubic(clamp01((lt - 8.28) / 0.62));
             ots.setRackBlur(lerp(0.30, 9.5, uRack));
@@ -1256,33 +1328,36 @@
           [18.74, 960, 540, 1.00]
         ];
 
-        // Sub-Act 2 (lt = 18.74..22.30s): Note #12 Full-Screen Lobby Greeting -> Split-Screen 0 Balasan!
+        // Sub-Act 2 (lt = 18.74..22.30s): Full-Screen Lobby Greeting -> Split-Screen 0 Balasan!
         const act2 = sG({ display: 'none', opacity: '0' }, camG);
         const split2 = createFullToSplitRig(act2, defs, '05a_' + idx);
 
         const envL = buildWorkplaceEnv(split2.leftPanG, defs, idx, 'office_lobby_pantry', {
-          vp: { x: 480, y: 452 }, roomHalfW: 280, noDoor: true, noSign: true
+          vp: { x: 480, y: 452 }, roomHalfW: 355, noArt: true, noDoor: true, noSign: true
         });
         drawStepBadge(act2, 2, 6, 'Keramahan ≠ Bukti Perilaku');
-        const scL = charScaleAt(814, envL.horizonY, 166);
-        const raniLobby = createNarrativeActor(envL.hero, defs, 'rani',    365, 814, scL, { initDir: 0.72 });
-        const politeGuy = createNarrativeActor(envL.hero, defs, 'figuran', 605, 814, scL * 1.01, { initDir: -0.72 });
-        const bubPolite = drawStoryBubble(split2.leftPanG, 485, 258, 'Senang bertemu Mbak Rani!', 'Silakan kopinya ya...', 'downRight');
-        const pillLobby = drawContextPill(split2.leftPanG, 485, 752, 'Saat Bertemu: Ramah', { bg: PAL.AMBER_WARM, size: 16 });
+        const scL = charScaleAt(828, envL.horizonY, 166);
+        const raniLobby = createNarrativeActor(envL.hero, defs, 'rani',    365, 828, scL, { initDir: 0.72 });
+        const politeGuy = createNarrativeActor(envL.hero, defs, 'figuran', 605, 828, scL * 1.01, { initDir: -0.72 });
+        const bubPolite = drawStoryBubble(split2.leftPanG, 485, 242, 'Senang bertemu Mbak Rani!', 'Silakan kopinya ya...', 'downRight');
+        // Cleanly placed above characters (ZERO leg overlap!)
+        const pillLobby = drawContextPill(split2.leftPanG, 485, 386, 'Saat Bertemu: Ramah', { bg: PAL.AMBER_WARM, size: 16 });
 
         const envR = buildWorkplaceEnv(split2.rightHost, defs, idx, 'rani_desk_office', {
-          vp: { x: 1440, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true, lowWindow: true, noClock: true
+          vp: { x: 1440, y: 452 }, roomHalfW: 355, noDoor: true, noSign: true, lowWindow: true, noClock: true
         });
-        const scR = charScaleAt(812, envR.horizonY, 166);
-        const raniAfter = createNarrativeActor(envR.hero, defs, 'rani', 1395, 812, scR, { initDir: 0.55 });
-        drawMetricDesk(envR.hero, 1410, 822, envR.horizonY, { widthCm: 124, laptop: true, laptopOffset: 78 });
+        const scR = charScaleAt(828, envR.horizonY, 166);
+        drawDeskOfficeChair(envR.hero, 1410, 826, scR * 0.94);
+        const raniAfter = createNarrativeActor(envR.hero, defs, 'rani', 1410, 828, scR, { initDir: 0.55 });
+        drawMetricDesk(envR.hero, 1432, 838, envR.horizonY, { widthCm: 124, laptop: true, laptopOffset: 78 });
 
-        const zeroMon = drawDiegeticWindow(split2.rightHost, 1455, 204, 456, 168, '1 MINGGU KEMUDIAN · KOTAK PESAN', {
+        const zeroMon = drawDiegeticWindow(split2.rightHost, 1445, 200, 456, 168, '1 MINGGU KEMUDIAN · KOTAK PESAN', {
           fixture: 'monitor', withDeskStand: false, ceilingRods: true, hdrCol: PAL.CORAL_DARK, accent: PAL.CORAL_WARN
         });
         sR(-204, -18, 408, 72, '#FDEEEE', 10, zeroMon.body);
         sTX(0, 26, '0 Balasan  ·  0 Data Dibagi', 16.5, PAL.CORAL_DARK, zeroMon.body, { weight: 700 });
-        const pillTrap = drawContextPill(split2.rightHost, 1445, 752, 'Keramahan ≠ Bukti', { bg: PAL.CORAL_DARK, badge: 'cross', size: 16 });
+        // Cleanly placed between monitor & desk (ZERO desk overlap!)
+        const pillTrap = drawContextPill(split2.rightHost, 1445, 386, 'Keramahan ≠ Bukti', { bg: PAL.CORAL_DARK, badge: 'cross', size: 16 });
 
         // Note #11: Optical Camera Shutter Flash between Sub-Act 1 and Sub-Act 2 at lt = 18.58..19.04s!
         const innerShutter = createShutterFlashOverlay(camG);
@@ -1308,7 +1383,7 @@
               split2.updateSplit((lt - 20.02) / 0.56, (lt - 21.52) / 0.56, 'right');
               raniLobby.update({ t, uBodyDir: 0.72, mood: 'smile', gesture: 'explain' });
               politeGuy.update({ t, uBodyDir: -0.72, mood: 'smile', gesture: 'explain', propL: 'mug' });
-              raniAfter.update({ t, sitAmt: 1.0, uBodyDir: 0.55, mood: 'concerned', gesture: 'chinPonder', fingerTap: true });
+              raniAfter.update({ t, sitAmt: 1.0, showChair: false, uBodyDir: 0.55, mood: 'concerned', gesture: 'chinPonder', fingerTap: true });
               bubPolite.show(lt, 18.96);
               pillLobby.show(lt, 19.12);
               zeroMon.pop(lt, 20.32);
@@ -1333,7 +1408,7 @@
       title: 'Active OTS Monitor CRM Rani: Profil Pak Darma (Skor 0) vs Mas Joko (Skor +2)',
       setSetup: '50mm Active OTS Meja Rani & Profil CRM', size: 'Active OTS Workstation', angle: 'Over-The-Shoulder 50mm',
       camMove: 'Direct Push-In Skor 0 z1.22 → Pan Skor +2 z1.22 → Pull-Back Bukti Utama z1.00', lens: '50mm',
-      start: 115.90, end: 130.20, inT: 119.20, midT: 125.81, peakT: 129.20, transMode: 'rackFocusDissolve',
+      start: 115.90, end: 130.20, inT: 119.20, midT: 125.81, peakT: 129.20, transMode: 'opticalRackDissolve',
       sfx: [
         { t: 118.65, type: 'tick',   x: 860,  label: '05B Skor 0 Pak Darma' },
         { t: 124.40, type: 'check',  x: 1380, label: '05B Skor +2 Mas Joko' },
@@ -1351,7 +1426,7 @@
         [14.30, 960, 540, 1.00]
       ],
       build(camG, defs, idx) {
-        const env = buildWorkplaceEnv(camG, defs, idx, 'rani_desk_office', { noDoor: true, noSign: true });
+        const env = buildWorkplaceEnv(camG, defs, idx, 'rani_desk_office', { solidBoardWall: true, noDoor: true, noSign: true });
         drawOtsDeskForeground(env.hero);
         drawStepBadge(env.uiG, 2, 6, 'Catat Skor, Tanggal & 1 Bukti');
         const ots = drawOtsShoulder(env.fgG, defs, 'left', 'rani');
@@ -1393,7 +1468,7 @@
 
         return {
           tick(lt, t) {
-            ots.work(t, { mode: lt > 10.2 ? 'typing' : undefined });
+            ots.work(t, { mode: (lt >= 1.2 && lt < 3.4) || lt >= 9.8 ? 'typing' : 'mouse' });
             crm.pop(lt, 0.20);
             d1.setAttribute('opacity', easeInOutCubic(clamp01((lt - 1.6) / 0.45)).toFixed(3));
             d2.setAttribute('opacity', easeInOutCubic(clamp01((lt - 4.8) / 0.45)).toFixed(3));
@@ -1416,7 +1491,7 @@
       title: 'Papan Target Muncul Satu per Satu → Zoom-In Dissolve ke Aksi Nyata Kontak 3x vs 1x',
       setSetup: 'Ruang Diskusi Nadia → Live Split Aksi Kontak Pak Darma & Mas Joko', size: 'Wide Board → Zoom-Dissolve → Live Split', angle: 'Eye-level 35mm',
       camMove: 'Board 1-by-1 Reveal z1.04 → Zoom-In Board z1.54 + Dissolve → Live Real-World Action z1.00', lens: '35mm',
-      start: 130.20, end: 148.85, inT: 140.20, midT: 143.50, peakT: 146.30, transMode: 'glassMullionPan',
+      start: 130.20, end: 148.85, inT: 140.20, midT: 143.50, peakT: 146.30, transMode: 'cameraDollyPan',
       sfx: [
         { t: 130.40, type: 'tick',     x: 160,  label: '06A Step 3/6 badge' },
         { t: 133.10, type: 'sub_pop',  x: 840,  label: '06A Card 1 Target Realistis' },
@@ -1429,16 +1504,18 @@
       ],
       camKfs: [[0, 960, 540, 1.00], [18.65, 960, 540, 1.00]],
       build(camG, defs, idx) {
-        // Sub-Act 1 (lt = 0..10.15s): Note #14 — Staggered 1-by-1 Board Assets!
+        // Sub-Act 1 (lt = 0..11.80s): Grounded Huddle Room + Staggered 1-by-1 Board Assets!
         const act1 = sG({}, camG);
-        const env1 = buildWorkplaceEnv(act1, defs, idx, 'nadia_huddle_room', { vp: { x: 960, y: 452 }, signSide: 'L', sDoorA: 2.08, sDoorB: 2.68 });
+        const env1 = buildWorkplaceEnv(act1, defs, idx, 'nadia_huddle_room', {
+          vp: { x: 960, y: 452 }, roomHalfW: 355, solidBoardWall: true, noDoor: true, noSign: true
+        });
         drawStepBadge(env1.uiG, 3, 6, 'Target +1, PJ & Prioritas');
 
-        const sc = charScaleAt(814, env1.horizonY, 166);
-        const rani1  = createNarrativeActor(env1.hero, defs, 'rani',  455,  814, sc, { initDir: 0.72 });
-        const nadia1 = createNarrativeActor(env1.hero, defs, 'nadia', 1565, 814, sc, { initDir: -0.72 });
+        const sc = charScaleAt(832, env1.horizonY, 166);
+        const rani1  = createNarrativeActor(env1.hero, defs, 'rani',  465,  832, sc, { initDir: 0.72 });
+        const nadia1 = createNarrativeActor(env1.hero, defs, 'nadia', 1465, 832, sc, { initDir: -0.72 });
 
-        const planBoard = drawDiegeticWindow(env1.hero, 1005, 365, 740, 385, 'PAPAN ARAH TARGET & PENANGGUNG JAWAB · 1 PERIODE', {
+        const planBoard = drawDiegeticWindow(env1.hero, 965, 365, 720, 385, 'PAPAN ARAH TARGET & PENANGGUNG JAWAB · 1 PERIODE', {
           fixture: 'glassboard', hdrCol: PAL.NAVY_PRIMARY, accent: PAL.GOLD_ACCENT
         });
 
@@ -1473,12 +1550,12 @@
           { el: item4, t0: 9.2 }
         ];
         const act1CamKfs = [
-          [0.00, 825, 520, 1.16],
-          [2.10, 960, 540, 1.00],
-          [4.60, 1005, 420, 1.20],
-          [10.40, 1005, 420, 1.20],
-          [11.45, 1005, 365, 1.12],
-          [12.35, 1005, 365, 1.48]
+          [0.00,  890, 525, 1.10],
+          [2.10,  960, 540, 1.00],
+          [4.60,  965, 445, 1.14],
+          [10.40, 965, 445, 1.14],
+          [11.45, 965, 365, 1.12],
+          [12.35, 965, 365, 1.48]
         ];
 
         // Sub-Act 2 (lt = 11.80..18.65s): 3-Phase Animated Split — Full-Screen Pak Darma 3x/Bulan -> Split-In Mas Joko 1x/Bulan -> Split-Out!
@@ -1488,14 +1565,15 @@
         const rightHost = split06.rightHost;
         drawStepBadge(act2, 3, 6, 'Prioritas Frekuensi Kontak Nyata');
 
-        // Left Live Scene: Rani conducting structured 3x/Month outreach to Pak Darma (Starts 100% Full-Screen!)
+        // Left Live Scene: Rani conducting structured 3x/Month outreach to Pak Darma (Grounded on floor!)
         const envL = buildWorkplaceEnv(leftHost, defs, idx, 'client_darma_office', {
-          vp: { x: 480, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true, lowWindow: true, noClock: true
+          vp: { x: 480, y: 452 }, roomHalfW: 355, noDoor: true, noSign: true, lowWindow: true, noClock: true
         });
-        const scD = charScaleAt(810, envL.horizonY, 170);
-        const raniOutreach = createNarrativeActor(envL.hero, defs, 'rani',  305, 814, scD * 0.96, { initDir: 0.72 });
-        const darmaFocus   = createNarrativeActor(envL.hero, defs, 'darma', 645, 810, scD, { initDir: -0.62 });
-        drawMetricDesk(envL.hero, 630, 820, envL.horizonY, { widthCm: 120, executive: true, laptop: true, laptopOffset: -64 });
+        const scD = charScaleAt(828, envL.horizonY, 170);
+        const raniOutreach = createNarrativeActor(envL.hero, defs, 'rani',  355, 828, scD * 0.96, { initDir: 0.72 });
+        drawDeskOfficeChair(envL.hero, 635, 826, scD * 0.94);
+        const darmaFocus   = createNarrativeActor(envL.hero, defs, 'darma', 635, 828, scD, { initDir: -0.62 });
+        drawMetricDesk(envL.hero, 620, 838, envL.horizonY, { widthCm: 120, executive: true, laptop: true, laptopOffset: -64 });
 
         // 3 Touchpoint Calendar Badges above Pak Darma & Rani popping 1-by-1!
         const touchBadges = ['Kontak 1', 'Kontak 2', 'Kontak 3'].map((lbl, bi) => {
@@ -1508,20 +1586,20 @@
           sTX(bx + 82, 197, lbl, 14, PAL.WHITE, bg, { weight: 600 });
           return { bg, t0: 12.35 + bi * 0.45 };
         });
-        const pillHigh = drawContextPill(leftHost, 480, 748, 'Penentu (Skor 0) · 3x / Bulan', { bg: PAL.TEAL_DARK, badge: 'check', size: 15.5 });
+        const pillHigh = drawContextPill(leftHost, 480, 356, 'Penentu (Skor 0) · 3x / Bulan', { bg: PAL.TEAL_DARK, badge: 'check', size: 15.5 });
 
-        // Right Live Scene: Effortless 1x/Month maintenance check-in with Mas Joko (Revealed on Split-In at lt=14.65s!)
+        // Right Live Scene: Effortless 1x/Month maintenance check-in with Mas Joko
         const envR = buildWorkplaceEnv(rightHost, defs, idx, 'client_warehouse', {
-          vp: { x: 1440, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true
+          vp: { x: 1440, y: 452 }, roomHalfW: 355, noDoor: true, noSign: true
         });
-        const scJ = charScaleAt(812, envR.horizonY, 170);
-        const jokoStrong = createNarrativeActor(envR.hero, defs, 'joko', 1425, 812, scJ, { initDir: -0.45 });
+        const scJ = charScaleAt(828, envR.horizonY, 170);
+        const jokoStrong = createNarrativeActor(envR.hero, defs, 'joko', 1425, 828, scJ, { initDir: -0.45 });
         const keepBadge = sG({ 'data-self-tf': '1', opacity: '0' }, rightHost);
         sR(1315, 156, 250, 74, PAL.TEAL_PRIMARY, 16, keepBadge);
         sCI(1352, 193, 16, PAL.GOLD_ACCENT, keepBadge);
         sTX(1352, 199, '1x', 15, PAL.NAVY_DARKEST, keepBadge, { weight: 700 });
         sTX(1462, 199, 'Sapaan Rutin', 16, PAL.WHITE, keepBadge, { weight: 700 });
-        const pillKeep = drawContextPill(rightHost, 1440, 748, 'Kuat (Skor +2) · Jaga 1x / Bulan', { bg: PAL.TEAL_PRIMARY, badge: 'check', size: 15.5 });
+        const pillKeep = drawContextPill(rightHost, 1440, 356, 'Kuat (Skor +2) · Jaga 1x / Bulan', { bg: PAL.TEAL_PRIMARY, badge: 'check', size: 15.5 });
 
         const act2CamKfs = [[11.80, 960, 520, 1.14], [14.50, 960, 540, 1.00], [17.40, 960, 540, 1.00], [18.65, 960, 525, 1.12]];
 
@@ -1533,7 +1611,9 @@
             applyActCam(act2, act2CamKfs, lt);
 
             if (uSw < 0.999) {
-              rani1.update({ t, uBodyDir: 0.72, mood: 'smile', gesture: lt > 6.0 ? 'pointR' : 'explain', propL: 'folder' });
+              const uR6 = clamp01((lt - 0.25) / 1.50);
+              rani1.setPlace(lerp(415, 465, easeInOutCubic(uR6)), 832, sc);
+              rani1.update({ t, walkAmt: uR6 > 0.04 && uR6 < 0.94 ? Math.sin(uR6 * Math.PI) : 0, uBodyDir: 0.72, mood: 'smile', gesture: lt > 6.0 ? 'pointR' : 'explain', propL: 'folder' });
               nadia1.update({ t, uBodyDir: -0.72, mood: 'smile', gesture: 'pointL', nodAmt: 2.0 });
               planBoard.pop(lt, 0.30);
               if (lt > 11.55) {
@@ -1556,7 +1636,7 @@
                 talkOpen: (lt > 12.6 && lt < 16.5) ? (0.28 + 0.28 * Math.sin(t * 9.5)) : 0
               });
               darmaFocus.update({
-                t, sitAmt: 1.0, uBodyDir: -0.62, mood: lt > 13.5 ? 'smile' : 'focused',
+                t, sitAmt: 1.0, showChair: false, uBodyDir: -0.62, mood: lt > 13.5 ? 'smile' : 'focused',
                 gesture: 'idle', nodAmt: lt > 13.0 ? 2.4 : 0.8
               });
               touchBadges.forEach((tb) => {
@@ -1580,41 +1660,39 @@
     },
 
     // =========================================================================
-    // 07A (148.85 - 168.00s): 90° Top-Down Tangan Natural + 7 Blok Kontras Tinggi! (Notes #16 & #17)
+    // 07A (148.85 - 168.00s): Ergonomic 3/4 OTS Workstation (2-Hand Typing -> Mouse) + 7 Blok Kontras Tinggi!
     // =========================================================================
     {
       id: '07A', file: 's07a.jpg', scene: 'SC08 · Langkah 4 — Rencana 1 Halaman & Pesan Berguna',
-      title: 'Langkah 4: Merangkai 7 Blok Kontras Tinggi di Lembar Rencana 1 Halaman',
-      setSetup: 'Meja Kayu Rani 90° Top-Down + Kartu Kontras Tinggi', size: 'Wide 90° Desk POV', angle: 'Top-Down 90°',
-      camMove: 'Direct Push-In Row 1–3 z1.18 → Tilt-Down Row 4–7 z1.20 → Pull-Back Full Plan z1.00', lens: '35mm Overhead',
-      start: 148.85, end: 168.00, inT: 151.20, midT: 161.50, peakT: 166.90, transMode: 'floorCraneTilt',
+      title: 'Langkah 4: 3/4 OTS Ergonomis Merangkai 7 Blok Rencana Interaksi 1 Halaman',
+      setSetup: '3/4 Ergonomic OTS Meja Rani + Monitor Rencana 1 Halaman (7 Unsur)', size: 'Active OTS → Push-In 7 Unsur → Wide OTS', angle: 'Over-The-Shoulder 50mm',
+      camMove: 'Active OTS z1.00 → Guided Push-In Row 1–7 z1.20 → Pull-Back Full Plan z1.00', lens: '50mm OTS',
+      start: 148.85, end: 168.00, inT: 151.20, midT: 161.50, peakT: 166.90, transMode: 'cameraCraneDrift',
       sfx: [
-        { t: 149.15, type: 'paper',  x: 960, label: '07A Rencana 1 Halaman settles' },
-        { t: 153.40, type: 'typing', x: 960, dur: 6.0, label: '07A Writing 7 elements' },
-        { t: 163.35, type: 'check',  x: 660, label: '07A Pesan Berguna bagi Pelanggan' },
+        { t: 149.15, type: 'paper',  x: 1118, label: '07A Rencana 1 Halaman settles' },
+        { t: 153.40, type: 'typing', x: 720, dur: 6.0, label: '07A 2-hand typing 7 elements' },
+        { t: 163.35, type: 'check',  x: 960, label: '07A Pesan Berguna bagi Pelanggan' },
         { t: 165.70, type: 'cross',  x: 1280, label: '07A Bukan Sekadar Minta Bertemu' }
       ],
       camKfs: [
-        [0.00, 960, 540, 1.00],
-        [3.90, 960, 540, 1.00],
-        [5.20, 960, 415, 1.18],
-        [7.20, 960, 415, 1.18],
-        [9.10, 960, 485, 1.20],
-        [13.80, 960, 485, 1.20],
-        [15.80, 960, 540, 1.00],
-        [19.15, 960, 540, 1.00]
+        [0.00,  960,  540, 1.00],
+        [3.90,  960,  540, 1.00],
+        [5.20,  1085, 478, 1.20],
+        [14.20, 1085, 478, 1.20],
+        [15.80, 960,  540, 1.00],
+        [19.15, 960,  540, 1.00]
       ],
       build(camG, defs, idx) {
-        const env = buildWorkplaceEnv(camG, defs, idx, 'topdown_desk');
+        const env = buildWorkplaceEnv(camG, defs, idx, 'rani_desk_office', { solidBoardWall: true, noDoor: true, noSign: true });
+        drawOtsDeskForeground(env.hero);
         drawStepBadge(env.uiG, 4, 6, 'Rencana 1 Halaman (7 Unsur)');
+        const ots = drawOtsShoulder(env.fgG, defs, 'left', 'rani');
 
-        // Note #23: Worksheet (1020x428 at cy=414) sits ON the oak desk while Rani sits ON her chair ON the office floor!
-        const charter = drawDiegeticWindow(env.hero, 960, 414, 1020, 428, 'LEMBAR RENCANA INTERAKSI 1 HALAMAN · PT MITRA LOGISTIK', {
-          fixture: 'paper', hdrSize: 13.6, bg: PAL.CREAM_PAPER, hdrCol: PAL.NAVY_PRIMARY, accent: PAL.GOLD_ACCENT
+        const charter = drawDiegeticWindow(env.hero, 1118, 468, 1010, 442, 'LEMBAR RENCANA INTERAKSI 1 HALAMAN · PT MITRA LOGISTIK', {
+          fixture: 'monitor', withDeskStand: true, standH: 54, hdrSize: 13.6, stickyNote: true, bg: PAL.CREAM_PAPER, hdrCol: PAL.NAVY_PRIMARY, accent: PAL.GOLD_ACCENT
         });
-        const charterInner = sG({ transform: 'translate(0, 8) scale(0.802)' }, charter.body);
+        const charterInner = sG({ transform: 'translate(0, 8) scale(0.795)' }, charter.body);
 
-        // Note #17: High-Contrast Telkom CorpU Graphic Cards (modeled on TC002 LU3 buildOnePageCharter!)
         const items = [
           { x: -585, y: -168, w: 376, t0: 4.30, num: '1', n: 'Pihak & Peran',    v: 'Pak Darma (Penentu), Wulan, Joko', col: PAL.NAVY_PRIMARY, bar: PAL.CYAN_ELEC },
           { x: -188, y: -168, w: 376, t0: 5.35, num: '2', n: 'Skor & Target',    v: 'Skor 0 → Target +1 (1 Kuartal)',   col: PAL.TEAL_PRIMARY, bar: PAL.GOLD_ACCENT },
@@ -1646,30 +1724,20 @@
           return { g, ...it };
         });
 
-        // Notes #16 & #23: Chibi 90° Desk Actor + Short Slim 2-Bone IK Arm & Petite Hand!
-        const hand = drawTopDownHandIK(env.fgG, 'right', '#24919E', true);
-
         return {
           tick(lt, t) {
+            ots.work(t, { mode: lt >= 3.8 && lt < 12.2 ? 'typing' : 'mouse' });
             charter.pop(lt, 0.20);
             const uSkelIn = easeInOutCubic(clamp01((lt - 0.55) / 0.45));
             charterSkels.forEach((sk) => {
               const alive = lt < sk.t0 - 0.04 ? uSkelIn : 0;
               sk.sg.setAttribute('opacity', alive.toFixed(3));
             });
-            let activeX = 1045, activeY = 614;
-            itemEls.forEach((el, idxIt) => {
+            itemEls.forEach((el) => {
               const u = easeOutCubic(clamp01((lt - el.t0) / 0.42));
               el.g.setAttribute('opacity', u.toFixed(3));
               el.g.setAttribute('transform', `translate(0, ${((1 - u) * 10).toFixed(1)})`);
-              if (lt >= el.t0 && lt < el.t0 + 1.35) {
-                const rawX = idxIt === 6 ? 1158 : clamp(960 + (el.x + el.w - 48) * 0.802, 755, 1168);
-                const rawY = idxIt < 3 ? 610 : (idxIt < 6 ? 614 : 618);
-                activeX = rawX;
-                activeY = rawY;
-              }
             });
-            hand.reachTo(activeX + Math.sin(t * 4.5) * 4, activeY + Math.cos(t * 4.5) * 2.5, t);
           }
         };
       }
@@ -1704,14 +1772,15 @@
         // ---------------------------------------------------------------------
         const act1 = sG({}, camG);
         const env1 = buildWorkplaceEnv(act1, defs, idx, 'rani_desk_office', {
-          solidBoardWall: true, noClock: true, signSide: 'L', sDoorA: 2.05, sDoorB: 2.65
+          roomHalfW: 355, solidBoardWall: true, noClock: true, noDoor: true, noSign: true
         });
-        const sc1 = charScaleAt(812, env1.horizonY, 166);
-        const raniCrm = createNarrativeActor(env1.hero, defs, 'rani', 610, 812, sc1, { initDir: 0.65 });
-        drawMetricDesk(env1.hero, 650, 822, env1.horizonY, { widthCm: 146, laptop: true, laptopOffset: 88, mug: true });
+        const sc1 = charScaleAt(830, env1.horizonY, 166);
+        drawDeskOfficeChair(env1.hero, 555, 828, sc1 * 0.94);
+        const raniCrm = createNarrativeActor(env1.hero, defs, 'rani', 555, 830, sc1, { initDir: 0.65 });
+        drawMetricDesk(env1.hero, 595, 840, env1.horizonY, { widthCm: 146, laptop: true, laptopOffset: 88, mug: true });
 
         // Pure Visual CRM Vault Screen (Briefcase + Calendar + Animated Padlock Shield!)
-        const vaultMon = drawDiegeticWindow(env1.hero, 1215, 355, 520, 310, 'CRM RESMI PERUSAHAAN', {
+        const vaultMon = drawDiegeticWindow(env1.hero, 1225, 355, 520, 310, 'CRM RESMI PERUSAHAAN', {
           fixture: 'glassboard', hdrCol: PAL.NAVY_PRIMARY, accent: PAL.CYAN_ELEC
         });
         // Left: Relevant Work Briefcase & Schedule Icon Card
@@ -1732,20 +1801,20 @@
         sR(-26, -10, 52, 42, PAL.GOLD_ACCENT, 8, shieldG);
         sCI(0, 8, 6, PAL.NAVY_DARKEST, shieldG);
         sR(-2.5, 10, 5, 11, PAL.NAVY_DARKEST, 2, shieldG);
-        const pillCrm = drawContextPill(act1, 1215, 588, 'CRM Resmi ✓', { bg: PAL.TEAL_PRIMARY, size: 17 });
+        const pillCrm = drawContextPill(act1, 1225, 588, 'CRM Resmi ✓', { bg: PAL.TEAL_PRIMARY, size: 17 });
 
         // ---------------------------------------------------------------------
-        // Sub-Act 2 (lt = 9.6..16.15s): Gossipy Coworker -> Rani Shakes Head & Shreds Rumor!
+        // Sub-Act 2 (lt = 9.6..16.15s): Gossipy Coworker -> Rani Shakes Head & Shreds Rumor (ZERO wall-frame overlap!)
         // ---------------------------------------------------------------------
         const act2 = sG({ display: 'none', opacity: '0' }, camG);
         const env2 = buildWorkplaceEnv(act2, defs, idx, 'office_lobby_pantry', {
-          solidBoardWall: true, noWindow: true, signSide: 'R', sDoorA: 2.08, sDoorB: 2.65, shredder: true, shredderX: 935, shredderY: 814
+          roomHalfW: 355, solidBoardWall: true, noWindow: true, noArt: true, noDoor: true, noSign: true, shredder: true, shredderX: 935, shredderY: 828
         });
-        const sc2 = charScaleAt(814, env2.horizonY, 167);
-        const gossiper = createNarrativeActor(env2.hero, defs, 'bram', 565, 814, sc2, { initDir: 0.72 });
-        const raniShred = createNarrativeActor(env2.hero, defs, 'rani', 1145, 814, sc2, { initDir: -0.68 });
+        const sc2 = charScaleAt(828, env2.horizonY, 167);
+        const gossiper = createNarrativeActor(env2.hero, defs, 'bram', 565, 828, sc2, { initDir: 0.72 });
+        const raniShred = createNarrativeActor(env2.hero, defs, 'rani', 1155, 828, sc2, { initDir: -0.68 });
 
-        // Auto-Expanding Visual-Only Gossip Speech Cloud (3 Crossed-Out Icons: Belief ✗, Family ✗, Opinion ✗ — ZERO empty white void!)
+        // Auto-Expanding Visual-Only Gossip Speech Cloud
         const gossipCloud = sG({ 'data-self-tf': '1', opacity: '0' }, env2.uiG);
         const gcShadow = sR(-74, -64, 148, 124, 'rgba(8,17,38,0.18)', 48, gossipCloud);
         sPA('M -32 54 L -54 78 L -10 56 Z', PAL.WHITE, gossipCloud);
@@ -1777,17 +1846,19 @@
         sR(-22, -36, 44, 50, '#FFD6D6', 4, rumorSlip);
         sR(-14, -24, 28, 5, PAL.CORAL_WARN, 2, rumorSlip);
         sR(-14, -12, 22, 5, PAL.CORAL_WARN, 2, rumorSlip);
-        const shredStrips = [-16, -6, 4, 14].map((ox) => sR(935 + ox, 745, 4, 22, '#FFD6D6', 1.5, env2.hero, { opacity: '0' }));
-        const pillShred = drawContextPill(act2, 740, 742, 'Data Pribadi ✗', { bg: PAL.CORAL_DARK, size: 16.5 });
+        const shredStrips = [-16, -6, 4, 14].map((ox) => sR(935 + ox, 758, 4, 22, '#FFD6D6', 1.5, env2.hero, { opacity: '0' }));
+        const pillShred = drawContextPill(act2, 1285, 365, 'Data Pribadi ✗', { bg: PAL.CORAL_DARK, size: 16.5 });
 
         // ---------------------------------------------------------------------
         // Sub-Act 3 (lt = 16.15..20.25s): Politely Declining Luxury Gift Hamper in Lobby!
         // ---------------------------------------------------------------------
         const act3 = sG({ display: 'none', opacity: '0' }, camG);
-        const env3 = buildWorkplaceEnv(act3, defs, idx, 'office_lobby_pantry', { signSide: 'L', sDoorA: 2.05, sDoorB: 2.65 });
-        const sc3 = charScaleAt(814, env3.horizonY, 166);
-        const raniPolite = createNarrativeActor(env3.hero, defs, 'rani',    725,  814, sc3, { initDir: 0.55 });
-        const vendorGift = createNarrativeActor(env3.hero, defs, 'figuran', 1185, 814, sc3 * 1.01, { initDir: -0.68 });
+        const env3 = buildWorkplaceEnv(act3, defs, idx, 'office_lobby_pantry', {
+          roomHalfW: 355, solidBoardWall: true, noWindow: true, noArt: true, noDoor: true, noSign: true
+        });
+        const sc3 = charScaleAt(828, env3.horizonY, 166);
+        const raniPolite = createNarrativeActor(env3.hero, defs, 'rani',    715,  828, sc3, { initDir: 0.55 });
+        const vendorGift = createNarrativeActor(env3.hero, defs, 'figuran', 1195, 828, sc3 * 1.01, { initDir: -0.68 });
 
         // Diegetic Anti-Gratification Shield Stand on Counter/Pedestal (1 word!)
         const plaqueG = sG({ 'data-self-tf': '1', opacity: '0' }, env3.uiG);
@@ -1809,15 +1880,15 @@
               applySmoothSubActDissolve(act2, act3, u23);
             }
 
-            applyActCam(act1, [[0, 960, 540, 1.00], [5.6, 960, 540, 1.00], [7.4, 1085, 485, 1.22], [9.6, 1085, 485, 1.22]], lt);
+            applyActCam(act1, [[0, 960, 540, 1.00], [5.6, 960, 540, 1.00], [7.4, 1105, 485, 1.28], [9.6, 1105, 485, 1.28]], lt);
             applyActCam(act2, [[9.5, 810, 535, 1.18], [12.1, 810, 535, 1.18], [13.6, 965, 585, 1.20], [16.2, 965, 585, 1.20]], lt);
-            applyActCam(act3, [[16.1, 960, 540, 1.00], [17.6, 945, 550, 1.22], [20.25, 945, 550, 1.22]], lt);
+            applyActCam(act3, [[16.1, 960, 540, 1.00], [17.6, 945, 550, 1.28], [20.25, 945, 550, 1.28]], lt);
 
             // Act 1 tick
             if (lt < 10.2) {
               const locked = lt > 7.55;
               raniCrm.update({
-                t, sitAmt: 1.0, uBodyDir: 0.65, mood: 'smile',
+                t, sitAmt: 1.0, showChair: false, uBodyDir: 0.65, mood: 'smile',
                 gesture: 'typeDesk', nodAmt: locked ? 2.4 : 0.8
               });
               vaultMon.pop(lt, 0.35);
@@ -1841,14 +1912,13 @@
               setA(gcBg,     { x: (-cloudW / 2).toFixed(1),     width: cloudW.toFixed(1) });
               iconGroup.setAttribute('transform', `translate(${iconShift.toFixed(1)}, 0)`);
               gossipCloud.setAttribute('opacity', clamp01(uCloud * 1.2).toFixed(3));
-              gossipCloud.setAttribute('transform', `translate(560, ${(272 + Math.sin(t * 2.4) * 3).toFixed(1)}) scale(${lerp(0.88, 1.0, clamp01(uCloud)).toFixed(3)})`);
+              gossipCloud.setAttribute('transform', `translate(745, ${(278 + Math.sin(t * 2.4) * 3).toFixed(1)}) scale(${lerp(0.88, 1.0, clamp01(uCloud)).toFixed(3)})`);
               badIcons.forEach((bi) => bi.ig.setAttribute('opacity', easeOutCubic(clamp01((lt - bi.t0) / 0.35)).toFixed(3)));
 
-              // Rani shakes head firmly (10.5..12.6s), walks a step to shredder (12.6..13.5s), and shreds the rumor slip!
               const wShred = evalEasyEaseWalk(lt, 12.4, 1.05, 1155, 1055, 1.0);
               const shaking = (lt > 10.6 && lt < 12.5) ? 1.0 : 0.0;
               const feeding = lt >= 13.45;
-              raniShred.setPlace(wShred.x, 814, sc2, 1);
+              raniShred.setPlace(wShred.x, 828, sc2, 1);
               raniShred.update({
                 t, walkAmt: wShred.walkAmt, phase: wShred.active ? wShred.phase : undefined,
                 uBodyDir: -0.68, mood: feeding ? 'focused' : 'concerned',
@@ -1899,7 +1969,7 @@
       title: 'Uji Kenyataan: Ganti Isi Interaksi (Bukan Spam 5x) & Cek Jadwal Lapangan 08:00 vs 15:00',
       setSetup: 'Meja Rani (Aha! Grafik) → Split Cek Lapangan 08:00 vs 15:00 Pak Darma', size: 'Full Screen → 50/50 Split Action', angle: 'Eye-level 50mm',
       camMove: 'Direct Push-In Aha Pivot z1.20 → Pull-Back Split-In (08:00→15:00) → Split-Out Desk z1.14', lens: '50mm',
-      start: 188.25, end: 201.60, inT: 193.30, midT: 199.10, peakT: 201.20, transMode: 'windowDaylightLapse',
+      start: 188.25, end: 201.60, inT: 193.30, midT: 199.10, peakT: 201.20, transMode: 'characterWalkPass',
       sfx: [
         { t: 188.45, type: 'tick',  x: 160,  label: '09A Step 6/6 badge' },
         { t: 191.95, type: 'cross', x: 1180, label: '09A Skor 0 & Spam 5x ditolak' },
@@ -1920,17 +1990,17 @@
         const splitRig = createFullToSplitRig(camG, defs, '09a_' + idx);
         drawStepBadge(camG, 6, 6, 'Uji Rencana dengan Kenyataan');
 
-        // Left Panel (Starts Full-Screen centered at x=960, then pans to x=480 at lt=7.25s!)
+        // Left Panel (Grounded on tiled floor + solidBoardWall!)
         const envL = buildWorkplaceEnv(splitRig.leftPanG, defs, idx, 'rani_desk_office', {
-          vp: { x: 480, y: 452 }, roomHalfW: 280, noDoor: true, noSign: true, clockHour: 14.8
+          vp: { x: 480, y: 452 }, roomHalfW: 355, solidBoardWall: true, noClock: true, noDoor: true, noSign: true
         });
-        const scL = charScaleAt(810, envL.horizonY, 166);
-        const rani = createNarrativeActor(envL.hero, defs, 'rani', 465, 810, scL, { initDir: 0.55 });
-        drawMetricDesk(envL.hero, 505, 820, envL.horizonY, { widthCm: 132, laptop: true, laptopOffset: 80, phone: true });
+        const scL = charScaleAt(828, envL.horizonY, 166);
+        drawDeskOfficeChair(envL.hero, 475, 826, scL * 0.94);
+        const rani = createNarrativeActor(envL.hero, defs, 'rani', 475, 828, scL, { initDir: 0.55 });
+        drawMetricDesk(envL.hero, 510, 838, envL.horizonY, { widthCm: 132, laptop: true, laptopOffset: 80, phone: true });
 
         // Visual Gauge Stuck at '0' -> Swapping '5x Spam Envelopes ✗' for '1-Page Visual Chart ✓'
-        const ideaStageG = sG({ 'data-self-tf': '1', transform: 'translate(515, 226)' }, splitRig.leftPanG);
-        // Stuck Score '0' Dial Badge on Left
+        const ideaStageG = sG({ 'data-self-tf': '1', transform: 'translate(515, 218)' }, splitRig.leftPanG);
         const dialG = sG({ transform: 'translate(-155, 0)' }, ideaStageG);
         sR(-86, -54, 172, 108, PAL.NAVY_PRIMARY, 18, dialG);
         drawCharAvatarCircle(dialG, defs, 'darma', -38, 0, 32, '#DFECF4', { dir: 0.15, mood: 'neutral', ringCol: PAL.SLATE_COOL });
@@ -1938,7 +2008,6 @@
         sTX(36, 3, '0', 24, PAL.WHITE, dialG, { weight: 700 });
         sTX(36, 38, 'Stagnan', 12.5, PAL.CYAN_ELEC, dialG, { weight: 600 });
 
-        // Bad Spam Stack: 5 Identical Envelopes + Red ✗ (fades/sweeps away at lt=4.4s!)
         const spamG = sG({ transform: 'translate(105, 0)' }, ideaStageG);
         sR(-108, -54, 216, 108, '#FDEEEE', 18, spamG);
         for (let ei = 0; ei < 4; ei++) {
@@ -1949,7 +2018,6 @@
         sCI(66, 0, 22, PAL.CORAL_WARN, spamG);
         sTX(66, 7, '5x ✗', 15, PAL.WHITE, spamG, { weight: 700 });
 
-        // Good Pivot: 1-Page Visual Truck Chart + Glowing Lightbulb!
         const chartIdeaG = sG({ transform: 'translate(105, 0)', opacity: '0' }, ideaStageG);
         sR(-112, -56, 224, 112, '#EAF8F4', 18, chartIdeaG);
         sR(-112, -56, 224, 8, PAL.MINT_OK, 4, chartIdeaG);
@@ -1957,28 +2025,26 @@
         sR(-50, -12, 22, 46, PAL.TEAL_BRIGHT, 4, chartIdeaG);
         sR(-18, -30, 22, 64, PAL.MINT_OK, 4, chartIdeaG);
         sCI(56, -4, 24, PAL.GOLD_ACCENT, chartIdeaG);
-        // Lightbulb icon inside medallion
         sCI(56, -10, 10, PAL.WHITE, chartIdeaG);
         sR(51, 0, 10, 6, PAL.NAVY_PRIMARY, 2, chartIdeaG);
         sTX(56, 36, 'Grafik Baru ✓', 13.5, PAL.MINT_DARK, chartIdeaG, { weight: 700 });
 
-        // Sinta Gatekeeper Call Badge (appears when Rani calls Sinta at lt = 7.3s!)
         const sintaCallBadge = sG({ 'data-self-tf': '1', opacity: '0' }, splitRig.leftPanG);
         sR(-125, -42, 250, 84, PAL.WHITE, 42, sintaCallBadge);
         drawCharAvatarCircle(sintaCallBadge, defs, 'sinta', -74, 0, 32, '#E2F4F7', { dir: 0.15, mood: 'smile', ringCol: PAL.TEAL_PRIMARY });
         sTX(28, -4, 'Tanya Sinta', 15.5, PAL.NAVY_PRIMARY, sintaCallBadge, { weight: 700 });
         sTX(28, 20, 'Cek Jadwal ✓', 13.5, PAL.TEAL_PRIMARY, sintaCallBadge, { weight: 600 });
 
-        const pillLeft = drawContextPill(splitRig.leftPanG, 490, 734, 'Ubah Isi & Cara', { bg: PAL.TEAL_PRIMARY, badge: 'check', size: 16 });
+        // Cleanly placed above Rani's desk (ZERO desk/leg overlap!)
+        const pillLeft = drawContextPill(splitRig.leftPanG, 485, 378, 'Ubah Isi & Cara', { bg: PAL.TEAL_PRIMARY, badge: 'check', size: 16 });
 
         // Right Panel: Live Field Cause Check — Sub-phase A (08:00 Busy Truck Yard) -> Sub-phase B (15:00 Calm Desk)!
         const fieldMorningG = sG({}, splitRig.rightHost);
         const envYard = buildWorkplaceEnv(fieldMorningG, defs, idx, 'client_warehouse', {
-          vp: { x: 1440, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true
+          vp: { x: 1440, y: 452 }, roomHalfW: 355, noDoor: true, noSign: true
         });
-        const scYard = charScaleAt(812, envYard.horizonY, 172);
-        const darmaYard = createNarrativeActor(envYard.hero, defs, 'darma', 1435, 812, scYard, { initDir: -0.58 });
-        // Yellow Safety Hard-Hat mounted cleanly on Pak Darma's headSlot during 08:00 yard inspection (0% stroke!)
+        const scYard = charScaleAt(828, envYard.horizonY, 172);
+        const darmaYard = createNarrativeActor(envYard.hero, defs, 'darma', 1435, 828, scYard, { initDir: -0.58 });
         const hardHatHost = darmaYard.holder.querySelector('[data-char-head-box]')?.parentNode;
         if (hardHatHost) {
           sPA('M -80 -102 C -80 -160 -44 -180 0 -180 C 44 -180 80 -160 80 -102 Z', PAL.GOLD_ACCENT, hardHatHost);
@@ -1989,12 +2055,14 @@
 
         const fieldAfternoonG = sG({ display: 'none', opacity: '0' }, splitRig.rightHost);
         const envDesk = buildWorkplaceEnv(fieldAfternoonG, defs, idx, 'client_darma_office', {
-          vp: { x: 1440, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true, clockHour: 15.0
+          vp: { x: 1440, y: 452 }, roomHalfW: 355, solidBoardWall: true, noClock: true, noDoor: true, noSign: true
         });
-        const darmaDesk = createNarrativeActor(envDesk.hero, defs, 'darma', 1405, 810, scYard, { initDir: 0.50 });
-        drawMetricDesk(envDesk.hero, 1425, 820, envDesk.horizonY, { widthCm: 126, executive: true, laptop: true, laptopOffset: 76, mug: true });
+        drawDeskOfficeChair(envDesk.hero, 1415, 826, scYard * 0.94);
+        const darmaDesk = createNarrativeActor(envDesk.hero, defs, 'darma', 1415, 828, scYard, { initDir: 0.50 });
+        drawMetricDesk(envDesk.hero, 1435, 838, envDesk.horizonY, { widthCm: 126, executive: true, laptop: true, laptopOffset: 76, mug: true });
         const badge15 = drawContextPill(fieldAfternoonG, 1440, 184, '15:00 · Fokus di Meja', { bg: PAL.TEAL_PRIMARY, badge: 'check', size: 16 });
-        const pillCause = drawContextPill(splitRig.rightHost, 1440, 734, 'Uji Dugaan Penyebab', { bg: PAL.MINT_DARK, badge: 'check', size: 16 });
+        // Cleanly placed above Pak Darma's desk (ZERO desk/leg overlap!)
+        const pillCause = drawContextPill(splitRig.rightHost, 1440, 378, 'Uji Dugaan Penyebab', { bg: PAL.MINT_DARK, badge: 'check', size: 16 });
 
         return {
           tick(lt, t) {
@@ -2006,7 +2074,7 @@
             const callingSinta = lt >= 7.20;
 
             rani.update({
-              t, sitAmt: 1.0, uBodyDir: 0.55, uHeadDir: 0.52, uGaze: 0.72,
+              t, sitAmt: 1.0, showChair: false, uBodyDir: 0.55, uHeadDir: 0.52, uGaze: 0.72,
               mood: (hasIdea || callingSinta) ? 'smile' : 'concerned',
               gesture: callingSinta ? 'phoneEar' : (hasIdea ? 'pointR' : 'chinPonder'),
               propR: callingSinta ? 'phone' : null,
@@ -2014,7 +2082,6 @@
               nodAmt: lt > 10.5 ? 2.6 : 0
             });
 
-            // Swap 5x spam envelopes -> 1-page visual chart at lt = 4.45s, then fade idea card when Sinta call badge appears
             const uPivot = easeInOutCubic(clamp01((lt - 4.45) / 0.48));
             const uHideIdea = easeInOutCubic(clamp01((lt - 7.15) / 0.38));
             ideaStageG.setAttribute('opacity', (1 - uHideIdea).toFixed(3));
@@ -2025,11 +2092,10 @@
 
             const uCall = easeOutBackSoft(clamp01((lt - 7.45) / 0.42));
             sintaCallBadge.setAttribute('opacity', clamp01(uCall * 1.2).toFixed(3));
-            sintaCallBadge.setAttribute('transform', `translate(485, 228) scale(${lerp(0.9, 1.0, clamp01(uCall)).toFixed(3)})`);
+            sintaCallBadge.setAttribute('transform', `translate(485, 224) scale(${lerp(0.9, 1.0, clamp01(uCall)).toFixed(3)})`);
             pillLeft.show(lt, 4.65);
 
             if (uSplit > 0.01) {
-              // Right panel cross-dissolves from 08:00 Busy Truck Yard -> 15:00 Calm Executive Desk at lt = 10.15s!
               const u15 = (lt - 10.15) / 0.58;
               applySmoothSubActDissolve(fieldMorningG, fieldAfternoonG, u15);
               if (u15 < 0.999) {
@@ -2037,7 +2103,7 @@
                 badge08.show(lt, 7.85, 9.95);
               }
               if (u15 > 0.001) {
-                darmaDesk.update({ t, sitAmt: 1.0, uBodyDir: 0.50, mood: 'smile', gesture: 'typeDesk', nodAmt: 2.2 });
+                darmaDesk.update({ t, sitAmt: 1.0, showChair: false, uBodyDir: 0.50, mood: 'smile', gesture: 'typeDesk', nodAmt: 2.2 });
                 badge15.show(lt, 10.40);
               }
               if (uSplit > 0.85) pillCause.show(lt, 8.25);
@@ -2057,7 +2123,7 @@
       title: '4 Medali Visual → Pak Darma Senyum Setuju Kamis 15:00 → Sampai Jumpa!',
       setSetup: 'Studio Rani & Nadia → Live Payoff Pak Darma → Studio Sore Sampai Jumpa', size: 'Wide Two-Shot → Live Split → Medium Finale', angle: 'Eye-level 35mm',
       camMove: 'Calm Studio Medallions z1.02 → Live Payoff Split z1.00 → Warm Finale Drift z1.05→1.00', lens: '35mm',
-      start: 201.60, end: 221.07, inT: 209.20, midT: 213.20, peakT: 219.60, transMode: 'rackFocusDissolve',
+      start: 201.60, end: 221.07, inT: 209.20, midT: 213.20, peakT: 219.60, transMode: 'opticalRackDissolve',
       sfx: [
         { t: 203.85, type: 'sub_pop',  x: 520,  label: '10A Medallion 1 Peta Pihak' },
         { t: 205.55, type: 'sub_pop',  x: 810,  label: '10A Medallion 2 Bukti Nyata' },
@@ -2074,25 +2140,28 @@
         // Sub-Act 1 (lt = 0..8.9s): Rani & Nadia + 4 Visual Pillar Medallions 1-by-1!
         // ---------------------------------------------------------------------
         const act1 = sG({}, camG);
-        const env1 = buildWorkplaceEnv(act1, defs, idx, 'nadia_huddle_room', { clockHour: 15.0, solidBoardWall: true, signSide: 'R', sDoorA: 2.08, sDoorB: 2.65 });
-        const sc1 = charScaleAt(812, env1.horizonY, 166);
-        const raniSend  = createNarrativeActor(env1.hero, defs, 'rani',  420,  812, sc1, { initDir: 0.55 });
-        const nadiaTeam = createNarrativeActor(env1.hero, defs, 'nadia', 1520, 812, sc1, { initDir: -0.58 });
-        drawMetricDesk(env1.hero, 470, 822, env1.horizonY, { widthCm: 142, laptop: true, laptopOffset: 84 });
-        const medBoard = drawDiegeticWindow(env1.hero, 970, 372, 800, 330, 'PAPAN KACA · 4 LANGKAH RENCANA', {
+        const env1 = buildWorkplaceEnv(act1, defs, idx, 'nadia_huddle_room', {
+          roomHalfW: 355, clockHour: 15.0, solidBoardWall: true, noClock: true, noDoor: true, noSign: true
+        });
+        const sc1 = charScaleAt(830, env1.horizonY, 166);
+        drawDeskOfficeChair(env1.hero, 465, 828, sc1 * 0.94);
+        const raniSend  = createNarrativeActor(env1.hero, defs, 'rani',  465,  830, sc1, { initDir: 0.55 });
+        const nadiaTeam = createNarrativeActor(env1.hero, defs, 'nadia', 1465, 830, sc1, { initDir: -0.58 });
+        drawMetricDesk(env1.hero, 505, 840, env1.horizonY, { widthCm: 142, laptop: true, laptopOffset: 84 });
+        const medBoard = drawDiegeticWindow(env1.hero, 975, 368, 760, 330, 'PAPAN KACA · 4 LANGKAH RENCANA', {
           fixture: 'glassboard', hdrCol: PAL.NAVY_PRIMARY, accent: PAL.GOLD_ACCENT
         });
 
         const medSpecs = [
-          { cx: -297, t0: 2.15, lbl: 'Peta Pihak',  col: PAL.NAVY_PRIMARY, kind: 'net' },
-          { cx: -99,  t0: 3.85, lbl: 'Bukti Nyata', col: PAL.TEAL_PRIMARY, kind: 'bar' },
-          { cx: 99,   t0: 5.55, lbl: 'Tujuan +1',   col: PAL.TEAL_DARK,    kind: 'target' },
-          { cx: 297,  t0: 6.75, lbl: 'Catat Etis',  col: PAL.NAVY_MID,     kind: 'shield' }
+          { cx: -279, t0: 2.15, lbl: 'Peta Pihak',  col: PAL.NAVY_PRIMARY, kind: 'net' },
+          { cx:  -93, t0: 3.85, lbl: 'Bukti Nyata', col: PAL.TEAL_PRIMARY, kind: 'bar' },
+          { cx:   93, t0: 5.55, lbl: 'Tujuan +1',   col: PAL.TEAL_DARK,    kind: 'target' },
+          { cx:  279, t0: 6.75, lbl: 'Catat Etis',  col: PAL.NAVY_MID,     kind: 'shield' }
         ];
         const medObjs = medSpecs.map((m) => {
           const mg = sG({ 'data-self-tf': '1', opacity: '0' }, medBoard.body);
-          sR(-110, -66, 220, 132, PAL.WHITE, 22, mg);
-          sR(-110, -66, 220, 10, m.col, 5, mg);
+          sR(-104, -66, 208, 132, PAL.WHITE, 22, mg);
+          sR(-104, -66, 208, 10, m.col, 5, mg);
           sCI(0, -14, 30, m.col, mg);
           if (m.kind === 'net') {
             sCI(0, -20, 7, PAL.CYAN_ELEC, mg);
@@ -2108,7 +2177,7 @@
           } else {
             sPA('M 0 -30 L 16 -23 V -10 C 16 0 8 7 0 10 C -8 7 -16 0 -16 -10 V -23 Z', PAL.MINT_OK, mg);
           }
-          sTX(0, 44, m.lbl, 17, PAL.NAVY_PRIMARY, mg, { weight: 700 });
+          sTX(0, 44, m.lbl, 16.5, PAL.NAVY_PRIMARY, mg, { weight: 700 });
           return { mg, ...m };
         });
 
@@ -2121,21 +2190,22 @@
         const rightHost = split10.rightHost;
 
         const env2L = buildWorkplaceEnv(leftHost, defs, idx, 'rani_desk_office', {
-          vp: { x: 480, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true, clockHour: 15.08
+          vp: { x: 480, y: 452 }, roomHalfW: 355, noDoor: true, noSign: true, clockHour: 15.08
         });
-        const sc2L = charScaleAt(812, env2L.horizonY, 166);
-        const raniJoy  = createNarrativeActor(env2L.hero, defs, 'rani',  365, 814, sc2L, { initDir: 0.62 });
-        const nadiaJoy = createNarrativeActor(env2L.hero, defs, 'nadia', 625, 814, sc2L, { initDir: -0.62 });
-        const pillDir  = drawContextPill(leftHost, 495, 742, 'Arah Jelas ✓', { bg: PAL.TEAL_PRIMARY, size: 17 });
+        const sc2L = charScaleAt(828, env2L.horizonY, 166);
+        const raniJoy  = createNarrativeActor(env2L.hero, defs, 'rani',  365, 828, sc2L, { initDir: 0.62 });
+        const nadiaJoy = createNarrativeActor(env2L.hero, defs, 'nadia', 625, 828, sc2L, { initDir: -0.62 });
+        // Cleanly placed above characters (ZERO leg overlap!)
+        const pillDir  = drawContextPill(leftHost, 495, 362, 'Arah Jelas ✓', { bg: PAL.TEAL_PRIMARY, size: 17 });
 
         const env2R = buildWorkplaceEnv(rightHost, defs, idx, 'client_darma_office', {
-          vp: { x: 1440, y: 452 }, roomHalfW: 275, noDoor: true, noSign: true, clockHour: 15.08
+          vp: { x: 1440, y: 452 }, roomHalfW: 355, solidBoardWall: true, noClock: true, noDoor: true, noSign: true
         });
-        const sc2D = charScaleAt(810, env2R.horizonY, 172);
-        const darmaSmile = createNarrativeActor(env2R.hero, defs, 'darma', 1415, 810, sc2D, { initDir: -0.48 });
-        drawMetricDesk(env2R.hero, 1390, 820, env2R.horizonY, { widthCm: 126, executive: true, laptop: true, laptopOffset: -76 });
+        const sc2D = charScaleAt(828, env2R.horizonY, 172);
+        drawDeskOfficeChair(env2R.hero, 1425, 826, sc2D * 0.94);
+        const darmaSmile = createNarrativeActor(env2R.hero, defs, 'darma', 1425, 828, sc2D, { initDir: -0.48 });
+        drawMetricDesk(env2R.hero, 1400, 838, env2R.horizonY, { widthCm: 126, executive: true, laptop: true, laptopOffset: -76 });
 
-        // Compact Visual Calendar Confirmation Badge above Pak Darma (2 words!)
         const confirmCard = sG({ 'data-self-tf': '1', opacity: '0' }, rightHost);
         sR(-142, -52, 284, 104, PAL.NAVY_PRIMARY, 20, confirmCard);
         sR(-142, -52, 284, 10, PAL.MINT_OK, 5, confirmCard);
@@ -2145,17 +2215,18 @@
         sTX(24, 26, 'Skor 0 → +1', 15, PAL.GOLD_ACCENT, confirmCard, { weight: 700 });
 
         // ---------------------------------------------------------------------
-        // Sub-Act 3 (lt = 13.95..19.47s): Unobstructed Warm Studio Wave + Sampai Jumpa!
+        // Sub-Act 3 (lt = 13.95..19.47s): Grounded Studio Wave + Sampai Jumpa! + Bu Wulan Ring Cue!
         // ---------------------------------------------------------------------
         const act3 = sG({ display: 'none', opacity: '0' }, camG);
-        const env3 = buildWorkplaceEnv(act3, defs, idx, 'nadia_huddle_room', { clockHour: 15.25, signSide: 'L', sDoorA: 2.08, sDoorB: 2.65 });
-        const scOut = charScaleAt(814, env3.horizonY, 166);
-        drawMetricDesk(env3.hero, 1465, 820, env3.horizonY, { widthCm: 132, laptop: true, laptopOffset: -66, phone: true, phoneAlert: true });
+        const env3 = buildWorkplaceEnv(act3, defs, idx, 'nadia_huddle_room', {
+          roomHalfW: 360, solidBoardWall: true, noClock: true, noDoor: true, noSign: true
+        });
+        const scOut = charScaleAt(830, env3.horizonY, 166);
+        drawMetricDesk(env3.hero, 1345, 836, env3.horizonY, { widthCm: 132, laptop: true, laptopOffset: -66, phone: true, phoneAlert: true });
 
-        // Animated Phone Sound-Wave Rings + Compact Bu Wulan Caller Avatar Badge!
         const ringArcsG = sG({ opacity: '0' }, env3.uiG);
-        sPA('M 1520 676 Q 1534 662 1548 676', 'none', ringArcsG, { stroke: PAL.CORAL_WARN, 'stroke-width': '3.5', 'stroke-linecap': 'round' });
-        sPA('M 1512 666 Q 1534 644 1556 666', 'none', ringArcsG, { stroke: PAL.GOLD_ACCENT, 'stroke-width': '3.0', 'stroke-linecap': 'round' });
+        sPA('M 1444 630 Q 1460 612 1476 630', 'none', ringArcsG, { stroke: PAL.CORAL_WARN, 'stroke-width': '3.5', 'stroke-linecap': 'round' });
+        sPA('M 1434 620 Q 1460 594 1486 620', 'none', ringArcsG, { stroke: PAL.GOLD_ACCENT, 'stroke-width': '3.0', 'stroke-linecap': 'round' });
 
         const callerBadge = sG({ 'data-self-tf': '1', opacity: '0' }, env3.uiG);
         sR(-128, -42, 256, 84, PAL.WHITE, 42, callerBadge);
@@ -2163,9 +2234,17 @@
         sTX(26, -2, 'Bu Wulan', 16.5, PAL.CORAL_DARK, callerBadge, { weight: 700 });
         sTX(26, 22, 'Pengadaan', 13.5, PAL.NAVY_PRIMARY, callerBadge, { weight: 600 });
 
-        const raniWave  = createNarrativeActor(env3.hero, defs, 'rani',  585, 814, scOut, { initDir: 0.45 });
-        const nadiaWave = createNarrativeActor(env3.hero, defs, 'nadia', 965, 814, scOut * 0.99, { initDir: -0.45 });
-        const byePill   = drawContextPill(env3.uiG, 775, 788, 'Sampai Jumpa!', { bg: PAL.TEAL_PRIMARY, size: 22 });
+        const raniWave  = createNarrativeActor(env3.hero, defs, 'rani',  545, 830, scOut, { initDir: 0.45 });
+        const nadiaWave = createNarrativeActor(env3.hero, defs, 'nadia', 995, 830, scOut * 0.99, { initDir: -0.45 });
+        const byePill   = drawContextPill(env3.uiG, 770, 804, 'Sampai Jumpa!', { bg: PAL.TEAL_PRIMARY, size: 22 });
+        const kinOutro  = drawKineticCalloutText(env3.uiG, defs, 770, 248, {
+          text: 'Peta pihak · Bukti nyata · Tujuan jelas · Catat etis',
+          accentWords: ['Peta', 'Bukti', 'Tujuan', 'Etis'],
+          size: 19.5,
+          tIn: 14.55,
+          tOut: 17.15,
+          wordStep: 0.08
+        });
 
         return {
           tick(lt, t) {
@@ -2179,14 +2258,15 @@
               applySmoothSubActDissolve(act2, act3, u23);
             }
 
-            applyActCam(act1, [[0, 960, 540, 1.00], [2.4, 970, 445, 1.20], [7.3, 970, 445, 1.20], [8.45, 960, 540, 1.00]], lt);
+            applyActCam(act1, [[0, 960, 540, 1.00], [2.4, 975, 452, 1.14], [7.3, 975, 452, 1.14], [8.45, 960, 540, 1.00]], lt);
             applyActCam(act2, [[8.4, 960, 535, 1.12], [9.85, 960, 540, 1.00], [12.95, 960, 540, 1.00], [14.0, 960, 535, 1.10]], lt);
-            applyActCam(act3, [[13.9, 785, 575, 1.22], [16.5, 785, 575, 1.22], [17.65, 1020, 550, 1.08], [19.47, 1020, 550, 1.08]], lt);
+            applyActCam(act3, [[13.9, 775, 575, 1.16], [16.5, 775, 575, 1.16], [17.65, 960, 545, 1.04], [19.47, 960, 545, 1.04]], lt);
 
-            // Act 1: 4 Visual Medallions Popping 1-by-1
             if (lt < 9.1) {
-              raniSend.update({ t, sitAmt: 1.0, uBodyDir: 0.55, mood: 'smile', gesture: 'typeDesk', nodAmt: 1.4 });
-              nadiaTeam.update({ t, uBodyDir: -0.58, mood: 'smile', gesture: 'explain', propR: 'guideBook', nodAmt: 1.8 });
+              raniSend.update({ t, sitAmt: 1.0, showChair: false, uBodyDir: 0.55, mood: 'smile', gesture: 'typeDesk', nodAmt: 1.4 });
+              const uN10 = clamp01((lt - 0.30) / 1.50);
+              nadiaTeam.setPlace(lerp(1505, 1465, easeInOutCubic(uN10)), 830, sc1);
+              nadiaTeam.update({ t, walkAmt: uN10 > 0.04 && uN10 < 0.94 ? Math.sin(uN10 * Math.PI) : 0, uBodyDir: -0.58, mood: 'smile', gesture: 'explain', propR: 'guideBook', nodAmt: 1.8 });
               medBoard.pop(lt, 0.30);
               if (lt > 7.9) medBoard.el.setAttribute('opacity', (1 - easeInOutCubic(clamp01((lt - 7.9) / 0.45))).toFixed(3));
               medObjs.forEach((m) => {
@@ -2196,7 +2276,6 @@
               });
             }
 
-            // Act 2: 3-Phase Live Payoff Split — Full Rani & Nadia (9.0..9.95s) -> Split-In Pak Darma Kamis 15:00 ✓ -> Split-Out Left!
             if (lt > 8.4 && lt < 14.6) {
               const uIn10  = (lt - 9.95) / 0.60;
               const uOut10 = (lt - 12.85) / 0.58;
@@ -2205,7 +2284,7 @@
               const confirmed = lt > 10.35;
               if (uIn10 > 0.005) {
                 darmaSmile.update({
-                  t, sitAmt: 1.0, uBodyDir: -0.48,
+                  t, sitAmt: 1.0, showChair: false, uBodyDir: -0.48,
                   mood: confirmed ? 'smile' : 'focused',
                   gesture: 'typeDesk',
                   nodAmt: confirmed ? 2.8 : 0.6
@@ -2226,10 +2305,9 @@
               pillDir.show(lt, 8.85);
             }
 
-            // Act 3: Easy-Ease Step Forward + Warm Wave + Sampai Jumpa! + Bu Wulan Ring Cue
             if (lt > 13.8) {
-              const wR = evalEasyEaseWalk(lt, 14.0, 1.15, 585, 645, 1.0);
-              const wN = evalEasyEaseWalk(lt, 14.0, 1.15, 965, 925, 1.0);
+              const wR = evalEasyEaseWalk(lt, 14.0, 1.15, 545, 580, 1.0);
+              const wN = evalEasyEaseWalk(lt, 14.0, 1.15, 995, 960, 1.0);
               const phoneAlerting = lt > 17.35;
               const turnR = phoneAlerting
                 ? raniWave.evalStaggeredTurn(lt, 17.4, 0.55, 0.0, 0.45)
@@ -2238,24 +2316,26 @@
                 ? nadiaWave.evalStaggeredTurn(lt, 17.4, 0.55, -0.05, 0.42)
                 : nadiaWave.evalStaggeredTurn(lt, 14.5, 0.70, -0.45, -0.05);
 
-              raniWave.setPlace(wR.x, 814, scOut, 1);
+              raniWave.setPlace(wR.x, 830, scOut, 1);
               raniWave.update({
                 t, walkAmt: wR.walkAmt, phase: wR.active ? wR.phase : undefined,
-                ...turnR, mood: 'smile', gesture: wR.active ? 'idle' : 'wave'
+                ...turnR, mood: 'smile', gesture: wR.active ? 'idle' : 'wave',
+                isSpeaking: lt > 14.2 && lt < 17.1
               });
-              nadiaWave.setPlace(wN.x, 814, scOut * 0.99, 1);
+              nadiaWave.setPlace(wN.x, 830, scOut * 0.99, 1);
               nadiaWave.update({
                 t, walkAmt: wN.walkAmt, phase: wN.active ? wN.phase : undefined,
                 ...turnN, mood: 'proud', gesture: wN.active ? 'idle' : 'wave'
               });
 
               byePill.show(lt, 14.35);
+              kinOutro.update(lt);
 
               if (phoneAlerting) {
                 ringArcsG.setAttribute('opacity', (0.35 + 0.65 * Math.abs(Math.sin(t * 12.0))).toFixed(2));
                 const uCal = easeOutBackSoft(clamp01((lt - 17.40) / 0.42));
                 callerBadge.setAttribute('opacity', clamp01(uCal * 1.25).toFixed(3));
-                callerBadge.setAttribute('transform', `translate(1485, 548) scale(${lerp(0.88, 1.0, clamp01(uCal)).toFixed(3)})`);
+                callerBadge.setAttribute('transform', `translate(1365, 514) scale(${lerp(0.88, 1.0, clamp01(uCal)).toFixed(3)})`);
               } else {
                 ringArcsG.setAttribute('opacity', '0');
                 callerBadge.setAttribute('opacity', '0');
@@ -2266,6 +2346,18 @@
       }
     }
   ];
+
+  global.TC032_INTRO_OVERLAY_SPEC = {
+    line1: 'Merencanakan Interaksi dengan Pelanggan Bisnis',
+    line2: '',
+    tStart: 16.85,  // Fade-In 0.44s -> 17.29s (right on "Di video ini," 17.05s)
+    tPop:   16.92,  // "Video" Easy-Ease Pop-Up at (960, 540)
+    tSlide: 17.55,  // "Video" Easy-Ease Glide (0.64s) on "kita akan membahas"
+    tLine1: 18.45,  // 1-line Bold 1:1 on "menyusun rencana interaksi yang terarah" (18.54..20.91s)
+    tLine2: 18.45,
+    tExit:  21.20,  // Fade-Out 0.55s...
+    tEnd:   21.75   // ...100% sharp right before "siapa yang perlu dihubungi" (21.92s) — 4.90s <= 5.00s!
+  };
 
   global.TC032_SCENES_SPEC = SHOTS;
 })(window);

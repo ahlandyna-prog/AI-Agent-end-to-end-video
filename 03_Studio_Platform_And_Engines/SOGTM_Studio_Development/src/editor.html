@@ -1732,11 +1732,26 @@ try {
     if (r.ok && portData) { portData.quarters = (await r.json()).quarters; renderPortfolioTable(); }
   };
 
+  let studioCfg = project.studioConfig || {
+    captions: true,
+    watermark: true,
+    bumperIn: true,
+    bumperOut: true,
+    backsound: { enabled: false, source: 'none', fileUrl: '', label: '', mood: 'auto', prompt: '', autoDb: true, levelDb: -21 },
+  };
+  const hasCfgCaptions = typeof studioCfg.captions === 'boolean'
+    || typeof studioCfg.cc === 'boolean'
+    || (studioCfg.captions && typeof studioCfg.captions === 'object' && 'enabled' in studioCfg.captions);
+  const cfgCaptions = typeof studioCfg.captions === 'boolean'
+    ? studioCfg.captions
+    : (typeof studioCfg.cc === 'boolean' ? studioCfg.cc : (studioCfg.captions?.enabled ?? true));
   const baseCaptions = Array.isArray(project.captions) ? project.captions : [];
   let captions = baseCaptions.map(c => ({ ...c }));
   hasCapTrack = baseCaptions.length > 0;
-  let ccOn = hasCapTrack;
-  try { if (localStorage.sogtmCaptions === '0') ccOn = false; else if (localStorage.sogtmCaptions === '1' && hasCapTrack) ccOn = true; } catch {}
+  let ccOn = hasCapTrack && cfgCaptions !== false;
+  if (!hasCfgCaptions) {
+    try { if (localStorage.sogtmCaptions === '0') ccOn = false; else if (localStorage.sogtmCaptions === '1' && hasCapTrack) ccOn = true; } catch {}
+  }
   $('ccExportRow').hidden = !hasCapTrack;
   $('ccExportChk').checked = ccOn;
   if (!hasCapTrack) {
@@ -1748,12 +1763,6 @@ try {
     $('ccBtn').setAttribute('aria-pressed', ccOn);
   }
 
-  let studioCfg = project.studioConfig || {
-    watermark: true,
-    bumperIn: true,
-    bumperOut: true,
-    backsound: { enabled: false, source: 'none', fileUrl: '', label: '', mood: 'auto', prompt: '', autoDb: true, levelDb: -21 },
-  };
   let wmOn = typeof studioCfg.watermark === 'boolean' ? studioCfg.watermark : (studioCfg.watermark?.enabled ?? true);
   let biOn = typeof studioCfg.bumperIn === 'boolean' ? studioCfg.bumperIn : (studioCfg.bumperIn?.enabled ?? true);
   let boOn = typeof studioCfg.bumperOut === 'boolean' ? studioCfg.bumperOut : (studioCfg.bumperOut?.enabled ?? true);
@@ -3789,11 +3798,13 @@ try {
 
   const setCc = on => {
     if ($('ccBtn').disabled) return;
-    ccOn = on;
-    $('ccBtn').classList.toggle('hot', on);
-    $('ccBtn').setAttribute('aria-pressed', on);
-    $('ccExportChk').checked = on;
-    try { localStorage.sogtmCaptions = on ? '1' : '0'; } catch {}
+    ccOn = !!on;
+    studioCfg.captions = ccOn;
+    $('ccBtn').classList.toggle('hot', ccOn);
+    $('ccBtn').setAttribute('aria-pressed', ccOn);
+    $('ccExportChk').checked = ccOn;
+    try { localStorage.sogtmCaptions = ccOn ? '1' : '0'; } catch {}
+    persistStudioCfg({ captions: ccOn });
     drawTimeline();
     paint();
   };
